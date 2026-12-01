@@ -206,13 +206,14 @@ def merge_records(old,new,successful):
         if prev:
             x["summary"]=x.get("summary") or prev.get("summary","");x["thumbnail_url"]=x.get("thumbnail_url") or prev.get("thumbnail_url","");x["fetched_at"]=prev.get("fetched_at",fetched)
         by[x["url"]]=x
-    cutoff=now()-MAX_AGE; rows=[]
+    cutoff=now()-MAX_AGE; rows=[]; enrichment_attempts=0
     for x in by.values():
         d=parse_date(x.get("published_at")) or parse_date(x.get("fetched_at"))
         if d and d>=cutoff:
             x["thumbnail_url"]=x.get("thumbnail_url") or PLACEHOLDER
             last_enriched=parse_date(x.get("last_enriched_at"))
-            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)):
+            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)) and enrichment_attempts<12:
+                enrichment_attempts+=1
                 try:
                     im,desc=page_meta(x["url"])
                     if x["thumbnail_url"]==PLACEHOLDER and im:x["thumbnail_url"]=im
