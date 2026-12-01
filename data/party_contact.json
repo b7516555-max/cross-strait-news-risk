@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "data": [
+    {"party": "中國國民黨", "count": 0, "events": []},
+    {"party": "台灣民眾黨", "count": 0, "events": []},
+    {"party": "民主進步黨", "count": 0, "events": []},
+    {"party": "無黨籍／地方團體／其他", "count": 0, "events": []}
+  ]
+}
