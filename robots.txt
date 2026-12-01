@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://b7516555-max.github.io/cross-strait-news-risk/sitemap.xml
