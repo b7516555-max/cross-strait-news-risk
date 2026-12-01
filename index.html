@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>赴中風險與兩岸資訊彙整平台</title>
+  <meta name="description" content="彙整赴陸旅遊與出差風險、統戰與政策動態、經商與就業實況相關公開新聞，提升資訊掌握與風險意識。">
+  <meta name="keywords" content="赴中風險,赴陸風險,兩岸資訊,赴陸旅遊,赴陸出差,統戰,台商">
+  <meta name="author" content="赴中風險與兩岸資訊彙整平台">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f4f7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="赴中風險與兩岸資訊彙整平台">
+  <meta property="og:description" content="客觀彙整公開新聞資訊，提升赴中風險意識。">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://b7516555-max.github.io/cross-strait-news-risk/">
+  <style>
+    :root{color-scheme:light;--bg:#f4f7f9;--surface:#fff;--ink:#142735;--muted:#61717d;--line:#dfe7ec;--brand:#126b83;--brand-soft:#e6f3f6;--shadow:0 12px 28px rgba(26,52,67,.08)}
+    :root[data-theme=dark]{color-scheme:dark;--bg:#101a21;--surface:#18252e;--ink:#eef4f6;--muted:#aabac2;--line:#30414b;--brand:#83d3e4;--brand-soft:#203c45;--shadow:0 12px 28px rgba(0,0,0,.22)}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}
+    button,input{font:inherit}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #f0ad32;outline-offset:3px}
+    .wrap{width:min(1120px,calc(100% - 32px));margin:auto}.top{background:var(--surface);border-bottom:1px solid var(--line)}.topin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:750}.mark{width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:21px}
+    .theme,.filter,.retry,.read{border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);cursor:pointer}.theme{padding:8px 12px}
+    .hero{padding:52px 0 26px}.eyebrow{margin:0 0 8px;color:var(--brand);font-size:13px;font-weight:800;letter-spacing:.1em}.hero h1{margin:0;font-size:clamp(30px,5vw,48px);line-height:1.2;letter-spacing:-.03em}.intro{max-width:720px;color:var(--muted);font-size:17px}
+    .note{margin-top:22px;padding:14px 16px;border:1px solid var(--line);border-radius:13px;background:var(--surface);color:var(--muted);font-size:14px}.note strong{color:var(--ink)}
+    .toolbar{display:grid;grid-template-columns:1fr minmax(220px,320px);gap:18px;align-items:end;margin:22px 0}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter{padding:8px 12px;color:var(--muted);font-size:14px}.filter[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+    .searchlabel{display:block;margin-bottom:5px;color:var(--muted);font-size:13px}.search{width:100%;height:43px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+    .heading{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:20px 0 14px}.heading h2{margin:0;font-size:20px}.meta{color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-bottom:44px}
+    .card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)}
+    .imagebox{position:relative;aspect-ratio:16/9;background:var(--brand-soft);overflow:hidden}.imagebox img{width:100%;height:100%;object-fit:cover}.badge{position:absolute;right:9px;bottom:9px;padding:3px 8px;border-radius:7px;background:#10232dcc;color:white;font-size:12px}
+    .body{display:flex;flex:1;flex-direction:column;padding:15px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px;color:var(--muted);font-size:12px}.tag{padding:4px 8px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:700}
+    .title{margin:0;font-size:17px;line-height:1.5}.summary{display:-webkit-box;overflow:hidden;margin:9px 0 13px;color:var(--muted);font-size:14px;-webkit-box-orient:vertical;-webkit-line-clamp:3}
+    .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}.source{overflow:hidden;color:var(--muted);font-size:13px;text-overflow:ellipsis;white-space:nowrap}
+    .read{flex:none;padding:6px 10px;border-color:transparent;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:750;text-decoration:none}
+    .state{grid-column:1/-1;padding:26px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--muted);text-align:center}.error{background:#fff0ef;color:#8b2822}.retry{padding:8px 13px}
+    .skel{min-height:315px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(110deg,var(--surface) 8%,var(--brand-soft) 18%,var(--surface) 33%);background-size:200% 100%;animation:shine 1.3s linear infinite}@keyframes shine{to{background-position-x:-200%}}
+    footer{padding:24px 0 32px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}.disclaimer{max-width:760px;margin:0}.official{color:var(--brand);font-weight:700}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{grid-template-columns:1fr}}
+    @media(max-width:600px){.wrap{width:calc(100% - 24px)}.topin{height:62px}.brand{font-size:14px}.mark{width:36px;height:36px}.hero{padding:36px 0 20px}.intro{font-size:15px}.grid{grid-template-columns:1fr;gap:14px}.heading{align-items:flex-start;flex-direction:column;gap:2px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap topin"><div class="brand"><span class="mark" aria-hidden="true">◈</span><span>赴中風險與兩岸資訊彙整平台</span></div><button class="theme" id="theme" type="button">切換外觀</button></div></header>
+  <main class="wrap">
+    <section class="hero"><p class="eyebrow">PUBLIC NEWS DIGEST</p><h1>掌握公開資訊，提升赴中風險意識</h1><p class="intro">彙整公開新聞中的赴陸旅遊與出差風險、政策動態、經商與就業資訊，協助讀者快速瀏覽相關報導。</p><div class="note"><strong>閱讀提醒：</strong>本平台提供新聞資訊彙整與原始報導連結，內容不代表平台立場，也不取代官方公告或個人判斷。</div></section>
+    <section aria-label="新聞篩選"><div class="toolbar"><div class="filters" id="filters" role="group" aria-label="依分類篩選"><button class="filter" data-cat="全部" aria-pressed="true">全部</button><button class="filter" data-cat="旅遊與出差風險" aria-pressed="false">旅遊與出差風險</button><button class="filter" data-cat="統戰與政策動態" aria-pressed="false">統戰與政策動態</button><button class="filter" data-cat="經商與就業實況" aria-pressed="false">經商與就業實況</button></div><div><label class="searchlabel" for="search">搜尋標題或來源媒體</label><input class="search" id="search" type="search" placeholder="輸入關鍵字" autocomplete="off"></div></div></section>
+    <section><div class="heading"><h2>最新彙整</h2><div><span class="meta" id="count">載入中</span> <span class="meta" id="updated"></span></div></div><div class="grid" id="news" aria-live="polite" aria-busy="true"></div></section>
+  </main>
+  <footer><div class="wrap footer"><p class="disclaimer">免責聲明：資料由自動化程式彙整自公開新聞媒體，可能有延遲或分類誤差，僅供資訊參考。請以政府機關及原始新聞來源的最新資訊為準。</p><a class="official" href="https://www.mac.gov.tw/" target="_blank" rel="noopener noreferrer">陸委會官方網站與赴陸提醒</a></div></footer>
+<script>
+  // 請填入已部署的 GAS 網頁應用程式 /exec 網址。
+  const GAS_API_URL = "請填入GAS網址";
+  const PLACEHOLDER = "https://placehold.co/800x450/e8eef2/526575?text=News";
+  const categories = ["旅遊與出差風險","統戰與政策動態","經商與就業實況"];
+  let items = [], selected = "全部";
+  const news = document.getElementById("news"), count = document.getElementById("count");
+  function node(tag, cls, text) { const el=document.createElement(tag); if(cls) el.className=cls; if(text!==undefined) el.textContent=text; return el; }
+  function dateText(value) {
+    const d = new Date(value); if(isNaN(d.getTime())) return "時間未提供";
+    const p = new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(d);
+    const o={}; p.forEach(x=>o[x.type]=x.value); return o.year+"/"+o.month+"/"+o.day+" "+o.hour+":"+o.minute;
+  }
+  function normalize(x) { return {category:x.category||x["分類標籤"]||"",title:x.title||x["新聞標題"]||"",summary:x.summary||x["摘要內容"]||"",url:x.url||x["原始網址"]||"",image:x.thumbnailUrl||x["縮圖或影音URL"]||"",source:x.source||x["來源媒體"]||"",date:x.publishedAt||x["發布日期(ISO格式)"]||""}; }
+  function validUrl(s) { try { const u=new URL(s,location.href); return /^https?:$/.test(u.protocol)?u.href:""; } catch(e) { return ""; } }
+  function loading() { news.setAttribute("aria-busy","true"); news.innerHTML=""; for(let i=0;i<6;i++) news.appendChild(node("div","skel")); }
+  function showError(message) {
+    news.setAttribute("aria-busy","false"); count.textContent="載入失敗"; news.innerHTML="";
+    const box=node("div","state error"); box.appendChild(node("strong","","目前無法取得新聞資料"));
+    box.appendChild(node("p","",message)); box.appendChild(node("p","","請檢查 GAS 網址、部署存取權與 API 回應設定。"));
+    const retry=node("button","retry","重新載入"); retry.type="button"; retry.addEventListener("click",load); box.appendChild(retry); news.appendChild(box);
+  }
+  function render() {
+    const q=document.getElementById("search").value.trim().toLocaleLowerCase();
+    const shown=items.filter(x=>(selected==="全部"||x.category===selected)&&((x.title+" "+x.source).toLocaleLowerCase().indexOf(q)!==-1));
+    news.setAttribute("aria-busy","false"); count.textContent="顯示 "+shown.length+" 則"; news.innerHTML="";
+    if(!shown.length){news.appendChild(node("div","state","目前沒有符合條件的新聞。"));return;}
+    shown.forEach(x=>{
+      const card=node("article","card"), imagebox=node("div","imagebox"), img=node("img"); img.src=validUrl(x.image)||PLACEHOLDER; img.alt=""; img.loading="lazy"; img.referrerPolicy="no-referrer"; img.onerror=function(){img.onerror=null;img.src=PLACEHOLDER;}; imagebox.appendChild(img);
+      if(/youtube\\.com|youtu\\.be/i.test(x.url)) imagebox.appendChild(node("span","badge","影音報導"));
+      const body=node("div","body"), row=node("div","row"), tag=node("span","tag",x.category||"未分類"); row.appendChild(tag); row.appendChild(node("time","",dateText(x.date))); body.appendChild(row);
+      body.appendChild(node("h3","title",x.title||"未提供標題")); if(x.summary) body.appendChild(node("p","summary",x.summary));
+      const foot=node("div","foot"); foot.appendChild(node("span","source",x.source||"來源未提供")); const href=validUrl(x.url);
+      if(href){const a=node("a","read","閱讀全文 ↗");a.href=href;a.target="_blank";a.rel="noopener noreferrer";foot.appendChild(a);} else foot.appendChild(node("span","meta","連結未提供"));
+      body.appendChild(foot);card.appendChild(imagebox);card.appendChild(body);news.appendChild(card);
+    });
+  }
+  async function load() {
+    if(!GAS_API_URL||GAS_API_URL==="請填入GAS網址"){showError("尚未設定 GAS_API_URL。待填入 GAS Web App 的 /exec 網址後即可載入新聞。");return;}
+    loading();count.textContent="載入中";
+    try {
+      const response=await fetch(GAS_API_URL,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
+      if(!response.ok) throw new Error("伺服器回應 HTTP "+response.status);
+      const result=await response.json();
+      if(!result||result.status!=="success"||!Array.isArray(result.data)) throw new Error("API 回傳格式不符合預期。");
+      items=result.data.map(normalize).filter(x=>x.title&&(!x.category||categories.indexOf(x.category)!==-1));
+      if(result.updatedAt) document.getElementById("updated").textContent="｜更新："+dateText(result.updatedAt);
+      render();
+    } catch(e) {
+      showError((e&&e.message&&e.message.indexOf("Failed to fetch")!==-1)?"瀏覽器無法讀取 API，請檢查 GAS 部署與跨網域存取設定。":(e.message||"發生未知錯誤"));
+    }
+  }
+  document.getElementById("filters").addEventListener("click",e=>{
+    const b=e.target.closest("button[data-cat]");if(!b)return;selected=b.dataset.cat;
+    document.querySelectorAll(".filter").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));render();
+  });
+  document.getElementById("search").addEventListener("input",render);
+  document.getElementById("theme").addEventListener("click",()=>{
+    const root=document.documentElement, current=root.getAttribute("data-theme");
+    const dark=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const next=current?(current==="dark"?"light":"dark"):(dark?"light":"dark");
+    root.setAttribute("data-theme",next);try{localStorage.setItem("news-theme",next);}catch(e){}
+  });
+  try { const saved=localStorage.getItem("news-theme");if(saved==="light"||saved==="dark")document.documentElement.setAttribute("data-theme",saved); } catch(e) {}
+  load();
+</script>
+</body>
+</html>
