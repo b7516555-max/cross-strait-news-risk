@@ -1,5 +1,186 @@
 {
   "status": "success",
-  "updated_at": "2026-12-01T00:00:00Z",
-  "data": []
+  "updated_at": "2026-12-01T09:30:02Z",
+  "data": [
+    {
+      "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
+      "url": "https://news.pts.org.tw/article/838095",
+      "published_at": "2026-12-01T05:59:49Z",
+      "source": "公視新聞網",
+      "summary": "國民黨立委陳玉珍選上金門縣長後，11月30日陪同國民黨副主席張榮恭到中國北京，會面中國國台辦主任宋濤，成為選後第一位赴中交流的準縣市首長，宋濤當面稱呼歡迎陳縣長。但民進黨立委陳培…",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨",
+        "民主進步黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼",
+      "url": "https://www.cna.com.tw/news/aipl/202612010092.aspx",
+      "published_at": "2026-12-01T04:11:15Z",
+      "source": "中央社",
+      "summary": "（中央社記者林敬殷台北1日電）國民黨籍金門縣長當選人陳玉珍11月30日赴中國，與中國國台辦主任宋濤會面。民進黨立法院黨團今天表示，陳玉珍鑽法律漏洞，應該公開說明去中國報告什麼、見…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1148x768_wmky_0_C20261201000048.jpg",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "last_enriched_at": "2026-12-01T09:30:16Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "陳玉珍當選後赴陸會宋濤 沈伯洋：法律漏洞應補齊",
+      "url": "https://www.cna.com.tw/news/aipl/202612010087.aspx",
+      "published_at": "2026-12-01T04:04:05Z",
+      "source": "中央社",
+      "summary": "（中央社記者黃麗芸台北1日電）國民黨籍金門縣長當選人陳玉珍赴中會國台辦主任宋濤；陸委會主委邱垂正盼注意國家安全和社會觀感。台北市長候選人沈伯洋今天也說，法律漏洞應補齊，民代赴中前…",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+      "url": "https://www.cna.com.tw/news/acn/202611300302.aspx",
+      "published_at": "2026-11-30T14:04:12Z",
+      "source": "中央社",
+      "summary": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+      "media_type": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "last_enriched_at": "2026-12-01T09:30:06Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FejZsRDdtQW9fS2pqdUwybGZWUFJpOTU2b0o1cTNYSFNJM2tNTF9SYTBrVGpQQlhJalRiLV9jU253eklQSkJfR25JTzh4amlPTHNFVFRn",
+      "published_at": "2026-11-30T13:09:33Z",
+      "source": "LINE TODAY",
+      "summary": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 LINE TODAY",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "選後2天張榮恭率團訪陸 宋濤賀陳玉珍當選縣長",
+      "url": "https://www.cna.com.tw/news/acn/202611300236.aspx",
+      "published_at": "2026-11-30T09:53:42Z",
+      "source": "中央社",
+      "summary": "（中央社記者張淑伶北京30日電）九合一大選甫結束，中國國民黨副主席張榮恭率金門縣長當選人陳玉珍等國民黨人士赴北京，與中國大陸國台辦主任宋濤等人會面。宋濤與陳玉珍握手時祝賀她「陳縣…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261130/1024x768_wmky_0_C20261130000111.jpg",
+      "media_type": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "last_enriched_at": "2026-12-01T09:30:07Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "經濟學人看九合一：民進黨縣市長翻倍、國民黨受挫，國台辦重申統一 - 鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcmMzWmdub0F5SzJXMXJfYVBueFpwVF9tc05GTEMxWHFhUUx1VFUyb25GX0lBSnNyOEVRVUpwZnoyNnBSN3czTWk5Z0dKY3ROWDY1TzVTZDJYeEttTS1pUS1ISGRNeUVv",
+      "published_at": "2026-11-29T14:03:47Z",
+      "source": "鏈新聞 ABMedia",
+      "summary": "經濟學人看九合一：民進黨縣市長翻倍、國民黨受挫，國台辦重申統一 鏈新聞 ABMedia",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見"
+    },
+    {
+      "title": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 - 壹電視",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUW9HcW5WVjdYQWVDUHZaYWFaOTQ5d1N4WEl5ZjlOaDZxalJ6cWNwcTRHaEFkU0F4TERtQ0FwZ0c1NXE1Yk9DTUtYR3RmcFFoOUR4QVVmWDF1SGQzVDM5dERFazNZejNCXzBDRHZtajBIQzBrRmp6Tl9PSjNXVDlVVw",
+      "published_at": "2026-11-25T07:20:03Z",
+      "source": "壹電視",
+      "summary": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 壹電視",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程"
+    },
+    {
+      "title": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 - 年代電視",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrR2FsUkpWOHNPSHR0NUhzZ0ZPbnNxY200SG9iR203ZkFmNW5pR2hzLXF3LVFZakd6dVpTd2hhLVFPcVNGNTNieTYtc1pSal9iT3dwb3B6OUxYN3FucFFLVVlFWll5blhFMGNHRF9jeXBhdVJ1Y1JpUjgzTlVkRW8",
+      "published_at": "2026-11-25T07:19:53Z",
+      "source": "年代電視",
+      "summary": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 年代電視",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程"
+    },
+    {
+      "title": "涉揪團赴中招待旅遊介選 國民黨前高市議員黃紹庭60萬交保 | 自由電子報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oY09aMjdNM1lnVnltTG4xVXFNc004Vi16cE1QdXl3OEh0TzlqeGNjLXJ6alVoRDBuVmxCZXIxUG1pUThsMVYwUFdvV0tyNnYyQTl0dUVzdktvaE9ycEFZNk5sRUdveHdIUXBSa0F0YlBxZ3IyNjIyaTBSNA",
+      "published_at": "2026-11-25T02:20:12Z",
+      "source": "LINE TODAY",
+      "summary": "涉揪團赴中招待旅遊介選 國民黨前高市議員黃紹庭60萬交保 | 自由電子報 LINE TODAY",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程"
+    },
+    {
+      "title": "快新聞／中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 - 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcl9xQjQwaHhxb1c1Wkc2UjFQU1h3S19YX0tmUkFHWi0ySjViSDZ5enQ3Y2xrM3FHaTZUMGQ5bGpNWWstZkZIMGtDbGQ2Z0YwcVNDRkVqVmlsSXVTLVNOaw",
+      "published_at": "2026-11-24T09:50:31Z",
+      "source": "民視新聞網",
+      "summary": "快新聞／中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 民視新聞網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-01T09:30:02Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程"
+    }
+  ]
 }

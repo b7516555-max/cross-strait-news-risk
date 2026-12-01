@@ -1,10 +1,76 @@
 {
   "status": "success",
-  "updated_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-01T09:30:02Z",
   "data": [
-    {"party": "中國國民黨", "count": 0, "events": []},
-    {"party": "台灣民眾黨", "count": 0, "events": []},
-    {"party": "民主進步黨", "count": 0, "events": []},
-    {"party": "無黨籍／地方團體／其他", "count": 0, "events": []}
+    {
+      "party": "中國國民黨",
+      "count": 11,
+      "events": [
+        {
+          "date": "2026-12-01T05:59:49Z",
+          "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
+          "summary": "國民黨立委陳玉珍選上金門縣長後，11月30日陪同國民黨副主席張榮恭到中國北京，會面中國國台辦主任宋濤，成為選後第一位赴中交流的準縣市首長，宋濤當面稱呼歡迎陳縣長。但民進黨立委陳培…",
+          "itinerary_tag": "#官方會見",
+          "source": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/838095"
+        },
+        {
+          "date": "2026-12-01T04:11:15Z",
+          "title": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼",
+          "summary": "（中央社記者林敬殷台北1日電）國民黨籍金門縣長當選人陳玉珍11月30日赴中國，與中國國台辦主任宋濤會面。民進黨立法院黨團今天表示，陳玉珍鑽法律漏洞，應該公開說明去中國報告什麼、見…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010092.aspx"
+        },
+        {
+          "date": "2026-12-01T04:04:05Z",
+          "title": "陳玉珍當選後赴陸會宋濤 沈伯洋：法律漏洞應補齊",
+          "summary": "（中央社記者黃麗芸台北1日電）國民黨籍金門縣長當選人陳玉珍赴中會國台辦主任宋濤；陸委會主委邱垂正盼注意國家安全和社會觀感。台北市長候選人沈伯洋今天也說，法律漏洞應補齊，民代赴中前…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010087.aspx"
+        },
+        {
+          "date": "2026-11-30T14:04:12Z",
+          "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+          "summary": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300302.aspx"
+        },
+        {
+          "date": "2026-11-30T13:09:33Z",
+          "title": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 - LINE TODAY",
+          "summary": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 LINE TODAY",
+          "itinerary_tag": "#官方會見",
+          "source": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FejZsRDdtQW9fS2pqdUwybGZWUFJpOTU2b0o1cTNYSFNJM2tNTF9SYTBrVGpQQlhJalRiLV9jU253eklQSkJfR25JTzh4amlPTHNFVFRn"
+        }
+      ]
+    },
+    {
+      "party": "台灣民眾黨",
+      "count": 0,
+      "events": []
+    },
+    {
+      "party": "民主進步黨",
+      "count": 1,
+      "events": [
+        {
+          "date": "2026-12-01T05:59:49Z",
+          "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
+          "summary": "國民黨立委陳玉珍選上金門縣長後，11月30日陪同國民黨副主席張榮恭到中國北京，會面中國國台辦主任宋濤，成為選後第一位赴中交流的準縣市首長，宋濤當面稱呼歡迎陳縣長。但民進黨立委陳培…",
+          "itinerary_tag": "#官方會見",
+          "source": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/838095"
+        }
+      ]
+    },
+    {
+      "party": "無黨籍／地方團體／其他",
+      "count": 0,
+      "events": []
+    }
   ]
 }
