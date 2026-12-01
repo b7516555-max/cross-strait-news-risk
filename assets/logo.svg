@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="紅色訊號逼近台灣，警戒盾牌守護台灣">
+  <rect width="128" height="128" rx="28" fill="#102a43"/>
+  <path d="M65 14 108 29v31c0 26-17 44-43 56C39 104 22 86 22 60V29z" fill="#173b55" stroke="#f4f8fb" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M13 43h28l10 8H30l-7 7h29l9 8H20l-7 7h42" fill="none" stroke="#ef3d43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 36c-5 5-5 10-8 15-3 5-2 10-6 15-3 6-1 12 2 17 3 6 6 13 11 12 5-1 7-8 9-14 2-7 6-12 8-19 2-6-1-11-3-16-2-6-4-13-8-14-2-1-4 1-5 4z" fill="#ffd43b" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="101" cy="91" r="12" fill="#ef3d43" stroke="#fff" stroke-width="3"/>
+  <path d="M101 84v8m0 5v.5" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
