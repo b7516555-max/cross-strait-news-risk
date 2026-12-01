@@ -53,7 +53,7 @@
   <footer><div class="wrap footer"><p class="disclaimer">免責聲明：資料由自動化程式彙整自公開新聞媒體，可能有延遲或分類誤差，僅供資訊參考。請以政府機關及原始新聞來源的最新資訊為準。</p><a class="official" href="https://www.mac.gov.tw/" target="_blank" rel="noopener noreferrer">陸委會官方網站與赴陸提醒</a></div></footer>
 <script>
   // 請填入已部署的 GAS 網頁應用程式 /exec 網址。
-  const GAS_API_URL = "請填入GAS網址";
+  const GAS_API_URL = "https://script.google.com/macros/s/AKfycbzPtwgxcBoWuXh0R3BnlrFHaTd36tpM7IwYvFhybGXAuu7jzESyEvsLDhd6XaOBfUWSGA/exec";
   const PLACEHOLDER = "https://placehold.co/800x450/e8eef2/526575?text=News";
   const categories = ["旅遊與出差風險","統戰與政策動態","經商與就業實況"];
   let items = [], selected = "全部";
@@ -80,7 +80,7 @@
     if(!shown.length){news.appendChild(node("div","state","目前沒有符合條件的新聞。"));return;}
     shown.forEach(x=>{
       const card=node("article","card"), imagebox=node("div","imagebox"), img=node("img"); img.src=validUrl(x.image)||PLACEHOLDER; img.alt=""; img.loading="lazy"; img.referrerPolicy="no-referrer"; img.onerror=function(){img.onerror=null;img.src=PLACEHOLDER;}; imagebox.appendChild(img);
-      if(/youtube\\.com|youtu\\.be/i.test(x.url)) imagebox.appendChild(node("span","badge","影音報導"));
+      if(/youtube\.com|youtu\.be/i.test(x.url)) imagebox.appendChild(node("span","badge","影音報導"));
       const body=node("div","body"), row=node("div","row"), tag=node("span","tag",x.category||"未分類"); row.appendChild(tag); row.appendChild(node("time","",dateText(x.date))); body.appendChild(row);
       body.appendChild(node("h3","title",x.title||"未提供標題")); if(x.summary) body.appendChild(node("p","summary",x.summary));
       const foot=node("div","foot"); foot.appendChild(node("span","source",x.source||"來源未提供")); const href=validUrl(x.url);
@@ -88,19 +88,32 @@
       body.appendChild(foot);card.appendChild(imagebox);card.appendChild(body);news.appendChild(card);
     });
   }
+  function loadJsonp() {
+    return new Promise(function(resolve,reject) {
+      const name="__newsPlatformCallback", script=document.createElement("script");
+      const timer=window.setTimeout(function(){cleanup();reject(new Error("JSONP 等待逾時"));},15000);
+      function cleanup(){window.clearTimeout(timer);delete window[name];if(script.parentNode)script.parentNode.removeChild(script);}
+      window[name]=function(payload){cleanup();resolve(payload);};
+      script.onerror=function(){cleanup();reject(new Error("JSONP 載入失敗"));};
+      script.src=GAS_API_URL+(GAS_API_URL.indexOf("?")>=0?"&":"?")+"callback="+name+"&_="+Date.now();
+      document.head.appendChild(script);
+    });
+  }
+  function acceptData(result) {
+    if(!result||result.status!=="success"||!Array.isArray(result.data)) throw new Error("API 回傳格式不符合預期。");
+    items=result.data.map(normalize).filter(x=>x.title&&(!x.category||categories.indexOf(x.category)!==-1));
+    if(result.updatedAt) document.getElementById("updated").textContent="｜更新："+dateText(result.updatedAt);
+    render();
+  }
   async function load() {
-    if(!GAS_API_URL||GAS_API_URL==="請填入GAS網址"){showError("尚未設定 GAS_API_URL。待填入 GAS Web App 的 /exec 網址後即可載入新聞。");return;}
     loading();count.textContent="載入中";
     try {
       const response=await fetch(GAS_API_URL,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
       if(!response.ok) throw new Error("伺服器回應 HTTP "+response.status);
-      const result=await response.json();
-      if(!result||result.status!=="success"||!Array.isArray(result.data)) throw new Error("API 回傳格式不符合預期。");
-      items=result.data.map(normalize).filter(x=>x.title&&(!x.category||categories.indexOf(x.category)!==-1));
-      if(result.updatedAt) document.getElementById("updated").textContent="｜更新："+dateText(result.updatedAt);
-      render();
+      acceptData(await response.json());
     } catch(e) {
-      showError((e&&e.message&&e.message.indexOf("Failed to fetch")!==-1)?"瀏覽器無法讀取 API，請檢查 GAS 部署與跨網域存取設定。":(e.message||"發生未知錯誤"));
+      try { acceptData(await loadJsonp()); }
+      catch(jsonpError) { showError("無法讀取新聞 API："+(e.message||"fetch 失敗")+"；JSONP："+(jsonpError.message||"載入失敗")); }
     }
   }
   document.getElementById("filters").addEventListener("click",e=>{
