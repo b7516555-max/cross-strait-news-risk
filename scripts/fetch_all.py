@@ -48,7 +48,8 @@ POLITICIAN = ["立委", "議員", "縣市長", "縣長", "市長", "黨主席", 
 VISIT = ["赴中", "赴陸", "赴中國", "訪問北京", "國台辦", "海峽論壇", "雙城論壇", "兩岸交流"]
 VISIT_ACTIONS = ["赴中", "赴陸", "赴中國", "訪問北京", "到北京", "前往北京", "赴京", "赴中交流", "赴陸交流", "參訪", "會見", "會晤", "會面", "出席海峽論壇", "參加海峽論壇", "雙城論壇"]
 VISIT_TARGETS = ["中國", "北京", "國台辦", "宋濤", "海峽論壇", "雙城論壇", "中方"]
-TAIWAN_CONTEXT = ["台灣", "臺灣", "我國", "中華民國", "台海", "臺海", "立法院", "總統府", "陸委會", "國防部", "國安局", "資安院", "中選會", "國人"]
+TAIWAN_CONTEXT = ["台灣", "臺灣", "我國", "中華民國", "台海", "臺海", "立法院", "總統府", "陸委會", "國防部", "國安局", "資安院", "中選會", "國人", "台中", "中華電信"]
+CHINA_CONTEXT = ["赴中", "赴陸", "赴中國", "中國", "中國大陸", "大陸", "中共", "國台辦", "陸委會", "兩岸", "台海", "臺海", "中國海關", "台胞證"]
 CYBER = ["認知作戰", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "境外勢力操弄", "資訊戰", "AI深偽"]
 PLA = ["共機", "共艦", "海峽中線", "西南空域", "東部空域", "北部空域", "臺海周邊", "台海周邊", "無人機"]
 AD = re.compile(r"(廣告|業配|贊助|立即購買|限時優惠|延伸閱讀|更多影音|點我看)")
@@ -159,28 +160,43 @@ def has_any(text, words):
     return any(word.casefold() in text for word in words)
 
 def is_actual_contact(text):
-    """辨識具體赴中、會見或參訪行程；只提及政策回應不算接觸事件。"""
+    """只納入台灣政治人物實際赴中國、在中國參訪或會見的報導。"""
     text = text or ""
+    # 來台行程、預計接待中國訪團不算台灣人物赴中接觸。
+    if re.search(r"(?:來台|來臺|訪台|訪臺|赴台|赴臺|到台灣|到臺灣)", text) and not re.search(r"(?:赴中|赴陸|赴中國|訪問北京|前往北京|赴京|到北京)", text):
+        return False
     if re.search(r"(?:未|沒有|並未|不會|尚未)\s*(?:赴中|赴陸|赴中國|訪問北京|到北京|會見|會晤|參訪)", text):
         return False
-    return has_any(text, VISIT_ACTIONS) and has_any(text, VISIT_TARGETS)
+    has_outbound = has_any(text, ["赴中", "赴陸", "赴中國", "訪問北京", "前往北京", "赴京", "到北京"])
+    has_activity = has_any(text, ["參訪", "會見", "會晤", "會面", "論壇", "交流團", "出席"])
+    return has_outbound and has_activity and has_any(text, VISIT_TARGETS)
 
 def classify(text):
-    """分類時先要求兩岸脈絡與實質事件，避免一般政黨或海外資安新聞被誤標。"""
+    """先辨識兩岸實質情境，再分類；避免把其他國家的旅遊或資安新聞納入。"""
     text = text or ""
     if has_any(text, POLITICIAN) and is_actual_contact(text):
         return "政黨與赴中公開接觸"
     cyber_match = has_any(text, CYBER)
     taiwan_related = has_any(text, TAIWAN_CONTEXT)
+    china_related = has_any(text, CHINA_CONTEXT)
     influence_match = has_any(text, KEYWORDS["外部影響與國安議題"])
-    if influence_match and (taiwan_related or has_any(text, ["中共", "中國政府", "中國軍方", "中資"])):
+    if influence_match and (taiwan_related or china_related):
         return "外部影響與國安議題"
     if cyber_match and taiwan_related:
         return "外部影響與國安議題"
-    categories = ("旅遊與出差風險", "統戰與政策動態", "經商與就業實況")
-    scores = [(sum(word.casefold() in text.casefold() for word in KEYWORDS[category]), category) for category in categories]
-    scores.sort(reverse=True)
-    return scores[0][1] if scores and scores[0][0] > 0 else ""
+    if has_any(text, KEYWORDS["旅遊與出差風險"]):
+        if china_related:
+            return "旅遊與出差風險"
+        return ""
+    if has_any(text, KEYWORDS["經商與就業實況"]):
+        if china_related or has_any(text, ["台商赴中", "在陸台商", "中國經濟", "中國失業率", "大陸台商"]):
+            return "經商與就業實況"
+        return ""
+    if has_any(text, KEYWORDS["統戰與政策動態"]):
+        if china_related or has_any(text, ["共機", "共艦", "中共", "國台辦", "兩岸", "統戰"]):
+            return "統戰與政策動態"
+    return ""
+
 def load_json(name):
     try:return json.loads((ROOT/"data"/name).read_text(encoding="utf-8")).get("data",[])
     except Exception:return []
@@ -193,12 +209,11 @@ def visit_label(text):
         if key in text:return label
     return "#交流行程"
 def infer_event_id(row):
-    """用事件發生日、標題中的具名人物與接觸對象合成識別碼，合併跨媒體重複報導。"""
+    """以事件發生日與標題主要當事人合併多家媒體的同一事件。"""
     title = row.get("title", "")
     text = title + " " + row.get("summary", "")
-    known_people = ["陳玉珍", "張榮恭", "朱立倫", "傅崐萁", "夏立言", "連勝文", "馬英九", "蔣萬安", "盧秀燕", "侯友宜", "柯文哲", "黃國昌", "黃珊珊", "陳昭姿", "賴清德", "鄭文燦", "陳其邁", "蔡英文", "夏立言"]
-    people = sorted(set(name for name in known_people if name in title))
-    targets = sorted(set(name for name in ("國台辦", "海峽論壇", "雙城論壇", "北京", "上海") if name in text))
+    known_people = ["陳玉珍", "張榮恭", "朱立倫", "傅崐萁", "夏立言", "連勝文", "馬英九", "蔣萬安", "盧秀燕", "侯友宜", "柯文哲", "黃國昌", "黃珊珊", "陳昭姿", "賴清德", "鄭文燦", "陳其邁", "蔡英文"]
+    person = next((name for name in known_people if name in title), "")
     published = parse_date(row.get("published_at")) or now()
     date_match = re.search(r"(?:(20\d{2})年)?(\d{1,2})月(\d{1,2})日", text)
     if date_match:
@@ -209,8 +224,8 @@ def infer_event_id(row):
         event_date = "%04d-%02d-%02d" % (year, month, day)
     else:
         event_date = published.strftime("%Y-%m-%d")
-    if people and targets:
-        identity = event_date + "|" + "|".join(people) + "|" + "|".join(targets)
+    if person:
+        identity = event_date + "|" + person
     else:
         normalized_title = re.sub(r"[\W_]+", "", title.casefold())
         identity = event_date + "|" + normalized_title[:120]
@@ -244,10 +259,21 @@ def make_special(records):
             pla.append(row)
 
         if has_any(text, POLITICIAN) and is_actual_contact(text):
-            # 政黨歸屬以標題中的當事人／政黨線索為主，避免把批評或回應方也算成赴中接觸者。
-            tags = [party for party, words in party_words.items() if any(word in title and re.search(re.escape(word) + r".{0,12}(?:赴中|赴陸|赴中國|訪問北京|赴京|參訪|會見|會晤|會面|出席|論壇|交流團)|(?:赴中|赴陸|赴中國|訪問北京|赴京|參訪|會見|會晤|會面|出席|論壇|交流團).{0,12}" + re.escape(word), title) for word in words)]
-            if not tags and any(word in text for word in ("無黨籍", "里長", "村里長", "宗教交流", "宮廟", "同鄉會")):
-                tags = ["無黨籍／地方團體／未能判定"]
+            # 以標題中的實際赴中行程主體判定政黨；批評或回應方不因出現在同一標題而被計入。
+            action = r"(?:赴中|赴陸|赴中國|訪問北京|前往北京|赴京|到北京|參訪|會見|會晤|會面|出席)"
+            tags = []
+            actor_groups = {
+                "中國國民黨": ["陳玉珍", "張榮恭", "朱立倫", "傅崐萁", "夏立言", "連勝文", "馬英九", "蔣萬安", "盧秀燕", "侯友宜"],
+                "台灣民眾黨": ["柯文哲", "黃國昌", "黃珊珊", "陳昭姿"],
+                "民主進步黨": ["賴清德", "鄭文燦", "陳其邁", "蔡英文"],
+            }
+            for party, people in actor_groups.items():
+                if any(re.search(re.escape(person) + r".{0,18}" + action, title) or re.search(action + r".{0,18}" + re.escape(person), title) for person in people):
+                    tags.append(party)
+            for party, aliases in (("中國國民黨", ["國民黨", "中國國民黨", "藍營"]), ("台灣民眾黨", ["民眾黨", "台灣民眾黨", "白營"]), ("民主進步黨", ["民進黨", "民主進步黨", "綠營"])):
+                if any(re.search(re.escape(alias) + r".{0,14}" + action, title) for alias in aliases):
+                    if party not in tags:
+                        tags.append(party)
             if not tags:
                 tags = ["無黨籍／地方團體／未能判定"]
             row["party_tags"] = tags
@@ -266,6 +292,15 @@ def make_special(records):
             row["risk_type"] = "網路資安攻擊" if has_any(text, ["駭客", "網路攻擊", "DDoS", "資安威脅", "入侵"]) else "認知作戰與錯假訊息"
             row["classification_note"] = "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
             cyber.append(row)
+    unique_visits = {}
+    for row in politicians:
+        key = row.get("event_id") or row.get("url")
+        prior = unique_visits.get(key)
+        if prior is None or (prior.get("link_kind") == "aggregator" and row.get("link_kind") != "aggregator"):
+            unique_visits[key] = row
+    politicians = sorted(unique_visits.values(), key=lambda row: parse_date(row.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+    for row in politicians:
+        row["report_count"] = sum(1 for candidate in records if candidate.get("event_id") == row.get("event_id"))
     return pla[:MAX_ITEMS], politicians[:MAX_ITEMS], cyber[:MAX_ITEMS]
 
 def party_counts(visits):
