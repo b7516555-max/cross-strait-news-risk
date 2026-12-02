@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:16:37Z",
+  "updated_at": "2026-12-02T02:21:33Z",
   "data": [
     {
       "title": "中共16機艦擾台 國軍適切應處",
@@ -10,10 +10,11 @@
       "publisher_url": "",
       "link_kind": "direct",
       "summary": "中國持續對台灣軍事施壓及灰色地帶襲擾，國防部今天（2日）公布最新台海周邊海、空域動態，自昨（1）日上午6時起至今天上午6時止，國軍共偵獲共機7架次、共艦8艘及公務船1艘，...…",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/02/5660226_1.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態",
+      "last_enriched_at": "2026-12-02T02:21:34Z",
       "indicators": {
         "aircraft": 7,
         "median_line_or_adiz": null,
@@ -39,6 +40,30 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態",
+      "last_enriched_at": "2026-12-02T02:21:34Z",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年12月1日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Yl9Gb3FKQ1hOeDJhOFd1M2JWME5ZbjNLN29vR3lVY1VGZjItOWpPMFhSWmtrYU1MWnh4V3d6V2F1YW1pQ2FTcjJFZWFVa1EyOWxpYmgzYTNMNUhIaDlhLXpnT2RfWU1wUVo0dzBHWDB3QQ",
+      "published_at": "2026-12-01T02:44:23Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年12月1日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -61,6 +86,29 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月30日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3VE1sZVM4NktVN0hpQnhKSjF3aTNMOEdhNWgxLUFkWERuYk1nd0Y1YUxVZWxMdjNtTlliZjk5XzJCZlRvb2xHX3pZSHJwTS1TcUJJMDJvUTlkMkdvbHg5UW5UeTNxejFJRTFtVkR0eFotZw",
+      "published_at": "2026-11-30T02:41:22Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月30日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
       "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,
@@ -120,6 +168,29 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月28日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LN29kVXlyTEZLczhndjlSdkZvYUktZlpQRUR1dXFoWFZGd1RONHQzS1pRblhGdVlGdzhFU2RXamlJTWJ0UXBwWXFmUk1KRGw3RDlvLWhCWjktU3BtWlVSdUxDZ05FMXoxSXVhbWZxSTV3QQ",
+      "published_at": "2026-11-28T02:46:13Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月28日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mM3AzNE5xNzZIa24xTWdwTlA5amVSMjNmcHdxNHE0YkVQaWhYUEVKVFRQc3c0X1RRQV9ObWtldGEwSlk3QjRRVDZlUFJuSkpUbHc",
       "published_at": "2026-11-28T01:18:26Z",
@@ -143,6 +214,52 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VMGt6VlNOeFgwZEJwbG9ZenZuSEJBNG5QUUY5RG51WlVYenRNTjFlM25TUFptTGUtRnVfYzN2djU2YjdCcmJsZ1VvTE96T3ZGSUhLNVp3",
+      "published_at": "2026-11-27T08:00:00Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月27日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BNWdjQlU5d19pMzE4QlRwc3RSSXBfN05YaHVEZXZzT244NWdpTFBZdlpacWlSenFHUk9oOXVmV3FPbHQxMnhqZnNFTUdtWVhaTElpX3lRZ0s4eXhwcVlIbVVtWjlSaWhNWXdjWGM2SXExZw",
+      "published_at": "2026-11-27T02:46:02Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月27日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0taFAzNWFiX19haXRodTZrRDhsZVp1ZkxtVURYei16bUFGVzNybW9zNm5uQ19vOUxWYUlMU2RyTUFSd1c1ZjJuVzFrRnVoX19tN1E",
       "published_at": "2026-11-27T01:28:45Z",
@@ -153,6 +270,29 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月26日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YeFIwNHh5ajRDbjZRYXhyVWpHRFRNdWRRSTh3blIwcEFlYmlEVUVGUkJRR3NOUXFPTVdyNVQ4WnRpR2Z4TlE0Y0ZKVHlyaksyMXF5UmZpVS1wcTE5U2dUdHM4OEFKWlRTT29DbFEyT3BFQQ",
+      "published_at": "2026-11-26T02:46:30Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月26日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
       "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,
@@ -212,6 +352,29 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月25日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GMjFIbEx4WDZXcHRsVmh2T01OZE43M3FyNU9hQ1c1TjltdmZvODR6c2lMU0NKME9JSWY4dnFzMGxMdTl6NTRlVzEzNlR0bkVDaU1jcUlnbXN5S0Jvak12M3NXV2VlOHluQ2lhdlJKLWFBdw",
+      "published_at": "2026-11-25T02:48:05Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月25日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ERGhjX1lNLUdGQnhCa2NjYnhqUk1tNHdoTUxhdnJibElFSWxkbVdGWWU3NUdDbWpFWTE0WHg3Z0JvdXgzcm5oNlpCNmphNTZNT1E",
       "published_at": "2026-11-24T01:39:14Z",
@@ -222,6 +385,29 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月23日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WMFZpZ1BUbl9jWGJLS3hYQkJWRHc2T19INXFIN2JQeG05UTE1MmxTSGZYZnVVMnNueE41YnkzVnBrellkWkplUWRBc01pUTNCR05IZkVnbHBQRENVU2tmYy1lek5IM21FcUhVUFRUTWYzQQ",
+      "published_at": "2026-11-23T02:48:10Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月23日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
       "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,
@@ -256,15 +442,63 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月22日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JZElPSC0tbDByek5MMDBUWHJrZE5ueEVVSkUzdzV2VVA5eGJDNWhuNjhHZVlkSkJJelY2S3lxeE1HZXFPN1EwQ1BRaWtNTVY5RnYtQ2ZMSzF6a1hsZVVzSHNDclk0T1F0anQ4b0FoTm1KZw",
+      "published_at": "2026-11-22T02:48:12Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月22日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VTklJdlBVcFZJMklqdXV2MlNySG1EUWd5cE9jTlJmUThSWkVFSjk2Skp1U1FtU003dXNTZjJjRm92Z1A3TFl1RThDWkU3dnVMLUE",
       "published_at": "2026-11-22T01:10:34Z",
       "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
-      "category": "統戰與政策動態",
       "fetched_at": "2026-12-01T09:30:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月21日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLbVJFTGdjV3JsSE1Dd3k5bElTQjVGMWR0cXBtRkJ4RHNwbkM4NVE5QzRQel9oeldsTlRSUmJGYjlrZ001SG8wQU94V3dSWFdYcDhPVkJsZlVoQjFzM3dvdldhOUR4bm5BQXFXaWVjd3ZYdw",
+      "published_at": "2026-11-21T02:47:22Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月21日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -300,6 +534,29 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月20日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yaU1KX0tpZFY1VEFHVXlNMWd2Wl93RlVMZDc2U2VxbHJVejFJU0VhVmF1RFZtWHM2NWhrV2daNFcybGxqVkZKZDdTNmtiM0hjbjQ3NzNscG41U3luc2h1Z0pMdlEtYjVjNHFtc0tjX2R0Zw",
+      "published_at": "2026-11-20T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月20日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:21:33Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45cGNxSnFTTTc2X25fUi01T05VRzdBeGhkc3FWRFQ5UTZmT1REZDF1WjU1UWdQWXNoM2ExVWg2MGtFYjhRZVZ4cFlhT3dfcXViT2c",
       "published_at": "2026-11-20T01:14:02Z",
@@ -310,98 +567,6 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "統戰與政策動態",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字",
-      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQzYzLWJOUmNDZEFHMTJXNlNZOUNhb3lVcUdKUDRqSFRtSGNDYzRSR083cEFHTU45b0VOX0EyVXZMaXExSVE4enpTTGI2N2drUUE",
-      "published_at": "2026-11-17T03:02:47Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "publisher_url": "https://www.mnd.gov.tw",
-      "link_kind": "aggregator",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "統戰與政策動態",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字",
-      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1senI1TnRXRk05a183T2ZvM0s0N1NoMjRCbTFOMWhrNDc3UWxtRjk1WFFJa2lPang5YUpnT05fUG1wdjhJVW9ZcElGQ29FQzFKaUE",
-      "published_at": "2026-11-16T01:28:17Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "publisher_url": "https://www.mnd.gov.tw",
-      "link_kind": "aggregator",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "統戰與政策動態",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字",
-      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lQTczbUxHSUM2OXY3VjhlUXVZbHNCRDBPT09MUDRQMk5pVV8tQUtBdW0wVllpakl1dDVEQjhITW1iMHNRT0I4X3gySTR3d2pKVmc",
-      "published_at": "2026-11-15T01:11:09Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "publisher_url": "https://www.mnd.gov.tw",
-      "link_kind": "aggregator",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "統戰與政策動態",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字",
-      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZGlRQUx0TWl4QmhKVVBtbzEyNWZQMl96Ym1VZXQzUnZOMkZHTWExeU1nSTVmR1lQWTE2d0V2b2hIcmRyZU5jbHdqdWJSYlE5UkE",
-      "published_at": "2026-11-14T01:02:14Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "publisher_url": "https://www.mnd.gov.tw",
-      "link_kind": "aggregator",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
       "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,
