@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:26:06Z",
+  "updated_at": "2026-12-02T02:27:15Z",
   "data": [
     {
       "title": "中共16機艦擾台 國軍適切應處",
@@ -40,7 +40,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態",
-      "last_enriched_at": "2026-12-02T02:26:06Z",
+      "last_enriched_at": "2026-12-02T02:27:15Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,

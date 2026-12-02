@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:26:06Z",
+  "updated_at": "2026-12-02T02:27:15Z",
   "data": [
     {
       "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
@@ -21,7 +21,7 @@
       "itinerary_tag": "#官方會見",
       "event_id": "a0ecbe0dd2038dea18d6",
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。",
-      "report_count": 28
+      "report_count": 40
     },
     {
       "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
@@ -43,6 +43,27 @@
       "event_id": "3e82605931b7cf354ee9",
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。",
       "report_count": 5
+    },
+    {
+      "title": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQZVNfdWZaRVo4WUlKdEpnUWdDV1ZSX29CUzh3WDFCNGcwS3ZVRkRSWGE3bnJ1cXBmSXlXR0JaLUdPLXdhSkhXUDJZSS13MkMyZ2FTczJUVXZIdVZJeXdzbi0zcEZWWU5PbWZjSk54cVZzc255SUsyLUJCS3ZpajJ4ajZKbzh3bDdzV2FPcUt6aXNsTUsyS3VkVWlBcXQ3MWYyeDBrcXFPdlZQY0FIMGp0Y3J3Z0hCTlJjS2o2N2E4Z3VvOG5STmVkTTZPUkFSbE9HRThxZndkY1BXV2VxdFFNQWlQR0Z0S0hyOFA1c1NYX3gybzZDalZIY1J5T3hrbmMzbFdqdDFvbllGSjlQQlZGYmE2bVMtX1k5dzZxSDFWY0NOWkliYTJDektSenF4Z1lFdDdraWtFTllUT0VWbkFXMTZTOEdfTnNFQVN3Xzk3aHUyUGRSSXhuMU5oRkJ5UTlZN2VwWVdYR2NuRC1JRTdpZV9DdXl0WEFEcHlKaXFhV2VsWEVwVUtqMEZiaF9ZWkRxbDBIazlFbWI1UjV1YktlNUh0b3M3UHJ5QXhFY0VHMmJqODFlTjdESEs4S003VjE2T21sdEVYemUwVFMyNDZMZWk5SQ",
+      "published_at": "2026-12-01T04:38:51Z",
+      "source": "香港01",
+      "publisher_url": "https://www.hk01.com",
+      "link_kind": "aggregator",
+      "summary": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 香港01",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:27:15Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "169cb58f46749eb7c9fa",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。",
+      "report_count": 1
     }
   ]
 }

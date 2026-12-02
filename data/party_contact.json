@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:26:06Z",
+  "updated_at": "2026-12-02T02:27:15Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 2,
+      "count": 3,
       "events": [
         {
           "event_id": "a0ecbe0dd2038dea18d6",
@@ -26,6 +26,17 @@
           "source": "公視新聞網",
           "url": "https://news.pts.org.tw/article/838095",
           "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "169cb58f46749eb7c9fa",
+          "date": "2026-12-01T04:38:51Z",
+          "title": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 - 香港01",
+          "summary": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 香港01",
+          "itinerary_tag": "#交流行程",
+          "source": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQZVNfdWZaRVo4WUlKdEpnUWdDV1ZSX29CUzh3WDFCNGcwS3ZVRkRSWGE3bnJ1cXBmSXlXR0JaLUdPLXdhSkhXUDJZSS13MkMyZ2FTczJUVXZIdVZJeXdzbi0zcEZWWU5PbWZjSk54cVZzc255SUsyLUJCS3ZpajJ4ajZKbzh3bDdzV2FPcUt6aXNsTUsyS3VkVWlBcXQ3MWYyeDBrcXFPdlZQY0FIMGp0Y3J3Z0hCTlJjS2o2N2E4Z3VvOG5STmVkTTZPUkFSbE9HRThxZndkY1BXV2VxdFFNQWlQR0Z0S0hyOFA1c1NYX3gybzZDalZIY1J5T3hrbmMzbFdqdDFvbllGSjlQQlZGYmE2bVMtX1k5dzZxSDFWY0NOWkliYTJDektSenF4Z1lFdDdraWtFTllUT0VWbkFXMTZTOEdfTnNFQVN3Xzk3aHUyUGRSSXhuMU5oRkJ5UTlZN2VwWVdYR2NuRC1JRTdpZV9DdXl0WEFEcHlKaXFhV2VsWEVwVUtqMEZiaF9ZWkRxbDBIazlFbWI1UjV1YktlNUh0b3M3UHJ5QXhFY0VHMmJqODFlTjdESEs4S003VjE2T21sdEVYemUwVFMyNDZMZWk5SQ",
+          "link_kind": "aggregator",
           "report_count": 1
         }
       ],
@@ -50,6 +61,17 @@
           "source": "公視新聞網",
           "url": "https://news.pts.org.tw/article/838095",
           "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "169cb58f46749eb7c9fa",
+          "date": "2026-12-01T04:38:51Z",
+          "title": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 - 香港01",
+          "summary": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 香港01",
+          "itinerary_tag": "#交流行程",
+          "source": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQZVNfdWZaRVo4WUlKdEpnUWdDV1ZSX29CUzh3WDFCNGcwS3ZVRkRSWGE3bnJ1cXBmSXlXR0JaLUdPLXdhSkhXUDJZSS13MkMyZ2FTczJUVXZIdVZJeXdzbi0zcEZWWU5PbWZjSk54cVZzc255SUsyLUJCS3ZpajJ4ajZKbzh3bDdzV2FPcUt6aXNsTUsyS3VkVWlBcXQ3MWYyeDBrcXFPdlZQY0FIMGp0Y3J3Z0hCTlJjS2o2N2E4Z3VvOG5STmVkTTZPUkFSbE9HRThxZndkY1BXV2VxdFFNQWlQR0Z0S0hyOFA1c1NYX3gybzZDalZIY1J5T3hrbmMzbFdqdDFvbllGSjlQQlZGYmE2bVMtX1k5dzZxSDFWY0NOWkliYTJDektSenF4Z1lFdDdraWtFTllUT0VWbkFXMTZTOEdfTnNFQVN3Xzk3aHUyUGRSSXhuMU5oRkJ5UTlZN2VwWVdYR2NuRC1JRTdpZV9DdXl0WEFEcHlKaXFhV2VsWEVwVUtqMEZiaF9ZWkRxbDBIazlFbWI1UjV1YktlNUh0b3M3UHJ5QXhFY0VHMmJqODFlTjdESEs4S003VjE2T21sdEVYemUwVFMyNDZMZWk5SQ",
+          "link_kind": "aggregator",
           "report_count": 1
         }
       ]
