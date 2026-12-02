@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:21:33Z",
+  "updated_at": "2026-12-02T02:25:02Z",
   "data": [
     {
       "title": "台中中醫大附醫系統疑遭網攻 掛號看診、領藥一度癱瘓",
@@ -10,10 +10,11 @@
       "publisher_url": "",
       "link_kind": "direct",
       "summary": "AI技術快速發展，帶來生活便利，卻也成為駭客發動攻擊的新工具。台中中國醫藥大學附設醫院，今（1）日上午醫療資訊系統疑似遭到網路攻擊，導致掛號、看診及領藥服務一度癱瘓。另外，中華電…",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303533/conversions/0APPapabblau2OxIfLGnBMQrMfmoNZ1OsyVr8M7a-og_jpg.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
       "category": "外部影響與國安議題",
+      "last_enriched_at": "2026-12-02T02:25:05Z",
       "risk_type": "網路資安攻擊",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
     },

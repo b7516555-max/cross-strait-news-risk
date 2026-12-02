@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:21:33Z",
+  "updated_at": "2026-12-02T02:25:02Z",
   "data": [
     {
       "title": "中共16機艦擾台 國軍適切應處",
@@ -40,7 +40,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態",
-      "last_enriched_at": "2026-12-02T02:21:34Z",
+      "last_enriched_at": "2026-12-02T02:25:03Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -63,8 +63,7 @@
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20221211/1920x1049_wmkn_432865134249.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:21:35Z"
+      "category": "外部影響與國安議題"
     },
     {
       "title": "再揭中共統戰手法！八炯公開「斗六1宮廟」現場驚人影片高喊：祖國萬歲 - 娛樂星聞",
@@ -78,7 +77,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:21:35Z"
+      "last_enriched_at": "2026-12-02T02:25:03Z"
     },
     {
       "title": "統獨假議題？八炯點名「這宮廟」參加中共統戰課程| 自由電子報 - LINE TODAY",
@@ -92,7 +91,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:21:36Z"
+      "last_enriched_at": "2026-12-02T02:25:03Z"
     },
     {
       "title": "點名「五路財神宮」參加中共統戰課程 八炯：統獨假議題？ - 自由時報",
@@ -106,21 +105,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:21:36Z"
-    },
-    {
-      "title": "陳玉珍選後急赴中 綠批鑽法律漏洞 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kUG1NYXVHQVZzcHprbXF4M0R5U2g5WGFPekRRNmdfOVFRQnhEVk5vZHlXMmt2NlVOT2wwZUEya2lidVFhTHlGOThoNlJtb0V2WHFBYk9oNmJ3UWYyZDRDLdIBZkFVX3lxTFA4aFhtVFdsVzZsMEp2dmRwVFU4anNURFRFeHhhNTgxWFVCaGJuTGJaQUVsN0tLdUpKT0o2WDlOaWVQOWluRDFCZ01nUjI3TElTN1FMOHRXNTdaYk91R1MtclFPM0hIUQ",
-      "published_at": "2026-12-01T21:30:00Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後急赴中 綠批鑽法律漏洞 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:21:36Z"
+      "last_enriched_at": "2026-12-02T02:25:04Z"
     },
     {
       "title": "中國海警侵擾台灣東部海域 美國務院批蓄意脅迫、破壞穩定",
@@ -133,8 +118,7 @@
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261202/800x600_259461198641.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "統戰與政策動態",
-      "last_enriched_at": "2026-12-02T02:21:38Z"
+      "category": "統戰與政策動態"
     },
     {
       "title": "關注：促進兩岸關係和平發展是在陸台商光榮使命 - 中國評論新聞",
@@ -148,49 +132,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況",
-      "last_enriched_at": "2026-12-02T02:21:38Z"
-    },
-    {
-      "title": "-陳玉珍赴陸 爭取各省陸客來金及免稅優惠 - 金門日報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tTGpUSlBuV1ZJTm9wTlFxVkFNTFBPNDRZUHNKU1gyYUpSUThMX3N1SjV3Vi1ubG5uaTRIZUlPVWpiYkVqTzZHQmprM0tQWmlYWTl5YnZBUmY",
-      "published_at": "2026-12-01T16:05:21Z",
-      "source": "金門日報",
-      "publisher_url": "https://www.kmdn.gov.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍赴陸 爭取各省陸客來金及免稅優惠 金門日報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:21:39Z"
-    },
-    {
-      "title": "盛大迎接 金正恩首度赴陸國是訪問 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oWU5DVG9uQ2NlZzJqYkpqMWV5RWNHd2tlNXRpalpseUxOWkFWcG9jeUJPRVJmUTR5clBINFRaRENRNFJEV05sajdCbUJHU0g10gFWQVVfeXFMTllpTGo1Rl9pckg3WXM3RHpfN0NRc0JaOGhBQ0Nvd0F1bVYxODVaYWkzc0RuX0hfakFjUkVadW9RNWRjaUZydUhHc2dOMkl1SEJKZWMyeWc",
-      "published_at": "2026-12-01T16:00:00Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "盛大迎接 金正恩首度赴陸國是訪問 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:21:39Z"
-    },
-    {
-      "title": "精進服務量能！宜蘭榮服處赴中彰榮家交流長照 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GOWF1RFRKSVBBenlOZEpuMzlkOC1DUDY5TjdLSEY2MzFoSXBhdVpyWFRxVkc5SDFZOWlCOVg0RUxEenZMLVBINVB3M2Q2V1c2M3c",
-      "published_at": "2026-12-01T15:18:00Z",
-      "source": "蕃新聞",
-      "publisher_url": "https://n.yam.com",
-      "link_kind": "aggregator",
-      "summary": "精進服務量能！宜蘭榮服處赴中彰榮家交流長照 蕃新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:21:39Z"
+      "last_enriched_at": "2026-12-02T02:25:04Z"
     },
     {
       "title": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 - 世界新聞網",
@@ -203,7 +145,8 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "旅遊與出差風險",
+      "last_enriched_at": "2026-12-02T02:25:04Z"
     },
     {
       "title": "國台辦主任Song Tao稱台海穩定 台商才能安心經營 - 民視新聞網",
@@ -216,7 +159,8 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "經商與就業實況"
+      "category": "經商與就業實況",
+      "last_enriched_at": "2026-12-02T02:25:05Z"
     },
     {
       "title": "吳思瑤列中國介選數據 卓榮泰：假訊息處理機制不放掉 - 蕃新聞",
@@ -229,46 +173,8 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "外部影響與國安議題"
-    },
-    {
-      "title": "「九二共識」認知戰陷阱？陳玉珍選後即赴中見國台辦 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJSkhacjA3SFA1ZWRIUzRvMmpfTmZnQmNZUDIxNUxyLURnSlI1Zk0xbWljS3JyZzlUMlFUdmRUcGJlWUQ5dHVveDNXRF9vaEVEdmxiWmlKTnNDbmVhUWwyOEtacHY",
-      "published_at": "2026-12-01T13:50:07Z",
-      "source": "新唐人亞太電視台",
-      "publisher_url": "https://www.ntdtv.com.tw",
-      "link_kind": "aggregator",
-      "summary": "「九二共識」認知戰陷阱？陳玉珍選後即赴中見國台辦 新唐人亞太電視台",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍、張榮恭赴中 綠委：重申鄭麗文路線 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xNklTa3gwT2Y0akg4SmRIc0ZXV2ZIQnUwLWsxaEFtclNBOGhWVTUtOXQ1X1BSNkpjMU5jUUxBcG1sYnd5TXEtS19rNjBaSFp6WE9rdDE0V3dFVmF6SkFfMtIBZkFVX3lxTE0zSUVrYTRLc1hqd2JhVVhoYlgyc0RtN0pMUWw5MGQtaldQZ29IUjJUVlo0SGY1ZHFmb3lJVVJTZzdBUDBlZ2pMZWtHeHBzeWJRa1dTajQ3TWpBWXE5MG44ajZoQ0lJUQ",
-      "published_at": "2026-12-01T13:16:00Z",
-      "source": "大紀元",
-      "publisher_url": "https://www.epochtimes.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍、張榮恭赴中 綠委：重申鄭麗文路線 大紀元",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "美國三部門聯手示警：赴中經商風險高 籲重評估 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwcW93bGUzbWZnY0d0Uk9tdmJpRjNiaTBFdTJ2dWYyYXM1UUVZSnFaTlF2blc4VmhWeEt3SHVHNkFxSUFmdmNJNEI3TFRYeExhck9pWXl0UXMzZHJBQXhyeHk3SGw",
-      "published_at": "2026-12-01T12:39:35Z",
-      "source": "新唐人亞太電視台",
-      "publisher_url": "https://www.ntdtv.com.tw",
-      "link_kind": "aggregator",
-      "summary": "美國三部門聯手示警：赴中經商風險高 籲重評估 新唐人亞太電視台",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "外部影響與國安議題",
+      "last_enriched_at": "2026-12-02T02:25:05Z"
     },
     {
       "title": "台中中醫大附醫系統疑遭網攻 掛號看診、領藥一度癱瘓",
@@ -278,51 +184,13 @@
       "publisher_url": "",
       "link_kind": "direct",
       "summary": "AI技術快速發展，帶來生活便利，卻也成為駭客發動攻擊的新工具。台中中國醫藥大學附設醫院，今（1）日上午醫療資訊系統疑似遭到網路攻擊，導致掛號、看診及領藥服務一度癱瘓。另外，中華電…",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303533/conversions/0APPapabblau2OxIfLGnBMQrMfmoNZ1OsyVr8M7a-og_jpg.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
       "category": "外部影響與國安議題",
+      "last_enriched_at": "2026-12-02T02:25:05Z",
       "risk_type": "網路資安攻擊",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
-    },
-    {
-      "title": "陳玉珍選後赴中惹議 林楚茵轟國民黨親中無底線 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBabFp3SXpPeEhmZnN0Rmo5YXR3LVB6cHpVVEFheDRYWmhGWENINDdGdmhrTUJ3SUxVUUkzc1ltcTExUGRyQ2V6NE9xSFJmUElKdEE",
-      "published_at": "2026-12-01T11:58:34Z",
-      "source": "蕃新聞",
-      "publisher_url": "https://n.yam.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後赴中惹議 林楚茵轟國民黨親中無底線 蕃新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "蘇嘉全續任海基會董事長示警「赴中風險大幅提高」 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9acjZ2b09kZGZsX3g2MDkwMVVjb0huZzhsTzVLbVhuM0Y0V2VBUjJQeXV5ZUJ0TFB2TnhZZk9KbmtGaTZjNzdyeWdiRGZBLVpMOTllU1I0RUo",
-      "published_at": "2026-12-01T11:34:25Z",
-      "source": "CMoney",
-      "publisher_url": "https://www.cmoney.tw",
-      "link_kind": "aggregator",
-      "summary": "蘇嘉全續任海基會董事長示警「赴中風險大幅提高」 CMoney",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "金正恩首度赴中國國是訪問 川習會前先與習近平會談",
-      "url": "https://www.cna.com.tw/news/acn/202612010305.aspx",
-      "published_at": "2026-12-01T11:28:01Z",
-      "source": "中央社",
-      "publisher_url": "",
-      "link_kind": "direct",
-      "summary": "（中央社北京1日綜合外電報導）中國國家媒體報導，中國國家主席習近平今天與到訪的北韓領導人金正恩（Kim Jong Un）舉行會談。法新社分析，中國可能成為北韓與美國之間的斡旋者。",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "台企聯新任會長韓螢煥就職 稱要促進兩岸交流",
@@ -332,23 +200,11 @@
       "publisher_url": "",
       "link_kind": "direct",
       "summary": "（中央社記者張淑伶北京1日電）中國大陸台商組織全國台企聯今天換屆，廈門台協會長韓螢煥成為新任會長，稱要促進兩岸交流。原本受邀參加典禮的立委陳玉珍並未出席。",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1152x768_wmky_0_C20261201000142.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "經商與就業實況"
-    },
-    {
-      "title": "蘇嘉全續任海基會董事長示警「赴中風險大幅提高」 - TEEPR 亮新聞",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVkUtMFNnTGU5ZWRqeGpPWlV0VzZjV0tZbE5nWk5KU2o1TldCWllia0ZJNkZXeE12YmdFVk9sQkdvRmEyN3M1VTE3TjV1UVI5MllUTmRKaS1zNEk2WlA4OWFZam5MeDVvVXpoZWpKLVZaYXZ6RUhSaExhcTBjOGlrU1NNWjJvWFlIWVMzalh4MndBQ2VQR2ZlclBHUkszbm9YWWhRVFJhTkROSUVZTGptamJoMG1TSlMwdi1aR185VjNwUHBDZkpTRnR0dU5yNk5KYXo5cm9vU29sd04wZ0RXZWNFeF9UdHczWXR6X2tNWGRFQ0pubFVBM0VIQ0kzQ1NrTkgtWXZLRXZzZno2ZndOakV1ajZFUGxFT0wyM3k1aFp3b2d0Z09HeTNlc1pYQlAxMTdWaEU0M3dnSDRZcGg5TXlfcHA5NFNYdE1zSHg0aVpmSV9KaVE",
-      "published_at": "2026-12-01T11:08:37Z",
-      "source": "TEEPR 亮新聞",
-      "publisher_url": "https://www.teepr.com",
-      "link_kind": "aggregator",
-      "summary": "蘇嘉全續任海基會董事長示警「赴中風險大幅提高」 TEEPR 亮新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "經商與就業實況",
+      "last_enriched_at": "2026-12-02T02:25:07Z"
     },
     {
       "title": "王滬寧現身台企聯換屆現場 與數十位台商握手 - 中國評論新聞",
@@ -361,7 +217,8 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "經商與就業實況"
+      "category": "經商與就業實況",
+      "last_enriched_at": "2026-12-02T02:25:07Z"
     },
     {
       "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
@@ -375,6 +232,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "政黨與赴中公開接觸",
+      "last_enriched_at": "2026-12-02T02:25:07Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -417,32 +275,6 @@
       "category": "旅遊與出差風險"
     },
     {
-      "title": "陳玉珍才當選就赴中會宋濤 邱垂正籲注意國安及社會觀感 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDd0JfQmdTU3ZFY3didk13eXRvam5aZVVHR0xPZ19NdFBDQk9tMmlCM2JnWUl4bVJhdlI0QmNnMUVVSlIzcDFDQzlHUWR3TlJCejhEeDNkVlQxMzJSZmlfUNIBZkFVX3lxTE80U1lnUk0zd0Q5VnFVQXUzQzlGa19mVy10Rnd1dlJJeW1CUnUzdlN0MzViRzN5ZFo2TjlkcnNBai16OFdrcEZTRXlmWXNnQUpOU1phSWd2Ui1ILU9lT0R1aEFlUWdzdw",
-      "published_at": "2026-12-01T09:37:00Z",
-      "source": "大紀元",
-      "publisher_url": "https://www.epochtimes.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍才當選就赴中會宋濤 邱垂正籲注意國安及社會觀感 大紀元",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "蘇嘉全續任海基會董事長：中國國安無限上綱 赴中風險大幅提高 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pRlFaSUxNcFlXRmxhVVZ3XzVMZzRTZ3JpWk55SVRsRjdCX0xvNnVWdTU2VHQ0blhpU0V4cm9GbzRHcDZOVW9TVzVPcWRNSmxTcEI4TmhIbFZZTmZsOVRNMFZrY05xTmluZkHSAW9BVV95cUxOUnR6bmNTdWptOTNZeTRHaTZ2Wm5IQzU5NXRJbUlIYWlqLWVsWUV3YURSRGR6cm1ocWVDNUVMYmx0R1RkRl84TWJ4Zm1yUmVJTTBtbjJxandCSGctOENKbnFlZWc3dHZYVkJlVHJNT28",
-      "published_at": "2026-12-01T09:36:00Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "蘇嘉全續任海基會董事長：中國國安無限上綱 赴中風險大幅提高 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "藍選後赴中綠籲勿成打壓台灣幫兇 陳玉珍爭取金門民生議題 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85djZpdzJ1S0tETlZPenE1QWxpdkx2N2lub2c4QllOM1VkM2FPVTNtSTBZZzI5NklKalVjYnhhMnNwbVloMEY0UHg5U1JsQjlJWjhWM0FEX1VqUdIBX0FVX3lxTE1GZmU5MlhqX3pKLVJVeXhpZWlsMTg5Q0tILUY3aG0tMGNpQ25IZ25QUWt1emhBM3FKREREbDBOZHBNd2hRczRTN0UxNUJZQ1ZJaVlJcXVkMlBEV2phS2tJ",
       "published_at": "2026-12-01T09:31:12Z",
@@ -477,19 +309,6 @@
       "report_count": 5
     },
     {
-      "title": "宋濤當面喊陳玉珍「陳縣長好」！邱垂正提醒赴中交流須注意國安、社會觀感 - 放言Fount Media",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fdlBhQm9aZ3B4QXFaY3M3eW5KSllBeTNyOG1uLWtTNnVyTlpETkRySUZIVkxnaUI4X1k2cnEtNEF2UGxfdDhoenAtZEtEZ0Z3WHc",
-      "published_at": "2026-12-01T09:12:11Z",
-      "source": "放言Fount Media",
-      "publisher_url": "https://www.fountmedia.io",
-      "link_kind": "aggregator",
-      "summary": "宋濤當面喊陳玉珍「陳縣長好」！邱垂正提醒赴中交流須注意國安、社會觀感 放言Fount Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "陸委會證實收到雙城論壇送件 賴士葆：不必怕！我們可以統戰他們 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01T3NsNGRiU2xDRnd0WGhJaWpmWEhlQWlpWE02cmlfR3NCYi1QNnhxRTJKQURNQW1lV3RRNnNxSWZldW9xYWx1Q9IBTEFVX3lxTE9kY2drUGtOQlZOUDA4MWVkdERuTm1CaHhtWkc3Vk9vOWU3cXN5LUg3MkNNODhleC1XRTlfbHVhVmpCMG8yVEZJMDRQeFM",
       "published_at": "2026-12-01T09:08:00Z",
@@ -501,58 +320,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態"
-    },
-    {
-      "title": "中國對部分腿式機器人實施出口管制 宇樹科技股價下挫",
-      "url": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-      "published_at": "2026-12-01T09:05:36Z",
-      "source": "中央社",
-      "publisher_url": "",
-      "link_kind": "direct",
-      "summary": "（中央社台北1日電）中國商務部及海關總署昨天公布，對部分腿式機器人相關物項實施出口管制。在上海上市、研發及生產機器人的宇樹科技今天股價下跌，收盤下跌8.04%。",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "44年首度赴陸國是訪問！金正恩今下午抵達北京 學者分析想向美傳達一訊息 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtdTdpQks2VFZYOWRXdnBMbVp0eFZVUjJmM204QmxKelczNkJrNS1ZaldtcUVlYjM4aklKTVotNkg4SExZdm9IWVI1M1cyMW13Q2pxUTVrVmQ2ZGt6OVdxQldoNjY5U3VpUTY3aURLUQ",
-      "published_at": "2026-12-01T08:52:00Z",
-      "source": "知新聞",
-      "publisher_url": "https://www.knews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "44年首度赴陸國是訪問！金正恩今下午抵達北京 學者分析想向美傳達一訊息 知新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍選後急赴中見宋濤 學者轟：匪夷所思！是要去跟「上級」報告？ - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPaFk0UEJhLURoakUxeDFiMDF2OUtKcWRFVW9GamYwNjdTdGNxVGQxZV9ZcHB3X3AtZ0pUbmZFNXBZeEN2NU1fOEI4OXRrVm1nWEtGa1pMdlRYNGpnVnhnUDdYQXRieFl1LXdKeGlyeVNlVnZoeW5YWjJDbUNpZ2ZKRnFmaEd0dmpkT29WYlRnd1ZpeXFTY2RYbXVLY0p2OE5XTm5lMkFLUV9sMTlacjA2SnpmTTJHVE9RdkJYbHkwck8wTEFldkQzWXN1ckVIY0FJZHRpMGpEc3QwWGRDZTlGYkhid25QeUxtMWtFWGg2UmdmQzktRmJYN2s1N2gyVnZVSUlHcmRuYkNQU0RNQ25WZmpHUExqV19NVUcyaEt2NVgyTS1vSUdSZXNhbXN3VW9rV0szZ2ZIbnMwRkpFckNCXy1uRWgtNzJ6NUpUS0dxRnZtZFJWTXpfVUt3ZlhrRmZYME0zQ3IwLXFPUlVGbDl6dTRQdWNqTEct",
-      "published_at": "2026-12-01T08:41:29Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後急赴中見宋濤 學者轟：匪夷所思！是要去跟「上級」報告？ Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 - 上報Up Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbFNnX3EyRFV2MHY2Q3NkbW9hWDMxLXFNNHVWbUd6QXU3Tk85VDRQX2ZweHdNSHlHN0FhbGdaU2Z5TzBLQkczMVZHRGFQLThCYkNOZG9BVjVpdlk",
-      "published_at": "2026-12-01T08:29:00Z",
-      "source": "上報Up Media",
-      "publisher_url": "https://www.upmedia.mg",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 上報Up Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "陳玉珍甫當選即赴中見國台辦 陸委會籲：注意國安與國際視聽 - 震傳媒",
@@ -579,148 +346,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況"
-    },
-    {
-      "title": "陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VQzFEdEhINWZVTWUxSHRtV0FqLWk2ZDNoTUkxbzBIeXhZdkdhdnlnXzVPVEp6TTYzZ2xOVTNUWGJZaE83RXZxZ3kwNkJ4djZyNlJNeTVrY0U",
-      "published_at": "2026-12-01T08:16:22Z",
-      "source": "Rti 中央廣播電臺",
-      "publisher_url": "https://www.rti.org.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼 Rti 中央廣播電臺",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍勝選沒謝票隔日赴中 他理解考100分迫不及待跟爸媽報喜 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ENjhGend5dlQ2dFFhYWQwcFZLaGpGcm9JUE9BVW9zUG5GVWJhXzB4MmJqRERZY1dsb29WQllac1FyMUhwalJmUlh3dWXSAVJBVV95cUxPNWlhSDFRVm4tOUJxcDlVWU9zdUZPOUVQcnVaWWdhUEJQVDljWXV4VDJXNWNwcDVkWEZnUDR0M1NWcVhURUw3aUV5MGNBX2JJdWtn",
-      "published_at": "2026-12-01T08:11:56Z",
-      "source": "NOWnews今日新聞",
-      "publisher_url": "https://www.nownews.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍勝選沒謝票隔日赴中 他理解考100分迫不及待跟爸媽報喜 NOWnews今日新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍赴中會宋濤 卓揆：選後應以謝票為重 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUmlfbnFINmZlYlpiYlJDeVFUM2syOTlfMXBQZ0NTdUg1blhPS2VFOTdXZVY5X09GT2xEMnNtUlZDTTdMdlFTeXJSMlFOQ0FkVEJsd3BYOTJCSlBTSVZtN183UmpIZmlFS3p3WlJ4Zkk3RE5QV2QzVlc4ajlIcHNfaDN6OXoyT19zWGo2b2ptNHM4bnRJYnFEaHM1dThLS1d4ZFR1UTJKYkRnckJLRi1xQjdFVlJkX0ZnNU4yRHFEd09LaHJFQVcyck1oci1oQ0NIWmZoTkNBQnBHaHFhdERGenF5bjRxVTVYWU40NEVUZnJGV0Z4Y1dPMUlMSjlSNGJJV0lFOWRTNnV2X3lTa0J1cFU2NVo0NzBmalYtNDJvcy0wRTFRa2tUQThPNkRRUQ",
-      "published_at": "2026-12-01T07:54:46Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍赴中會宋濤 卓揆：選後應以謝票為重 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍才剛當選就赴中 邱垂正示警：應留意國安與國際觀感 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNeThzNldNSVlkTGNXOXdYQy13bm9vZ0NaR1Q5V1dGQ3NKZUN0Mk4wMEJ4SFZNQnlpbk40LUktdWZRMDUydk1qN0hJUngzZUJYb21tYUROd3dkdnRnc3ZMR2ZQSHZwTEMyZm5ldXZ4TmJ1TmNwRHd1Wl9XbXFQMlE5RXdTSnoxQXFPbTB3bVE0YjlZNXF3VG1Zd2dvMXZwMlJPUnhycHNONEt1R2hpOEZQenRVQklFUWowdE9faXlfb0ptTmp6R1hvMG9ZXzVHNXB1QkY2dWZPMmd2cks3OGQtYmc0aVp4UWZEVWtramdZcUFYWEJ6aS1VSExaV2lXeWxjM1VQREF5TEpQOHNDWThLR1c5VkV0ZTA4X3h2RERUOTFuV2t1WDQtX1ozalNSZGN5ZVM5RENmcUd6Qkx4RUNWemxBMy1YaFFxQTcwSXgwNXNjYjJsN2Q2U3VGNC1GeFdlVzBTTnBIekh4ZlM2cHZselRiUnpiU1AxdHo2UTJRX1A2UQ",
-      "published_at": "2026-12-01T07:54:44Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍才剛當選就赴中 邱垂正示警：應留意國安與國際觀感 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍、藍營高層選後秒赴中 民進黨：毫不避諱像勝選慶功宴 - ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnQ25aeTlEUE1LR0o4NzNKR2FJYnp1bVJSVnhNZFNiMGsxQzhBUmV4ajZodEFsNDNTUlRXZlJ2ZXo1ejhWaV9CVEJBSGV2eWowSVF2Rm1MSzA4N25aMUHSAUtBVV95cUxOMGtLVFlqYjFLS2swUFM1Slp0RzBydWp2eG9KU0hOYmtGUEdMbWNONWZuSUQ0ejY1TWVBWGw5Smd5SW9BdzBvdDhtY2s",
-      "published_at": "2026-12-01T07:41:00Z",
-      "source": "ETtoday新聞雲",
-      "publisher_url": "https://www.ettoday.net",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍、藍營高層選後秒赴中 民進黨：毫不避諱像勝選慶功宴 ETtoday新聞雲",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍選後急赴中民進黨轟：親中媚共毫不避諱- 政治 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xdG5nbEJmajJMbmRUdGotSGtKSFlZSVFpRkh5U2ktSTE3NFhVWUtUT1BkTGQ0OGlKZWpmZjdJR2tEZlBBUkJsZE1wUlRfZTVKSU9xS3RYcnkyUXJES3FXR01ldExyclNQcGc",
-      "published_at": "2026-12-01T07:31:14Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後急赴中民進黨轟：親中媚共毫不避諱- 政治 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍選後赴中見宋濤 官員批慶功宴 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaHp6Zzd2MW9YZklDMi1YQzhLdU9Pb1dfdlBQVTZrTDFCZmhkYXF0LTV6c1FWLUFXM0IxTTNhYVJiWjJadkJTTGdqcUFiQXhkcFJXYVNaUmdNLW1BSlhKdlJLSDZGbURBY21kRFhkcmllZl84SlJXNlQ4RVRQSExNZVVjZTFmamFYb2RXNElvOGZ6ei1kc1B6WEQwYTVuUnJCcHVBc3FlOE8xUVRibTRCVXpUc3JWRzdGVzZYLVlETzlsQzBCSlhwWVYzVEI2TjJlVmhPc0RlcUNCaVVmYWR0N242bTdvY0pjVFNZR3AzRi1Fbm9iOHVnY2o0d2FtUlBMUlpyc0hCNm1PU1l2cG1uWG5vb0E",
-      "published_at": "2026-12-01T07:29:34Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後赴中見宋濤 官員批慶功宴 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "2942 京站- 多圖／金正恩赴陸國是訪問！ 專列傳下午抵達北京- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9razY3SEFMS3JkOXZaQS1jZmlQVEhMWW1LTmJjUk5HMGhBbm5KY3ZHZE9tMWR3Y1dicEtBZERROEtjNTVTamM1eE5qczJBMXY0VU1kM3BZTGc",
-      "published_at": "2026-12-01T06:57:23Z",
-      "source": "CMoney",
-      "publisher_url": "https://www.cmoney.tw",
-      "link_kind": "aggregator",
-      "summary": "2942 京站- 多圖／金正恩赴陸國是訪問！ 專列傳下午抵達北京- 股市爆料同學會 CMoney",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選後赴中見宋濤 綠籲說明見誰說什麼 邱垂正盼注意社會觀感 - Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySXROc1FNQWZIdEh2NkFSZmJRbExzMWctaE1hMWRSY3ZFck9kcjhobHNjdVBiU1VkcjZaZEs1S1ZOS3ZpblhLLWVKVXluQXRpYTlyczZUSTQ",
-      "published_at": "2026-12-01T06:34:41Z",
-      "source": "Taiwan News",
-      "publisher_url": "https://www.taiwannews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴中見宋濤 綠籲說明見誰說什麼 邱垂正盼注意社會觀感 Taiwan News",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "「陳玉珍選後急赴中面聖」 陳培瑜轟：鑽法律漏洞 見了誰、簽了什麼？ - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzZoYThVSjQ5T2IwME5hQkFwRDhnbW1RNmRncFhzVUlzOXo3dFBsdWdNWmRLM3VzUWdpRTkyWmk3eDVpWFp2SG5EZnZEd1p4Tml4enMxRGR6Mk04X1lyVG4xUzNOa1IxV1dhWHdmREc5ZHFPMFAtcDFvaUdwY1BNVTA4WmFrUQ",
-      "published_at": "2026-12-01T06:24:00Z",
-      "source": "自由時報",
-      "summary": "「陳玉珍選後急赴中面聖」 陳培瑜轟：鑽法律漏洞 見了誰、簽了什麼？ 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "last_enriched_at": "2026-12-02T02:16:38Z"
-    },
-    {
-      "title": "「陳玉珍選後急赴中面聖」 陳培瑜轟：鑽法律漏洞 見了誰、簽了什麼？ - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGFmSUVzMWJ5eFU5eFF4T0Q1WjE1MXlSR1ByTmEwakxMTFpucmYwX3pZc2pNNXp2WFpTMXd1dDZxS0x2UlB4c1RUYmkzRXBaNEVuUllOTHpUbGRjRzNrNXRaeXlYcm9Vd0U2UHJjeGU2X0hEeTllTDIyUE9VdDNrZlBxekE0UQ",
-      "published_at": "2026-12-01T06:24:00Z",
-      "source": "自由時報",
-      "publisher_url": "https://video.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "「陳玉珍選後急赴中面聖」 陳培瑜轟：鑽法律漏洞 見了誰、簽了什麼？ 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "台中中醫大附醫遭駭客攻擊 醫療系統一度大當機 - 自由時報",
@@ -751,19 +376,6 @@
       "category": "旅遊與出差風險"
     },
     {
-      "title": "多圖／金正恩赴陸國是訪問！ 專列傳下午抵達北京 - ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93WWhJbFdSd0RUcHp0X3BKUWZzaXdaQzl2bjV3VVgzRDlHY3VXZExLLWxRYk1CN2FnS3hpMHFLSUs2NS1vVmNSWGtFR2tVSk5aZThuNWFRNHJtUlNYUmfSAUtBVV95cUxORWdHWkpuOHJVWm51dFpiRE1hUmU5OVZxTlI2a25MVWNQUU9QSVppNmlaUE9hSmRPbFpScmI4aEp1eTBBSFp0TEVjakU",
-      "published_at": "2026-12-01T06:00:00Z",
-      "source": "ETtoday新聞雲",
-      "publisher_url": "https://www.ettoday.net",
-      "link_kind": "aggregator",
-      "summary": "多圖／金正恩赴陸國是訪問！ 專列傳下午抵達北京 ETtoday新聞雲",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
       "url": "https://news.pts.org.tw/article/838095",
       "published_at": "2026-12-01T05:59:49Z",
@@ -785,85 +397,6 @@
       "report_count": 5
     },
     {
-      "title": "陳玉珍選後2日赴陸拜會國台辦 宋濤祝賀：陳縣長好 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOdGQzbmY4R1UxUUVNQ09MR1hxU24wbjd4MFhyc3lHTW1RcGJjTUVaNjh1NUJUd0s1cnBWNDluM0ktUTNZQVRDS0xWTWNqV1hwalBfQkNSM0VSVkFYVWZPSm9kcFdJNnBjUFZkd3R6aG95NURvaURPcWRPWjc0dGNEaDRmSnBhV1NuejZiWG0yS0xpSi1qVUtwZ2s3WUJ5X1NDRDhOeG51UmRmVW1KeDd1RThuLU9xYi03ZG4zbFB3VHJaRUdseUdPc08zWHF1RXFSS1B2S3Vma1dvQlM0WF9YMW9tOWNrLVByWUg1dC1GOFN6dHotaVBXdVAyd0R4YVBZS0wyWVVVanZoWVl4Zm1pTG5EcFFWaExseGJGTWhZa3RONDFuU0tIT2g0alBobW5ydGZWV0Rwb1RMekYyRFJkT0RQWXRHZXhEVFBsZDlqLWpBNERoR21XUXI2bDEydw",
-      "published_at": "2026-12-01T05:48:09Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後2日赴陸拜會國台辦 宋濤祝賀：陳縣長好 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "「陳玉珍選後急赴中面聖」 陳培瑜轟：鑽法律漏洞 見了誰、簽了什麼？ - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41NXZRcXQ0cHJENFE0OTF3SHpGTFhpZWpyN3puaTI2MDgtbTZzckZRLTlCd1E5SGZPWmgzVHg3d0RVODZrU1cwSEFwaWRmeExxVHRUUXNva0ZVVDgzd1lYLWhlVE9qMVhOS0HSAW9BVV95cUxPeEhtNzhXOEtRVmJxZE0zamotc1NHcVo2TDk0UVpGZVd0YTdtM3VXNWdFTkkzSlhSSDFaNFBwcGtWbnVvMzdzX00zSG9Pa0dDMGhIM3FtZ3U3V2xkdHZ5U0EwU1VreUlJdlJlNW1QS0U",
-      "published_at": "2026-12-01T05:46:17Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "「陳玉珍選後急赴中面聖」 陳培瑜轟：鑽法律漏洞 見了誰、簽了什麼？ 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "影／陳玉珍上任前赴中 民進黨團：鑽漏洞 欺騙金門選民 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqMjh0MjhMRUNSSnliMjBiVU5SbU9yOEIxdEtEVHp0UHhscjExc2tBQ0pYZ0RsNjVHanRtckJhRFJmMHI3WFlxclVKdE04Tm52NWE2bWlrMTNBbnNSTDln0gFfQVVfeXFMUGoyOHQyOExFQ1JKeWIyMGJVTlJtT3I4QjF0S0RUenRQeGxyMTFza0FDSlhnRGw2NUdqdG1yQmFEUmYwcjdYWXFyVUp0TThObnY1YTZtaWsxM0Fuc1JMOWc",
-      "published_at": "2026-12-01T05:44:24Z",
-      "source": "經濟日報",
-      "publisher_url": "https://money.udn.com",
-      "link_kind": "aggregator",
-      "summary": "影／陳玉珍上任前赴中 民進黨團：鑽漏洞 欺騙金門選民 經濟日報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "影／陳玉珍上任前赴中 民進黨團：鑽漏洞 欺騙金門選民 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rWE5BelA0bEZmM0l3Yzc4R2lNeFZEX05mR0pfVUlOcXZWWWItQ0FnNktnUHdCQ2VsQjhyclNZQXh6MnFSLTJ2SkRkc2NUM1AtTzcw0gFYQVVfeXFMTUh1LUd3Ukt5TmtuR2hKeldLUDdOX2cyeEJ4WG5NcUg3WjU1ZjVRcnA2WkR5cFJHUlg0WVlVS1A3NlJnT3BFYWZWaWlUaF9vcFBzWFpXNzRsNw",
-      "published_at": "2026-12-01T05:44:23Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "影／陳玉珍上任前赴中 民進黨團：鑽漏洞 欺騙金門選民 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "影／陳玉珍上任前赴中民進黨團：鑽漏洞欺騙金門選民| 2026九合一選舉 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41anFTVFA0cmFsR1Z6b01Dd1ppMWhSOHRFMDJ3dmFFN0hhR2dOZDYyT2lQV09lLUJzUm5HMFEyam1BMjNsX0xEMjFPbEZ3dU9LT0hJUlFMd2s",
-      "published_at": "2026-12-01T05:44:00Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "影／陳玉珍上任前赴中民進黨團：鑽漏洞欺騙金門選民| 2026九合一選舉 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:16:38Z"
-    },
-    {
-      "title": "影／陳玉珍上任前赴中民進黨團：鑽漏洞欺騙金門選民| 時事 - 聯合影音",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81NGthZGNhSDA3SmpLMEREcW5ibmMzTlU1NDhZT01IbFFrN0NMMlgwdlpsTnJsa2t4R1hXUlgwaE9TU2VWaG1fVnZB",
-      "published_at": "2026-12-01T05:44:00Z",
-      "source": "聯合影音",
-      "publisher_url": "https://video.udn.com",
-      "link_kind": "aggregator",
-      "summary": "影／陳玉珍上任前赴中民進黨團：鑽漏洞欺騙金門選民| 時事 聯合影音",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOa1VJMnZPR016LWNScGVTRHBzenZTNHVkS1N5ZDlURjlGU1VRckFNQzdtQWNzc1VWX0xxLU9oMEVwRjFxT2w1VFkxdXJlMFZ1WlhTZF9YckY1S3dpMVJVOGxjRHpGS3dBc1lGRzE3cERjS2JMa0JWQTFoTUhiclNBMXJXRnF2SWVxU2VOVVdqS1Bub2o3NlJKNWpLZHN1bjUtY2ZwMHNmcEkwdUV4dnc1N0RNc0M1OHAtZmtfR3ZxaVJScXhTTk9UWkZCSFVSRVlZSnptclg5TDF5bzdSZXVoOTZPWjIzTTM0bjBZVGZucDRsbHpVNUNtOHVFMzFqbXdVSEhjb1FtSFNnUkpKVnM4NUN1cTJhaEZKZndXakNwaWpBby05cTFuOWI1Vmh2cDE3R1lZdGFyaEJ3N3ppcXk3Y0UyM0lwZjB2SDB4d0piR0FaeFpMelRiM1dSY3ZqUkQxRW1iVTV1R0pMeFRGWXdUQnd0R211R2JqcTk0cWxJYkM2QQ",
       "published_at": "2026-12-01T05:29:34Z",
@@ -874,58 +407,6 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選後赴陸見宋濤 綠籲說明 (圖) - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMFducnBXZVRiYXRnYTZrZVhucWdzeFo0TUJpZE9nWmo5M2JLLXhOZklFUzhqYzdjMUpsTXRUXy04UmczcWxIa0FZZnNXU2xqTTc5Rm9QSDdmMldBTHVNVWFDUG5EaUVqS1FUTEV1SDZzR1BSU0NYRUd5TG9adl9FcUFKMWU0a1VPNENhejZKdXNGSzVfV181cFYwOGliWVNFeENueEV2MndyRmlRRkh0LXVkR194YkxLdVBRZ3dXUGYyTEVpblAxbkE3dmpoRUtfM3ZRcFJ4MWZHRVhaZHpLTE5Yc0xpNnpyZW9TeU5nLXlSVmV2eGp2WnJKaXctRlhYeHp0d2VLZzV0cXFwY1JFRFNMM3RlZw",
-      "published_at": "2026-12-01T05:27:50Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴陸見宋濤 綠籲說明 (圖) Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤｜#鏡新聞 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOam9BYkp3TUhOZHZmT0RydG9FUkVYLUliU1h4clFaWUROVWRtaXFpN0xnNVpjNjVyRUVjTFJKTzlrZHMtR0dxR29tekZGbDdIZDZkZkRLMERmTGN5WWF3clByM3FMX0cyZHQ5NkZ0NllyN19PcmRBOWJzamUyM2pzRF9VeWhRZEs5NUkyenJwU0JIWGs1bjRnbzI5LXFXQXhKZDlrX3lMa0cyaHVIMXBjQk5FYzVsY3dVMnBzNjAwUi1TNEMyYS1vRlRxWEJ6V2dUcWNNWktIbDlqS3hvZjUzaVZWcFZHVXFuZWgwTUVpMkFycWRLNUFsejBHdVljel80Qnl0dFJ0cjRGQzUwN1dGakhoTWU3MWpKS1AxY09uRGExV1kwUlVVVU51Ui1VN2FYdEJlb1Ftd1JhcWNqa0ZXY08zVnpmeVNkeVc2X1huaE5Nc0pOdTA1aVFYY2RwU0dLcDBPa2s0U2RTNlBx",
-      "published_at": "2026-12-01T05:26:15Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤｜#鏡新聞 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選金門縣長隔天即赴陸 民進黨團轟鑽法律漏洞 - 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tRHlBVlhadU02cG1pSzB0RFRSbWtCVGl3aElRNTFJYTVrYWdRb3FIalh2blVtbTZrb0NONUZleFhYWXdtbzlOVkxPbjNZR00zMnc1a0hKM3hORFhTTXpiRTN6N2ZQdEJMZm55aV9Yc3daR1k",
-      "published_at": "2026-12-01T05:23:44Z",
-      "source": "翻爆",
-      "publisher_url": "https://turnnewsapp.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選金門縣長隔天即赴陸 民進黨團轟鑽法律漏洞 翻爆",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoVUFyN3JUV3RQT2tlaW9ubHR1a2FRNzU1M2JkRjRLX0RSUkRZX2JISC10VUJiQlZaYVBDNmhZdGJLRGFzSllidkRSU242SFFBX2ViOEdkTUTSAV5BVV95cUxQYjRhRElSYzZlQ2ZIV0NFa2otYWVseFZvd0tMOUtZbHNid1J3MmJ6RTVQLW9yLUItX0J6WnhoWHY1RURxYjJ1YTkzQm4wNm1Nc1VQUUMtSGdMb1VNcnBR",
-      "published_at": "2026-12-01T05:16:00Z",
-      "source": "鏡新聞",
-      "publisher_url": "https://www.mnews.tw",
-      "link_kind": "aggregator",
-      "summary": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤 鏡新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
       "category": "旅遊與出差風險"
     },
     {
@@ -942,32 +423,6 @@
       "category": "旅遊與出差風險"
     },
     {
-      "title": "陳玉珍剛當選就赴中見宋濤 林俊憲點「時間點很有趣」：謝票地點跟別人不太一樣 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybHF4OVUyRXNIVzlvUUtTT25iZS1HOUEwR1NBRjZZUURTUDBtdWgzZEVOMDFaVFlwbk56UHlQRXRPZHhjVkVJc1NKeW80UEhSQTVhMFRoZUdXM28",
-      "published_at": "2026-12-01T04:51:00Z",
-      "source": "鏡週刊Mirror Media",
-      "publisher_url": "https://www.mirrormedia.mg",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍剛當選就赴中見宋濤 林俊憲點「時間點很有趣」：謝票地點跟別人不太一樣 鏡週刊Mirror Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQZVNfdWZaRVo4WUlKdEpnUWdDV1ZSX29CUzh3WDFCNGcwS3ZVRkRSWGE3bnJ1cXBmSXlXR0JaLUdPLXdhSkhXUDJZSS13MkMyZ2FTczJUVXZIdVZJeXdzbi0zcEZWWU5PbWZjSk54cVZzc255SUsyLUJCS3ZpajJ4ajZKbzh3bDdzV2FPcUt6aXNsTUsyS3VkVWlBcXQ3MWYyeDBrcXFPdlZQY0FIMGp0Y3J3Z0hCTlJjS2o2N2E4Z3VvOG5STmVkTTZPUkFSbE9HRThxZndkY1BXV2VxdFFNQWlQR0Z0S0hyOFA1c1NYX3gybzZDalZIY1J5T3hrbmMzbFdqdDFvbllGSjlQQlZGYmE2bVMtX1k5dzZxSDFWY0NOWkliYTJDektSenF4Z1lFdDdraWtFTllUT0VWbkFXMTZTOEdfTnNFQVN3Xzk3aHUyUGRSSXhuMU5oRkJ5UTlZN2VwWVdYR2NuRC1JRTdpZV9DdXl0WEFEcHlKaXFhV2VsWEVwVUtqMEZiaF9ZWkRxbDBIazlFbWI1UjV1YktlNUh0b3M3UHJ5QXhFY0VHMmJqODFlTjdESEs4S003VjE2T21sdEVYemUwVFMyNDZMZWk5SQ",
-      "published_at": "2026-12-01T04:38:51Z",
-      "source": "香港01",
-      "publisher_url": "https://www.hk01.com",
-      "link_kind": "aggregator",
-      "summary": "九合一選舉結束後國民黨籍金門縣長當選人即赴陸會宋濤 訴求曝光 香港01",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "國防部：未見中共軍演徵候 掌握大埕灣民船演練",
       "url": "https://www.cna.com.tw/news/aipl/202612010102.aspx",
       "published_at": "2026-12-01T04:36:37Z",
@@ -978,40 +433,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-01T09:30:02Z",
       "last_enriched_at": "2026-12-01T09:30:14Z"
-    },
-    {
-      "title": "標題 : 美國三部門聯合警告：赴中營運風險急升，資產、技術與人員恐遭制裁與限制 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3I2TG8tNVR5RTUwdmdnam5PV0JFMzdLaGE3ejhVVTZ6R0l5aWR6Nk9qaHZPUTNVcWFUVm5EcUhzOTFZd0ZESzdjWGh5bWMycjdGaG5wU0phWlprUmY0SjhoejlzYVJEcmVXNmVlTnVpa1JHNG1rRk81R3RfWFEwSlZ5YjJTbHJ6OHdoUWpJQzFuV2hh",
-      "published_at": "2026-12-01T04:31:57Z",
-      "source": "美股放大鏡",
-      "publisher_url": "https://www.forecastock.tw",
-      "link_kind": "aggregator",
-      "summary": "標題 : 美國三部門聯合警告：赴中營運風險急升，資產、技術與人員恐遭制裁與限制 美股放大鏡",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41TW40a19QMWp3UDM2TUxBTVBTLWxfdncxT1ZSLUg3Q01tcVpXX1JKeFNGMVNBYTM4NlFNTEY1UDJNSzJlWktNT2tyS1JWOEFjbF9ySUtEZnpVblNlTDFF0gFfQVVfeXFMTjVNbjRrX1AxandQMzZNTEFNUFMtbF92dzFPVlItSDdDTW1xWldfUkp4U0YxU0FhMzg2UU1MRjVQMk1LMmVaS01Pa3JLUlY4QWNsX3JJS0RmelVuU2VMMUU",
-      "published_at": "2026-12-01T04:22:13Z",
-      "source": "經濟日報",
-      "publisher_url": "https://money.udn.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼 經濟日報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:16:38Z",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "event_id": "90b3706daf541945b6b5",
-      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "中國大陸覆議新制上路 資誠：台商爭議解決從「找關係」轉向「走程序」 - 資誠聯合會計師事務所PwC Taiwan",
@@ -1046,32 +467,6 @@
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
-      "title": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼- 政治 - 華視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMTGY0YzNSNENGOV9yV0NONnc5alRmc1dTNk9YX1pnSnZVanUxem1yaGVRVGZZSG9LSVhBTGlGYS0tbkFRSmtNRkRRUUpoX3NwdXZvNDZ3VnRkTTlRWU9IbGtOdDlfNDhyaHkzalN0RVBxUQ",
-      "published_at": "2026-12-01T04:11:15Z",
-      "source": "華視新聞網",
-      "publisher_url": "https://news.cts.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼- 政治 華視新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼| 政治 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIMDJaZ3FiclByWUNrU2VNOE9Fcm1EcUo1eXZMMmNnc2NzX193cER4X1luTEItUGdFclBzTkdZQkExUGpqMU1XQWZZS0IyNzYyYzNmRnlQMEVmN2JTc0dV",
-      "published_at": "2026-12-01T04:11:00Z",
-      "source": "中央社 CNA",
-      "publisher_url": "https://www.cna.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼| 政治 中央社 CNA",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "陳玉珍當選後赴陸會宋濤 沈伯洋：法律漏洞應補齊",
       "url": "https://www.cna.com.tw/news/aipl/202612010087.aspx",
       "published_at": "2026-12-01T04:04:05Z",
@@ -1091,19 +486,6 @@
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
-      "title": "陳玉珍當選後赴陸會宋濤沈伯洋：法律漏洞應補齊| 政治 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42OTFlcXI0T3VEX19UQ2MzSjQ0RnUwOGFPWWdsVEM2dmFlT3FRSFhqYzN4ZnZHNkoweVdmV19jQXBkRnRiVTdRMUFObTJLblVDT20yOXRwbGJUUG5mRWEw",
-      "published_at": "2026-12-01T04:04:00Z",
-      "source": "中央社 CNA",
-      "publisher_url": "https://www.cna.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴陸會宋濤沈伯洋：法律漏洞應補齊| 政治 中央社 CNA",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "中國2027年經濟成長率 高盛預判落在4.5%",
       "url": "https://www.cna.com.tw/news/acn/202612010077.aspx",
       "published_at": "2026-12-01T03:41:43Z",
@@ -1117,19 +499,6 @@
       "category": "經商與就業實況"
     },
     {
-      "title": "陳玉珍當選即赴中！沈伯洋直言鑽法律漏洞 嘆「赴中納管」法案被擋千次 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQnlhQ3lYc2cwRmlHOWI3V18yVDczdFduanlDcWJLWkhra1Zna19oanRQNTktQXRneGdzcHNhdkdCRFRIUFNUWVUzT1AxVms0eThORHlhNDI5Z3dfendIc0twZjhNV2Q2R3fSAW9BVV95cUxQT2E5RWloWW43MEFfVm4xTElUZVhmcEFkbDd1b1VrcDN2MWRoMWdTSlZ0UVp1bXREbUFUZkRtYVB6Q0U5dGlBS2JUelpJZXRBOVp1Rld2WDhxdnZqVHBJV3RWdXFNQzVIc0c2eUNydzg",
-      "published_at": "2026-12-01T03:34:15Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選即赴中！沈伯洋直言鑽法律漏洞 嘆「赴中納管」法案被擋千次 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "陸委會主委證實了！陳玉珍驚傳「會見國台辦沒報備」 背後原因曝光 | 民視新聞網 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fZWxqMkNYUW9XVS1hWXdndUxobjNvRWNNc3RXTWJrVDg2aS13LUh1VlUtMUgzdm5ub0V3QjRIWjdOZV9mWWtSOEJJWmpaMm1naElOSHl3",
       "published_at": "2026-12-01T03:30:37Z",
@@ -1141,59 +510,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態"
-    },
-    {
-      "title": "批陳玉珍上任前赴陸「面聖」 民進黨團：鑽漏洞欺騙金門選民| 2026九合一選舉 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KNDNvMWVCY21McjRXd2sweWtWUGJ0Tk9LN2tLb0E0VzUydzBybVIzV2VVR2lIQmVBeXZORFRraXR6bkc2eVo3eFRMUjAxdTJGbk02Rkxtdlg",
-      "published_at": "2026-12-01T03:22:37Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "批陳玉珍上任前赴陸「面聖」 民進黨團：鑽漏洞欺騙金門選民| 2026九合一選舉 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:16:40Z"
-    },
-    {
-      "title": "批陳玉珍上任前赴陸「面聖」 民進黨團：鑽漏洞 欺騙金門選民 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81RmhHNThfZFB5Ri1EUkgxVWo2WHkzcXB6R0RNb0FxVXhEWjdYRE1Ia3NOa2wxZFREZGQ1akozRkFrNzYtdnpmc09kd0EwNkZteW5v0gFYQVVfeXFMUDdWSWgySjdjcTZyY3g2QkZVQjBNekJEcFVSTVVDNF9FWGdxXzNybVROSzV6d2p5M0FLNGhkOVlKTnZ2LUk2YjVvT212bnZCRXlnRHhMTnR2VQ",
-      "published_at": "2026-12-01T03:22:37Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "批陳玉珍上任前赴陸「面聖」 民進黨團：鑽漏洞 欺騙金門選民 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍「選完赴中」沒報備！他翻沈伯洋「這法案」被擋1226次批：還在躺立院 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MczFBcWdDLTI5UFVocnhQQmdkMHd6WWVzMU9DQ18ta2JIa1RPdGhCTjZlVmJRZG1YSzRHYjlsTU9XcnVNNGpISTdtN2Y5cERVSFMtM0NwcWdSOG5Xc3Bjaw",
-      "published_at": "2026-12-01T03:07:24Z",
-      "source": "民視新聞網",
-      "publisher_url": "https://www.ftvnews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍「選完赴中」沒報備！他翻沈伯洋「這法案」被擋1226次批：還在躺立院 民視新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "快新聞／陳玉珍當選金門縣長火速赴中！她怒轟鑽法律漏洞：請交代行程內容 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMS1Nb3d3aEhrZmNVYlQ5WHpOZ2tGU2J3YUZKMWpNenk0WXk5Ni1uN3JkN1g4Qy11R1dWX0w0QVZSLXQ4MGcwbDk4OFBseGlHUm9fVC1CUEhjSjlvRUkxQw",
-      "published_at": "2026-12-01T03:00:32Z",
-      "source": "民視新聞網",
-      "publisher_url": "https://www.ftvnews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "快新聞／陳玉珍當選金門縣長火速赴中！她怒轟鑽法律漏洞：請交代行程內容 民視新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "快新聞／陸委會主委證實了！陳玉珍驚傳「會見國台辦沒報備」 背後原因曝光 - 民視新聞網",
@@ -1276,65 +592,6 @@
       "category": "旅遊與出差風險"
     },
     {
-      "title": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS2U1LXl1aHpqaTVWNGJEVHNtZGJzN2FRUkR3WE9oaTdkT2plODB0aW9CRGNwTThHLWJSRlBGeElrajJRWjdTRDNxbkEyMExvWGN6MVdYcTB6NlU0Zmx4dU9fbGtOT0JMM1kwbEFqc0NiczlWeGVqWXpMdFdRU0pSaE5CSXMwUDljZnBHaE1DXzBQdGNNNlRqUkZaTUtZcV9FZzBhUWU3OHJSVlFzZklxa1VFR2FaNlVZclFhYmROTzJJcVZ3UUV0ejI3RHBVTmFIc0ctaVpfY3R0SGl4OXJ3cDlFR3lmaVhDV01Jcm1ZWXNKQUZOaU5MV2s5VWV2QldsRzFvaF9yVTh3QVc3QWFpNlRYNEoyZVNSZThodVRRWWphRHljVGlwdUthR0xTcWpLcmlZbjR0eDI2YkEySXBPM255YjFHRlkyaDYzRU1YNjJjVHhVTzBQVFFtMzZrcVNWVFl4R1ZlR0ZTVDF3b3lvNFdVMW84ZURoMGhGNDBvS3Q0MF8wWlpZTHdRY2cwQ3ZHcjFhNVNoVnRtdkE",
-      "published_at": "2026-12-01T02:32:25Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選即赴中會宋濤 沈伯洋說話了 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pMEN4Uk10bXlPUFJITFBmVElCMDNXczA1cE0ydzJYLVFnUmJyb3dNUm4ya0h5ZjRDdkt1X2IxRmc0UTRsQkFDQmdJZ1ZlS0NNRUNWQ3pCdDRPQWtn",
-      "published_at": "2026-12-01T02:28:00Z",
-      "source": "鏡週刊Mirror Media",
-      "publisher_url": "https://www.mirrormedia.mg",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選即赴中會宋濤 沈伯洋說話了 鏡週刊Mirror Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選即赴中會宋濤引監管質疑 沈伯洋：法律漏洞應該要補齊 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TY0trQ1pvbTRzdC1tZjdiLVgyaUN3LUFrUVI1aFVQbkFGaXU1MV9BS21LQUJVaDFvYjUyWjhzbVVKNTA3RWZONldsbi3SAUxBVV95cUxPU2NLa0Nab200c3QtbWY3Yi1YMmlDdy1Ba1FSNWhVUG5BRml1NTFfQUttS0FCVWgxb2I1Mlo4c21VSjUwN0VmTjZXbG4t",
-      "published_at": "2026-12-01T02:28:00Z",
-      "source": "三立新聞",
-      "publisher_url": "https://www.setn.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選即赴中會宋濤引監管質疑 沈伯洋：法律漏洞應該要補齊 三立新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "event_id": "2acc0003b22f7a8f032a",
-      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
-    },
-    {
-      "title": "陳玉珍當選即赴中會宋濤引監管質疑 沈伯洋：法律漏洞應該要補齊 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zRzBiWW9iZHQ3LUFqVlRMbVFUY0o1RTVhUGVHdUxIbk9GTUM3ajIxTVBIY3BVV0ptc2c1eFNNVmVvZ2U0WGp4Z9IBTEFVX3lxTE9TY0trQ1pvbTRzdC1tZjdiLVgyaUN3LUFrUVI1aFVQbkFGaXU1MV9BS21LQUJVaDFvYjUyWjhzbVVKNTA3RWZONldsbi0",
-      "published_at": "2026-12-01T02:28:00Z",
-      "source": "三立新聞",
-      "publisher_url": "https://www.setn.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選即赴中會宋濤引監管質疑 沈伯洋：法律漏洞應該要補齊 三立新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "陳玉珍當選後赴陸會見宋濤邱垂正盼注意社會觀感| 政治 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sSURjX3dFblFDaHF2RlgzUncwZXNCNnJNNzd3UHZuTFZLTzJMd3VMRHNqR3dvSHNJRFF4dVVrRUVvM2RnSEx2NUJxOUo2LVp1d0NacjlsaWJuZ2VKUWRj",
       "published_at": "2026-12-01T02:27:00Z",
@@ -1353,19 +610,6 @@
       "itinerary_tag": "#官方會見",
       "event_id": "a0ecbe0dd2038dea18d6",
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
-    },
-    {
-      "title": "陳玉珍當選後赴中會宋濤 邱垂正重申兩岸交流原則：注意國安 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcWRNTFNiekxFYjd6OEVmRXBLVWt3VnAxM2ZRcmlnaGRibGgtQkdKTmRndVRTajU4bElsZm9kd1k1aTZaU0tWaUlFQWF2emhHTWJGRjhOU0FUWHNhS0p6V21jWVg3QQ",
-      "published_at": "2026-12-01T02:22:00Z",
-      "source": "鏡週刊Mirror Media",
-      "publisher_url": "https://www.mirrormedia.mg",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後赴中會宋濤 邱垂正重申兩岸交流原則：注意國安 鏡週刊Mirror Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "陳玉珍當選後赴陸邱垂正稱須注意社會觀感 - 台灣中評網",
@@ -1427,58 +671,6 @@
       "category": "旅遊與出差風險"
     },
     {
-      "title": "陳玉珍當選即赴陸邱垂正盼注意國安與社會觀感| 2026九合一選舉 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBRWJXTDlHWjFEcVlweEk2RnNZeVVueUJOanYyR3d1SnY2M2VlYzFRZkhYVjJxMHU5TmdqR0lXdlBTMWlpNXdnRlJncm5lX0ZoS2xrQkRHbWo",
-      "published_at": "2026-12-01T01:50:55Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選即赴陸邱垂正盼注意國安與社會觀感| 2026九合一選舉 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍赴中會宋濤卓揆：選後應以謝票為重- 政治新聞 - PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWVyRjRQNU1pX0otaGJyM240S2UxSmFlcklvUDI0N2VpU1UwTG5NMDdabEdUTWRSYTM4R0dsZENoeUFlUV9TZFVlbXpGcEFNbFFpV3p4Z1NGbmhXM0J3XzdpTkMybUw3WnlDY3lmVHRsUWJQeEFrajVDWmd0VGhqaWhRb2pYRE53RDBScw",
-      "published_at": "2026-12-01T01:43:40Z",
-      "source": "PChome Online 新聞",
-      "publisher_url": "https://news.pchome.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍赴中會宋濤卓揆：選後應以謝票為重- 政治新聞 PChome Online 新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍選後急赴中見宋濤 卓榮泰：事前未做任何說明、應以謝票為重 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUbURETGNfamxDMDZ5N3VsQ3B2WUR0VUhwRFhsN0s4NExvYnphNXJxZmFDMWctNkhGampsLTdRTVpyQ01ndGFwMTZMNDgyUkdNalhtRmZlcHp3Vjh0ckowcEpKeTFjZ1k5SFHSAW9BVV95cUxOcWVCZjBfWl90dnNhVzlBRGkxdnFkZVluMVB5UmJSTlBPd1UzcGJMUTR0WUhZUmdTYjhOeG5rckxuU0l6cC05NGNjRk5wblBqdEFCdlZkLURac0F5c09SQXFUSi0yXzM3bHljYUJFdGc",
-      "published_at": "2026-12-01T01:33:26Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍選後急赴中見宋濤 卓榮泰：事前未做任何說明、應以謝票為重 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍趕管制前急赴中 邱垂正：正向看待不預設政治前提的交流 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vVXExRzIyVVJRNks0RnZybnJWeG1BNFJPd1VTMy1XRFRJdzh5MnI0N25TZVg2aS1wOXZmcXBNQkEzdzlmVk1OZGpqWUpDY2tJa092a213TWREc29qdW9EeDdHeHhCZXRqdUHSAW9BVV95cUxQOTVBN1IxWDJLX0RjNElsN0tHWlVtQkVUd2l2THBUWTl0NzA5bXdScnBjX1Y0akJxd01fY0xGY2tTM19RQTdOQlAxVk1qOFN1Q004U2lsTzdOd3E1WXlYdzVLSktlcDFNV0lKN2V0SXM",
-      "published_at": "2026-12-01T01:28:38Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍趕管制前急赴中 邱垂正：正向看待不預設政治前提的交流 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "陳玉珍當選縣長秒赴中見國台辦 陸委會回應了 - ETtoday新聞雲",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbVVNV1ZmZUt2UnFyY1FjaHM5aWttME4tUlRPS1JSaEhSZHA3WUxSRi1pc2UtUkZudk95V1NORWJvSnE1Q1hsOXQ2eW5jU2xaVkVDTTZhZUNndmo3Y2fSAUtBVV95cUxNdlhDZVZCZzJXUkxiWEJMemI0SUtzQjdsSHd6aWZUWDFmUFN3MEpTVlBPeXFodnNSNUk1TzMwbFNOVldYdDZnUl8xZG8",
       "published_at": "2026-12-01T01:27:00Z",
@@ -1528,32 +720,6 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
-      "title": "G20峰會登場前 金正恩昨晚乘專列赴陸進行國是訪問 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsTVFHd3NtRUV6OUNSR0Fab1p0UldDNVVpeWc5NnBzeUZRR2Z2YjZMbUxWZzZfeWJ6RF81M212OEJJSkdHU0RBdHViY1paTWhO0gFWQVVfeXFMTWVENlNDYU1GcGNQdUNzdG1WSWZVNTRidjg3YTRfX3U2TGd6ak9wRjNKMlAwOEFYNWVoSWtWRmpjdXNocHJObnhEUkNUMXdTZ1ZhUzRoWlE",
-      "published_at": "2026-12-01T00:42:07Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "G20峰會登場前 金正恩昨晚乘專列赴陸進行國是訪問 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "G20峰會登場前 金正恩昨晚乘專列赴陸進行國是訪問 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zYkhlOENTWjYxYm14enFUMjY2TEFrZGVkN2MxOENsOVJuUl9LRVlrTldNUFhiV3BfdzRGWHlNSENDYzNmWEtfTW5YNmM5Zm05aTJLd2dBdW8yUdIBX0FVX3lxTE5oS0s0MHg5X0pkLTUtX0dzNWZmUG1VNmFnczBSbmo1TmwtbGc3NHRRd0xkUnlVQUJrVml4b240R3JlVjFIM3RSOEh3U3hvODI3NlJoTDlPMGQ0OG10ZE9z",
-      "published_at": "2026-12-01T00:42:07Z",
-      "source": "經濟日報",
-      "publisher_url": "https://money.udn.com",
-      "link_kind": "aggregator",
-      "summary": "G20峰會登場前 金正恩昨晚乘專列赴陸進行國是訪問 經濟日報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "中華電信遭AI駭客攻擊 4.6萬筆抽獎個資恐外洩 - 商傳媒",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQSlVZT1JzVGl1elJnQmhNN3c3UE9oYW9WcXJnalNTMEFsaWxoYmhCN2cwa0F1b25SY2llSGFvbFZTZkxYR3ZfcTQxS3FyMzA1cEVSLWZzOXNEZVlZN242RjJSNVpHQ3RKTUlOaVU3X1NwY3YzaXJDdjQ3ZThkczJWeVRWeGQ0OW9VV0NUdVNxTFV5d05XMHlUZmZ4YmVLZ0EyMFNHUzdRTE9JVXpXWVhDRTFWeE1JMDFjX2ppdHBEcEt6U2Fxdl9OX3RObU53VS1LcGRMeVRvczhYOUgzc2V3M1FUUVJIU3hlaHlyTGIwdW5lOTZVY29RMDZmQ1FaX3kweFlSS3I2dkVMYTBud2R6dTB6bUxwZ08yRGVQRndCYk44NXJvTVJPQmhWVEp1MWlVSjF3SG9lSXlfSDJEdjNpYUNXbw",
       "published_at": "2026-11-30T23:00:54Z",
@@ -1567,71 +733,6 @@
       "category": "外部影響與國安議題",
       "risk_type": "網路資安攻擊",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
-    },
-    {
-      "title": "王耀慶驚爆離婚4／赴陸15年受封「國民舅舅」 王耀慶想回台自薦：我便宜又好用 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42bEF5TllabHVTb3kzcVRnZFdSN0w4NkJBTHYwLVhvdWx4cXRrODZ0WnRUUEpwc2dLMEF1a2s4YmdpQTNvVS1JclJKTDJoRGItMnFFWjZqZzN5Z2s",
-      "published_at": "2026-11-30T22:28:55Z",
-      "source": "鏡週刊Mirror Media",
-      "publisher_url": "https://www.mirrormedia.mg",
-      "link_kind": "aggregator",
-      "summary": "王耀慶驚爆離婚4／赴陸15年受封「國民舅舅」 王耀慶想回台自薦：我便宜又好用 鏡週刊Mirror Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "赴中發展又回台！他單集片酬30萬 近期回台「72歲仍接演新作品」 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRm5tVl9OcUlmRzFTckV1VURLV253aGxhZTU5Y3BXSU5QejVGQmJmLWZEZzBOU3plV3VnTnhwYU5mUHpiWDVPU3BXLU1wSHJGaTBsd3QwWWY0Rnc",
-      "published_at": "2026-11-30T22:28:53Z",
-      "source": "鏡週刊Mirror Media",
-      "publisher_url": "https://www.mirrormedia.mg",
-      "link_kind": "aggregator",
-      "summary": "赴中發展又回台！他單集片酬30萬 近期回台「72歲仍接演新作品」 鏡週刊Mirror Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "陳玉珍當選就赴中！沈伯洋「赴中納管」被擋1226次 他怒：法案還躺立院 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDbmJIc0lWQ2NaWEd3NzNtd3dGa1V0bzg3SFFyS01VYk1QY1gwRXVvXzdHUVlkSmdKM3ZPTWhJSnpPbGFvNmt2ddIBTEFVX3lxTE5fejFHZzJPemVER1hla2N1Nmx1YmF0aEZVcGJORkZVVVhuYmdtTlk1cndDNjE0UUJyZjNsTnZzcHNMbV93VTYxUUZESS0",
-      "published_at": "2026-11-30T21:38:00Z",
-      "source": "三立新聞",
-      "publisher_url": "https://www.setn.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選就赴中！沈伯洋「赴中納管」被擋1226次 他怒：法案還躺立院 三立新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "趕在管制之前赴中》官員：中共替陳玉珍舉辦慶功宴 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xVlRLbjJ0Wm5vTDBIRk9wbjJSWkxLcC1CTDJWaTdBLWVSZk5uR284MGNMeE0xelpCSTRHSU5FQzRUS3ltVVc1MEZyQmJMQVFrTWdzdjJxUVBTVWVrVy1ybdIBZkFVX3lxTE5VLTd2TnZ1QVJGMUhMcjlibmwwMGFuVzZkNVluQXgxMEszWWV6NHM0dW9oczUyR2U5aTFhWWozbkVrN1lYN1owV2pXY1ZFVjRST1RKUFZQU3ZIZ3ZXZ18yR2YyM216Zw",
-      "published_at": "2026-11-30T21:30:00Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "趕在管制之前赴中》官員：中共替陳玉珍舉辦慶功宴 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "美發布商業警示 赴中經商風險升高恐遭限制出境 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mWVU4ZGVYQ1RRRE5VWEVPeUI0azU0V2Z1dEhiTUlKTGlNUmZ5MkQtZWpaRTkwc1BWMzJJeGVic3JWd2VmZ1g3Q0FwdWVsQ1JTQzM4RGdwbEYwNURMeDhMM0JERTExQQ",
-      "published_at": "2026-11-30T20:09:30Z",
-      "source": "民視財經網",
-      "publisher_url": "https://finance.ftvnews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "美發布商業警示 赴中經商風險升高恐遭限制出境 民視財經網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "中華電信遭駭客攻擊 4.6萬筆個資疑外洩 - Yahoo新聞",
@@ -1700,26 +801,6 @@
       "fetched_at": "2026-12-01T09:30:02Z",
       "risk_type": "認知作戰與錯假訊息",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
-    },
-    {
-      "title": "陳玉珍當選後即赴陸會宋濤 主要原因曝光 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CQzhGQ09rMGhsWnhnODg5X1NZQlA0a0R1V2ZneEctZjlZSmNEbUNNZlpDejJGd0FVamVpdjFuMXlldl9fOWRPUXFJTXVGdVBn0gFWQVVfeXFMTmZIVXZILU80V00xZVFJZF9sU2IwaHhxdlFvUG9ZN3MzTDI5eXBfUnJWRFlncWd1SVhNVW5WeW5hQnhXajVKNV8zTnBGT19WcDF3cmZwNnc",
-      "published_at": "2026-11-30T13:39:06Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "陳玉珍當選後即赴陸會宋濤 主要原因曝光 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "event_id": "9b5c2810de4afdf9dd31",
-      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 - LINE TODAY",
@@ -1923,19 +1004,6 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
-      "title": "台商赴中投資的障礙不是資金，而是中國極高的市場風險 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEE4T2thRnJXYmh4WlRUX2lxMzJSZkp3R0pTZmRJcVkwWk9hejJtbVJ3U1ZrZFQ4alZ0SXVPRndWY2pTRUNnZXhWUXdlbHZNMVhEZk5zSHA3Z2dsanhQUzRCX0llSnA1akc4Vnl6WEVLbGZWNmNVMTYtWXRiV3NyWGY2OW95SkdydEQzNDBnWVlId3ZBdEdXaFZhOVljNWJqNUlRMlF3dkdwbFJrM1R6OGNn",
-      "published_at": "2026-11-30T00:01:51Z",
-      "source": "TechNews 科技新報",
-      "publisher_url": "https://technews.tw",
-      "link_kind": "aggregator",
-      "summary": "台商赴中投資的障礙不是資金，而是中國極高的市場風險 TechNews 科技新報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "經濟學人看九合一：民進黨縣市長翻倍、國民黨受挫，國台辦重申統一 - 鏈新聞 ABMedia",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcmMzWmdub0F5SzJXMXJfYVBueFpwVF9tc05GTEMxWHFhUUx1VFUyb25GX0lBSnNyOEVRVUpwZnoyNnBSN3czTWk5Z0dKY3ROWDY1TzVTZDJYeEttTS1pUS1ISGRNeUVv",
       "published_at": "2026-11-29T14:03:47Z",
@@ -1973,19 +1041,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況"
-    },
-    {
-      "title": "獨家》翁語含涉攬選民赴中旅遊賄選當選南市議員 檢研議提當選無效 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEajJWNGdLY29weXowUDd0anVGWXIyYVV6N3k5NlBHS1o4ZWpxRGtVV0VuU0tKejJGRU5qQW1zZzRSRXF5LVhBVVp1VXFpa2R0MjFCYWJneWk1Z1dpVmJTYldxcU5TSFBSN2fSAW9BVV95cUxPcGVqTWdQTDVlU0cyRlZQdWxVVXlya3o1T0lZY3VVUG5JLW5BdG91NkJKR3dBQmFGaHh0Vm1ZNl80MWZLcUYxX1dDa0JZUnlBdzFnT0prbEQ2bmJQREYzX05yYllJeHg4eUNSUVNya28",
-      "published_at": "2026-11-29T03:22:11Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "獨家》翁語含涉攬選民赴中旅遊賄選當選南市議員 檢研議提當選無效 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "九合一選舉綠營縣市長版圖增至10席 中國國台辦：堅決打擊「台獨」勢力 - 三立新聞",
@@ -2347,32 +1402,6 @@
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
     },
     {
-      "title": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 - 壹電視",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUW9HcW5WVjdYQWVDUHZaYWFaOTQ5d1N4WEl5ZjlOaDZxalJ6cWNwcTRHaEFkU0F4TERtQ0FwZ0c1NXE1Yk9DTUtYR3RmcFFoOUR4QVVmWDF1SGQzVDM5dERFazNZejNCXzBDRHZtajBIQzBrRmp6Tl9PSjNXVDlVVw",
-      "published_at": "2026-11-25T07:25:25Z",
-      "source": "壹電視",
-      "publisher_url": "https://www.nexttv.com.tw",
-      "link_kind": "aggregator",
-      "summary": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 壹電視",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 - 年代電視",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrR2FsUkpWOHNPSHR0NUhzZ0ZPbnNxY200SG9iR203ZkFmNW5pR2hzLXF3LVFZakd6dVpTd2hhLVFPcVNGNTNieTYtc1pSal9iT3dwb3B6OUxYN3FucFFLVVlFWll5blhFMGNHRF9jeXBhdVJ1Y1JpUjgzTlVkRW8",
-      "published_at": "2026-11-25T07:19:53Z",
-      "source": "年代電視",
-      "publisher_url": "https://www.eracom.com.tw",
-      "link_kind": "aggregator",
-      "summary": "涉招待選民赴中旅遊介選 國民黨前議員黃紹庭60萬交保 年代電視",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zby14ME9vZ05vMURLRklTWXV1WGY3U3NZZ0cxSmZLZGNOVU5fV1V4UU1faGR3bXFBRllGR3RDS0ZjTWxFZ3lqLTU0ZG5rOV9VTXc",
       "published_at": "2026-11-25T07:19:03Z",
@@ -2396,58 +1425,6 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
-      "title": "涉揪團赴中旅遊介選 高市前議員黃紹庭60萬交保 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcFFFSTZONTJiQmw1R3NWUElHTlpmMEtBRUdqM2xUQlZELU9Ma2NpdzZxZ2x5c3hxSmNEZk4wT1hydVlna0xyV1Z3TEpjaFI1TEZFaXZGMHZnUVhxQ0pyd1g1Q2NnQjVnSjNTUmFxVzZKcks5YTFUTlUtdDdpS1I5SmU5VjFLYTRrS2JpV2pxNFdwMGpSSXA1MHhnUmV1R2k3Z2pNcG5CdkZxa2RwTDllc05kYW56NWhZR2Z5S3dZZFlWVk5GOVBZcFo3M1A2a05lNFhxdWJmTmUwaDFCNmYyLWpZMFotM1BmMlJZVVBQRzJkRkkwSjlYX1ZnS2poS243Q1ZKa1ZVMk9uWndEbVNYaHVuTWhjRGppTHNmdFpnSEZIZ09uTDUzZzd5OUQ2YkZheDBnZHlMbF95cGVHN241UVJ1aU9NX2M",
-      "published_at": "2026-11-25T06:39:54Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "涉揪團赴中旅遊介選 高市前議員黃紹庭60萬交保 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉招待選民赴中旅遊介選 高雄前議員黃紹庭60萬交保 - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMMlBKRGQtWS1mOVliLWVtVGwyWEVqemlzVWxsZ1ZEYUdQeUcwbkh3SkVNV2NzUmVCNF9IZ3hxblJ2cmlNajhVNk5xa1FnbDA",
-      "published_at": "2026-11-25T05:24:00Z",
-      "source": "公視新聞",
-      "publisher_url": "https://news.pts.org.tw",
-      "link_kind": "aggregator",
-      "summary": "涉招待選民赴中旅遊介選 高雄前議員黃紹庭60萬交保 公視新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉揪團赴中旅遊介選 高市前議員黃紹庭60萬交保 - 台視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zLW0tRXZuSy0td3ZDbHQwS2hKZEVFQ2xNcDBRSDNoLUs2WHIzVXBZY05rcWp3c2JWVFhWbGstWkxmUmZwSVNmelFnNDkwN2pIWmJLdEt6R0J3MjJjcXoxSWM4OFc",
-      "published_at": "2026-11-25T04:50:14Z",
-      "source": "台視新聞網",
-      "publisher_url": "https://news.ttv.com.tw",
-      "link_kind": "aggregator",
-      "summary": "涉揪團赴中旅遊介選 高市前議員黃紹庭60萬交保 台視新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "影／選戰最後3天衝刺 蘇巧慧赴中和勝利市場掃街拜票 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GN0sxb0NFNXE5aV9YWU9zTUJieEY2cnJQOVRzbWQ0VjQ2d0M3QkxWcVhxOEYxT19ELXlUamFITXpwQzNTRWxRdDU0X2tOems0M2Jr0gFYQVVfeXFMT0oxRTR1cEpKRkJOeWZrbTNoZkN2bjZRejdGV1dpQ0hhcW1pY1lyNnptcFpwNEQ1V1ZnRTh2RW9wTGNHQkZYVXNMV3h6cGJlQXJab1R1QzJuWg",
-      "published_at": "2026-11-25T03:31:13Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "影／選戰最後3天衝刺 蘇巧慧赴中和勝利市場掃街拜票 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "中共解放軍臺海周邊海、空域動態（115年11月25日） - 空軍",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GMjFIbEx4WDZXcHRsVmh2T01OZE43M3FyNU9hQ1c1TjltdmZvODR6c2lMU0NKME9JSWY4dnFzMGxMdTl6NTRlVzEzNlR0bkVDaU1jcUlnbXN5S0Jvak12M3NXV2VlOHluQ2lhdlJKLWFBdw",
       "published_at": "2026-11-25T02:48:05Z",
@@ -2469,82 +1446,6 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "涉揪團赴中招待旅遊介選 國民黨前高市議員黃紹庭60萬交保 | 自由電子報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oY09aMjdNM1lnVnltTG4xVXFNc004Vi16cE1QdXl3OEh0TzlqeGNjLXJ6alVoRDBuVmxCZXIxUG1pUThsMVYwUFdvV0tyNnYyQTl0dUVzdktvaE9ycEFZNk5sRUdveHdIUXBSa0F0YlBxZ3IyNjIyaTBSNA",
-      "published_at": "2026-11-25T02:20:12Z",
-      "source": "LINE TODAY",
-      "publisher_url": "https://today.line.me",
-      "link_kind": "aggregator",
-      "summary": "涉揪團赴中招待旅遊介選 國民黨前高市議員黃紹庭60萬交保 | 自由電子報 LINE TODAY",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "赴中疑受官方招待涉介選 前高雄市議員黃紹庭60萬交保 - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VbjVsMF9OZnJELUtOYW1kVy1TZTF3bkhKd2dXQmJVMlVPWEhtVlBCM0Z1dE40Vzd0WXItTUotUjhFRS1FV1hBWnV5ZEF3UGc",
-      "published_at": "2026-11-24T13:20:39Z",
-      "source": "公視新聞",
-      "summary": "赴中疑受官方招待涉介選 前高雄市議員黃紹庭60萬交保 公視新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-01T09:30:02Z"
-    },
-    {
-      "title": "赴中疑受官方招待涉介選 前高雄市議員黃紹庭60萬交保 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPZG9VOGR6dl9MeUlJVTFyTGlvMW15N2ZRZHEwM1k0Y3RnR092NGlJOU9HcV9ITFkwV0F5aWczMjZzN1A2OWJCYnZaRDV4YWxrTUREVml4ZTRRMWh3TXV3aWdJLWs0V1pMU3pWWHBPdk9YV1pBbG1YdVdxbFpzYUFYLUo4eDdXX0lXSHNLRGdpQTRUM0I0bHg0Vk0zcHFBSzE3TW5zM3h2RFdmUVRtcGtwN21rTkFLeUJwcHNsUjVJNTlZQXlRZEQ0SHRYN2UxekQyeXF1VU40NG9BMTRJWkZ0b3dkemt0eWQwdjZKZlQ5SGxlaVE5REltM3k5Z1Fld0RlY2thVXJGS00zLTFVNTZNSGd6U2lQY0ZabVVuc19yYnlDcXo1bDZCUjZGU3cwakhONjVZSzhzMXpIRkhjazZqUUx1YjZWSGd4TDVyTExHTFFCZXNrVXJla2FvTnlpQUNVU0dCOU93TUNDSUE",
-      "published_at": "2026-11-24T13:20:39Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "赴中疑受官方招待涉介選 前高雄市議員黃紹庭60萬交保 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉藉赴陸落地招待為特定候選人助選 高市前議員黃紹庭60 萬交保 - 匯流新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Pc01ydUsxU0pBN2J2eWszVTE2UTMyLTVYMWFPR3l3OGZRdTBGS2pBWlNsXzRDb2IyUnVVZmM3Z0dpOTVsMVlKMURB",
-      "published_at": "2026-11-24T12:34:49Z",
-      "source": "匯流新聞網",
-      "publisher_url": "https://cnews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "涉藉赴陸落地招待為特定候選人助選 高市前議員黃紹庭60 萬交保 匯流新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉落地招待選民赴中 前高雄市議員黃紹庭60萬元交保｜#鏡新聞 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOdFk4eUpFTUwtSUhETzctenJSeTE4UU8tVnUzS082S0owdmdYNWk3Wm0tekRxQmZqaFlVX2lvRWM2ZUJELThubkdtY0VNVTJ3LTNRc051eDZ6akRtMUxQTnVxbWRDZHFLNDlzVlpvNjdYc3Nka3MzLW4zWndYNmlOLVY1OWk4RjFyYW95YXFsMzlVUVlNSmp4ZkV4eC04U3ZMSVRoNTZOcGhnd0V3d3I5TnItLWwwUVlBakhxa0NXSVp6SC13bVd2OTRBcy05SHNEU2FhdlhaVkFGNXhFRHNDTnI4WlNTMW9FNkoxc0tZZWVldVpPRG5iNGk3ZWxCSVVYc2EtdkJWUy1oZXdNVUE4WWpaSGJwZVI4eDUzUEVwUGhSX0RuWmU2NmhsTzdMa3dhd1BqcDQ1ZFZ3UGI2c0tndGt1TEZOTEJIcTRKRERNbFRQOWlPM3ZWUGNWdFhHTjNnNWo3WDZhWmM2OTZYbXVDbWFSVDBPLXZpQUhiMHFlSk9Ucy13",
-      "published_at": "2026-11-24T11:21:26Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "涉落地招待選民赴中 前高雄市議員黃紹庭60萬元交保｜#鏡新聞 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉落地招待選民赴中 前高雄市議員黃紹庭60萬元交保 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VQTEyZmhyQTR6THdySEpSRXo0bm5nTlNqdHdRaW9aSjEzbzZLalZGa2MweENSX1V4RFlDZHJoaTRYaGp3c3RrWFBZRFI5Y1oxdVYzanBlTzjSAV5BVV95cUxPMHZNZWFVYjNLSENUV29WRDB4Wk1nWUJzdXptX205WVM1bUxLaXdLUXBZNnRMUzl5U2FWRUwxYXFNTDB6cTRST3Y0SVNsN3J1MzdISDBsSHR5ZmVaX21n",
-      "published_at": "2026-11-24T11:05:00Z",
-      "source": "鏡新聞",
-      "publisher_url": "https://www.mnews.tw",
-      "link_kind": "aggregator",
-      "summary": "涉落地招待選民赴中 前高雄市議員黃紹庭60萬元交保 鏡新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 | 民視新聞網 - LINE TODAY",
@@ -2585,58 +1486,6 @@
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
-      "title": "工黨副主席赴中受招待、資助高市議員候選人? 候選人：完全沒收受捐助 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wTy0zdDZoMk0yTUgtdHZnQnoyQ2JHSUtubzZJMEQ5eTctRV9wVlQtQnF2bllBTUdwcnFyUzZpSVdRa0Rac1pYa1lkelBETXBGTjVRc3lWWF9DM1QwTkJOVnoybWVJMU9NTUHSAW9BVV95cUxNWjBZc2JqT3o4dUtjZDRiM1VGUFBUcWlCWG1ONjBYX0N6MkhKTlBrQi1OSHYwOXM2MGo3T0xXbjNQWnVVVHlnOHkyX0dZSkdYQkhfQWJVdEI5TjhiVXVhR2NJNVdkalEwWVg4eHl5V2s",
-      "published_at": "2026-11-24T09:49:59Z",
-      "source": "自由時報",
-      "publisher_url": "https://news.ltn.com.tw",
-      "link_kind": "aggregator",
-      "summary": "工黨副主席赴中受招待、資助高市議員候選人? 候選人：完全沒收受捐助 自由時報",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉招待選民赴中旅遊介選 高雄前議員黃紹庭60萬交保 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPVjJkVkJrSkNEUy03aV9rRkxpU2RUVmFqWnh3T1ZpUjlqb2ozM2c4Qlh1UkhON3JBdGhuUDZtdHlvSU5aX2I5di1JT1ROVmZRbGE1d3JzaHBSa05zSDVKeXktTVdOUlctLW5XM0xZbF9fZkhLeXJfOTRfY2Ywd0lvSlNxX2phYzhnX28zaGhJRENkZVJTVVhzWlRjOWZOclp2a0F2UDlpUW54RDNGRmZUMW1RU3daaXBEdlZCYmQ4N2gyQlNMX1VZUGwzdWhYX3k1c3g0LXNGODdzMjJ1OHgybFRBX3p1RHQ1Mmt5aEpPUDdQX2VSbnp5ZHg4b1lTOXRyYV8zbHB2dFM4QjNpSjFjcXEyMTY2SFlCNTVFUGZiZVJNUGljd0ptMnNMWEUta0J4MUJKeGdqakpRNmI3aUp2UkJ5ak1SQldVSWRhWnAtcGVuc0I2Y0RMc3ZGeDRJSkk",
-      "published_at": "2026-11-24T08:27:25Z",
-      "source": "Yahoo新聞",
-      "publisher_url": "https://tw.news.yahoo.com",
-      "link_kind": "aggregator",
-      "summary": "涉招待選民赴中旅遊介選 高雄前議員黃紹庭60萬交保 Yahoo新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "黃紹庭助理費案定讞解職 再涉赴中招待助選60萬交保、已對高雄市議員第八選區選情造成影響 - 今傳媒 JNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rZVR2ZkhYUmJ3UEIwZEs5bld0TEF5XzljMzdQeGJNYTFKZXRQZERoNVFnRVBPSEFPQnBpY2YtMG55aklZeGpXSFo1Wm1MNUpqYnfSAVJBVV95cUxOa2VUdmZIWFJid1BCMGRLOW5XdExBeV85YzM3UHhiTWExSmV0UGREaDVRZ0VQT0hBT0JwaWNmLTBueWpJWXhqV0haNVptTDVKamJ3",
-      "published_at": "2026-11-24T08:26:37Z",
-      "source": "今傳媒 JNEWS",
-      "publisher_url": "https://focusnews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "黃紹庭助理費案定讞解職 再涉赴中招待助選60萬交保、已對高雄市議員第八選區選情造成影響 今傳媒 JNEWS",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "赴中旅遊只付機票 前高雄市議員涉落地招待助選60萬交保 - PeoPo 公民新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Db3dRdU40LTliaGI2dVJqNV9CbzRaUGtqZFhEMjFzTXg1OW5fRGZzeXcxWkFzTmNkLVlBNUNFLU9LU3IzRzh2NQ",
-      "published_at": "2026-11-24T07:48:00Z",
-      "source": "PeoPo 公民新聞",
-      "publisher_url": "https://www.peopo.org",
-      "link_kind": "aggregator",
-      "summary": "赴中旅遊只付機票 前高雄市議員涉落地招待助選60萬交保 PeoPo 公民新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "討論牆 | 前高市議員黃紹庭疑藉赴陸旅遊爭取支持遭搜索 涉《反滲透法》60萬交保 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyT0o4TEhCUHRUT2ppZGNQUVQ1bkhONm5oS2xHVXBxRHJYT3FwZGxHR3dHdzJaNGF0ZDhsTGxrM3pyWWFFaWktMzQtRDdwN09EVVh5bzYteDNTaVU1dEp4NkM4clQ",
       "published_at": "2026-11-24T06:49:51Z",
@@ -2648,58 +1497,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
       "category": "外部影響與國安議題"
-    },
-    {
-      "title": "赴陸旅遊只付機票！前高雄市議員黃紹庭涉「落地招待」助選 3人交保 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yZmhTRklFaTVYd0pseTdGQWZ5UkZ2WTN2S0tMT0t1bmw2WldjYWZzNnRnWjRhTlF3LWx5R0RwS2xFTnpTYjJqQV9sR1JxQVVsRGZkZjNrNkhHc3piVkVEWmsyM3BYN0xiczlxc1VSSQ",
-      "published_at": "2026-11-24T04:57:00Z",
-      "source": "知新聞",
-      "publisher_url": "https://www.knews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "赴陸旅遊只付機票！前高雄市議員黃紹庭涉「落地招待」助選 3人交保 知新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "前高雄市議員涉藉赴中落地招待助選3人交保| 社會 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zZ0w5dC1vRHY4aFEzV1JFcmZBOW5VbXZTZUtsZFdfNHFnS1d1WUpFM1FQUkhQRXNvOGNoMWRxWXd1dUZ2bEoySGxUREJkeXJmX3JiMjNkMk1ubzAwd3dV",
-      "published_at": "2026-11-24T04:51:00Z",
-      "source": "中央社 CNA",
-      "publisher_url": "https://www.cna.com.tw",
-      "link_kind": "aggregator",
-      "summary": "前高雄市議員涉藉赴中落地招待助選3人交保| 社會 中央社 CNA",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "高雄前議員黃紹庭涉安排選民赴陸旅遊介選 檢調搜索傳喚60萬交保 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3NTBiODIwZWViWGRwbXZlam1nWFpNRHhfM3hHVHdWRWZfeW5CRWdEZ3U1eTR0enoyTTE2RG5KaENUcEY3Q2RaSGRNV282dzNk0gFWQVVfeXFMTUFKd1NTNV9NNVo5S3Z4Z2NTX3B1NjBaei1zb003MEFrNEk0NmV2OW96NmJGTkRQVXdVTVphM2lVZkNGc2FHTUpnVmZnaW5kbFE3Rk5DZ1E",
-      "published_at": "2026-11-24T04:43:24Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "高雄前議員黃紹庭涉安排選民赴陸旅遊介選 檢調搜索傳喚60萬交保 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "涉藉赴陸落地招待為特定候選人助選 高市前議員黃紹庭60萬交保 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QcGl6Szc2S1pNSWlnVVBKM2FNek90SmNBeWNrVllrWFoyU0I1ZFlVbE12UzVlNDlXRFRVbjliNEk2VlZ3R3ZQbkRiWENtR2JrNEE",
-      "published_at": "2026-11-24T04:34:49Z",
-      "source": "蕃新聞",
-      "publisher_url": "https://n.yam.com",
-      "link_kind": "aggregator",
-      "summary": "涉藉赴陸落地招待為特定候選人助選 高市前議員黃紹庭60萬交保 蕃新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2815,45 +1612,6 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
-      "title": "率團赴陸疑受中共指示助選中華民生黨主席兄弟檔與候選人全交保| 2026九合一選舉 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IY3JLNGZIN0d0OU5NQzlrY0lONWRKU3hRV2o3dlFrdGxmMmhCUjBFdWo4S2UzSDNoY1l0ZkcwSHZZSXZmT2N3T1pRYmhTdlZWdmVobjB3",
-      "published_at": "2026-11-21T08:00:00Z",
-      "source": "UDN",
-      "publisher_url": "https://udn.com",
-      "link_kind": "aggregator",
-      "summary": "率團赴陸疑受中共指示助選中華民生黨主席兄弟檔與候選人全交保| 2026九合一選舉 UDN",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "赴陸接受落地招待並受指示助選？ 台南市議員候選人林乃立等三人交保 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RMmg3RzV4ejV5azhYV3F0Yks2eDFnUm9xYzAwbTdSZXZlWV92RzEyZEdEOWUzRV9hSDNjX1ByWHB6dFFFMjRoTV9BOW5TUjZrYlZoZzAzRXB1OE82QWpRbURMcWJ1TklKTWt5MXhB",
-      "published_at": "2026-11-21T08:00:00Z",
-      "source": "中時新聞網",
-      "publisher_url": "https://www.chinatimes.com",
-      "link_kind": "aggregator",
-      "summary": "赴陸接受落地招待並受指示助選？ 台南市議員候選人林乃立等三人交保 中時新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
-      "title": "「金釵」周曉芸疑勾結四海幫赴陸拿紅錢！黃國昌撂話：自己說清楚 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JTUM5VE1wbEJtaE00eHI4bHlaZjRuVEJtYkUyX3FNN21vWFlIZDNkT0RzOFpKdGJ3cXd5eC0tM21hY1RFNUJRRTc2MHFteFZBUUhv",
-      "published_at": "2026-11-21T08:00:00Z",
-      "source": "TVBS新聞",
-      "publisher_url": "https://news.tvbs.com.tw",
-      "link_kind": "aggregator",
-      "summary": "「金釵」周曉芸疑勾結四海幫赴陸拿紅錢！黃國昌撂話：自己說清楚 TVBS新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "中共解放軍臺海周邊海、空域動態（115年11月21日） - 空軍",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLbVJFTGdjV3JsSE1Dd3k5bElTQjVGMWR0cXBtRkJ4RHNwbkM4NVE5QzRQel9oeldsTlRSUmJGYjlrZ001SG8wQU94V3dSWFdYcDhPVkJsZlVoQjFzM3dvdldhOUR4bm5BQXFXaWVjd3ZYdw",
       "published_at": "2026-11-21T02:47:22Z",
@@ -2913,24 +1671,6 @@
       "category": "外部影響與國安議題"
     },
     {
-      "title": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 - 上報Up Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XTmZkdVE5UU14Qmdzc0YzdGlyenBkV2FNYy1XWWYtbHI4T2dwVXlPbmJKRS1SNmNTc3pVVEtnN3dBSHhWeTlsdk1PWjBOcFFyNHVaRmljMlZCNWptNElaMXNQY1hkQ1U",
-      "published_at": "2026-11-20T08:00:00Z",
-      "source": "上報Up Media",
-      "summary": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 上報Up Media",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "party_tags": [
-        "無黨籍／地方團體／未能判定"
-      ],
-      "party_tag": "#無黨籍／地方團體／未能判定",
-      "itinerary_tag": "#交流行程",
-      "event_id": "8239f65b3f0fa70e07f3",
-      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
-    },
-    {
       "title": "中共解放軍臺海周邊海、空域動態（115年11月20日） - 空軍",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yaU1KX0tpZFY1VEFHVXlNMWd2Wl93RlVMZDc2U2VxbHJVejFJU0VhVmF1RFZtWHM2NWhrV2daNFcybGxqVkZKZDdTNmtiM0hjbjQ3NzNscG41U3luc2h1Z0pMdlEtYjVjNHFtc0tjX2R0Zw",
       "published_at": "2026-11-20T08:00:00Z",
@@ -2952,26 +1692,6 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xeFNxV3Y2TXdZeGZfTDBLZkxGcXpDX0VuNXFkVmRMNkstckhlcVJ0TldXX0doZ1E4RlQxWFlTSU14cTRIbmxnSTZMVHhtczdXTmhJMjFFLTg0RlFDVEVvTg",
-      "published_at": "2026-11-20T02:39:30Z",
-      "source": "民視新聞網",
-      "publisher_url": "https://www.ftvnews.com.tw",
-      "link_kind": "aggregator",
-      "summary": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 民視新聞網",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險",
-      "party_tags": [
-        "無黨籍／地方團體／未能判定"
-      ],
-      "party_tag": "#無黨籍／地方團體／未能判定",
-      "itinerary_tag": "#交流行程",
-      "event_id": "a2435c0e3233cd1beac9",
-      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2997,19 +1717,6 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
-      "title": "高市早苗赴中APEC「下機困難」 日議員轟危險高低差！矢板揭腿部病史 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HaTZ0MjBvM0F5U1FLN0dNRWNtWHg3bDlSVGF2TnNvQkZycmlkX2pRYnhRZ014eGhWaldXMGdGY3pqbHNmdDBzeWtPTm00Qm5VeVHSAVdBVV95cUxNX1NxT1UzUExRX1p6VHZCUjZhekVaNEpJSWtlUHpxNDU4UEhFV0VlNEFuUkk2WUhES29LLThWLU1LZ0hyUkx4cmFONkN1a2FIOUFmcDRTTlE",
-      "published_at": "2026-11-19T08:00:00Z",
-      "source": "鏡新聞",
-      "publisher_url": "https://www.mnews.tw",
-      "link_kind": "aggregator",
-      "summary": "高市早苗赴中APEC「下機困難」 日議員轟危險高低差！矢板揭腿部病史 鏡新聞",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
-      "media_type": "news",
-      "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
-    },
-    {
       "title": "曾「棄台籍」赴中！陳竹音選新北議員涉勾結境外勢力 50萬交保 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rWW01Skd0UlZJZ2FoSkI4UFBlTzljdENBWWFmNDRJcXlqejFJd0trZmhyVzdNTWF5NmFCMWtYdnUtbVlfdDNxd0ZHSmRwOWk4RFhJRHVoTHpETXd0YTFrMllZRDRMWEJxdVHSAW9BVV95cUxOcFgtTzhxbHlIUnVWSjQ4NThHUnRRSURtMkJ1NzhWcUFVTjlkeWgyeVE4VUprR2JIUW9ONkk1RzIwNE9yLS1qQUpCN1R0TVh4WGlad2s0cmNfS21XUW5CVFJLd0NxVHlfQ2oxSlFjRDg",
       "published_at": "2026-11-19T08:00:00Z",
@@ -3021,6 +1728,1297 @@
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
       "category": "外部影響與國安議題"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月19日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tTWd6M3NaV19hdWJDYU5IdkZES085VVlUVG9fM253c00wSHMwLWRwaUdPZ1dnRHlhSnBwc0wtRkZSLThBdzUxQVpsb1Vac2dzdVgtQzdHZmExQnhGY2xDVm4tTHlZaDZRdXYyd0N6WHpIZw",
+      "published_at": "2026-11-19T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月19日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XSDdZcTI4ZWlPNy1LZEM5eU9QcklNa05hTjRheE5Pc2VhemROSVBSVllEQXdfSFlwWHFpM0hFZGdFMk53Rk1QQXdWUjA2cjlBSGc",
+      "published_at": "2026-11-19T01:11:04Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月18日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GZXcyeF9neDFvLVFEN3haMmcycmNBQWJhRkduX3kxMTUtTHh6b0R4dnV4dGJabFZCc0lPQjY2WWlieHY0c2FKcF8yMkxnQlV4Z0ZIamhnRWlpVTREX2piN0FwMHMyZmtpUEhhaDNyQ2RFUQ",
+      "published_at": "2026-11-18T02:27:48Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月18日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月17日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95LWxtb0xaazJaYjVtSG9JSzV6elp6Rl83c0JaV1VGRVAtbG5GaVNrWWNvLWhHZ2dHaE04NGVpODNmRW9haUF0ekUzeHBEZWRJdUE5anpWSm1SRDlOWjF1c091MEVSLWJsUE1TMmxjeEJ2UQ",
+      "published_at": "2026-11-17T06:33:26Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月17日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQzYzLWJOUmNDZEFHMTJXNlNZOUNhb3lVcUdKUDRqSFRtSGNDYzRSR083cEFHTU45b0VOX0EyVXZMaXExSVE4enpTTGI2N2drUUE",
+      "published_at": "2026-11-17T03:02:47Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "里長赴中旅遊：台灣《反滲透法》為何「查辦多、定罪少」？ - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJc19xeFdLSE9WLW1EU1gtNDNhTlhNbjBzZ2tPcnE5T08wc1VnVFNDV25PVlVxd3RxY0VMeTg1Zy1DSWl0MGpad202bk42emtGNjJHV2JsbXQtMTBGWTJJaERsUlJia2vSAWxBVV95cUxPczRMYXJUcGNWTmVqZERKNmV2V25DV2FPajNmdFhrWmNQeFlSY01DVlZQQ0tZUWswS2duOU10UzNmMWcxVGpqbE9zN0QtbVZLdm5aVURTdWR3N1dNSWwzQ1dJeHJ0ekpKQklweDU",
+      "published_at": "2026-11-16T08:00:00Z",
+      "source": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "link_kind": "aggregator",
+      "summary": "里長赴中旅遊：台灣《反滲透法》為何「查辦多、定罪少」？ BBC",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "外部影響與國安議題"
+    },
+    {
+      "title": "台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？ - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dFk4RHQ4SHVsMVNHVTVsN0pfZ09aQVh4Q3h3czZabEpZdlFQMWVKNUFQT0V1MU5rT19YcjZib1dxSEtJOVItSGZ6UVFWbHRXUzFBNkFpdFVLVFk5S0xUMkQ3cGtVOTjSAWxBVV95cUxQWHRhNV9OYjBPaUZUZVhoaTJtY0g0X05mZG5xWlVIRmlLc3pjbGg1LWQwZmFURUZ5QUpOVnppX1JLbHh4OHNFcjVJV21JRm9ERmQycDVHejdGVmFSdFhrekRWTG9PWnJsd0pEd3E",
+      "published_at": "2026-11-16T08:00:00Z",
+      "source": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "link_kind": "aggregator",
+      "summary": "台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？ BBC",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "旅遊與出差風險"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月16日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBES3NjMkNoVDg3LUQxdHhHZEstVkNqZ3haM1VjRGNqcDkzejEzZFFua1p6dHdzdDNhZDhoTjg2bDVpNWYyVTVOam5Ld1dlQkNudlFhZzQ3b0V2aHhDZ214bnFYNF93eWNYOVBYRVJndFdQUQ",
+      "published_at": "2026-11-16T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月16日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1senI1TnRXRk05a183T2ZvM0s0N1NoMjRCbTFOMWhrNDc3UWxtRjk1WFFJa2lPang5YUpnT05fUG1wdjhJVW9ZcElGQ29FQzFKaUE",
+      "published_at": "2026-11-16T01:28:17Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月15日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40YkhtN3IxZUl3aVNYV1FhLTRPbDB5WUtZTy1zYUVndVpDVXFJejVWRmQ3YjVGX1R6R2ZQRGxGLUY5NGVoZzdfRUtJZE0zMXM4SEVXUWVZOTBpb0hBRVhtWUF6VlU1ZUx1LXZ2NGhWUDktZw",
+      "published_at": "2026-11-15T03:42:34Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月15日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lQTczbUxHSUM2OXY3VjhlUXVZbHNCRDBPT09MUDRQMk5pVV8tQUtBdW0wVllpakl1dDVEQjhITW1iMHNRT0I4X3gySTR3d2pKVmc",
+      "published_at": "2026-11-15T01:11:09Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94aHpRaXZkMFIwVldKb3dOQ0o3VFctaF9DbTJRNFFESkpIbkZYejRua3RsYXhFYnhBeHJ1d2c5N1hpbUE5VFBrOXU2a3I2NXdPajVzMzBEeEZsYU1MRUZteEZNWS14U3FqQmg0UGE3U3g",
+      "published_at": "2026-11-14T11:18:32Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RVmRhRHJhZGVQTlpwa1kyTE53R1RRUWc1WEJhUE5CdEtrRGRhLW50cG1MVFlCS05NTFh2bFpXQ08walpUQzdtYlFmU1I3Z2pMQzVSWlc4eU80bFlPWmpvbVZIX1FBcHhrbXNHV2VDOWQ",
+      "published_at": "2026-11-14T11:13:16Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IR3BRcXdWeURINXdnWUZaRVQzSEhHWVBPcXZHVXloNHNPZS1fWkRKazhqMVk3RU5LQjVLWDJZYUU5OGo3alE4VjV5SlBtUlNKX3JzTmdn",
+      "published_at": "2026-11-14T09:31:20Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月14日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zRmlMRGRDdVI3T2ZXcGhhSHhyX1MzVUVTUElVeThpZklyYUVhS1g0WG84SVBWM3pXVkdGZmxVRnotQksweEQzQW5rYWV1d1RoNDlQQnJvMmV4Y1AzOGJjTGtNU0R3OUtOS09YU0ZONUktdw",
+      "published_at": "2026-11-14T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月14日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIY3RnMEg1d2ZuWlBhVktvQlQ4QUo3VUw1ZUZxb1B3aV9Kb0tGbXY0anBCb29XMnZCeUlWdFBialIxZDVNdUtQYnNWekszYl9Zc09FQ0JZZ0tSYTA2SGxyTnlUNldJQUZJZ3ZkUFQ0WEU",
+      "published_at": "2026-11-14T06:58:02Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HeFpZM3AtaU1UcUtoU0Jtb0I1SE9ZY21RY0Z3TXNBTTJqdkxPZXpVRmM3VVg0ME90TXhNRlRWRXE4dk1YVU9BTmJLRmVURzFEaE1hc284LVNaU0gwUnB6UmgtTm85RVhxeERYTzNpV20",
+      "published_at": "2026-11-14T06:43:48Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yem9BZU1taWVaLThlVGg1a3ppMm9JQTV1cXZtUnBpNUZnblJaeGhRaE56bmlGX2o0eGdoanJrOXVsUGwyZG5kOW5BLXpMb3Y5UEppNXJuYTBLbllEUE9ITUVoMU1rVkNpZHpQbzR4VEQ",
+      "published_at": "2026-11-14T04:58:45Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ObTEzRVR2SkhRWGstb0VBZTdpNVVnbF93QmozMFFuQlFRWXZmNGdhWktyVGtNSjUyZW40cmViY3VOaFN5RG9vRVZ3dkVGRHhMZmdrcFNLOTlhaktGcUVuWmdaQXgyWEFCdFdraTBBajU",
+      "published_at": "2026-11-14T02:41:32Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMeTRwYnZhQ01VcFc5V1VWZVl0X1RrZmFYTXVoejhCU2xHRFpDOUhLcnlZUTJBdU9lUTNaOXVyVElIOUNEUHZwYUMyY1otczktVl8taFNR",
+      "published_at": "2026-11-14T02:16:31Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月13日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85d3hxVDNqUjFQZXVUSmFNX0xEem5pVHRsZ2NoUF9QeHBLUS0ydGJwRGkxZkpxVVZjNjNNTVNWUk1mczlNOGc0R3UxVEtwWEFzaXhLN2x2Y2FLM1BMMGxQb2JVVmlXRG1sN2J0c0I3RURaZw",
+      "published_at": "2026-11-13T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月13日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13UUlxQ25hWk5zdURaajRITmRyak9wVElqT0VKRzk3aGVWamx0emxTUkVLUkliVTQ0clBScFBBVnowNExmSGdYMDBmX2FBTjA3MFNDZU5NSUVZeWhYR0w4bE10b2Q0YXI2UFlvQWhTTG0",
+      "published_at": "2026-11-12T20:21:57Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lSFZqWmMzbGpDNWtaekxiSW1SNkRHclFHdXNJZWRVbFZxT0ZJWDZOcUtkNEpObHlEY0tuNDRTeWpBeFFfRldKcngzWkc0UlJZMzJ2QUNKVjNsSHpIRkJuTWJPUEk2dnRzT3JfTTU4SGo",
+      "published_at": "2026-11-12T16:22:26Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oQVVvR0VIaU1vNHk5aDR5NHZaQS0zbWtaeGxxS0F2dC1lQ1prYUNLaUZ0MzBCakZGRUIyUDIydGNqOGdWYXk3YmNwRVJzX2tBVGEtdk9PRXNvR3NtZGlMOHQwR0pBLW5WY3R4REZLZks",
+      "published_at": "2026-11-12T16:20:56Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WbXI5bTJydkhkdlUtNUFVa3VjQnJBOGtJRWtNSEs2Y190ZFNPd0UtRkR2Xy1ZWUhPNXkzc0o5RVFOSzVkSFNCTk1vOUVtNlI3Nm9LSVBONEFrSDhLcmkwanJPdlJOZzB4UW1FN0V3OXk",
+      "published_at": "2026-11-12T15:55:01Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QcUxyNk8yaEhMb0FkLWFkQ2JwTjQ0aWk1WnZTZmtnVWZiMkxFc25hRS0zVEloRGE3YkNpeXdJM1lTallDek5MdU1kbGN4aUctVUxoY2V1ai1kWGlhV1FHeENweUp2ZG1wclE5REtPSVM",
+      "published_at": "2026-11-12T14:46:03Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwQ0hvXzhkU05NaXNtQjhOVE9uUk84dFg3WmVvdThoWDJaek51TUduaFZSdnRRTkxoSTRoT0pETnludkQyQmRnZVdFX25Wb2JHWDIyZTRoLXJKSHFpYnpvYkU3ZURGdE54TDRzS2JTSnk",
+      "published_at": "2026-11-12T14:33:20Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QaXRaTS1xcVFidjhTQXAySnBkeU93NFFsS2F5NWo0cklmUjVFTzBNRTU1ZnZUa0NubG5aZlduM3EzMFdGM3NlSjFCajd1UUk0cHF1T0dOanF3NVh5QXRHaWRNazdNMUoxM0pHb2tFMmw",
+      "published_at": "2026-11-12T12:33:01Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlSWdob2llQ3VMUWRMYmR3LVhOdjFSQ1g2YjVmYVN1VGNCU3ZnUTlmckp1UUh2aDIxRzRZVFRMd2I0OGlOZnAwNVE2MTM5YlRDWkhsTmhvY3BOR2xZSloyV1hhSUhjdDVBTEpBNk1nQXU",
+      "published_at": "2026-11-12T12:08:17Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jT3dHT0QxeWpWY1RwaUEwdHJhZmgzOXAyTWtqVi1SU0NzcU1tS2ZmUnROclU2WEVtZEU2Qy1oNzlMbFI0VUdnNjJvak9aYzNqaUs5Wkxn",
+      "published_at": "2026-11-12T11:18:18Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjMURZZ3lyXzhIblVWWDJHYXh2Y1oxMHFLb3picFYyYmJpZWdvRGswZEVlRWN0TVVQQVg3ckxPWWF0aTE0RHdtTnhVMlloblVaOGlJWjF3",
+      "published_at": "2026-11-12T10:22:15Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wbnQ1MlRPTy1Wa0ZrRm9pQlF1MWR4ZGhFc2VEcDI4T0JIek5jN3NPNVN2UDdnS2hjRnZHelEteFJ0UHN1VFhmMEx6UkhkUEJVdkFWdzB3",
+      "published_at": "2026-11-12T09:17:21Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月12日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yYmNhTEp4VldIX3ZmZTlHM3R1emhadVEzdnBwVThHa3FrRW51REktcnFmNEl0dVdJMno4VXJ2UXpTZlpBeFhtUGdEbWUtWi11VDBoMnV0VjRibGNTRGxDbHFocFhIMUhVb2Y4WmZFbGR4QQ",
+      "published_at": "2026-11-12T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月12日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbE5NLVhZTXhMZU1PTWdQOGpKTkJBbGNnZXMwYmRsVUV3aEQ2Qm56YzVOd0h1Tk9WeERvZ01mWWR1RW51c21CQTVCMUhyQmhLRzZmSVFpQk5NZU5RcmhBejh6bHF6WEFsVFBDeGNmU0U",
+      "published_at": "2026-11-12T06:25:13Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01Q3dSRjVuazBWenh1cTFac2o0TmI1NEc3aEo2V2hZZzhyOVZBY09ZWWRQR2VtTUpYZjFIOEpvV1V5LXRwQnBoT3dxeVBlaHNHTFBBNEtjMEQ5X2NrdkNNZ2dKbFBXbFpKRzFDdW94YjU",
+      "published_at": "2026-11-12T03:14:11Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iVkNmb1FxclZhNjhyLVh1NTNYZkR2Yml0X2JnNjFXWHNTTjIyNGg2SzZ3TGJIbEJRcHYxM3huQ3Y2RDYtMFQwb2tjV0o2WTJNUEw2M1BtUU1PREJxbm9uQ2J3ZVJndldnZDQ4Um9IenI",
+      "published_at": "2026-11-12T01:13:46Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態（112年12月28日） - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZQ2dKZk42b2g2OHhMVlhFMFpmNE9Fd2pvbGNBNTB2OGhaXzNwZ2laTnlKYVk4S2IyWnJ2WFk3WHN2RnE3RGwxWEVzQ01vejZHay1WVnRrSUo0UWRDeE1QelBhVmczLTBtVTBIdXV4Mmo",
+      "published_at": "2026-11-12T01:04:50Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態（112年12月28日） 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTUnRON0JQMXVPX3NDcEtJQzdEWHdyYjFWd2N5dXBvLVpPVDdxakUtLTUzTEtCYnhCY09GZDd4Y2VBRGpDQkJ5UmFaMlUxT1loTG9ieWNwT2lVemRBQjNfbHBZWEkxQnZ5cGxGYWlsV1E",
+      "published_at": "2026-11-11T17:34:28Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月11日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rckt3d0lmNmdOajR3eUdPWjJ3UlRKcjNYN1BHeGZnUkxvbmcxUU5ocHFpU0lJcDRiRmlwMTZ0NUx1U3NwOGV4UVYyY0RqMW8xVXZMRUJ0dHJaQWpTLXBWMFVTcy1HSVFyVHF1YXR0eGllZw",
+      "published_at": "2026-11-11T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月11日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaQ3RoMUVhbHF6NlZSOW5LQUxxT1EwYjZxWjhlVldNNHdJclcySTdXRVQ5YWdWRFEyWFFYU2V3S0FMSVViNUhLRTFldkNzMnNaV0VVSVJsSUZvYVNTZ0packtEUVYtanpNTGlNeXdTS0g",
+      "published_at": "2026-11-11T03:08:55Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iY0hqZmlmM3pFYTBFS1poeTFtMVp0ejl4VXI4Y2JvRUxieGw0ZmRMQWRra1NHc1EyWDVLSlVqUGRjalpXRXNoNnh1cWZqT3dJaWc",
+      "published_at": "2026-11-11T01:19:44Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuaWNUUnpGMmxZNW40T2VHbG12Z2NTSWUwU2xNQmlvV3VLM3VDQkwtbTI1UHBKTlA3QXl2Y0Q5VGcybThmckVFdDBURmtDNzhSX3k4R1pfUXRURWJNUktyUGhyTXZ5dXBFRGlacjdhaDQ",
+      "published_at": "2026-11-10T14:17:46Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81LTZ4UVJFU3VOTzIzMDE3bkc3NW9iU0lBZXFoT1RET3hFT05FMGRSbS1GVHd3cGl1aURLLVR5Z0lSWGwwRlktRHFKMGtjMGc3TnFmVFZPNnA3bFU1bWhkZG1GZGY3Qlc4UktXcGhjWlU",
+      "published_at": "2026-11-10T13:29:20Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoUEJyQVFaekZTRkRnRUFPbzMxRS1ZVEVadGFnWHJnT1RGVGVLbnNPbkVyQ2p2UUlvc0NEaXB6djNQSDB3OWsyTDNhQ2x2Qi1jekpVaDBn",
+      "published_at": "2026-11-10T13:19:08Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSFUybl91bWJDMWZQTXROMmpELW1UVGNRODF5ZlJ1QVNSTTRtYlFuaVpJOU8tVXVGTFVHdi11MUQ1NDNvdHA3N05DOFJ6SGxIMEk4SUpR",
+      "published_at": "2026-11-10T10:20:58Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月10日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13aDRjU2ZDUV9wRXVxU1JRMkRRcnVrTTBJM1VKdTl6bVRMWEMwZXFSNDJ4all1c1J3OXd0TVBkOGhBWmR5NExIZmlLS2p5OVFsLWNuX0JGUk5hYksxS1RQVFAxOHNYcmpfc2hmY2lJMTQxUQ",
+      "published_at": "2026-11-10T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月10日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSHhmZS1kNEVGaFhKd1dtYVZKbTlyaHdvREV3aHJSYkdUc2tiTDg4VUVtY2I4aEVfdG9CN0JHU3FOcDNsdUNXMVU0Y3JvQzBIWFE",
+      "published_at": "2026-11-10T01:45:32Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月9日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41bGZJdmNDRzJxbTA5cTQ3a0NxeTRMVFZUOG1taUpOamhoVXBfNVFFbm1DZ3JnbDU1Z2Vmem5TSUtadHA5RUtqQnYxUFhWODBjbFQ2bldiNjV5WFB1a3Y3cjAtVl8ycVd1c3FjbFdscmpOUQ",
+      "published_at": "2026-11-09T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月9日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qeTlrRjdBNUdCYTlNTWszQ0JiUzRIbTM1VFNwaFFnV2Q4RHk2emRHRHpUMjBidldnRE9waWhIdU50SjVMV2pUdGxzZWNsVExXdXc",
+      "published_at": "2026-11-09T01:01:59Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月8日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pc2pQeDNQYW1iODRmdVRZZzM1b0hIWGVVZmRBSXBJODlsbXd3dFgwVFJtc2JFdktKS25faUFwcm5HR1BmRFNvWlVKYVppekNDUkttVmxRSnF0b25KN2NYN1lPR1VOODN0Y0lhY2ZEZFFKZw",
+      "published_at": "2026-11-08T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月8日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月7日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94SUtpMlNma3ZFODdwYzk5SXpnS3FaOGVtcFlEZHlzeWRWYnVjalB4eG54eEoydG1DOUEtNkhBOGQ0Rl9GUVVNdXllOGhqU2RtUFBIdVdFNnVremR1NWdKdDROeDBSZmtmX2JtQ1VZaU95UQ",
+      "published_at": "2026-11-07T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月7日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hMFBvRnVVNUl6Q0poYjhPNWNlWmpZWkU1Y0NIRThYemF4ZmwwelkxT250THpqczhOazkzaDZoYUVVcjVMNlRVMUM0dWliV0tENXc",
+      "published_at": "2026-11-07T01:08:36Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZUmdyZU12YXlpcmROUkkzV0kxcjdYcWVpMGNWR1h6cE4tOFBNQUJrY21vNG1GWktoQldyZzU1Mlhhd2JtS18xZTZyMHVEZTVrbkE",
+      "published_at": "2026-11-06T01:16:42Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lUWpNRl9TOWVQMHpFSDVDRFViVUM5MFgxeUUzNlNqMUNJS2FnN2Q3bkc1emlMLUNUbnE1OEJVbzZveFBuV1BVOEtlbk9iTW95S0E",
+      "published_at": "2026-11-05T01:08:30Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月3日） - 空情動態- 熱門資訊 - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYR1hYMXFDY3JwV0Y2aTVMWUh4dHhpYUkwanFGZlNNU3o4emlpT0k5all6QkgzLVlnMUlYaVFyemQ5QzVoVC04ZldlQmgwampsaHItQkYtX3JaWGltdC1aS2FrbU1VVkVOU09vakpTZTVodw",
+      "published_at": "2026-11-03T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月3日） - 空情動態- 熱門資訊 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsS3RDbEx4cFBJN3QxR2Zybjc4VFZzdmFvN2ZJa0pMdWh0UjMtd0loc0NKRkJtTXRwQk9oM3lPdDlJblU4MjZDNF9BelBGTkY1ZGc",
+      "published_at": "2026-11-03T01:19:42Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年11月2日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFUFoxbU9NYzFJcU9qaEZBaU03clM2aVVMaFRMYk1YaUxINnZ3VlUxODVzcnBSbHBxQlIwN0tTck1PR3NHYkdPSTlES0xVLVg5Zmw0NWVMQzhoYTdNSHR1RzV0bkN0X1FORWVKejFza296dw",
+      "published_at": "2026-11-02T08:00:00Z",
+      "source": "空軍",
+      "publisher_url": "https://air.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年11月2日） 空軍",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     }
   ]
 }
