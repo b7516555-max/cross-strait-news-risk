@@ -8,7 +8,7 @@
   var partyData = [];
   var visibleLimit = 18;
   var pageSize = 18;
-  var fallbackImage = "assets/news-placeholder.svg";
+  var fallbackImage = "assets/news-placeholder.svg?v=20261202-2";
   var parties = [
     { key: "中國國民黨", label: "中國國民黨", color: "var(--blue)" },
     { key: "台灣民眾黨", label: "台灣民眾黨", color: "var(--teal)" },
@@ -115,11 +115,11 @@
     article.dataset.search = (item.title + " " + item.source).toLocaleLowerCase();
     var badges = el("div", "badges");
     badges.appendChild(el("span", "media-tag", item.media_type === "video" ? "影音" : "新聞"));
-    badges.appendChild(el("span", "tag", item.category));
-    (item.party_tags || []).forEach(function (tag) { badges.appendChild(el("span", "tag", "#" + tag)); });
-    if (item.party_tag && !(item.party_tags || []).length) badges.appendChild(el("span", "tag", item.party_tag));
-    if (item.itinerary_tag) badges.appendChild(el("span", "tag", item.itinerary_tag));
-    if (item.risk_type) badges.appendChild(el("span", "tag", item.risk_type));
+    badges.appendChild(el("span", "tag category-tag", item.category));
+    (item.party_tags || []).forEach(function (tag) { badges.appendChild(el("span", "tag party-tag", "#" + tag)); });
+    if (item.party_tag && !(item.party_tags || []).length) badges.appendChild(el("span", "tag party-tag", item.party_tag));
+    if (item.itinerary_tag) badges.appendChild(el("span", "tag itinerary-tag", item.itinerary_tag));
+    if (item.risk_type) badges.appendChild(el("span", "tag risk-tag", item.risk_type));
     article.appendChild(badges);
 
     var imageBox = el("div", "imagebox");
@@ -368,6 +368,26 @@
     var details = document.getElementById("pla-detail");
     if (details) renderPlaTrend(rows, details);
   }
+  function renderHeroStats(news, plaData, partyStats) {
+    var cutoff = Date.now() - 7 * 86400000;
+    var reports = uniqueItems((news || []).filter(function (item) {
+      var date = new Date(item.published_at);
+      return !isNaN(date.getTime()) && date.getTime() >= cutoff;
+    }));
+    var reportNode = document.getElementById("hero-reports-7d");
+    if (reportNode) reportNode.textContent = String(reports.length);
+
+    var rows = (plaData && plaData.data) || [];
+    var indicators = rows.length ? (rows[0].indicators || {}) : {};
+    var aircraft = indicators.aircraft == null ? "—" : String(indicators.aircraft);
+    var ships = indicators.ships == null ? "—" : String(indicators.ships);
+    var plaNode = document.getElementById("hero-pla");
+    if (plaNode) plaNode.textContent = aircraft + " / " + ships;
+
+    var partyTotal = (partyStats || []).reduce(function (total, entry) { return total + (Number(entry.count) || 0); }, 0);
+    var partyNode = document.getElementById("hero-party-count");
+    if (partyNode) partyNode.textContent = String(partyTotal);
+  }
   function renderWeekly(rows) {
     var summary = document.getElementById("weekly-summary");
     var highlights = document.getElementById("weekly-highlights");
@@ -417,18 +437,32 @@
     var storageKey = "cross-strait-pretrip-checklist-v1";
     var state = {};
     try { state = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (error) { state = {}; }
+    function updateProgress() {
+      var total = checks.length;
+      var completed = 0;
+      Array.prototype.forEach.call(checks, function (input) { if (input.checked) completed += 1; });
+      var text = document.getElementById("checklist-progress-text");
+      var track = document.getElementById("checklist-progress");
+      var fill = document.getElementById("checklist-progress-fill");
+      if (text) text.textContent = "已完成 " + completed + " / " + total + " 項";
+      if (track) track.setAttribute("aria-valuenow", String(completed));
+      if (fill) fill.style.width = (total ? completed / total * 100 : 0) + "%";
+    }
     Array.prototype.forEach.call(checks, function (input) {
       input.checked = !!state[input.dataset.check];
       input.addEventListener("change", function () {
         state[input.dataset.check] = input.checked;
         try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (error) { /* 私密瀏覽模式可能停用儲存 */ }
+        updateProgress();
       });
     });
+    updateProgress();
     var reset = document.getElementById("checklist-reset");
     if (reset) reset.addEventListener("click", function () {
       state = {};
       Array.prototype.forEach.call(checks, function (input) { input.checked = false; });
       try { localStorage.removeItem(storageKey); } catch (error) { /* 清單仍已在畫面重設 */ }
+      updateProgress();
     });
   }
   function boot() {
@@ -465,6 +499,7 @@
       renderGrid("cyber-news", (result[3].data || []).map(normalize));
       partyData = result[4].data || [];
       renderBars("");
+      renderHeroStats(allNews, result[1], partyData);
       renderWeekly(allNews);
       var updated = result[0].updated_at;
       var freshness = document.getElementById("freshness");

@@ -1,7 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">赴中風險與兩岸資訊彙整平台</title><desc id="desc">公開資訊彙整、風險提醒與來源查核</desc>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163c4b"/><stop offset="1" stop-color="#0b1b27"/></linearGradient></defs>
-  <rect width="1200" height="630" fill="url(#bg)"/><circle cx="950" cy="316" r="235" fill="none" stroke="#71d2df" stroke-opacity=".18" stroke-width="3"/><circle cx="950" cy="316" r="190" fill="none" stroke="#71d2df" stroke-opacity=".23" stroke-width="3"/>
-  <path d="M946 153c-17 17-24 38-20 57l-24 30 12 28-8 38 25 20 10 42 25 29 14 50 18 3 15-41 19-29-3-30 23-26-8-34-26-19-12-33-23-19-11-41-24-29z" fill="#f4f8fa" stroke="#74d7e2" stroke-width="9" stroke-linejoin="round"/>
-  <text x="90" y="175" fill="#9fe6ee" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="4">PUBLIC INFORMATION DIGEST</text><text x="90" y="265" fill="#fff" font-family="sans-serif" font-size="54" font-weight="800">赴中風險與兩岸</text><text x="90" y="335" fill="#fff" font-family="sans-serif" font-size="54" font-weight="800">資訊彙整平台</text><text x="92" y="405" fill="#c4d7dd" font-family="sans-serif" font-size="26">彙整公開報導・追溯原始來源・提升風險意識</text><rect x="92" y="470" width="250" height="58" rx="29" fill="#1d7283"/><text x="126" y="508" fill="#fff" font-family="sans-serif" font-size="23" font-weight="700">赴中行前查核</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="赴中風險與兩岸資訊彙整平台社群預覽圖">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07151f"/>
+      <stop offset="55%" stop-color="#0d2738"/>
+      <stop offset="100%" stop-color="#133d52"/>
+    </linearGradient>
+    <linearGradient id="sred" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.08"/>
+      <stop offset="70%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+    <linearGradient id="sshield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#164259"/>
+      <stop offset="100%" stop-color="#0a202e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#sbg)"/>
+  <!-- 背景網格 -->
+  <g stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200"/>
+    <path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630"/>
+  </g>
+
+  <!-- 左側文案區 -->
+  <rect x="76" y="108" width="330" height="36" rx="18" fill="#123a4f" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="96" y="131" fill="#7dd3fc" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC',sans-serif" font-size="14" font-weight="800" letter-spacing="1.8">CROSS-STRAIT RISK DIGEST</text>
+
+  <text x="76" y="218" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="54" font-weight="800">赴中風險與</text>
+  <text x="76" y="288" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="54" font-weight="800">兩岸資訊彙整平台</text>
+
+  <text x="76" y="352" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="500">旅遊警示 · 政策動態 · 共機監測 · 政黨接觸 · 資安防禦</text>
+
+  <!-- 底部決心標語 -->
+  <rect x="76" y="420" width="440" height="54" rx="12" fill="#1e293b" fill-opacity="0.7" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="106" cy="447" r="7" fill="#ef4444"/>
+  <text x="128" y="454" fill="#fecaca" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="20" font-weight="700">公開來源查證｜識破滲透｜守護行動安全</text>
+
+  <text x="76" y="548" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC',sans-serif" font-size="18" font-weight="600">b7516555-max.github.io/cross-strait-news-risk</text>
+
+  <!-- 右側盾牌與防線主視覺 -->
+  <circle cx="930" cy="315" r="225" fill="none" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="930" cy="315" r="175" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 8"/>
+
+  <!-- 護盾 -->
+  <path d="M950 132L1086 182V302C1086 394 1024 460 950 490C876 460 834 394 834 302V182Z"
+        fill="url(#sshield)" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- 強化左側防線 -->
+  <path d="M842 178V306C842 382 878 438 940 478"
+        fill="none" stroke="#7dd3fc" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- 紅色侵犯箭鋒撞擊防線 -->
+  <path d="M685 240H824L805 220L818 207L852 246L818 285L805 272L824 252H685Z" fill="url(#sred)"/>
+  <path d="M665 315H826L806 294L820 280L856 320L820 360L806 346L826 325H665Z" fill="url(#sred)"/>
+  <path d="M695 390H830L812 371L825 358L858 395L825 432L812 419L830 400H695Z" fill="url(#sred)"/>
+
+  <!-- 撞擊火花 -->
+  <circle cx="844" cy="246" r="7" fill="#e0f2fe"/>
+  <circle cx="842" cy="320" r="9" fill="#ffffff"/>
+  <circle cx="848" cy="395" r="7" fill="#e0f2fe"/>
+
+  <!-- 台灣本島 -->
+  <path d="M998 200C1013 207 1022 226 1018 249C1015 271 1004 297 997 322C991 345 986 376 974 402C968 416 958 424 951 416C944 406 940 382 933 359C926 334 923 309 931 284C940 258 957 228 975 207C982 199 990 197 998 200Z"
+        fill="#fbbf24" stroke="#fef9c3" stroke-width="2.5" stroke-linejoin="round"/>
 </svg>

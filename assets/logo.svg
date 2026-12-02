@@ -1,8 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="紅色訊號逼近台灣，警戒盾牌守護台灣">
-  <rect width="128" height="128" rx="28" fill="#102a43"/>
-  <path d="M65 14 108 29v31c0 26-17 44-43 56C39 104 22 86 22 60V29z" fill="#173b55" stroke="#f4f8fb" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M13 43h28l10 8H30l-7 7h29l9 8H20l-7 7h42" fill="none" stroke="#ef3d43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M78 36c-5 5-5 10-8 15-3 5-2 10-6 15-3 6-1 12 2 17 3 6 6 13 11 12 5-1 7-8 9-14 2-7 6-12 8-19 2-6-1-11-3-16-2-6-4-13-8-14-2-1-4 1-5 4z" fill="#ffd43b" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
-  <circle cx="101" cy="91" r="12" fill="#ef3d43" stroke="#fff" stroke-width="3"/>
-  <path d="M101 84v8m0 5v.5" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="赴中風險與兩岸資訊彙整平台標誌">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091a26"/>
+      <stop offset="100%" stop-color="#123a4f"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#164259"/>
+      <stop offset="100%" stop-color="#0b2433"/>
+    </linearGradient>
+    <linearGradient id="barrierGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="redThrust" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.2"/>
+      <stop offset="65%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+    <linearGradient id="twGold" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- 右側護盾主體 -->
+  <path d="M35 10L53 16.5V31.5C53 43.2 45 51.4 35 55C25 51.4 20 43.2 20 31.5V16.5Z"
+        fill="url(#shieldFill)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- 盾牌左側堅固防線（阻擋紅線） -->
+  <path d="M21 15.8L21 32C21 41.5 25.5 48.6 33.5 53.5"
+        fill="none" stroke="url(#barrierGlow)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- 左側紅色勢力侵犯箭鋒（撞擊防線後受阻） -->
+  <path d="M6 22H18.2L15.6 19.4L17.4 17.8L22.2 22.8L17.4 27.8L15.6 26.2L18.2 23.6H6Z" fill="url(#redThrust)"/>
+  <path d="M4 31.2H18.5L15.8 28.5L17.6 26.9L22.5 32L17.6 37.1L15.8 35.5L18.5 32.8H4Z" fill="url(#redThrust)"/>
+  <path d="M7 40.4H19.2L16.8 38L18.5 36.4L23 41.2L18.5 46L16.8 44.4L19.2 42H7Z" fill="url(#redThrust)"/>
+
+  <!-- 撞擊防線的阻斷火花 -->
+  <circle cx="21.5" cy="22.8" r="2.2" fill="#e0f2fe"/>
+  <circle cx="21.5" cy="32" r="2.6" fill="#ffffff"/>
+  <circle cx="22.2" cy="41.2" r="2" fill="#e0f2fe"/>
+  <path d="M19.5 16L22 13.5M19.5 47.5L22.5 50" stroke="#7dd3fc" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- 受護衛的台灣本島輪廓 -->
+  <path d="M41.6 18.8C43.4 19.7 44.5 22.0 44.1 24.7C43.7 27.2 42.4 30.2 41.6 33.1C40.9 35.8 40.3 39.4 38.9 42.5C38.2 44.1 37.0 45.0 36.3 44.1C35.5 43.0 35.0 40.2 34.2 37.5C33.4 34.6 33.1 31.7 34.0 28.8C35.0 25.7 37.0 22.1 39.1 19.6C39.9 18.7 40.8 18.4 41.6 18.8Z"
+        fill="url(#twGold)" stroke="#fef9c3" stroke-width="1.1" stroke-linejoin="round"/>
 </svg>

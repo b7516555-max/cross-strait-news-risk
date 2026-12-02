@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://b7516555-max.github.io/cross-strait-news-risk/"
-PLACEHOLDER = "assets/news-placeholder.svg"
+PLACEHOLDER = "assets/news-placeholder.svg?v=20261202-2"
 MAX_AGE = dt.timedelta(days=30)
 MAX_ITEMS = 200
 NEWS_FEEDS = [
@@ -48,6 +48,24 @@ VISIT = ["赴中", "赴陸", "訪問北京", "國台辦", "海峽論壇", "雙�
 CYBER = ["認知作戰", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "境外勢力操弄", "資訊戰", "AI深偽"]
 PLA = ["共機", "共艦", "海峽中線", "西南空域", "東部空域", "北部空域", "臺海周邊", "台海周邊", "無人機"]
 AD = re.compile(r"(廣告|業配|贊助|立即購買|限時優惠|延伸閱讀|更多影音|點我看)")
+FAQ_ITEMS = [
+    (
+        "去中國或大陸旅遊、出差安全嗎？目前的旅遊警示燈號是什麼？",
+        "出發前應查核陸委會及外交部最新旅遊警示分級與適用對象，再搭配本站「赴中行前查核清單」及「近 7 日公開風險報導」評估行程。警示與建議可能更新，請以主管機關最新公告為準。",
+    ),
+    (
+        "遇到中國／大陸海關盤查、留置或檢查手機筆電該怎麼辦？",
+        "事前先備份重要資料，只攜帶行程必要的裝置與資料，並確認帳號復原方式及螢幕鎖定。現場保持冷靜，記錄詢問單位、時間與可用聯絡資訊；具體權利義務及處理方式，請依官方最新公告與個案情況確認。",
+    ),
+    (
+        "赴中或赴陸期間遇到緊急狀況或親友失聯可以聯絡誰？",
+        "出發前應於陸委會「國人赴陸港澳動態登錄系統」完成登錄，將完整行程與住宿資訊告知可信任親友，並備妥外交部及主管機關最新急難救助聯絡管道。遇到狀況時，依官方最新指引聯繫可提供協助的單位。",
+    ),
+    (
+        "這個網站的共機擾台與政黨赴中統計資料從哪裡來？可信嗎？",
+        "資料來自公開 RSS 與政府公開發布資訊，例如國防部公開動態及國內主要媒體報導。自動化程式依網址去重並保留近 30 日紀錄；統計只反映本站已收錄的公開報導，不代表事件總量。每筆資料均附原始來源連結，建議開啟原文查證。",
+    ),
+]
 
 def now(): return dt.datetime.now(dt.timezone.utc)
 def stamp(v): return v.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
@@ -209,7 +227,7 @@ def merge_records(old,new,successful):
         by[x["url"]]=x
     cutoff=now()-MAX_AGE; rows=[]; enrichment_attempts=0
     for x in by.values():
-        if "placehold.co" in str(x.get("thumbnail_url", "")):
+        if "placehold.co" in str(x.get("thumbnail_url", "")) or "assets/news-placeholder.svg" in str(x.get("thumbnail_url", "")):
             x["thumbnail_url"]=PLACEHOLDER
         d=parse_date(x.get("published_at")) or parse_date(x.get("fetched_at"))
         if d and d>=cutoff:
@@ -271,14 +289,14 @@ def card(x):
     d=parse_date(x.get("published_at")) or now(); d=d.astimezone(dt.timezone(dt.timedelta(hours=8)))
     when=d.strftime("%Y/%m/%d %H:%M"); video=x.get("media_type")=="video"
     extra=""
-    if x.get("party_tag"):extra+=f'<span class="tag">{esc(x["party_tag"])}</span>'
-    if x.get("itinerary_tag"):extra+=f'<span class="tag">{esc(x["itinerary_tag"])}</span>'
-    if x.get("risk_type"):extra+=f'<span class="tag">{esc(x["risk_type"])}</span>'
+    if x.get("party_tag"):extra+=f'<span class="tag party-tag">{esc(x["party_tag"])}</span>'
+    if x.get("itinerary_tag"):extra+=f'<span class="tag itinerary-tag">{esc(x["itinerary_tag"])}</span>'
+    if x.get("risk_type"):extra+=f'<span class="tag risk-tag">{esc(x["risk_type"])}</span>'
     image=x.get("thumbnail_url") or PLACEHOLDER;link=x.get("url","")
     video_id=re.search(r"(?:v=|youtu\.be/)([A-Za-z0-9_-]{11})",link) if video else None
     preview=f'<button class="video-preview" type="button" data-video="{video_id.group(1)}" aria-label="播放影音預覽">▶</button>' if video_id else ""
     summary="" if summary_redundant(x.get("summary"),x.get("title"),x.get("source")) else f'<p class="summary">{esc(x.get("summary"))}</p>'
-    return f'<article class="card" data-category="{esc(x.get("category"))}" data-search="{esc(x.get("title","")+" "+x.get("source", ""))}"><div class="badges"><span class="media-tag">{"影音" if video else "新聞"}</span><span class="tag">{esc(x.get("category"))}</span>{extra}</div><div class="imagebox"><img src="{esc(image)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';">{preview}</div><div class="body"><h3 class="title"><a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{esc(x.get("title"))}</a></h3>{summary}<div class="foot"><span>{esc(x.get("source"))}</span><time datetime="{esc(x.get("published_at"))}">{when}</time></div><a class="read" href="{esc(link)}" target="_blank" rel="noopener noreferrer">閱讀原始報導 ↗</a></div></article>'
+    return f'<article class="card" data-category="{esc(x.get("category"))}" data-search="{esc(x.get("title","")+" "+x.get("source", ""))}"><div class="badges"><span class="media-tag">{"影音" if video else "新聞"}</span><span class="tag category-tag">{esc(x.get("category"))}</span>{extra}</div><div class="imagebox"><img src="{esc(image)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';">{preview}</div><div class="body"><h3 class="title"><a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{esc(x.get("title"))}</a></h3>{summary}<div class="foot"><span>{esc(x.get("source"))}</span><time datetime="{esc(x.get("published_at"))}">{when}</time></div><a class="read" href="{esc(link)}" target="_blank" rel="noopener noreferrer">閱讀原始報導 ↗</a></div></article>'
 def section_markup(title,rows,section_id):
     limit=30 if section_id=="news-list" else 15
     more='<div class="more-wrap"><button id="load-more" class="small-button" type="button" hidden></button></div>' if section_id=="news-list" else ""
@@ -334,11 +352,20 @@ def render_site(news,pla,visits,cyber,updated):
     p=ROOT/"index.html";s=p.read_text(encoding="utf-8")
     sections=section_markup("最新彙整",news,"news-list")+section_markup("共機擾台動態專區",pla,"pla-news")+section_markup("台灣政治人物赴中訊息專區",visits,"visit-news")+section_markup("網路攻擊與認知作戰專區",cyber,"cyber-news")
     s=re.sub(r"<!-- GENERATED_SECTIONS_START -->.*?<!-- GENERATED_SECTIONS_END -->", "<!-- GENERATED_SECTIONS_START -->\n"+sections+"\n<!-- GENERATED_SECTIONS_END -->",s,flags=re.S)
+    faq_markup="".join(f'<details><summary>{esc(question)}</summary><p>{esc(answer)}</p></details>' for question,answer in FAQ_ITEMS)
+    s=re.sub(r"<!-- GENERATED_FAQ_START -->.*?<!-- GENERATED_FAQ_END -->", "<!-- GENERATED_FAQ_START -->"+faq_markup+"<!-- GENERATED_FAQ_END -->",s,count=1,flags=re.S)
     latest=pla[0] if pla else {}; nums=latest.get("indicators",{})
     dashboard=(f'<div class="stat-grid"><div class="stat"><small>最新統計日期</small><strong>{esc((latest.get("published_at","未提供") or "未提供")[:10])}</strong></div><div class="stat"><small>偵獲共機架次</small><strong>{esc(nums.get("aircraft") if nums.get("aircraft") is not None else "未提供")}</strong></div><div class="stat"><small>逾越中線／進防空識別區</small><strong>{esc(nums.get("median_line_or_adiz") if nums.get("median_line_or_adiz") is not None else "未提供")}</strong></div><div class="stat"><small>共艦艘次</small><strong>{esc(nums.get("ships") if nums.get("ships") is not None else "未提供")}</strong></div></div><p>此看板僅轉錄公開報導文字中的數字；「未提供」表示來源沒有可確認的數字，不代表零架次。</p><p>主要活動空域：{esc("、".join(latest.get("activity_areas",[])) or "來源未明確列出")}。國軍應對：{esc(latest.get("response_summary", "來源未提供"))}</p>')
     s=replace_marker(s,"PLA_STATS",dashboard)
+    hero_news_count=len(recent_public_items(news,7))
+    hero_pla_count=(str(nums.get("aircraft")) if nums.get("aircraft") is not None else "—")+" / "+(str(nums.get("ships")) if nums.get("ships") is not None else "—")
+    s=replace_marker(s,"HERO_REPORTS",str(hero_news_count))
+    s=replace_marker(s,"HERO_PLA",esc(hero_pla_count))
+    parties=party_counts(visits)
+    hero_party_count=sum(item.get("count",0) for item in parties)
+    s=replace_marker(s,"HERO_PARTY",str(hero_party_count))
     s=replace_marker(s,"PLA_TREND",pla_trend_markup(pla))
-    parties=party_counts(visits);max_count=max([x["count"] for x in parties]+[1])
+    max_count=max([x["count"] for x in parties]+[1])
     colors={"中國國民黨":"var(--blue)","台灣民眾黨":"var(--teal)","民主進步黨":"var(--green)","無黨籍／地方團體／未能判定":"var(--gray)"}
     bars=[]
     for entry in parties:
@@ -357,7 +384,12 @@ def render_site(news,pla,visits,cyber,updated):
     s=replace_marker(s,"WEEKLY_SUMMARY",esc(weekly_text));s=replace_marker(s,"WEEKLY_HIGHLIGHTS",weekly_cards)
     s=replace_marker(s,"TIMELINE",timeline_markup(weekly))
     s=replace_marker(s,"FRESHNESS","資料更新："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
-    schema={"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","url":BASE,"name":"赴中風險與兩岸資訊彙整平台","description":"彙整赴中旅遊警示、中國海關盤查、手機檢查、兩岸統戰、台商風險、紅色滲透與公開安全資訊。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"赴中旅遊警示燈號代表什麼？","acceptedAnswer":{"@type":"Answer","text":"請查看外交部與陸委會最新公告的燈號定義及旅遊建議，並於出發前重新確認。"}},{"@type":"Question","name":"遇到邊境或海關盤查該怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"保持冷靜、確認詢問機關並留存必要聯絡資訊；具體權利義務與協助方式請以官方公告為準。"}},{"@type":"Question","name":"赴中期間遇到緊急狀況可以聯絡誰？","acceptedAnswer":{"@type":"Answer","text":"出發前請至陸委會「國人赴陸港澳動態登錄系統」及外交部官方網站確認最新登錄與急難聯絡管道。"}}]}]}
+    schema={"@context":"https://schema.org","@graph":[
+        {"@type":"CollectionPage","url":BASE,"name":"赴中風險與兩岸資訊彙整平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
+        {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":question,"acceptedAnswer":{"@type":"Answer","text":answer}} for question,answer in FAQ_ITEMS]},
+        {"@type":"Dataset","name":"台海周邊共機與共艦公開動態彙整","description":"彙整公開來源所載台海周邊共機、共艦動態與統計欄位；數據只代表已收錄報導。","url":BASE+"#pla-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/pla_activity.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
+        {"@type":"Dataset","name":"台灣各政黨與中國公開接觸報導統計","description":"依公開報導整理政黨與中國公開接觸事件；同一報導涉及多黨時可能分別計數。","url":BASE+"#party-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/party_contact.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
+    ]}
     ld='<script id="generated-jsonld" type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(",",":"))+'</script>'
     if "<!-- GENERATED_JSONLD -->" in s:s=s.replace("<!-- GENERATED_JSONLD -->",ld)
     else:s=re.sub(r'<script id="generated-jsonld" type="application/ld\+json">.*?</script>',ld,s,count=1,flags=re.S)

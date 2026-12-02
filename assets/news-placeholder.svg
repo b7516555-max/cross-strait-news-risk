@@ -1,7 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
-  <title id="title">公開資訊新聞縮圖</title><desc id="desc">深藍底色搭配台灣輪廓與資訊摘要圖示</desc>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173d4c"/><stop offset="1" stop-color="#0c202c"/></linearGradient></defs>
-  <rect width="800" height="450" rx="24" fill="url(#bg)"/><path d="M418 115c-13 13-18 28-15 43l-18 23 9 21-6 28 18 15 8 31 18 22 10 37 13 2 11-30 14-22-2-22 17-19-6-25-19-14-9-24-17-14-8-30-18-21z" fill="#f1f6f8" stroke="#69d0df" stroke-width="7" stroke-linejoin="round"/>
-  <circle cx="414" cy="230" r="124" fill="none" stroke="#69d0df" stroke-opacity=".2" stroke-width="2"/><circle cx="414" cy="230" r="158" fill="none" stroke="#69d0df" stroke-opacity=".12" stroke-width="2"/>
-  <path d="M110 166h166M110 202h132M110 238h150" stroke="#d7e7ec" stroke-width="12" stroke-linecap="round" opacity=".88"/><text x="110" y="315" fill="#f4f8fa" font-family="sans-serif" font-size="30" font-weight="700">公開資訊彙整</text><text x="110" y="357" fill="#a9c2cc" font-family="sans-serif" font-size="20">來源連結・風險提醒・脈絡整理</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="公開新聞預設縮圖">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081620"/>
+      <stop offset="100%" stop-color="#113548"/>
+    </linearGradient>
+    <linearGradient id="nshield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#164259"/>
+      <stop offset="100%" stop-color="#0a202e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#nbg)"/>
+  <!-- 情報網格線 -->
+  <g stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- 雷達同心圓 -->
+  <circle cx="465" cy="225" r="165" fill="none" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="465" cy="225" r="120" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- 護盾 -->
+  <path d="M465 82L575 122V218C575 292 526 344 465 368C404 344 370 292 370 218V122Z"
+        fill="url(#nshield)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 強化左側防線 -->
+  <path d="M376 118V220C376 282 406 326 456 358"
+        fill="none" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- 紅色威脅箭鋒受阻於防線 -->
+  <path d="M235 162H362L346 146L357 135L384 167L357 199L346 188L362 172H235Z" fill="#ef4444" fill-opacity="0.88"/>
+  <path d="M210 220H364L347 203L359 191L388 225L359 259L347 247L364 230H210Z" fill="#ef4444"/>
+  <path d="M245 278H366L351 263L362 252L388 283L362 314L351 303L366 288H245Z" fill="#ef4444" fill-opacity="0.88"/>
+
+  <!-- 撞擊火花 -->
+  <circle cx="378" cy="167" r="5.5" fill="#e0f2fe"/>
+  <circle cx="376" cy="225" r="7.5" fill="#ffffff"/>
+  <circle cx="381" cy="283" r="5.5" fill="#e0f2fe"/>
+
+  <!-- 台灣輪廓 -->
+  <path d="M500 138C514 145 522 162 519 183C516 203 506 226 499 248C493 268 489 295 478 318C472 330 463 337 457 330C451 321 447 300 441 280C435 258 433 236 440 214C448 191 464 164 480 145C487 137 494 135 500 138Z"
+        fill="#fbbf24" stroke="#fef3c7" stroke-width="2" stroke-linejoin="round"/>
 </svg>
