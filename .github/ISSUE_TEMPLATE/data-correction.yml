@@ -1,0 +1,41 @@
+name: 資料更正與連結回報
+description: 回報新聞分類、摘要、日期或來源連結問題
+title: "[資料回報] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        請只回報公開資料的錯誤或失效連結。請勿提交個人敏感資料。
+  - type: input
+    id: url
+    attributes:
+      label: 原始報導或資料網址
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: 問題類型
+      options:
+        - 分類不正確
+        - 摘要或標題有誤
+        - 日期或來源有誤
+        - 連結失效
+        - 重複或其他資料問題
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 問題說明與建議
+      description: 請描述頁面顯示內容、建議修正及可查證的來源。
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 確認事項
+      options:
+        - label: 我確認此回報僅涉及公開資訊，未包含個人敏感資料。
+          required: true
