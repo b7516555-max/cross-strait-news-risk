@@ -5,6 +5,8 @@ import datetime as dt
 import email.utils
 import html
 import json
+import hashlib
+import os
 import re
 import urllib.parse
 import urllib.request
@@ -38,14 +40,18 @@ GOOGLE_NEWS_QUERIES = [
 ]
 KEYWORDS = {
  "旅遊與出差風險": ["赴中", "赴陸", "旅遊警示", "盤查", "留置", "海關", "邊境", "手機檢查", "失聯", "台胞證", "安全提醒"],
- "統戰與政策動態": ["統戰", "惠台", "反間諜法", "懲獨", "國台辦", "軍演", "灰色地帶", "交流團", "落地招待", "認知作戰", "共機", "共艦", "臺海周邊", "海空域動態"],
+ "統戰與政策動態": ["統戰", "惠台", "反間諜法", "懲獨", "國台辦", "軍演", "灰色地帶", "交流團", "落地招待", "共機", "共艦", "臺海周邊", "海空域動態"],
  "經商與就業實況": ["台商", "撤資", "中國經濟", "失業率", "外資", "台幹", "供應鏈移轉", "稅務稽查", "欠薪"],
- "台灣政黨與紅色滲透": ["紅色滲透", "中共介選", "境外勢力", "反滲透法", "國安法", "中資", "統戰部", "政黨", "立委", "訪問團", "赴中交流", "赴陸交流", "海峽論壇", "秘密接觸", "國民黨", "民眾黨", "民進黨", "藍營", "白營", "綠營", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "資訊戰", "AI深偽"],
+ "外部影響與國安議題": ["紅色滲透", "中共介選", "境外勢力操弄", "境外勢力介入", "境外勢力", "反滲透法", "中資滲透", "中共統戰", "中共干預選舉", "中國介選", "AI深偽", "認知作戰"],
 }
-POLITICIAN = ["立委", "議員", "縣市長", "縣長", "市長", "黨主席", "秘書長", "訪問團", "政黨"]
-VISIT = ["赴中", "赴陸", "訪問北京", "國台辦", "海峽論壇", "雙城論壇", "兩岸交流"]
+POLITICIAN = ["立委", "議員", "縣市長", "縣長", "市長", "黨主席", "秘書長", "訪問團", "政黨", "陳玉珍", "張榮恭", "朱立倫", "傅崐萁", "夏立言", "連勝文", "馬英九", "蔣萬安", "盧秀燕", "侯友宜", "柯文哲", "黃國昌", "黃珊珊", "陳昭姿", "賴清德", "鄭文燦", "陳其邁", "蔡英文"]
+VISIT = ["赴中", "赴陸", "赴中國", "訪問北京", "國台辦", "海峽論壇", "雙城論壇", "兩岸交流"]
+VISIT_ACTIONS = ["赴中", "赴陸", "赴中國", "訪問北京", "到北京", "前往北京", "赴京", "赴中交流", "赴陸交流", "參訪", "會見", "會晤", "會面", "出席海峽論壇", "參加海峽論壇", "雙城論壇"]
+VISIT_TARGETS = ["中國", "北京", "國台辦", "宋濤", "海峽論壇", "雙城論壇", "中方"]
+TAIWAN_CONTEXT = ["台灣", "臺灣", "我國", "中華民國", "台海", "臺海", "立法院", "總統府", "陸委會", "國防部", "國安局", "資安院", "中選會", "國人"]
 CYBER = ["認知作戰", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "境外勢力操弄", "資訊戰", "AI深偽"]
 PLA = ["共機", "共艦", "海峽中線", "西南空域", "東部空域", "北部空域", "臺海周邊", "台海周邊", "無人機"]
+AD = re.compile(r"(廣告|業配|贊助|立即購買|限時優惠|延伸閱讀|更多影音|點我看)")
 AD = re.compile(r"(廣告|業配|贊助|立即購買|限時優惠|延伸閱讀|更多影音|點我看)")
 
 def now(): return dt.datetime.now(dt.timezone.utc)
@@ -76,6 +82,7 @@ def norm_url(url):
     except Exception: return url.strip()
 def clean_summary(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", s or "")); s = AD.sub("", re.sub(r"https?://\S+", "", s)); s = re.sub(r"\s+", " ", s).strip(" |｜-—　")
+    # 以 Python Unicode 字元長度控制，保留最多 90 個字元並避免截在標點。
     return (s[:89].rstrip("，、；： 。") + "…") if len(s) > 90 else s
 
 class MetaParser(HTMLParser):
@@ -119,27 +126,61 @@ def parse_feed(body, source, media):
         if video and vid and not image:image="https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg"
         normalized=norm_url(link)
         if not normalized:continue
-        actual_source=child(n,{"source"}) or source
-        rows.append({"title":title,"url":normalized,"published_at":stamp(parse_date(date) or now()),"source":actual_source,"summary":clean_summary(child(n,{"description","summary","content"})),"thumbnail_url":image,"media_type":"video" if video else "news"})
+        source_node=next((c for c in list(n) if local(c.tag)=="source"),None)
+        actual_source=node_text(source_node) if source_node is not None else source
+        publisher_url=norm_url(source_node.attrib.get("url","")) if source_node is not None else ""
+        link_kind="aggregator" if urllib.parse.urlsplit(normalized).netloc.lower().endswith("news.google.com") else "direct"
+        rows.append({"title":title,"url":normalized,"published_at":stamp(parse_date(date) or now()),"source":actual_source,"publisher_url":publisher_url,"link_kind":link_kind,"summary":clean_summary(child(n,{"description","summary","content"})),"thumbnail_url":image,"media_type":"video" if video else "news"})
     return rows
 
 def fetch_all():
-    records=[]; successful=0
-    sources=list(NEWS_FEEDS)
-    for label,q in GOOGLE_NEWS_QUERIES:
-        url="https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-        sources.append((label,url,"news"))
-    for source,url,kind in sources:
+    records = []
+    successful = 0
+    failures = []
+    sources = list(NEWS_FEEDS)
+    for label, query in GOOGLE_NEWS_QUERIES:
+        url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+        sources.append((label, url, "news"))
+    for source, url, kind in sources:
         try:
-            req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
-            with urllib.request.urlopen(req,timeout=12) as response: records.extend(parse_feed(response.read(),source,kind))
-            successful+=1
-        except Exception as e: print("Source unavailable; preserving existing records:",source,type(e).__name__,str(e)[:160])
-    return records,successful
+            request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
+            with urllib.request.urlopen(request, timeout=12) as response:
+                parsed = parse_feed(response.read(), source, kind)
+            records.extend(parsed)
+            successful += 1
+            print("FEED_OK:", source, "items:", len(parsed))
+        except Exception as error:
+            failures.append(source + ": " + type(error).__name__)
+            print("FEED_ERROR:", source, type(error).__name__, str(error)[:160])
+    return records, successful, len(sources), failures
+
+def has_any(text, words):
+    text = (text or "").casefold()
+    return any(word.casefold() in text for word in words)
+
+def is_actual_contact(text):
+    """辨識具體赴中、會見或參訪行程；只提及政策回應不算接觸事件。"""
+    text = text or ""
+    if re.search(r"(?:未|沒有|並未|不會|尚未)\s*(?:赴中|赴陸|赴中國|訪問北京|到北京|會見|會晤|參訪)", text):
+        return False
+    return has_any(text, VISIT_ACTIONS) and has_any(text, VISIT_TARGETS)
 
 def classify(text):
-    scores=[(sum(w.lower() in text.lower() for w in words),cat) for cat,words in KEYWORDS.items()]
-    scores.sort(reverse=True);return scores[0][1] if scores and scores[0][0]>0 else ""
+    """分類時先要求兩岸脈絡與實質事件，避免一般政黨或海外資安新聞被誤標。"""
+    text = text or ""
+    if has_any(text, POLITICIAN) and is_actual_contact(text):
+        return "政黨與赴中公開接觸"
+    cyber_match = has_any(text, CYBER)
+    taiwan_related = has_any(text, TAIWAN_CONTEXT)
+    influence_match = has_any(text, KEYWORDS["外部影響與國安議題"])
+    if influence_match and (taiwan_related or has_any(text, ["中共", "中國政府", "中國軍方", "中資"])):
+        return "外部影響與國安議題"
+    if cyber_match and taiwan_related:
+        return "外部影響與國安議題"
+    categories = ("旅遊與出差風險", "統戰與政策動態", "經商與就業實況")
+    scores = [(sum(word.casefold() in text.casefold() for word in KEYWORDS[category]), category) for category in categories]
+    scores.sort(reverse=True)
+    return scores[0][1] if scores and scores[0][0] > 0 else ""
 def load_json(name):
     try:return json.loads((ROOT/"data"/name).read_text(encoding="utf-8")).get("data",[])
     except Exception:return []
@@ -151,82 +192,169 @@ def visit_label(text):
     for key,label in (("海峽論壇","#論壇交流"),("雙城論壇","#論壇交流"),("論壇","#論壇交流"),("會見","#官方會見"),("國台辦","#官方會見"),("參訪","#地方參訪"),("地方","#地方參訪")):
         if key in text:return label
     return "#交流行程"
+def infer_event_id(row):
+    """用事件發生日、標題中的具名人物與接觸對象合成識別碼，合併跨媒體重複報導。"""
+    title = row.get("title", "")
+    text = title + " " + row.get("summary", "")
+    known_people = ["陳玉珍", "張榮恭", "朱立倫", "傅崐萁", "夏立言", "連勝文", "馬英九", "蔣萬安", "盧秀燕", "侯友宜", "柯文哲", "黃國昌", "黃珊珊", "陳昭姿", "賴清德", "鄭文燦", "陳其邁", "蔡英文", "夏立言"]
+    people = sorted(set(name for name in known_people if name in title))
+    targets = sorted(set(name for name in ("國台辦", "海峽論壇", "雙城論壇", "北京", "上海") if name in text))
+    published = parse_date(row.get("published_at")) or now()
+    date_match = re.search(r"(?:(20\d{2})年)?(\d{1,2})月(\d{1,2})日", text)
+    if date_match:
+        year = int(date_match.group(1) or published.year)
+        month, day = int(date_match.group(2)), int(date_match.group(3))
+        if not date_match.group(1) and month > published.month + 1:
+            year -= 1
+        event_date = "%04d-%02d-%02d" % (year, month, day)
+    else:
+        event_date = published.strftime("%Y-%m-%d")
+    if people and targets:
+        identity = event_date + "|" + "|".join(people) + "|" + "|".join(targets)
+    else:
+        normalized_title = re.sub(r"[\W_]+", "", title.casefold())
+        identity = event_date + "|" + normalized_title[:120]
+    return hashlib.sha256(identity.encode("utf-8")).hexdigest()[:20]
+
 def make_special(records):
-    pla=[]; politicians=[]; cyber=[]
-    party_words={
-        "中國國民黨":["國民黨","藍營","朱立倫","傅崐萁","夏立言","連勝文","馬英九","蔣萬安","盧秀燕","侯友宜"],
-        "台灣民眾黨":["民眾黨","白營","柯文哲","黃國昌","黃珊珊","陳昭姿"],
-        "民主進步黨":["民進黨","綠營","賴清德","鄭文燦","海基會","陸委會"],
+    pla = []
+    politicians = []
+    cyber = []
+    party_words = {
+        "中國國民黨": ["中國國民黨", "國民黨", "陳玉珍", "張榮恭", "朱立倫", "傅崐萁", "夏立言", "連勝文", "馬英九", "蔣萬安", "盧秀燕", "侯友宜"],
+        "台灣民眾黨": ["台灣民眾黨", "民眾黨", "柯文哲", "黃國昌", "黃珊珊", "陳昭姿"],
+        "民主進步黨": ["民主進步黨", "民進黨", "賴清德", "鄭文燦", "陳其邁", "蔡英文"],
     }
-    substantive=["赴中參訪","赴陸參訪","參訪","交流團","論壇","正式會見","赴中交流","赴陸交流","訪問北京","海峽論壇","雙城論壇"]
-    for x in records:
-        text=x.get("title","")+" "+x.get("summary",""); cat=x.get("category","")
-        if any(k in text for k in PLA):
-            nums={"aircraft":None,"median_line_or_adiz":None,"ships":None}
-            m=re.search(r"共機\s*(\d+)\s*架次",text); nums["aircraft"]=int(m.group(1)) if m else None
-            m=re.search(r"(?:逾越|越過|進入|逾中線).*?(\d+)\s*(?:架次|架)",text); nums["median_line_or_adiz"]=int(m.group(1)) if m else None
-            m=re.search(r"共艦\s*(\d+)\s*(?:艘|艘次)",text); nums["ships"]=int(m.group(1)) if m else None
-            tags=[k for k in PLA if k in text]
-            response=[s for s in ("任務機","艦及岸置飛彈系統嚴密監控與應處","廣播驅離","防空飛彈追監","嚴密監控與應處") if s in text]
-            x["indicators"]=nums;x["activity_areas"]=tags;x["response_summary"]="、".join(response) or "原始報導未提供明確應處文字"
-            pla.append(x)
-        if any(w in text for w in POLITICIAN) and any(w in text for w in VISIT):
-            tags=[party for party,words in party_words.items() if any(w in text for w in words)]
-            # 民進黨相關新聞僅在內容描述實際交流、論壇、參訪或正式會見時納入。
-            if "民主進步黨" in tags and not any(w in text for w in substantive): tags.remove("民主進步黨")
-            if not tags and any(w in text for w in ("無黨籍","里長","村里長","宗教交流","宮廟","同鄉會","縣市議員")):
-                tags=["無黨籍／地方團體／其他"]
-            if tags:
-                x["party_tags"]=tags;x["party_tag"]="#"+tags[0];x["itinerary_tag"]=visit_label(text);politicians.append(x)
-        if any(w in text for w in CYBER):
-            cyber_type="網路資安攻擊" if any(w in text for w in ("駭客","網路攻擊","DDoS","資安威脅","入侵")) else "認知作戰與錯假訊息"
-            x["risk_type"]=cyber_type;cyber.append(x)
-    return pla[:MAX_ITEMS],politicians[:MAX_ITEMS],cyber[:MAX_ITEMS]
+    for row in records:
+        text = row.get("title", "") + " " + row.get("summary", "")
+        title = row.get("title", "")
+        if any(keyword in text for keyword in PLA):
+            indicators = {"aircraft": None, "median_line_or_adiz": None, "ships": None}
+            match = re.search(r"共機\s*(\d+)\s*架次", text)
+            indicators["aircraft"] = int(match.group(1)) if match else None
+            match = re.search(r"(?:逾越|越過|進入|逾中線).*?(\d+)\s*(?:架次|架)", text)
+            indicators["median_line_or_adiz"] = int(match.group(1)) if match else None
+            match = re.search(r"共艦\s*(\d+)\s*(?:艘|艘次)", text)
+            indicators["ships"] = int(match.group(1)) if match else None
+            row["indicators"] = indicators
+            row["activity_areas"] = [keyword for keyword in PLA if keyword in text]
+            response = [item for item in ("任務機", "艦及岸置飛彈系統嚴密監控與應處", "廣播驅離", "防空飛彈追監", "嚴密監控與應處") if item in text]
+            row["response_summary"] = "、".join(response) or "原始報導未提供明確應處文字"
+            row["classification_note"] = "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+            pla.append(row)
+
+        if has_any(text, POLITICIAN) and is_actual_contact(text):
+            # 政黨歸屬以標題中的當事人／政黨線索為主，避免把批評或回應方也算成赴中接觸者。
+            tags = [party for party, words in party_words.items() if any(word in title and re.search(re.escape(word) + r".{0,12}(?:赴中|赴陸|赴中國|訪問北京|赴京|參訪|會見|會晤|會面|出席|論壇|交流團)|(?:赴中|赴陸|赴中國|訪問北京|赴京|參訪|會見|會晤|會面|出席|論壇|交流團).{0,12}" + re.escape(word), title) for word in words)]
+            if not tags and any(word in text for word in ("無黨籍", "里長", "村里長", "宗教交流", "宮廟", "同鄉會")):
+                tags = ["無黨籍／地方團體／未能判定"]
+            if not tags:
+                tags = ["無黨籍／地方團體／未能判定"]
+            row["party_tags"] = tags
+            row["party_tag"] = "#" + tags[0]
+            row["itinerary_tag"] = visit_label(text)
+            row["event_id"] = infer_event_id(row)
+            row["classification_note"] = "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+            politicians.append(row)
+
+        # 資安／錯假訊息專區只收台灣脈絡或具體外部影響脈絡，排除無關國際資安新聞。
+        source = row.get("source", "")
+        trusted_factcheck = any(name in source for name in ("台灣事實查核中心", "MyGoPen", "資安院", "國安局", "調查局"))
+        taiwan_scope = has_any(text, TAIWAN_CONTEXT) or trusted_factcheck
+        foreign_influence_scope = has_any(text, ["中共介選", "境外勢力操弄", "境外勢力介入", "中共統戰", "紅色滲透"])
+        if has_any(text, CYBER) and (taiwan_scope or foreign_influence_scope):
+            row["risk_type"] = "網路資安攻擊" if has_any(text, ["駭客", "網路攻擊", "DDoS", "資安威脅", "入侵"]) else "認知作戰與錯假訊息"
+            row["classification_note"] = "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
+            cyber.append(row)
+    return pla[:MAX_ITEMS], politicians[:MAX_ITEMS], cyber[:MAX_ITEMS]
 
 def party_counts(visits):
-    labels=["中國國民黨","台灣民眾黨","民主進步黨","無黨籍／地方團體／其他"]
-    result=[]
+    labels = ["中國國民黨", "台灣民眾黨", "民主進步黨", "無黨籍／地方團體／未能判定"]
+    result = []
     for party in labels:
-        matching=[x for x in visits if party in x.get("party_tags",[])]
-        matching.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
-        events=[{"date":x.get("published_at"),"title":x.get("title"),"summary":x.get("summary"),"itinerary_tag":x.get("itinerary_tag"),"source":x.get("source"),"url":x.get("url")} for x in matching[:5]]
-        result.append({"party":party,"count":len(matching),"events":events})
+        grouped = {}
+        matching = [row for row in visits if party in row.get("party_tags", [])]
+        for row in matching:
+            event_id = row.get("event_id") or row.get("url")
+            previous = grouped.get(event_id)
+            # 若同一事件同時有媒體原文與 Google News 聚合連結，優先保留媒體原文。
+            if previous is None or (previous.get("link_kind") == "aggregator" and row.get("link_kind") != "aggregator"):
+                grouped[event_id] = row
+        unique_events = list(grouped.values())
+        unique_events.sort(key=lambda row: parse_date(row.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+        events = [{"event_id": row.get("event_id"), "date": row.get("published_at"), "title": row.get("title"), "summary": row.get("summary"), "itinerary_tag": row.get("itinerary_tag"), "source": row.get("source"), "url": row.get("url"), "link_kind": row.get("link_kind"), "report_count": sum(1 for item in matching if item.get("event_id") == row.get("event_id"))} for row in unique_events]
+        result.append({"party": party, "count": len(unique_events), "events": events, "latest_events": events[:5]})
     return result
-
-def merge_records(old,new,successful):
-    # 所有來源全失敗而且無新資料時，直接使用舊資料，阻止空資料覆蓋。
-    if successful==0 or not new: new=[]
-    by={norm_url(x.get("url","")):x for x in old if x.get("url")}
-    fetched=stamp(now())
-    for x in new:
-        cat=classify(x.get("title","")+" "+x.get("summary", ""))
-        if not cat:continue
-        x["category"]=cat;x["fetched_at"]=fetched
-        prev=by.get(x["url"])
-        if prev:
-            x["summary"]=x.get("summary") or prev.get("summary","");x["thumbnail_url"]=x.get("thumbnail_url") or prev.get("thumbnail_url","");x["fetched_at"]=prev.get("fetched_at",fetched)
-        by[x["url"]]=x
-    cutoff=now()-MAX_AGE; rows=[]; enrichment_attempts=0
-    for x in by.values():
-        d=parse_date(x.get("published_at")) or parse_date(x.get("fetched_at"))
-        if d and d>=cutoff:
-            x["thumbnail_url"]=x.get("thumbnail_url") or PLACEHOLDER
-            last_enriched=parse_date(x.get("last_enriched_at"))
-            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)) and enrichment_attempts<12:
-                enrichment_attempts+=1
-                try:
-                    im,desc=page_meta(x["url"])
-                    if x["thumbnail_url"]==PLACEHOLDER and im:x["thumbnail_url"]=im
-                    if not x.get("summary"):x["summary"]=clean_summary(desc)
-                except Exception:pass
-                x["last_enriched_at"]=stamp(now())
-            if x.get("category"):rows.append(x)
-    rows.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+def merge_records(old, new, successful):
+    # 來源全部失敗時保留舊資料；若舊資料為空，另外在 Actions 摘要明示資料為空，絕不宣稱正常。
+    if successful == 0 or not new:
+        new = []
+    by = {norm_url(row.get("url", "")): row for row in old if row.get("url")}
+    fetched = stamp(now())
+    for row in new:
+        previous = by.get(row["url"])
+        row["fetched_at"] = previous.get("fetched_at", fetched) if previous else fetched
+        if previous:
+            row["summary"] = row.get("summary") or previous.get("summary", "")
+            row["thumbnail_url"] = row.get("thumbnail_url") or previous.get("thumbnail_url", "")
+            row["publisher_url"] = row.get("publisher_url") or previous.get("publisher_url", "")
+        by[row["url"]] = row
+    cutoff = now() - MAX_AGE
+    rows = []
+    enrichment_attempts = 0
+    for row in by.values():
+        published = parse_date(row.get("published_at")) or parse_date(row.get("fetched_at"))
+        if not published or published < cutoff:
+            continue
+        # 對舊資料也重新分類，讓規則修正能在下一輪自動清理誤標。
+        row["category"] = classify(row.get("title", "") + " " + row.get("summary", ""))
+        if not row["category"]:
+            continue
+        row["thumbnail_url"] = row.get("thumbnail_url") or PLACEHOLDER
+        last_enriched = parse_date(row.get("last_enriched_at"))
+        if (not row.get("summary") or row["thumbnail_url"] == PLACEHOLDER) and (not last_enriched or now() - last_enriched > dt.timedelta(hours=24)) and enrichment_attempts < 12:
+            enrichment_attempts += 1
+            try:
+                image, description = page_meta(row["url"])
+                if row["thumbnail_url"] == PLACEHOLDER and image:
+                    row["thumbnail_url"] = image
+                if not row.get("summary"):
+                    row["summary"] = clean_summary(description)
+            except Exception:
+                pass
+            row["last_enriched_at"] = stamp(now())
+        rows.append(row)
+    rows.sort(key=lambda row: parse_date(row.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     return rows[:MAX_ITEMS]
+def write_actions_summary(successful, total, failures, fetched_count, retained_count, party_rows):
+    """把抓取健康度寫入 Actions Summary，讓排程正常與資料有更新分開可查。"""
+    lines = [
+        "## 公開資訊抓取狀態",
+        "",
+        "- 執行時間（UTC）：" + stamp(now()),
+        "- RSS 成功來源：" + str(successful) + " / " + str(total),
+        "- 本輪讀取項目：" + str(fetched_count),
+        "- 保留新聞資料：" + str(retained_count),
+        "- 可辨識政黨公開接觸事件：" + str(sum(item.get("count", 0) for item in party_rows)),
+    ]
+    if successful == 0:
+        lines.extend(["", "> **警示：所有來源都無法連線。已保留可用的舊資料；若目前沒有舊資料，請先檢查來源連線與抓取日誌。**"])
+    elif retained_count == 0:
+        lines.extend(["", "> **警示：來源有回應，但資料庫仍為 0 則。請檢視搜尋條件、日期解析與分類規則。**"])
+    if failures:
+        lines.extend(["", "### 失敗來源"])
+        lines.extend(["- " + item for item in failures])
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary_path:
+        with open(summary_path, "a", encoding="utf-8") as summary:
+            summary.write("\n".join(lines) + "\n")
+    print("FEED_HEALTH:", successful, "/", total, "fetched:", fetched_count, "retained:", retained_count)
 
-def write_data(name,rows,updated):
-    p=ROOT/"data"/name;p.parent.mkdir(parents=True,exist_ok=True)
-    p.write_text(json.dumps({"status":"success","updated_at":updated,"data":rows},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+def write_data(name, rows, updated):
+    path = ROOT / "data" / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"status": "success", "updated_at": updated, "data": rows}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
 def esc(s):return html.escape(str(s or ""),quote=True)
 def card(x):
     d=parse_date(x.get("published_at")) or now(); d=d.astimezone(dt.timezone(dt.timedelta(hours=8)))
@@ -283,11 +411,21 @@ def update_sitemap(updated):
     (ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'+BASE+'</loc><lastmod>'+updated+'</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url></urlset>\n',encoding="utf-8")
 
 def main():
-    new,successful=fetch_all();updated=stamp(now())
-    names=("news.json","pla_activity.json","politicians_visit.json","cyber_cognitive.json")
-    combined=merge_records(load_json(names[0]),new,successful)
-    pla,visits,cyber=make_special(combined)
-    write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
-    render_site(combined,pla,visits,cyber,updated);update_sitemap(updated)
-    print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber))
-if __name__=="__main__":main()
+    new, successful, total, failures = fetch_all()
+    updated = stamp(now())
+    names = ("news.json", "pla_activity.json", "politicians_visit.json", "cyber_cognitive.json")
+    combined = merge_records(load_json(names[0]), new, successful)
+    pla, visits, cyber = make_special(combined)
+    party_rows = party_counts(visits)
+    write_data(names[0], combined, updated)
+    write_data(names[1], pla, updated)
+    write_data(names[2], visits, updated)
+    write_data(names[3], cyber, updated)
+    write_data("party_contact.json", party_rows, updated)
+    render_site(combined, pla, visits, cyber, updated)
+    update_sitemap(updated)
+    write_actions_summary(successful, total, failures, len(new), len(combined), party_rows)
+    print("NEWS_COUNTS:", "news:", len(combined), "PLA:", len(pla), "visits:", len(visits), "cyber:", len(cyber))
+
+if __name__ == "__main__":
+    main()
