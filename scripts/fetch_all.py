@@ -184,8 +184,12 @@ def classify(text):
         return "外部影響與國安議題"
     if cyber_match and taiwan_related:
         return "外部影響與國安議題"
+    # 「赴中」也可能是台灣地名「赴中彰」等字串的一部分，先排除中文地名誤判。
+    if re.search(r"赴中(?:彰|華|醫|山|原|正|投|興|科|區)", text):
+        return ""
     if has_any(text, KEYWORDS["旅遊與出差風險"]):
-        if china_related:
+        # 本平台聚焦台灣民眾赴中脈絡；避免把其他國家旅遊、外國政治人物訪中等新聞混入。
+        if china_related and taiwan_related:
             return "旅遊與出差風險"
         return ""
     if has_any(text, KEYWORDS["經商與就業實況"]):
