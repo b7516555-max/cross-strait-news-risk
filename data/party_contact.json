@@ -1,76 +1,630 @@
 {
   "status": "success",
-  "updated_at": "2026-12-01T09:30:02Z",
+  "updated_at": "2026-12-02T02:16:37Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 11,
+      "count": 36,
       "events": [
         {
+          "event_id": "b3129d8b56e3991d84f1",
+          "date": "2026-12-01T15:05:41Z",
+          "title": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 - 世界新聞網",
+          "summary": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 世界新聞網",
+          "itinerary_tag": "#交流行程",
+          "source": "世界新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nZW10THRQVkhZclJ1c3JYZUUwYjA2cWg1cmhXY2UyQnlpdm1lN0N0UXZYRnlrV0RrTDZPbk5GVmlya1F6WGNPanEwLXMxR2pKZEZ1aVhWbTFGc2NuR2IyQzRB",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "a482da5c69920a98bc60",
+          "date": "2026-12-01T10:25:07Z",
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 Yahoo新聞",
+          "itinerary_tag": "#官方會見",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPN3drdjJpQ1RVSm9KbmhFVEh5V01rT2F1ZUVBbExzUnVvTFQzZy11cHlOS0V6blgybU9semN0WVhGRm54MXE1d1NETFJKdVVJenk1VTlQb0w4MHpuWDRhRTFsaTFPcFRWWkZtVFdUWF9tRDRIN1VKVjE5ckI5ODY0X0pMUFpOTUhJSjZVRmJEV1lqdXhhWDBBeGVKbG90Q29OQ2dLSEFuRkVWVTJRRElSNTA2RUJwLTZwYV8tdVdqT1FjUTZjbmhsTnJZS0JZdzdIMDdnaXBGV3pqRkFwWUxqSFZnRmNEa3JHUWhaNnIyV0l0WjF5ZC1CLW9CcF8xMjc0VnAwQzBnZi1jUW1FTzh1cFk0R3I5dEUzc28tZnozLW4xamF1WWhYWHlNSU4xekNKdWlVMkJlRm9fSE5PaGtyVUVRc3NqOUhpMmMtZ1FSTGcxMHlaTUJBd3FTejlMY0xJS1BRcHRRbzE4dnBrQjlyMGJ4OTI1WnJmd3FZV1o2dG04T3gxbWFBSjdQZDdwYWRHSXd5c1JMQ2d3SzAwMlh2cWdhZ0VJSGx0VVpnVnZkNDYwTEdMbGNEZWtuTUhPcW1lbXRKYUNyQUstakhVNzlPd2lCYlY",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "856a4ce9886f70738dfe",
+          "date": "2026-12-01T10:15:10Z",
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 蕃新聞",
+          "itinerary_tag": "#官方會見",
+          "source": "蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lX0dJaVhHb0tia0k5bVktN0QwVkQyVzJxS1htZUtGREJNY05heFRHNU5Ja0VWVWZHWDdNaHo0X25kNmpaRFJBWmhnQndlNFl0RFE",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "d0a29bb0972eeefd3c10",
+          "date": "2026-12-01T09:37:00Z",
+          "title": "陳玉珍才當選就赴中會宋濤 邱垂正籲注意國安及社會觀感 - 大紀元",
+          "summary": "陳玉珍才當選就赴中會宋濤 邱垂正籲注意國安及社會觀感 大紀元",
+          "itinerary_tag": "#交流行程",
+          "source": "大紀元",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDd0JfQmdTU3ZFY3didk13eXRvam5aZVVHR0xPZ19NdFBDQk9tMmlCM2JnWUl4bVJhdlI0QmNnMUVVSlIzcDFDQzlHUWR3TlJCejhEeDNkVlQxMzJSZmlfUNIBZkFVX3lxTE80U1lnUk0zd0Q5VnFVQXUzQzlGa19mVy10Rnd1dlJJeW1CUnUzdlN0MzViRzN5ZFo2TjlkcnNBai16OFdrcEZTRXlmWXNnQUpOU1phSWd2Ui1ILU9lT0R1aEFlUWdzdw",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "b7c7cdb815c95b8adfce",
+          "date": "2026-12-01T09:22:16Z",
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "summary": "（中央社記者王揚宇、劉冠廷台北1日電）國民黨副主席張榮恭在九合一選舉結束後，率金門縣長當選人陳玉珍等人赴北京，與中國國台辦主任宋濤會面。民進黨發言人林楚茵今天說，國民黨一行人接受…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx",
+          "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "0bc678eebbda181e0b74",
+          "date": "2026-12-01T09:12:11Z",
+          "title": "宋濤當面喊陳玉珍「陳縣長好」！邱垂正提醒赴中交流須注意國安、社會觀感 - 放言Fount Media",
+          "summary": "宋濤當面喊陳玉珍「陳縣長好」！邱垂正提醒赴中交流須注意國安、社會觀感 放言Fount Media",
+          "itinerary_tag": "#交流行程",
+          "source": "放言Fount Media",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fdlBhQm9aZ3B4QXFaY3M3eW5KSllBeTNyOG1uLWtTNnVyTlpETkRySUZIVkxnaUI4X1k2cnEtNEF2UGxfdDhoenAtZEtEZ0Z3WHc",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "3af14301d68062c2989b",
+          "date": "2026-12-01T08:41:29Z",
+          "title": "陳玉珍選後急赴中見宋濤 學者轟：匪夷所思！是要去跟「上級」報告？ - Yahoo新聞",
+          "summary": "陳玉珍選後急赴中見宋濤 學者轟：匪夷所思！是要去跟「上級」報告？ Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPaFk0UEJhLURoakUxeDFiMDF2OUtKcWRFVW9GamYwNjdTdGNxVGQxZV9ZcHB3X3AtZ0pUbmZFNXBZeEN2NU1fOEI4OXRrVm1nWEtGa1pMdlRYNGpnVnhnUDdYQXRieFl1LXdKeGlyeVNlVnZoeW5YWjJDbUNpZ2ZKRnFmaEd0dmpkT29WYlRnd1ZpeXFTY2RYbXVLY0p2OE5XTm5lMkFLUV9sMTlacjA2SnpmTTJHVE9RdkJYbHkwck8wTEFldkQzWXN1ckVIY0FJZHRpMGpEc3QwWGRDZTlGYkhid25QeUxtMWtFWGg2UmdmQzktRmJYN2s1N2gyVnZVSUlHcmRuYkNQU0RNQ25WZmpHUExqV19NVUcyaEt2NVgyTS1vSUdSZXNhbXN3VW9rV0szZ2ZIbnMwRkpFckNCXy1uRWgtNzJ6NUpUS0dxRnZtZFJWTXpfVUt3ZlhrRmZYME0zQ3IwLXFPUlVGbDl6dTRQdWNqTEct",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "2ad2b683c2f3a48998c0",
+          "date": "2026-12-01T08:29:00Z",
+          "title": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 - 上報Up Media",
+          "summary": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 上報Up Media",
+          "itinerary_tag": "#交流行程",
+          "source": "上報Up Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbFNnX3EyRFV2MHY2Q3NkbW9hWDMxLXFNNHVWbUd6QXU3Tk85VDRQX2ZweHdNSHlHN0FhbGdaU2Z5TzBLQkczMVZHRGFQLThCYkNOZG9BVjVpdlk",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "5b502df3eac17d493160",
+          "date": "2026-12-01T08:16:22Z",
+          "title": "陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼 - Rti 中央廣播電臺",
+          "summary": "陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼 Rti 中央廣播電臺",
+          "itinerary_tag": "#交流行程",
+          "source": "Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VQzFEdEhINWZVTWUxSHRtV0FqLWk2ZDNoTUkxbzBIeXhZdkdhdnlnXzVPVEp6TTYzZ2xOVTNUWGJZaE83RXZxZ3kwNkJ4djZyNlJNeTVrY0U",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "7188f4994bd39984e61c",
+          "date": "2026-12-01T07:54:46Z",
+          "title": "陳玉珍赴中會宋濤 卓揆：選後應以謝票為重 - Yahoo新聞",
+          "summary": "陳玉珍赴中會宋濤 卓揆：選後應以謝票為重 Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUmlfbnFINmZlYlpiYlJDeVFUM2syOTlfMXBQZ0NTdUg1blhPS2VFOTdXZVY5X09GT2xEMnNtUlZDTTdMdlFTeXJSMlFOQ0FkVEJsd3BYOTJCSlBTSVZtN183UmpIZmlFS3p3WlJ4Zkk3RE5QV2QzVlc4ajlIcHNfaDN6OXoyT19zWGo2b2ptNHM4bnRJYnFEaHM1dThLS1d4ZFR1UTJKYkRnckJLRi1xQjdFVlJkX0ZnNU4yRHFEd09LaHJFQVcyck1oci1oQ0NIWmZoTkNBQnBHaHFhdERGenF5bjRxVTVYWU40NEVUZnJGV0Z4Y1dPMUlMSjlSNGJJV0lFOWRTNnV2X3lTa0J1cFU2NVo0NzBmalYtNDJvcy0wRTFRa2tUQThPNkRRUQ",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "f3c926d7b31a5adf83ce",
+          "date": "2026-12-01T07:29:34Z",
+          "title": "陳玉珍選後赴中見宋濤 官員批慶功宴 - Yahoo新聞",
+          "summary": "陳玉珍選後赴中見宋濤 官員批慶功宴 Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaHp6Zzd2MW9YZklDMi1YQzhLdU9Pb1dfdlBQVTZrTDFCZmhkYXF0LTV6c1FWLUFXM0IxTTNhYVJiWjJadkJTTGdqcUFiQXhkcFJXYVNaUmdNLW1BSlhKdlJLSDZGbURBY21kRFhkcmllZl84SlJXNlQ4RVRQSExNZVVjZTFmamFYb2RXNElvOGZ6ei1kc1B6WEQwYTVuUnJCcHVBc3FlOE8xUVRibTRCVXpUc3JWRzdGVzZYLVlETzlsQzBCSlhwWVYzVEI2TjJlVmhPc0RlcUNCaVVmYWR0N242bTdvY0pjVFNZR3AzRi1Fbm9iOHVnY2o0d2FtUlBMUlpyc0hCNm1PU1l2cG1uWG5vb0E",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "ea94bb3beb105729c630",
+          "date": "2026-12-01T06:34:41Z",
+          "title": "陳玉珍當選後赴中見宋濤 綠籲說明見誰說什麼 邱垂正盼注意社會觀感 - Taiwan News",
+          "summary": "陳玉珍當選後赴中見宋濤 綠籲說明見誰說什麼 邱垂正盼注意社會觀感 Taiwan News",
+          "itinerary_tag": "#交流行程",
+          "source": "Taiwan News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySXROc1FNQWZIdEh2NkFSZmJRbExzMWctaE1hMWRSY3ZFck9kcjhobHNjdVBiU1VkcjZaZEs1S1ZOS3ZpblhLLWVKVXluQXRpYTlyczZUSTQ",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "a6ba3ef447a55e413ada",
+          "date": "2026-12-01T06:01:37Z",
+          "title": "準金門縣長陳玉珍赴中見宋濤陸委會：兩岸交流應注意國安｜20261201 公視午間新聞｜ 公視新聞PNN - 公視新聞",
+          "summary": "準金門縣長陳玉珍赴中見宋濤陸委會：兩岸交流應注意國安｜20261201 公視午間新聞｜ 公視新聞PNN 公視新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "公視新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zaXc3aF9KMUxhRUw1ZENSNEZIT3JEd21WckNDRTRFZmdHYjE1aldlb3R6aVRYeE9ST3F1UUVUSWowb2RmMURkQUZwUQ",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "d5c04e58c524256d4b5b",
           "date": "2026-12-01T05:59:49Z",
           "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
           "summary": "國民黨立委陳玉珍選上金門縣長後，11月30日陪同國民黨副主席張榮恭到中國北京，會面中國國台辦主任宋濤，成為選後第一位赴中交流的準縣市首長，宋濤當面稱呼歡迎陳縣長。但民進黨立委陳培…",
           "itinerary_tag": "#官方會見",
           "source": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838095"
+          "url": "https://news.pts.org.tw/article/838095",
+          "link_kind": "direct",
+          "report_count": 1
         },
         {
+          "event_id": "86667f9250d3f8669db0",
+          "date": "2026-12-01T05:29:34Z",
+          "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安 - Yahoo新聞",
+          "summary": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安 Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOa1VJMnZPR016LWNScGVTRHBzenZTNHVkS1N5ZDlURjlGU1VRckFNQzdtQWNzc1VWX0xxLU9oMEVwRjFxT2w1VFkxdXJlMFZ1WlhTZF9YckY1S3dpMVJVOGxjRHpGS3dBc1lGRzE3cERjS2JMa0JWQTFoTUhiclNBMXJXRnF2SWVxU2VOVVdqS1Bub2o3NlJKNWpLZHN1bjUtY2ZwMHNmcEkwdUV4dnc1N0RNc0M1OHAtZmtfR3ZxaVJScXhTTk9UWkZCSFVSRVlZSnptclg5TDF5bzdSZXVoOTZPWjIzTTM0bjBZVGZucDRsbHpVNUNtOHVFMzFqbXdVSEhjb1FtSFNnUkpKVnM4NUN1cTJhaEZKZndXakNwaWpBby05cTFuOWI1Vmh2cDE3R1lZdGFyaEJ3N3ppcXk3Y0UyM0lwZjB2SDB4d0piR0FaeFpMelRiM1dSY3ZqUkQxRW1iVTV1R0pMeFRGWXdUQnd0R211R2JqcTk0cWxJYkM2QQ",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "40b0a265b3899e6004b0",
+          "date": "2026-12-01T05:27:50Z",
+          "title": "陳玉珍當選後赴陸見宋濤 綠籲說明 (圖) - Yahoo新聞",
+          "summary": "陳玉珍當選後赴陸見宋濤 綠籲說明 (圖) Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMFducnBXZVRiYXRnYTZrZVhucWdzeFo0TUJpZE9nWmo5M2JLLXhOZklFUzhqYzdjMUpsTXRUXy04UmczcWxIa0FZZnNXU2xqTTc5Rm9QSDdmMldBTHVNVWFDUG5EaUVqS1FUTEV1SDZzR1BSU0NYRUd5TG9adl9FcUFKMWU0a1VPNENhejZKdXNGSzVfV181cFYwOGliWVNFeENueEV2MndyRmlRRkh0LXVkR194YkxLdVBRZ3dXUGYyTEVpblAxbkE3dmpoRUtfM3ZRcFJ4MWZHRVhaZHpLTE5Yc0xpNnpyZW9TeU5nLXlSVmV2eGp2WnJKaXctRlhYeHp0d2VLZzV0cXFwY1JFRFNMM3RlZw",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "c367bdac18d260110038",
+          "date": "2026-12-01T05:26:15Z",
+          "title": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤｜#鏡新聞 - Yahoo新聞",
+          "summary": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤｜#鏡新聞 Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOam9BYkp3TUhOZHZmT0RydG9FUkVYLUliU1h4clFaWUROVWRtaXFpN0xnNVpjNjVyRUVjTFJKTzlrZHMtR0dxR29tekZGbDdIZDZkZkRLMERmTGN5WWF3clByM3FMX0cyZHQ5NkZ0NllyN19PcmRBOWJzamUyM2pzRF9VeWhRZEs5NUkyenJwU0JIWGs1bjRnbzI5LXFXQXhKZDlrX3lMa0cyaHVIMXBjQk5FYzVsY3dVMnBzNjAwUi1TNEMyYS1vRlRxWEJ6V2dUcWNNWktIbDlqS3hvZjUzaVZWcFZHVXFuZWgwTUVpMkFycWRLNUFsejBHdVljel80Qnl0dFJ0cjRGQzUwN1dGakhoTWU3MWpKS1AxY09uRGExV1kwUlVVVU51Ui1VN2FYdEJlb1Ftd1JhcWNqa0ZXY08zVnpmeVNkeVc2X1huaE5Nc0pOdTA1aVFYY2RwU0dLcDBPa2s0U2RTNlBx",
+          "link_kind": "aggregator",
+          "report_count": 2
+        },
+        {
+          "event_id": "82f21c84fdf4dff99a60",
+          "date": "2026-12-01T04:57:44Z",
+          "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安 - 公視新聞",
+          "summary": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安 公視新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "公視新聞",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xWkhILWtfSlhZY0NfX09qUGY4cjRyRHpkMF9kRnVuTnp0OUUxd0ZXRS12akxicHJhakpJUXVrX3FCMGY1T2Mzc2NGejVJb3c",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "f5d863e60802a75b987c",
+          "date": "2026-12-01T04:51:00Z",
+          "title": "陳玉珍剛當選就赴中見宋濤 林俊憲點「時間點很有趣」：謝票地點跟別人不太一樣 - 鏡週刊Mirror Media",
+          "summary": "陳玉珍剛當選就赴中見宋濤 林俊憲點「時間點很有趣」：謝票地點跟別人不太一樣 鏡週刊Mirror Media",
+          "itinerary_tag": "#交流行程",
+          "source": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybHF4OVUyRXNIVzlvUUtTT25iZS1HOUEwR1NBRjZZUURTUDBtdWgzZEVOMDFaVFlwbk56UHlQRXRPZHhjVkVJc1NKeW80UEhSQTVhMFRoZUdXM28",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "90b3706daf541945b6b5",
+          "date": "2026-12-01T04:22:13Z",
+          "title": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼 - 經濟日報",
+          "summary": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼 經濟日報",
+          "itinerary_tag": "#交流行程",
+          "source": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41TW40a19QMWp3UDM2TUxBTVBTLWxfdncxT1ZSLUg3Q01tcVpXX1JKeFNGMVNBYTM4NlFNTEY1UDJNSzJlWktNT2tyS1JWOEFjbF9ySUtEZnpVblNlTDFF0gFfQVVfeXFMTjVNbjRrX1AxandQMzZNTEFNUFMtbF92dzFPVlItSDdDTW1xWldfUkp4U0YxU0FhMzg2UU1MRjVQMk1LMmVaS01Pa3JLUlY4QWNsX3JJS0RmelVuU2VMMUU",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "91054c4e39a6e1c8364b",
           "date": "2026-12-01T04:11:15Z",
           "title": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼",
           "summary": "（中央社記者林敬殷台北1日電）國民黨籍金門縣長當選人陳玉珍11月30日赴中國，與中國國台辦主任宋濤會面。民進黨立法院黨團今天表示，陳玉珍鑽法律漏洞，應該公開說明去中國報告什麼、見…",
           "itinerary_tag": "#官方會見",
           "source": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612010092.aspx"
+          "url": "https://www.cna.com.tw/news/aipl/202612010092.aspx",
+          "link_kind": null,
+          "report_count": 2
         },
         {
+          "event_id": "31eac6e0241e08a89dc1",
+          "date": "2026-12-01T04:11:00Z",
+          "title": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼| 政治 - 中央社 CNA",
+          "summary": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼| 政治 中央社 CNA",
+          "itinerary_tag": "#交流行程",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIMDJaZ3FiclByWUNrU2VNOE9Fcm1EcUo1eXZMMmNnc2NzX193cER4X1luTEItUGdFclBzTkdZQkExUGpqMU1XQWZZS0IyNzYyYzNmRnlQMEVmN2JTc0dV",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "ec4e2035fb306383c543",
           "date": "2026-12-01T04:04:05Z",
           "title": "陳玉珍當選後赴陸會宋濤 沈伯洋：法律漏洞應補齊",
           "summary": "（中央社記者黃麗芸台北1日電）國民黨籍金門縣長當選人陳玉珍赴中會國台辦主任宋濤；陸委會主委邱垂正盼注意國家安全和社會觀感。台北市長候選人沈伯洋今天也說，法律漏洞應補齊，民代赴中前…",
           "itinerary_tag": "#官方會見",
           "source": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612010087.aspx"
+          "url": "https://www.cna.com.tw/news/aipl/202612010087.aspx",
+          "link_kind": null,
+          "report_count": 9
         },
         {
-          "date": "2026-11-30T14:04:12Z",
-          "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
-          "summary": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅…",
+          "event_id": "1f12964145579cec401f",
+          "date": "2026-12-01T04:04:00Z",
+          "title": "陳玉珍當選後赴陸會宋濤沈伯洋：法律漏洞應補齊| 政治 - 中央社 CNA",
+          "summary": "陳玉珍當選後赴陸會宋濤沈伯洋：法律漏洞應補齊| 政治 中央社 CNA",
+          "itinerary_tag": "#交流行程",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42OTFlcXI0T3VEX19UQ2MzSjQ0RnUwOGFPWWdsVEM2dmFlT3FRSFhqYzN4ZnZHNkoweVdmV19jQXBkRnRiVTdRMUFObTJLblVDT20yOXRwbGJUUG5mRWEw",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "28d7874beb3d34c625ba",
+          "date": "2026-12-01T02:44:00Z",
+          "title": "陳玉珍當選即赴中會宋濤 陸委會：應注意國家安全、社會觀感問題 - 三立新聞",
+          "summary": "陳玉珍當選即赴中會宋濤 陸委會：應注意國家安全、社會觀感問題 三立新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WYW90RDRadk0xbGxKRTg5MkpJNm1FREhPVVN3dGROTUh1SG9OemU1Z0VEOV95SzB1dktVdnBDT19pMTdjMGRsV9IBTEFVX3lxTE5kMmFEOW1PRzhxZ1YxVlRrNXNfX1ZweFlDdnVxTXlfaXdvMUxaMGc0ekRkdFRZcXNOdDNDS0dnb3RoN1NSN3djd3FhejM",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "32f64a00da9d3d572cf6",
+          "date": "2026-12-01T02:28:00Z",
+          "title": "陳玉珍當選即赴中會宋濤 沈伯洋說話了 - 鏡週刊Mirror Media",
+          "summary": "陳玉珍當選即赴中會宋濤 沈伯洋說話了 鏡週刊Mirror Media",
+          "itinerary_tag": "#交流行程",
+          "source": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pMEN4Uk10bXlPUFJITFBmVElCMDNXczA1cE0ydzJYLVFnUmJyb3dNUm4ya0h5ZjRDdkt1X2IxRmc0UTRsQkFDQmdJZ1ZlS0NNRUNWQ3pCdDRPQWtn",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "2acc0003b22f7a8f032a",
+          "date": "2026-12-01T02:28:00Z",
+          "title": "陳玉珍當選即赴中會宋濤引監管質疑 沈伯洋：法律漏洞應該要補齊 - 三立新聞",
+          "summary": "陳玉珍當選即赴中會宋濤引監管質疑 沈伯洋：法律漏洞應該要補齊 三立新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TY0trQ1pvbTRzdC1tZjdiLVgyaUN3LUFrUVI1aFVQbkFGaXU1MV9BS21LQUJVaDFvYjUyWjhzbVVKNTA3RWZONldsbi3SAUxBVV95cUxPU2NLa0Nab200c3QtbWY3Yi1YMmlDdy1Ba1FSNWhVUG5BRml1NTFfQUttS0FCVWgxb2I1Mlo4c21VSjUwN0VmTjZXbG4t",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "32abc7a3a073d2da50ca",
+          "date": "2026-12-01T02:27:00Z",
+          "title": "陳玉珍當選後赴陸會見宋濤邱垂正盼注意社會觀感| 政治 - 中央社 CNA",
+          "summary": "陳玉珍當選後赴陸會見宋濤邱垂正盼注意社會觀感| 政治 中央社 CNA",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sSURjX3dFblFDaHF2RlgzUncwZXNCNnJNNzd3UHZuTFZLTzJMd3VMRHNqR3dvSHNJRFF4dVVrRUVvM2RnSEx2NUJxOUo2LVp1d0NacjlsaWJuZ2VKUWRj",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "da46e39753f753ddde98",
+          "date": "2026-12-01T02:22:00Z",
+          "title": "陳玉珍當選後赴中會宋濤 邱垂正重申兩岸交流原則：注意國安 - 鏡週刊Mirror Media",
+          "summary": "陳玉珍當選後赴中會宋濤 邱垂正重申兩岸交流原則：注意國安 鏡週刊Mirror Media",
+          "itinerary_tag": "#交流行程",
+          "source": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FcWRNTFNiekxFYjd6OEVmRXBLVWt3VnAxM2ZRcmlnaGRibGgtQkdKTmRndVRTajU4bElsZm9kd1k1aTZaU0tWaUlFQWF2emhHTWJGRjhOU0FUWHNhS0p6V21jWVg3QQ",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "1b60fc8912b3f5fb79f8",
+          "date": "2026-12-01T01:59:01Z",
+          "title": "陳玉珍赴中會見宋濤卓榮泰：事前未經任何說明、盼選後以謝票為重| 2026九合一選舉 - UDN",
+          "summary": "陳玉珍赴中會見宋濤卓榮泰：事前未經任何說明、盼選後以謝票為重| 2026九合一選舉 UDN",
+          "itinerary_tag": "#官方會見",
+          "source": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUjZ1dW40QUxPbjZwZ0lLZ01UemZ0RWhvYURYRkxvVDV3ejh2NER5Yko4RlBtNnNFaTlSaFZIYjFHLVBmTUtNd2l4ZUZyWUpFWGs0aUtMNGQ",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "28da8c32ecf8b5a42044",
+          "date": "2026-12-01T01:43:40Z",
+          "title": "陳玉珍赴中會宋濤卓揆：選後應以謝票為重- 政治新聞 - PChome Online 新聞",
+          "summary": "陳玉珍赴中會宋濤卓揆：選後應以謝票為重- 政治新聞 PChome Online 新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWVyRjRQNU1pX0otaGJyM240S2UxSmFlcklvUDI0N2VpU1UwTG5NMDdabEdUTWRSYTM4R0dsZENoeUFlUV9TZFVlbXpGcEFNbFFpV3p4Z1NGbmhXM0J3XzdpTkMybUw3WnlDY3lmVHRsUWJQeEFrajVDWmd0VGhqaWhRb2pYRE53RDBScw",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "9b5c2810de4afdf9dd31",
+          "date": "2026-11-30T13:39:06Z",
+          "title": "陳玉珍當選後即赴陸會宋濤 主要原因曝光 - UDN",
+          "summary": "陳玉珍當選後即赴陸會宋濤 主要原因曝光 UDN",
+          "itinerary_tag": "#交流行程",
+          "source": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CQzhGQ09rMGhsWnhnODg5X1NZQlA0a0R1V2ZneEctZjlZSmNEbUNNZlpDejJGd0FVamVpdjFuMXlldl9fOWRPUXFJTXVGdVBn0gFWQVVfeXFMTmZIVXZILU80V00xZVFJZF9sU2IwaHhxdlFvUG9ZN3MzTDI5eXBfUnJWRFlncWd1SVhNVW5WeW5hQnhXajVKNV8zTnBGT19WcDF3cmZwNnc",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "80ef8caa794a0a16b9ab",
+          "date": "2026-11-30T12:05:08Z",
+          "title": "北市擬送件申請上海雙城論壇 蔣萬安：一切符合憲法規定 - 公視新聞",
+          "summary": "北市擬送件申請上海雙城論壇 蔣萬安：一切符合憲法規定 公視新聞",
+          "itinerary_tag": "#論壇交流",
+          "source": "公視新聞",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kamZTWGJieWd0cGhDUVZTNWtfcS1KSHd0ZFo4NWJQY0EwRGN1Q1NRU0RldmxpbWh1TnFBUVNYUmVKanFMZWY5LUFvRHJ1RXM",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "cd2b77804bb6cf1ee6e5",
+          "date": "2026-11-30T01:32:26Z",
+          "title": "獨／蔣萬安雙城論壇續辦本周向陸委會遞件申請...預計12月中下旬登場| 2026九合一選舉 - UDN",
+          "summary": "獨／蔣萬安雙城論壇續辦本周向陸委會遞件申請...預計12月中下旬登場| 2026九合一選舉 UDN",
+          "itinerary_tag": "#論壇交流",
+          "source": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53UV81aEZjSXNaSTJVVHM3RzRlaWwzYXhOZ19FS1JhQWZIcVZaVkF0aXBOVzRpTlE5cFJMMGhSUjFRejgyZkQ1b2p0V1FqTHNjODVlUmJMMlg",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "e36428663c811ec5ce32",
+          "date": "2026-11-24T10:39:35Z",
+          "title": "中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 | 民視新聞網 - LINE TODAY",
+          "summary": "中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 | 民視新聞網 LINE TODAY",
+          "itinerary_tag": "#交流行程",
+          "source": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81aDRSNVJZcjNjTHp0dHUwTGpmN0phOWo2bEtsQVFqVVlfRU51TGRYcExRWFB1ZVFubFZCQnkzTUgwMUs1VkVoQ0hjdnRIcnItejRUV0dR",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "86f9be85d755350eec57",
+          "date": "2026-11-24T09:50:31Z",
+          "title": "快新聞／中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 - 民視新聞網",
+          "summary": "快新聞／中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 民視新聞網",
+          "itinerary_tag": "#交流行程",
+          "source": "民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcl9xQjQwaHhxb1c1Wkc2UjFQU1h3S19YX0tmUkFHWi0ySjViSDZ5enQ3Y2xrM3FHaTZUMGQ5bGpNWWstZkZIMGtDbGQ2Z0YwcVNDRkVqVmlsSXVTLVNOaw",
+          "link_kind": null,
+          "report_count": 1
+        }
+      ],
+      "latest_events": [
+        {
+          "event_id": "b3129d8b56e3991d84f1",
+          "date": "2026-12-01T15:05:41Z",
+          "title": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 - 世界新聞網",
+          "summary": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 世界新聞網",
+          "itinerary_tag": "#交流行程",
+          "source": "世界新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nZW10THRQVkhZclJ1c3JYZUUwYjA2cWg1cmhXY2UyQnlpdm1lN0N0UXZYRnlrV0RrTDZPbk5GVmlya1F6WGNPanEwLXMxR2pKZEZ1aVhWbTFGc2NuR2IyQzRB",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "a482da5c69920a98bc60",
+          "date": "2026-12-01T10:25:07Z",
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 Yahoo新聞",
+          "itinerary_tag": "#官方會見",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPN3drdjJpQ1RVSm9KbmhFVEh5V01rT2F1ZUVBbExzUnVvTFQzZy11cHlOS0V6blgybU9semN0WVhGRm54MXE1d1NETFJKdVVJenk1VTlQb0w4MHpuWDRhRTFsaTFPcFRWWkZtVFdUWF9tRDRIN1VKVjE5ckI5ODY0X0pMUFpOTUhJSjZVRmJEV1lqdXhhWDBBeGVKbG90Q29OQ2dLSEFuRkVWVTJRRElSNTA2RUJwLTZwYV8tdVdqT1FjUTZjbmhsTnJZS0JZdzdIMDdnaXBGV3pqRkFwWUxqSFZnRmNEa3JHUWhaNnIyV0l0WjF5ZC1CLW9CcF8xMjc0VnAwQzBnZi1jUW1FTzh1cFk0R3I5dEUzc28tZnozLW4xamF1WWhYWHlNSU4xekNKdWlVMkJlRm9fSE5PaGtyVUVRc3NqOUhpMmMtZ1FSTGcxMHlaTUJBd3FTejlMY0xJS1BRcHRRbzE4dnBrQjlyMGJ4OTI1WnJmd3FZV1o2dG04T3gxbWFBSjdQZDdwYWRHSXd5c1JMQ2d3SzAwMlh2cWdhZ0VJSGx0VVpnVnZkNDYwTEdMbGNEZWtuTUhPcW1lbXRKYUNyQUstakhVNzlPd2lCYlY",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "856a4ce9886f70738dfe",
+          "date": "2026-12-01T10:15:10Z",
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 蕃新聞",
+          "itinerary_tag": "#官方會見",
+          "source": "蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lX0dJaVhHb0tia0k5bVktN0QwVkQyVzJxS1htZUtGREJNY05heFRHNU5Ja0VWVWZHWDdNaHo0X25kNmpaRFJBWmhnQndlNFl0RFE",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "d0a29bb0972eeefd3c10",
+          "date": "2026-12-01T09:37:00Z",
+          "title": "陳玉珍才當選就赴中會宋濤 邱垂正籲注意國安及社會觀感 - 大紀元",
+          "summary": "陳玉珍才當選就赴中會宋濤 邱垂正籲注意國安及社會觀感 大紀元",
+          "itinerary_tag": "#交流行程",
+          "source": "大紀元",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDd0JfQmdTU3ZFY3didk13eXRvam5aZVVHR0xPZ19NdFBDQk9tMmlCM2JnWUl4bVJhdlI0QmNnMUVVSlIzcDFDQzlHUWR3TlJCejhEeDNkVlQxMzJSZmlfUNIBZkFVX3lxTE80U1lnUk0zd0Q5VnFVQXUzQzlGa19mVy10Rnd1dlJJeW1CUnUzdlN0MzViRzN5ZFo2TjlkcnNBai16OFdrcEZTRXlmWXNnQUpOU1phSWd2Ui1ILU9lT0R1aEFlUWdzdw",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "b7c7cdb815c95b8adfce",
+          "date": "2026-12-01T09:22:16Z",
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "summary": "（中央社記者王揚宇、劉冠廷台北1日電）國民黨副主席張榮恭在九合一選舉結束後，率金門縣長當選人陳玉珍等人赴北京，與中國國台辦主任宋濤會面。民進黨發言人林楚茵今天說，國民黨一行人接受…",
           "itinerary_tag": "#官方會見",
           "source": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202611300302.aspx"
-        },
-        {
-          "date": "2026-11-30T13:09:33Z",
-          "title": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 - LINE TODAY",
-          "summary": "國民黨團赴北京會國台辦 宋濤握手陳玉珍喊「陳縣長歡迎你」 | 上報 LINE TODAY",
-          "itinerary_tag": "#官方會見",
-          "source": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FejZsRDdtQW9fS2pqdUwybGZWUFJpOTU2b0o1cTNYSFNJM2tNTF9SYTBrVGpQQlhJalRiLV9jU253eklQSkJfR25JTzh4amlPTHNFVFRn"
+          "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx",
+          "link_kind": "direct",
+          "report_count": 1
         }
       ]
     },
     {
       "party": "台灣民眾黨",
       "count": 0,
-      "events": []
+      "events": [],
+      "latest_events": []
     },
     {
       "party": "民主進步黨",
       "count": 1,
       "events": [
         {
-          "date": "2026-12-01T05:59:49Z",
-          "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
-          "summary": "國民黨立委陳玉珍選上金門縣長後，11月30日陪同國民黨副主席張榮恭到中國北京，會面中國國台辦主任宋濤，成為選後第一位赴中交流的準縣市首長，宋濤當面稱呼歡迎陳縣長。但民進黨立委陳培…",
-          "itinerary_tag": "#官方會見",
-          "source": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838095"
+          "event_id": "2ad2b683c2f3a48998c0",
+          "date": "2026-12-01T08:29:00Z",
+          "title": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 - 上報Up Media",
+          "summary": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 上報Up Media",
+          "itinerary_tag": "#交流行程",
+          "source": "上報Up Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbFNnX3EyRFV2MHY2Q3NkbW9hWDMxLXFNNHVWbUd6QXU3Tk85VDRQX2ZweHdNSHlHN0FhbGdaU2Z5TzBLQkczMVZHRGFQLThCYkNOZG9BVjVpdlk",
+          "link_kind": "aggregator",
+          "report_count": 1
+        }
+      ],
+      "latest_events": [
+        {
+          "event_id": "2ad2b683c2f3a48998c0",
+          "date": "2026-12-01T08:29:00Z",
+          "title": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 - 上報Up Media",
+          "summary": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 上報Up Media",
+          "itinerary_tag": "#交流行程",
+          "source": "上報Up Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbFNnX3EyRFV2MHY2Q3NkbW9hWDMxLXFNNHVWbUd6QXU3Tk85VDRQX2ZweHdNSHlHN0FhbGdaU2Z5TzBLQkczMVZHRGFQLThCYkNOZG9BVjVpdlk",
+          "link_kind": "aggregator",
+          "report_count": 1
         }
       ]
     },
     {
-      "party": "無黨籍／地方團體／其他",
-      "count": 0,
-      "events": []
+      "party": "無黨籍／地方團體／未能判定",
+      "count": 6,
+      "events": [
+        {
+          "event_id": "b69b9744c47d99c98db8",
+          "date": "2026-12-01T12:02:27Z",
+          "title": "陸委會籲城市交流莫忘國安 北市府：並不衝突",
+          "summary": "（中央社記者楊淑閔台北1日電）媒體報導，台北市長蔣萬安連任成功，市府預計本週向陸委會送件申請上海訪團來台，並於12月中下旬舉辦雙城論壇。陸委會呼籲市政交流莫忘國安。北市府今天表示…",
+          "itinerary_tag": "#論壇交流",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010317.aspx",
+          "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "8712aa753240f1b897f7",
+          "date": "2026-12-01T02:32:25Z",
+          "title": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 - Yahoo新聞",
+          "summary": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS2U1LXl1aHpqaTVWNGJEVHNtZGJzN2FRUkR3WE9oaTdkT2plODB0aW9CRGNwTThHLWJSRlBGeElrajJRWjdTRDNxbkEyMExvWGN6MVdYcTB6NlU0Zmx4dU9fbGtOT0JMM1kwbEFqc0NiczlWeGVqWXpMdFdRU0pSaE5CSXMwUDljZnBHaE1DXzBQdGNNNlRqUkZaTUtZcV9FZzBhUWU3OHJSVlFzZklxa1VFR2FaNlVZclFhYmROTzJJcVZ3UUV0ejI3RHBVTmFIc0ctaVpfY3R0SGl4OXJ3cDlFR3lmaVhDV01Jcm1ZWXNKQUZOaU5MV2s5VWV2QldsRzFvaF9yVTh3QVc3QWFpNlRYNEoyZVNSZThodVRRWWphRHljVGlwdUthR0xTcWpLcmlZbjR0eDI2YkEySXBPM255YjFHRlkyaDYzRU1YNjJjVHhVTzBQVFFtMzZrcVNWVFl4R1ZlR0ZTVDF3b3lvNFdVMW84ZURoMGhGNDBvS3Q0MF8wWlpZTHdRY2cwQ3ZHcjFhNVNoVnRtdkE",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "d5c04e58c524256d4b5b",
+          "date": "2026-11-30T14:04:12Z",
+          "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+          "summary": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300302.aspx",
+          "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "502f32370e5d74804956",
+          "date": "2026-11-30T09:53:42Z",
+          "title": "選後2天張榮恭率團訪陸 宋濤賀陳玉珍當選縣長",
+          "summary": "（中央社記者張淑伶北京30日電）九合一大選甫結束，中國國民黨副主席張榮恭率金門縣長當選人陳玉珍等國民黨人士赴北京，與中國大陸國台辦主任宋濤等人會面。宋濤與陳玉珍握手時祝賀她「陳縣…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300236.aspx",
+          "link_kind": null,
+          "report_count": 1
+        },
+        {
+          "event_id": "8239f65b3f0fa70e07f3",
+          "date": "2026-11-20T08:00:00Z",
+          "title": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 - 上報Up Media",
+          "summary": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 上報Up Media",
+          "itinerary_tag": "#交流行程",
+          "source": "上報Up Media",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XTmZkdVE5UU14Qmdzc0YzdGlyenBkV2FNYy1XWWYtbHI4T2dwVXlPbmJKRS1SNmNTc3pVVEtnN3dBSHhWeTlsdk1PWjBOcFFyNHVaRmljMlZCNWptNElaMXNQY1hkQ1U",
+          "link_kind": null,
+          "report_count": 1
+        },
+        {
+          "event_id": "a2435c0e3233cd1beac9",
+          "date": "2026-11-20T02:39:30Z",
+          "title": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 - 民視新聞網",
+          "summary": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 民視新聞網",
+          "itinerary_tag": "#交流行程",
+          "source": "民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xeFNxV3Y2TXdZeGZfTDBLZkxGcXpDX0VuNXFkVmRMNkstckhlcVJ0TldXX0doZ1E4RlQxWFlTSU14cTRIbmxnSTZMVHhtczdXTmhJMjFFLTg0RlFDVEVvTg",
+          "link_kind": "aggregator",
+          "report_count": 1
+        }
+      ],
+      "latest_events": [
+        {
+          "event_id": "b69b9744c47d99c98db8",
+          "date": "2026-12-01T12:02:27Z",
+          "title": "陸委會籲城市交流莫忘國安 北市府：並不衝突",
+          "summary": "（中央社記者楊淑閔台北1日電）媒體報導，台北市長蔣萬安連任成功，市府預計本週向陸委會送件申請上海訪團來台，並於12月中下旬舉辦雙城論壇。陸委會呼籲市政交流莫忘國安。北市府今天表示…",
+          "itinerary_tag": "#論壇交流",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010317.aspx",
+          "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "8712aa753240f1b897f7",
+          "date": "2026-12-01T02:32:25Z",
+          "title": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 - Yahoo新聞",
+          "summary": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 Yahoo新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS2U1LXl1aHpqaTVWNGJEVHNtZGJzN2FRUkR3WE9oaTdkT2plODB0aW9CRGNwTThHLWJSRlBGeElrajJRWjdTRDNxbkEyMExvWGN6MVdYcTB6NlU0Zmx4dU9fbGtOT0JMM1kwbEFqc0NiczlWeGVqWXpMdFdRU0pSaE5CSXMwUDljZnBHaE1DXzBQdGNNNlRqUkZaTUtZcV9FZzBhUWU3OHJSVlFzZklxa1VFR2FaNlVZclFhYmROTzJJcVZ3UUV0ejI3RHBVTmFIc0ctaVpfY3R0SGl4OXJ3cDlFR3lmaVhDV01Jcm1ZWXNKQUZOaU5MV2s5VWV2QldsRzFvaF9yVTh3QVc3QWFpNlRYNEoyZVNSZThodVRRWWphRHljVGlwdUthR0xTcWpLcmlZbjR0eDI2YkEySXBPM255YjFHRlkyaDYzRU1YNjJjVHhVTzBQVFFtMzZrcVNWVFl4R1ZlR0ZTVDF3b3lvNFdVMW84ZURoMGhGNDBvS3Q0MF8wWlpZTHdRY2cwQ3ZHcjFhNVNoVnRtdkE",
+          "link_kind": "aggregator",
+          "report_count": 1
+        },
+        {
+          "event_id": "d5c04e58c524256d4b5b",
+          "date": "2026-11-30T14:04:12Z",
+          "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+          "summary": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300302.aspx",
+          "link_kind": "direct",
+          "report_count": 1
+        },
+        {
+          "event_id": "502f32370e5d74804956",
+          "date": "2026-11-30T09:53:42Z",
+          "title": "選後2天張榮恭率團訪陸 宋濤賀陳玉珍當選縣長",
+          "summary": "（中央社記者張淑伶北京30日電）九合一大選甫結束，中國國民黨副主席張榮恭率金門縣長當選人陳玉珍等國民黨人士赴北京，與中國大陸國台辦主任宋濤等人會面。宋濤與陳玉珍握手時祝賀她「陳縣…",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300236.aspx",
+          "link_kind": null,
+          "report_count": 1
+        },
+        {
+          "event_id": "8239f65b3f0fa70e07f3",
+          "date": "2026-11-20T08:00:00Z",
+          "title": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 - 上報Up Media",
+          "summary": "中國恐嚇魔爪伸進歐洲議會！議員訪台遭登門警告 赴中被扣留90分鐘 上報Up Media",
+          "itinerary_tag": "#交流行程",
+          "source": "上報Up Media",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XTmZkdVE5UU14Qmdzc0YzdGlyenBkV2FNYy1XWWYtbHI4T2dwVXlPbmJKRS1SNmNTc3pVVEtnN3dBSHhWeTlsdk1PWjBOcFFyNHVaRmljMlZCNWptNElaMXNQY1hkQ1U",
+          "link_kind": null,
+          "report_count": 1
+        }
+      ]
     }
   ]
 }
