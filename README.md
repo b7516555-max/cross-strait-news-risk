@@ -4,8 +4,9 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 
 ## 專案結構
 
-- `index.html`：SEO Meta、Open Graph、FAQ、CollectionPage/FAQPage JSON-LD 注入點與預渲染新聞容器。
-- `style.css`、`app.js`：響應式頁面、深色模式、搜尋/分類、政黨統計互動。
+- `index.html`：同時作為手動維護的頁面骨架與爬蟲輸出檔；`scripts/fetch_all.py` 依 HTML 標記更新預渲染內容，不改寫其他區塊。包含 SEO Meta、Open Graph、FAQ、Checklist 與 JSON-LD。
+- `style.css`、`app.js`：響應式頁面、深色模式、搜尋/分類、政黨統計、去重摘要、18 則分頁、行前檢查清單與每週摘要互動。
+- `assets/`：本地新聞縮圖、1200×630 社群預覽 SVG 與瀏覽器 favicon。
 - `scripts/fetch_all.py`：RSS/XML 解析、分類、30 日去重保留、摘要/縮圖擷取、專區統計與 HTML 預渲染。
 - `data/news.json`：主要新聞資料。
 - `data/pla_activity.json`：共機動態與公告文字中的數字及區域標籤。
@@ -13,6 +14,8 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 - `data/cyber_cognitive.json`：資安攻擊與認知作戰報導。
 - `data/party_contact.json`：30 日內按政黨統計的去重報導數與各黨最新五則明細。
 - `robots.txt`、`sitemap.xml`：搜尋引擎索引設定。
+
+首頁新聞區每次預設顯示 18 則，可逐批載入更多；同週摘要及時間線會以標題相似度合併同事件報導。`index.html` 的 `GENERATED_SECTIONS`、`WEEKLY_*`、`TIMELINE`、`PLA_*`、`PARTY_*`、`FRESHNESS` 標記是排程預渲染界線，請保留標記並在此檔與 Python 生成腳本同步調整。
 
 ## 資料來源與解讀
 
@@ -22,15 +25,8 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 
 ## Search Console
 
-網站根目錄的 `robots.txt` 已指向 `sitemap.xml`。Google Search Console 驗證時，將 Google 提供的 `google-site-verification` meta 標籤貼到 `index.html` 的 `<!-- GOOGLE_SITE_VERIFICATION_PLACEHOLDER -->` 下方，再提交站點地圖：`https://b7516555-max.github.io/cross-strait-news-risk/sitemap.xml`。
+網站根目錄的 `robots.txt` 已指向 `sitemap.xml`。Google Search Console 驗證時，將 Google 提供的 `google-site-verification` meta 標籤貼到 `index.html` 中 Google Search Console 驗證註解的位置，再提交站點地圖：`https://b7516555-max.github.io/cross-strait-news-risk/sitemap.xml`。
 
 ## 排程
 
 GitHub Actions 使用 `*/5 * * * *` 排程與 concurrency group 避免重疊，並透過 `workflow_dispatch` 支援手動執行。請在 GitHub repository 的 **Settings → Pages** 設定來源為 `main` branch 的根目錄。GitHub 排程可能因平台負載延遲，五分鐘是設定頻率，不保證每次精確於整點間隔啟動。
-
-
-## 民眾使用與分享
-
-首頁提供赴中行前檢查、官方登錄入口、近 7 日公開資訊摘要、事件脈絡索引，以及資料來源與統計方式說明。摘要可用裝置原生分享功能傳送；不支援原生分享時可複製文字。事件索引只列出符合關鍵字的近期公開報導，不代表完整事件清單或官方認定。
-
-資料錯誤或失效連結可透過 GitHub Issues 的「資料更正與連結回報」表單提出，請附原始網址及具體問題。公開分享時請保留來源連結、發布日期與本站收錄範圍說明；勿把報導件數描述為實際事件總量。

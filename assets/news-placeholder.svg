@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">公開資訊新聞縮圖</title><desc id="desc">深藍底色搭配台灣輪廓與資訊摘要圖示</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173d4c"/><stop offset="1" stop-color="#0c202c"/></linearGradient></defs>
+  <rect width="800" height="450" rx="24" fill="url(#bg)"/><path d="M418 115c-13 13-18 28-15 43l-18 23 9 21-6 28 18 15 8 31 18 22 10 37 13 2 11-30 14-22-2-22 17-19-6-25-19-14-9-24-17-14-8-30-18-21z" fill="#f1f6f8" stroke="#69d0df" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="414" cy="230" r="124" fill="none" stroke="#69d0df" stroke-opacity=".2" stroke-width="2"/><circle cx="414" cy="230" r="158" fill="none" stroke="#69d0df" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M110 166h166M110 202h132M110 238h150" stroke="#d7e7ec" stroke-width="12" stroke-linecap="round" opacity=".88"/><text x="110" y="315" fill="#f4f8fa" font-family="sans-serif" font-size="30" font-weight="700">公開資訊彙整</text><text x="110" y="357" fill="#a9c2cc" font-family="sans-serif" font-size="20">來源連結・風險提醒・脈絡整理</text>
+</svg>
