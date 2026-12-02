@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:25:02Z",
+  "updated_at": "2026-12-02T02:26:06Z",
   "data": [
     {
       "title": "中共16機艦擾台 國軍適切應處",
@@ -40,7 +40,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態",
-      "last_enriched_at": "2026-12-02T02:25:03Z",
+      "last_enriched_at": "2026-12-02T02:26:06Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -981,6 +981,29 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:25:02Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZGlRQUx0TWl4QmhKVVBtbzEyNWZQMl96Ym1VZXQzUnZOMkZHTWExeU1nSTVmR1lQWTE2d0V2b2hIcmRyZU5jbHdqdWJSYlE5UkE",
+      "published_at": "2026-11-14T01:02:14Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
       "category": "統戰與政策動態",
       "indicators": {
         "aircraft": null,

@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:25:02Z",
+  "updated_at": "2026-12-02T02:26:06Z",
   "data": [
     {
       "title": "台中中醫大附醫系統疑遭網攻 掛號看診、領藥一度癱瘓",
@@ -14,7 +14,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:25:05Z",
       "risk_type": "網路資安攻擊",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
     },
@@ -275,6 +274,21 @@
       "media_type": "news",
       "category": "外部影響與國安議題",
       "fetched_at": "2026-12-01T09:30:02Z",
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
+    },
+    {
+      "title": "從護腎偏方到神奇枕頭 假訊息夾帶導購連結成行銷工具 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iaXJCV3l0eUJPelRJejBSN3pPazVESkE4NGFCeGJ5b1h0eGpvUWtZTU5zdTgxV0dqcFp5RDI3eUxXMi01dHFYN1hwblFGYlFfaDJrNXpZQlg3OVRRTm9DaFktbExPdw",
+      "published_at": "2026-11-13T08:00:00Z",
+      "source": "台灣事實查核中心",
+      "publisher_url": "https://tfc-taiwan.org.tw",
+      "link_kind": "aggregator",
+      "summary": "從護腎偏方到神奇枕頭 假訊息夾帶導購連結成行銷工具 台灣事實查核中心",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "外部影響與國安議題",
       "risk_type": "認知作戰與錯假訊息",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
     }

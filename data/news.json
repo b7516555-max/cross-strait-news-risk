@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:25:02Z",
+  "updated_at": "2026-12-02T02:26:06Z",
   "data": [
     {
       "title": "中共16機艦擾台 國軍適切應處",
@@ -40,7 +40,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "統戰與政策動態",
-      "last_enriched_at": "2026-12-02T02:25:03Z",
+      "last_enriched_at": "2026-12-02T02:26:06Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -77,7 +77,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:25:03Z"
+      "last_enriched_at": "2026-12-02T02:26:06Z"
     },
     {
       "title": "統獨假議題？八炯點名「這宮廟」參加中共統戰課程| 自由電子報 - LINE TODAY",
@@ -91,7 +91,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:25:03Z"
+      "last_enriched_at": "2026-12-02T02:26:07Z"
     },
     {
       "title": "點名「五路財神宮」參加中共統戰課程 八炯：統獨假議題？ - 自由時報",
@@ -105,7 +105,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:25:04Z"
+      "last_enriched_at": "2026-12-02T02:26:07Z"
     },
     {
       "title": "中國海警侵擾台灣東部海域 美國務院批蓄意脅迫、破壞穩定",
@@ -132,7 +132,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況",
-      "last_enriched_at": "2026-12-02T02:25:04Z"
+      "last_enriched_at": "2026-12-02T02:26:08Z"
     },
     {
       "title": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 - 世界新聞網",
@@ -146,7 +146,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "旅遊與出差風險",
-      "last_enriched_at": "2026-12-02T02:25:04Z"
+      "last_enriched_at": "2026-12-02T02:26:08Z"
     },
     {
       "title": "國台辦主任Song Tao稱台海穩定 台商才能安心經營 - 民視新聞網",
@@ -160,7 +160,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況",
-      "last_enriched_at": "2026-12-02T02:25:05Z"
+      "last_enriched_at": "2026-12-02T02:26:08Z"
     },
     {
       "title": "吳思瑤列中國介選數據 卓榮泰：假訊息處理機制不放掉 - 蕃新聞",
@@ -174,7 +174,27 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:25:05Z"
+      "last_enriched_at": "2026-12-02T02:26:09Z"
+    },
+    {
+      "title": "「九二共識」認知戰陷阱？陳玉珍選後即赴中見國台辦 - 新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJSkhacjA3SFA1ZWRIUzRvMmpfTmZnQmNZUDIxNUxyLURnSlI1Zk0xbWljS3JyZzlUMlFUdmRUcGJlWUQ5dHVveDNXRF9vaEVEdmxiWmlKTnNDbmVhUWwyOEtacHY",
+      "published_at": "2026-12-01T13:50:07Z",
+      "source": "新唐人亞太電視台",
+      "publisher_url": "https://www.ntdtv.com.tw",
+      "link_kind": "aggregator",
+      "summary": "「九二共識」認知戰陷阱？陳玉珍選後即赴中見國台辦 新唐人亞太電視台",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "台中中醫大附醫系統疑遭網攻 掛號看診、領藥一度癱瘓",
@@ -188,7 +208,6 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
       "category": "外部影響與國安議題",
-      "last_enriched_at": "2026-12-02T02:25:05Z",
       "risk_type": "網路資安攻擊",
       "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
     },
@@ -203,8 +222,7 @@
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1152x768_wmky_0_C20261201000142.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "經商與就業實況",
-      "last_enriched_at": "2026-12-02T02:25:07Z"
+      "category": "經商與就業實況"
     },
     {
       "title": "王滬寧現身台企聯換屆現場 與數十位台商握手 - 中國評論新聞",
@@ -218,7 +236,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況",
-      "last_enriched_at": "2026-12-02T02:25:07Z"
+      "last_enriched_at": "2026-12-02T02:26:09Z"
     },
     {
       "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
@@ -232,7 +250,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "政黨與赴中公開接觸",
-      "last_enriched_at": "2026-12-02T02:25:07Z",
+      "last_enriched_at": "2026-12-02T02:26:09Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -253,6 +271,7 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "政黨與赴中公開接觸",
+      "last_enriched_at": "2026-12-02T02:26:10Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -272,7 +291,8 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "旅遊與出差風險",
+      "last_enriched_at": "2026-12-02T02:26:10Z"
     },
     {
       "title": "藍選後赴中綠籲勿成打壓台灣幫兇 陳玉珍爭取金門民生議題 - 經濟日報",
@@ -306,7 +326,7 @@
       "itinerary_tag": "#官方會見",
       "event_id": "a0ecbe0dd2038dea18d6",
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。",
-      "report_count": 5
+      "report_count": 28
     },
     {
       "title": "陸委會證實收到雙城論壇送件 賴士葆：不必怕！我們可以統戰他們 - 三立新聞",
@@ -322,6 +342,46 @@
       "category": "統戰與政策動態"
     },
     {
+      "title": "陳玉珍選後急赴中見宋濤 學者轟：匪夷所思！是要去跟「上級」報告？ - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPaFk0UEJhLURoakUxeDFiMDF2OUtKcWRFVW9GamYwNjdTdGNxVGQxZV9ZcHB3X3AtZ0pUbmZFNXBZeEN2NU1fOEI4OXRrVm1nWEtGa1pMdlRYNGpnVnhnUDdYQXRieFl1LXdKeGlyeVNlVnZoeW5YWjJDbUNpZ2ZKRnFmaEd0dmpkT29WYlRnd1ZpeXFTY2RYbXVLY0p2OE5XTm5lMkFLUV9sMTlacjA2SnpmTTJHVE9RdkJYbHkwck8wTEFldkQzWXN1ckVIY0FJZHRpMGpEc3QwWGRDZTlGYkhid25QeUxtMWtFWGg2UmdmQzktRmJYN2s1N2gyVnZVSUlHcmRuYkNQU0RNQ25WZmpHUExqV19NVUcyaEt2NVgyTS1vSUdSZXNhbXN3VW9rV0szZ2ZIbnMwRkpFckNCXy1uRWgtNzJ6NUpUS0dxRnZtZFJWTXpfVUt3ZlhrRmZYME0zQ3IwLXFPUlVGbDl6dTRQdWNqTEct",
+      "published_at": "2026-12-01T08:41:29Z",
+      "source": "Yahoo新聞",
+      "publisher_url": "https://tw.news.yahoo.com",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍選後急赴中見宋濤 學者轟：匪夷所思！是要去跟「上級」報告？ Yahoo新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 - 上報Up Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbFNnX3EyRFV2MHY2Q3NkbW9hWDMxLXFNNHVWbUd6QXU3Tk85VDRQX2ZweHdNSHlHN0FhbGdaU2Z5TzBLQkczMVZHRGFQLThCYkNOZG9BVjVpdlk",
+      "published_at": "2026-12-01T08:29:00Z",
+      "source": "上報Up Media",
+      "publisher_url": "https://www.upmedia.mg",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍選後赴中見宋濤 民進黨：親中媚共毫不避諱 上報Up Media",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
       "title": "陳玉珍甫當選即赴中見國台辦 陸委會籲：注意國安與國際視聽 - 震傳媒",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JTjBsLTAwRkpjUUtlZG4wMjU4OHFFWEtVWGRZRmNjZHpDYnRWcE9sNGJISEFBVXVjeXFhQXJpNENFVnJLMnVZYWpCeGpUd1J5OTRmVll6OE5CTkE",
       "published_at": "2026-12-01T08:28:23Z",
@@ -332,7 +392,14 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "中國信託銀行福岡出張所開幕 扮演台商「橋梁」與「後盾」角色 - UDN",
@@ -346,6 +413,66 @@
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "經商與就業實況"
+    },
+    {
+      "title": "陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VQzFEdEhINWZVTWUxSHRtV0FqLWk2ZDNoTUkxbzBIeXhZdkdhdnlnXzVPVEp6TTYzZ2xOVTNUWGJZaE83RXZxZ3kwNkJ4djZyNlJNeTVrY0U",
+      "published_at": "2026-12-01T08:16:22Z",
+      "source": "Rti 中央廣播電臺",
+      "publisher_url": "https://www.rti.org.tw",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼 Rti 中央廣播電臺",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍選後赴中見宋濤 官員批慶功宴 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaHp6Zzd2MW9YZklDMi1YQzhLdU9Pb1dfdlBQVTZrTDFCZmhkYXF0LTV6c1FWLUFXM0IxTTNhYVJiWjJadkJTTGdqcUFiQXhkcFJXYVNaUmdNLW1BSlhKdlJLSDZGbURBY21kRFhkcmllZl84SlJXNlQ4RVRQSExNZVVjZTFmamFYb2RXNElvOGZ6ei1kc1B6WEQwYTVuUnJCcHVBc3FlOE8xUVRibTRCVXpUc3JWRzdGVzZYLVlETzlsQzBCSlhwWVYzVEI2TjJlVmhPc0RlcUNCaVVmYWR0N242bTdvY0pjVFNZR3AzRi1Fbm9iOHVnY2o0d2FtUlBMUlpyc0hCNm1PU1l2cG1uWG5vb0E",
+      "published_at": "2026-12-01T07:29:34Z",
+      "source": "Yahoo新聞",
+      "publisher_url": "https://tw.news.yahoo.com",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍選後赴中見宋濤 官員批慶功宴 Yahoo新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍當選後赴中見宋濤 綠籲說明見誰說什麼 邱垂正盼注意社會觀感 - Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySXROc1FNQWZIdEh2NkFSZmJRbExzMWctaE1hMWRSY3ZFck9kcjhobHNjdVBiU1VkcjZaZEs1S1ZOS3ZpblhLLWVKVXluQXRpYTlyczZUSTQ",
+      "published_at": "2026-12-01T06:34:41Z",
+      "source": "Taiwan News",
+      "publisher_url": "https://www.taiwannews.com.tw",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍當選後赴中見宋濤 綠籲說明見誰說什麼 邱垂正盼注意社會觀感 Taiwan News",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "台中中醫大附醫遭駭客攻擊 醫療系統一度大當機 - 自由時報",
@@ -373,7 +500,14 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
@@ -407,7 +541,74 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍當選後赴陸見宋濤 綠籲說明 (圖) - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMFducnBXZVRiYXRnYTZrZVhucWdzeFo0TUJpZE9nWmo5M2JLLXhOZklFUzhqYzdjMUpsTXRUXy04UmczcWxIa0FZZnNXU2xqTTc5Rm9QSDdmMldBTHVNVWFDUG5EaUVqS1FUTEV1SDZzR1BSU0NYRUd5TG9adl9FcUFKMWU0a1VPNENhejZKdXNGSzVfV181cFYwOGliWVNFeENueEV2MndyRmlRRkh0LXVkR194YkxLdVBRZ3dXUGYyTEVpblAxbkE3dmpoRUtfM3ZRcFJ4MWZHRVhaZHpLTE5Yc0xpNnpyZW9TeU5nLXlSVmV2eGp2WnJKaXctRlhYeHp0d2VLZzV0cXFwY1JFRFNMM3RlZw",
+      "published_at": "2026-12-01T05:27:50Z",
+      "source": "Yahoo新聞",
+      "publisher_url": "https://tw.news.yahoo.com",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍當選後赴陸見宋濤 綠籲說明 (圖) Yahoo新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤｜#鏡新聞 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOam9BYkp3TUhOZHZmT0RydG9FUkVYLUliU1h4clFaWUROVWRtaXFpN0xnNVpjNjVyRUVjTFJKTzlrZHMtR0dxR29tekZGbDdIZDZkZkRLMERmTGN5WWF3clByM3FMX0cyZHQ5NkZ0NllyN19PcmRBOWJzamUyM2pzRF9VeWhRZEs5NUkyenJwU0JIWGs1bjRnbzI5LXFXQXhKZDlrX3lMa0cyaHVIMXBjQk5FYzVsY3dVMnBzNjAwUi1TNEMyYS1vRlRxWEJ6V2dUcWNNWktIbDlqS3hvZjUzaVZWcFZHVXFuZWgwTUVpMkFycWRLNUFsejBHdVljel80Qnl0dFJ0cjRGQzUwN1dGakhoTWU3MWpKS1AxY09uRGExV1kwUlVVVU51Ui1VN2FYdEJlb1Ftd1JhcWNqa0ZXY08zVnpmeVNkeVc2X1huaE5Nc0pOdTA1aVFYY2RwU0dLcDBPa2s0U2RTNlBx",
+      "published_at": "2026-12-01T05:26:15Z",
+      "source": "Yahoo新聞",
+      "publisher_url": "https://tw.news.yahoo.com",
+      "link_kind": "aggregator",
+      "summary": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤｜#鏡新聞 Yahoo新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoVUFyN3JUV3RQT2tlaW9ubHR1a2FRNzU1M2JkRjRLX0RSUkRZX2JISC10VUJiQlZaYVBDNmhZdGJLRGFzSllidkRSU242SFFBX2ViOEdkTUTSAV5BVV95cUxQYjRhRElSYzZlQ2ZIV0NFa2otYWVseFZvd0tMOUtZbHNid1J3MmJ6RTVQLW9yLUItX0J6WnhoWHY1RURxYjJ1YTkzQm4wNm1Nc1VQUUMtSGdMb1VNcnBR",
+      "published_at": "2026-12-01T05:16:00Z",
+      "source": "鏡新聞",
+      "publisher_url": "https://www.mnews.tw",
+      "link_kind": "aggregator",
+      "summary": "第1人！陳玉珍剛當選金門縣長就赴中 北京見宋濤 鏡新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安 - 公視新聞",
@@ -420,7 +621,34 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍剛當選就赴中見宋濤 林俊憲點「時間點很有趣」：謝票地點跟別人不太一樣 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybHF4OVUyRXNIVzlvUUtTT25iZS1HOUEwR1NBRjZZUURTUDBtdWgzZEVOMDFaVFlwbk56UHlQRXRPZHhjVkVJc1NKeW80UEhSQTVhMFRoZUdXM28",
+      "published_at": "2026-12-01T04:51:00Z",
+      "source": "鏡週刊Mirror Media",
+      "publisher_url": "https://www.mirrormedia.mg",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍剛當選就赴中見宋濤 林俊憲點「時間點很有趣」：謝票地點跟別人不太一樣 鏡週刊Mirror Media",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "國防部：未見中共軍演徵候 掌握大埕灣民船演練",
@@ -433,6 +661,26 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-01T09:30:02Z",
       "last_enriched_at": "2026-12-01T09:30:14Z"
+    },
+    {
+      "title": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41TW40a19QMWp3UDM2TUxBTVBTLWxfdncxT1ZSLUg3Q01tcVpXX1JKeFNGMVNBYTM4NlFNTEY1UDJNSzJlWktNT2tyS1JWOEFjbF9ySUtEZnpVblNlTDFF0gFfQVVfeXFMTjVNbjRrX1AxandQMzZNTEFNUFMtbF92dzFPVlItSDdDTW1xWldfUkp4U0YxU0FhMzg2UU1MRjVQMk1LMmVaS01Pa3JLUlY4QWNsX3JJS0RmelVuU2VMMUU",
+      "published_at": "2026-12-01T04:22:13Z",
+      "source": "經濟日報",
+      "publisher_url": "https://money.udn.com",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍當選後赴陸見宋濤 綠籲說明見誰說什麼 經濟日報",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "中國大陸覆議新制上路 資誠：台商爭議解決從「找關係」轉向「走程序」 - 資誠聯合會計師事務所PwC Taiwan",
@@ -464,6 +712,26 @@
       "party_tag": "#中國國民黨",
       "itinerary_tag": "#官方會見",
       "event_id": "3e82605931b7cf354ee9",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼| 政治 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIMDJaZ3FiclByWUNrU2VNOE9Fcm1EcUo1eXZMMmNnc2NzX193cER4X1luTEItUGdFclBzTkdZQkExUGpqMU1XQWZZS0IyNzYyYzNmRnlQMEVmN2JTc0dV",
+      "published_at": "2026-12-01T04:11:00Z",
+      "source": "中央社 CNA",
+      "publisher_url": "https://www.cna.com.tw",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍當選後赴陸見宋濤綠籲說明見誰說什麼| 政治 中央社 CNA",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
@@ -576,7 +844,14 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "【陳玉珍當選縣長秒赴中見國台辦 陸委會：未上任還不需聯審會許可】 陳玉珍是選後「登陸」第一人！ （#01J） - Facebook",
@@ -589,7 +864,34 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS2U1LXl1aHpqaTVWNGJEVHNtZGJzN2FRUkR3WE9oaTdkT2plODB0aW9CRGNwTThHLWJSRlBGeElrajJRWjdTRDNxbkEyMExvWGN6MVdYcTB6NlU0Zmx4dU9fbGtOT0JMM1kwbEFqc0NiczlWeGVqWXpMdFdRU0pSaE5CSXMwUDljZnBHaE1DXzBQdGNNNlRqUkZaTUtZcV9FZzBhUWU3OHJSVlFzZklxa1VFR2FaNlVZclFhYmROTzJJcVZ3UUV0ejI3RHBVTmFIc0ctaVpfY3R0SGl4OXJ3cDlFR3lmaVhDV01Jcm1ZWXNKQUZOaU5MV2s5VWV2QldsRzFvaF9yVTh3QVc3QWFpNlRYNEoyZVNSZThodVRRWWphRHljVGlwdUthR0xTcWpLcmlZbjR0eDI2YkEySXBPM255YjFHRlkyaDYzRU1YNjJjVHhVTzBQVFFtMzZrcVNWVFl4R1ZlR0ZTVDF3b3lvNFdVMW84ZURoMGhGNDBvS3Q0MF8wWlpZTHdRY2cwQ3ZHcjFhNVNoVnRtdkE",
+      "published_at": "2026-12-01T02:32:25Z",
+      "source": "Yahoo新聞",
+      "publisher_url": "https://tw.news.yahoo.com",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍當選後即見宋濤 沈伯洋：立委赴中免報備「法律漏洞應補齊」 Yahoo新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "陳玉珍當選後赴陸會見宋濤邱垂正盼注意社會觀感| 政治 - 中央社 CNA",
@@ -655,7 +957,14 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "陳玉珍當選縣長秒赴陸見宋濤！陸委會籲注意國安、社會觀感 - 知新聞",
@@ -668,7 +977,34 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:21:33Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
+    },
+    {
+      "title": "陳玉珍選後急赴中見宋濤 卓榮泰：事前未做任何說明、應以謝票為重 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUbURETGNfamxDMDZ5N3VsQ3B2WUR0VUhwRFhsN0s4NExvYnphNXJxZmFDMWctNkhGampsLTdRTVpyQ01ndGFwMTZMNDgyUkdNalhtRmZlcHp3Vjh0ckowcEpKeTFjZ1k5SFHSAW9BVV95cUxOcWVCZjBfWl90dnNhVzlBRGkxdnFkZVluMVB5UmJSTlBPd1UzcGJMUTR0WUhZUmdTYjhOeG5rckxuU0l6cC05NGNjRk5wblBqdEFCdlZkLURac0F5c09SQXFUSi0yXzM3bHljYUJFdGc",
+      "published_at": "2026-12-01T01:33:26Z",
+      "source": "自由時報",
+      "publisher_url": "https://news.ltn.com.tw",
+      "link_kind": "aggregator",
+      "summary": "陳玉珍選後急赴中見宋濤 卓榮泰：事前未做任何說明、應以謝票為重 自由時報",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "陳玉珍當選縣長秒赴中見國台辦 陸委會回應了 - ETtoday新聞雲",
@@ -681,7 +1017,14 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "旅遊與出差風險"
+      "category": "政黨與赴中公開接觸",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "event_id": "a0ecbe0dd2038dea18d6",
+      "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
       "title": "陳玉珍當選後即見國台辦主任 陸委會：未上任無須聯審會許可 - 台視新聞網",
@@ -1486,6 +1829,19 @@
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。"
     },
     {
+      "title": "中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNWpqaXdBQW1pcGQ5alNLYklVZ0otb0NjWm1PdV9KOHJTbTFrV3Q2RUg4YUloSm50NDhjN3MzbXNnRXhPVmp3cHB0QkJfYXFDZ2xOYkN4TEo5VFd1Qnd2UUxfMGZaZVVtTVpyMFczY1NjRHVGeTdqei0ycTZkM3c1WHVGWHBmOGxvcFZyQ0FVSVFCOHpXNFRkaTJ1X3EtbG9DcHNuWEwwLTFwUFRIVlM2M0hMY05wUlpINmF5UkJnbUJRTlF5RGFpeWpDODU2YjhSeW93ZExDN3hqZ2JhMjlNak9uaGt0eDRUZ2VDWUs3OTQtd3Uyb1E1Z3ZYVE1NYU03XzZ6STlHWWlrb0VCQ0wtMFVHckJPRXd4RUVadm9YS3FPME1qR0dHMEw2bklyVXJTV0NmZno2UEZETWdXVGFrOTJvZVJfZUNxTHpsclRPdnpiRGdwVG5wSEpyS1BfQWJocHZ5eElNeWRWUEREODh1TTNvVWo",
+      "published_at": "2026-11-24T09:50:31Z",
+      "source": "Yahoo新聞",
+      "publisher_url": "https://tw.news.yahoo.com",
+      "link_kind": "aggregator",
+      "summary": "中國介選抓到了 國民黨前議員安排選民赴中旅遊下場曝 Yahoo新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "外部影響與國安議題"
+    },
+    {
       "title": "討論牆 | 前高市議員黃紹庭疑藉赴陸旅遊爭取支持遭搜索 涉《反滲透法》60萬交保 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyT0o4TEhCUHRUT2ppZGNQUVQ1bkhONm5oS2xHVXBxRHJYT3FwZGxHR3dHdzJaNGF0ZDhsTGxrM3pyWWFFaWktMzQtRDdwN09EVVh5bzYteDNTaVU1dEp4NkM4clQ",
       "published_at": "2026-11-24T06:49:51Z",
@@ -1496,6 +1852,19 @@
       "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
       "media_type": "news",
       "fetched_at": "2026-12-01T09:30:02Z",
+      "category": "外部影響與國安議題"
+    },
+    {
+      "title": "前高市議員黃紹庭疑藉赴陸旅遊爭取支持遭搜索 涉《反滲透法》60萬交保 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Wlh0OFRWRkh4Q0RVMWxsTENkM0dGRTB1Ylh2eXZjX3NPdGg5Q2FkekZrMWZKX1VkS0xlck9hX3ljMGxKNHRhdEJGcmlpY0pSZDgxNTJJa3dmQQ",
+      "published_at": "2026-11-24T05:05:00Z",
+      "source": "鏡新聞",
+      "publisher_url": "https://www.mnews.tw",
+      "link_kind": "aggregator",
+      "summary": "前高市議員黃紹庭疑藉赴陸旅遊爭取支持遭搜索 涉《反滲透法》60萬交保 鏡新聞",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
       "category": "外部影響與國安議題"
     },
     {
@@ -1774,6 +2143,32 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "曾「棄台籍」赴中！陳竹音選新北議員涉勾結境外勢力 50萬交保 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDemZMUlZKVHNVak8wNEFBTW85UUhmOHRHeXA0a2lHcmV3YlJIMGZDQkJMMWt4MUxrZlRiTFE2a25mYnhaS0k0amFBV2I1czJzUkhUQUFkYmFWVVhldUhjTWlGdkcwYzRF0gFuQVVfeXFMTzV1OV9KNkhjdkZzLXQzZ2dkWjlJS0RuT29WVnRpM2VKZUhIdTJWREZUS2wwOGNLUElweS1KRmNfYUFfb0sxLTVLejBpV2R4cXg1VVlSakotYjJYT3dyVXQ1RUhRaUR3ZVhBbno0blE",
+      "published_at": "2026-11-18T08:00:00Z",
+      "source": "自由時報",
+      "publisher_url": "https://news.ltn.com.tw",
+      "link_kind": "aggregator",
+      "summary": "曾「棄台籍」赴中！陳竹音選新北議員涉勾結境外勢力 50萬交保 自由時報",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "外部影響與國安議題"
+    },
+    {
+      "title": "曾「棄台籍」赴中！陳竹音選新北議員涉勾結境外勢力 50萬交保 | 自由電子報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zaWZvUm5tcDNkUVQxbmJrSjY4bXgwRXZjWm1kXy11WWJnN0lZa1lDenRZMkw2NGVudjhqU21kRlFXVHlRRFFyVE91c3ExVnNZdFpqRFpDamJXbWVCLU1qNWRqa2xFcGttZVc3Y1dMTFJOeGtrWUJCYlliVQ",
+      "published_at": "2026-11-18T08:00:00Z",
+      "source": "LINE TODAY",
+      "publisher_url": "https://today.line.me",
+      "link_kind": "aggregator",
+      "summary": "曾「棄台籍」赴中！陳竹音選新北議員涉勾結境外勢力 50萬交保 | 自由電子報 LINE TODAY",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "外部影響與國安議題"
     },
     {
       "title": "中共解放軍臺海周邊海、空域動態（115年11月18日） - 空軍",
@@ -2170,6 +2565,29 @@
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
     },
     {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZGlRQUx0TWl4QmhKVVBtbzEyNWZQMl96Ym1VZXQzUnZOMkZHTWExeU1nSTVmR1lQWTE2d0V2b2hIcmRyZU5jbHdqdWJSYlE5UkE",
+      "published_at": "2026-11-14T01:02:14Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "publisher_url": "https://www.mnd.gov.tw",
+      "link_kind": "aggregator",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "統戰與政策動態",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
       "title": "中共解放軍臺海周邊海、空域動態（115年11月13日） - 空軍",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85d3hxVDNqUjFQZXVUSmFNX0xEem5pVHRsZ2NoUF9QeHBLUS0ydGJwRGkxZkpxVVZjNjNNTVNWUk1mczlNOGc0R3UxVEtwWEFzaXhLN2x2Y2FLM1BMMGxQb2JVVmlXRG1sN2J0c0I3RURaZw",
       "published_at": "2026-11-13T08:00:00Z",
@@ -2191,6 +2609,21 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "從護腎偏方到神奇枕頭 假訊息夾帶導購連結成行銷工具 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iaXJCV3l0eUJPelRJejBSN3pPazVESkE4NGFCeGJ5b1h0eGpvUWtZTU5zdTgxV0dqcFp5RDI3eUxXMi01dHFYN1hwblFGYlFfaDJrNXpZQlg3OVRRTm9DaFktbExPdw",
+      "published_at": "2026-11-13T08:00:00Z",
+      "source": "台灣事實查核中心",
+      "publisher_url": "https://tfc-taiwan.org.tw",
+      "link_kind": "aggregator",
+      "summary": "從護腎偏方到神奇枕頭 假訊息夾帶導購連結成行銷工具 台灣事實查核中心",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "外部影響與國安議題",
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_note": "自動依標題／摘要關鍵字分類；未具體標示來源歸因時，不代表已確認行為者。"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2467,6 +2900,32 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
+    },
+    {
+      "title": "立委質疑赴中登錄率僅2.66％ 陸委會：今年9月已衝高到6.13％ - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvM2FMZ2Q3eS1GZ1FhLWRnMmY3R3FnWVJIUE82eVpKNjF6ZlJPOXR2RmN6QVVwRnhKSmpBY1cySUdkU05mOVJJLVpwS2trSzJqVHNMZkxCZDhENWlTZ056cFFocUR6eXFhLVHSAW9BVV95cUxPRURfTWE2THpaY3pjQ2ZfY0plMlFBUDNQMkRRX202Q3Zwelo3RzlIeUYyZzR5X1lXS3lQWERxWW9haDRPUlROZGlSOW1DQjhZUzBCUzJCZnFrbnNfTk9VajRFZnJMMk41VUpPMjgwSmc",
+      "published_at": "2026-11-12T08:00:00Z",
+      "source": "自由時報",
+      "publisher_url": "https://news.ltn.com.tw",
+      "link_kind": "aggregator",
+      "summary": "立委質疑赴中登錄率僅2.66％ 陸委會：今年9月已衝高到6.13％ 自由時報",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "旅遊與出差風險"
+    },
+    {
+      "title": "立委質疑赴中登錄率僅2.66％ 陸委會：今年9月已衝高到6.13％ - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZC1yR184MUpRNFdMS3hmZjZna0RNQ0ppbjhxNDVYSzh1RFhCcnlJbkp5QWpFbnpDT3MxYjJpV1lSV2VVeUJwQWJEMHRMbUhXQUN1RzRZSU05Ykdjb3pCM2kwbk4tRldvM0NpbmdTYzJLdGtLaFpFcUVXdXk4YTJlX3F4QQ",
+      "published_at": "2026-11-12T08:00:00Z",
+      "source": "LINE TODAY",
+      "publisher_url": "https://today.line.me",
+      "link_kind": "aggregator",
+      "summary": "立委質疑赴中登錄率僅2.66％ 陸委會：今年9月已衝高到6.13％ LINE TODAY",
+      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "media_type": "news",
+      "fetched_at": "2026-12-02T02:26:06Z",
+      "category": "旅遊與出差風險"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
