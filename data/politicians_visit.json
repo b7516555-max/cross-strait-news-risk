@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:27:15Z",
+  "updated_at": "2026-12-02T07:03:57Z",
   "data": [
     {
       "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
@@ -10,7 +10,7 @@
       "publisher_url": "",
       "link_kind": "direct",
       "summary": "（中央社記者王揚宇、劉冠廷台北1日電）國民黨副主席張榮恭在九合一選舉結束後，率金門縣長當選人陳玉珍等人赴北京，與中國國台辦主任宋濤會面。民進黨發言人林楚茵今天說，國民黨一行人接受…",
-      "thumbnail_url": "https://placehold.co/800x450/e8eef2/526575?text=News",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "fetched_at": "2026-12-02T02:16:37Z",
       "category": "政黨與赴中公開接觸",
@@ -21,7 +21,8 @@
       "itinerary_tag": "#官方會見",
       "event_id": "a0ecbe0dd2038dea18d6",
       "classification_note": "公開報導的自動辨識結果；政黨標籤依標題線索，不代表立場或法律認定。",
-      "report_count": 40
+      "report_count": 41,
+      "last_enriched_at": "2026-12-02T07:04:01Z"
     },
     {
       "title": "準金門縣長陳玉珍赴中見宋濤 陸委會：兩岸交流應注意國安",
