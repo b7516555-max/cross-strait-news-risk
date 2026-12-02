@@ -410,8 +410,57 @@ def section_markup(title,rows,section_id):
     limit=30 if section_id=="news-list" else 15
     return f'<section class="panel" id="{section_id}"><h2>{title}</h2><div class="grid">'+("\n".join(card(x) for x in rows[:limit]) or '<p class="empty">目前沒有可列出的公開報導。</p>')+'</div></section>'
 
+
+def recent_public_items(news, days=7):
+    cutoff=now()-dt.timedelta(days=days)
+    rows=[]
+    for item in news:
+        published=parse_date(item.get("published_at")) or parse_date(item.get("fetched_at"))
+        if published and cutoff <= published <= now():
+            rows.append(item)
+    rows.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    return rows
+
+def render_weekly_summary(news):
+    recent=recent_public_items(news)
+    categories={}
+    for item in recent:
+        category=item.get("category") or "其他公開報導"
+        categories[category]=categories.get(category,0)+1
+    top=sorted(categories.items(),key=lambda x:(-x[1],x[0]))[:3]
+    breakdown="、".join(f"{esc(name)} {count} 則" for name,count in top)
+    summary=f'近 7 日共收錄 <strong>{len(recent)}</strong> 則公開報導。'
+    if breakdown: summary+=f'較多分類：{breakdown}。'
+    summary+='<span class="digest-caveat">收錄數只反映本站已取得的公開報導，不代表事件總量。</span>'
+    cards=[]
+    for item in recent[:5]:
+        cards.append(
+            f'<article class="digest-item"><span class="tag">{esc(item.get("category") or "公開報導")}</span>'
+            f'<a href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(item.get("title"))}</a>'
+            f'<small>{esc(item.get("source") or "來源未提供")} · {esc((item.get("published_at") or "")[:10])}</small></article>'
+        )
+    return summary, "".join(cards) or '<p class="empty">近 7 日目前沒有可列出的報導；這不代表沒有相關事件。</p>'
+
+def render_timeline(news):
+    keywords=("赴中","赴陸","盤查","留置","海關","統戰","軍演","共機","共艦","海峽論壇","國台辦","紅色滲透","認知作戰","網路攻擊","假訊息","台商","撤資","國安法","政策")
+    rows=[x for x in recent_public_items(news) if any(k in (x.get("title","")+" "+x.get("summary","")) for k in keywords)]
+    items=[]
+    for item in rows[:8]:
+        when=(item.get("published_at") or "")[:10]
+        items.append(
+            f'<article class="timeline-item"><div class="event-meta">{esc(when)} · {esc(item.get("source") or "來源未提供")} · {esc(item.get("category") or "公開報導")}</div>'
+            f'<h3>{esc(item.get("title"))}</h3><p>{esc(item.get("summary") or "來源未提供摘要。")}</p>'
+            f'<a href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">查看原始來源 ↗</a></article>'
+        )
+    return "".join(items) or '<p class="empty">近 7 日沒有符合脈絡關鍵字的報導；請至最新彙整瀏覽其他資料。</p>'
+
 def render_site(news,pla,visits,cyber,updated):
     p=ROOT/"index.html";s=p.read_text(encoding="utf-8")
+    weekly_summary,weekly_cards=render_weekly_summary(news)
+    s=re.sub(r"<!-- WEEKLY_SUMMARY_START -->.*?<!-- WEEKLY_SUMMARY_END -->", "<!-- WEEKLY_SUMMARY_START -->"+weekly_summary+"<!-- WEEKLY_SUMMARY_END -->", s, flags=re.S)
+    s=re.sub(r"<!-- WEEKLY_HIGHLIGHTS_START -->.*?<!-- WEEKLY_HIGHLIGHTS_END -->", "<!-- WEEKLY_HIGHLIGHTS_START -->"+weekly_cards+"<!-- WEEKLY_HIGHLIGHTS_END -->", s, flags=re.S)
+    timeline_html=render_timeline(news)
+    s=re.sub(r"<!-- TIMELINE_START -->.*?<!-- TIMELINE_END -->", "<!-- TIMELINE_START -->"+timeline_html+"<!-- TIMELINE_END -->", s, flags=re.S)
     sections=section_markup("最新彙整",news,"news-list")+section_markup("共機擾台動態專區",pla,"pla-news")+section_markup("台灣政治人物赴中訊息專區",visits,"visit-news")+section_markup("網路攻擊與認知作戰專區",cyber,"cyber-news")
     s=re.sub(r"<!-- GENERATED_SECTIONS_START -->.*?<!-- GENERATED_SECTIONS_END -->", "<!-- GENERATED_SECTIONS_START -->\n"+sections+"\n<!-- GENERATED_SECTIONS_END -->",s,flags=re.S)
     latest=pla[0] if pla else {}; nums=latest.get("indicators",{})
