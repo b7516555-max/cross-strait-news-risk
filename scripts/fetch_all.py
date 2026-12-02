@@ -168,7 +168,7 @@ def is_actual_contact(text):
     if re.search(r"(?:未|沒有|並未|不會|尚未)\s*(?:赴中|赴陸|赴中國|訪問北京|到北京|會見|會晤|參訪)", text):
         return False
     has_outbound = has_any(text, ["赴中", "赴陸", "赴中國", "訪問北京", "前往北京", "赴京", "到北京"])
-    has_activity = has_any(text, ["參訪", "會見", "會晤", "會面", "論壇", "交流團", "出席"])
+    has_activity = has_any(text, ["參訪", "會見", "面見", "見宋濤", "見國台辦", "會晤", "會面", "論壇", "交流團", "出席"])
     return has_outbound and has_activity and has_any(text, VISIT_TARGETS)
 
 def classify(text):
