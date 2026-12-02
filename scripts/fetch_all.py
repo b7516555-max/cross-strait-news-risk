@@ -388,7 +388,7 @@ def render_site(news,pla,visits,cyber,updated):
     s=re.sub(r'<div id="pla-detail">.*?</div>', '<div id="pla-detail">'+trend_html+'</div>',s,count=1,flags=re.S)
     parties=party_counts(visits)
     max_count=max([x["count"] for x in parties]+[1])
-    colors={"中國國民黨":"var(--blue)","台灣民眾黨":"var(--teal)","民主進步黨":"var(--green)","無黨籍／地方團體／其他":"var(--gray)"}
+    colors={"中國國民黨":"var(--blue)","台灣民眾黨":"var(--teal)","民主進步黨":"var(--green)","無黨籍／地方團體／其他":"var(--gray)","無黨籍／地方團體／未能判定":"var(--gray)"}
     bars=[]
     for entry in parties:
         width=max(3,round(100*entry["count"]/max_count)) if entry["count"] else 0
