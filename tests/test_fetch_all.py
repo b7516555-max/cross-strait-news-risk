@@ -144,7 +144,10 @@ class FetchPipelineTests(unittest.TestCase):
             year, month = fetch_all.parse_date(old_date).strftime("%Y/%m").split("/")
             archived = json.loads((root / "data/archive" / year / month / "news.json").read_text())
             self.assertEqual(len(archived["data"]), 1)
-            self.assertEqual(json.loads((root / "data/archive/index.json").read_text())["months"], [year + "/" + month])
+            index=json.loads((root / "data/archive/index.json").read_text())
+            self.assertEqual(index["months"], [year + "/" + month])
+            self.assertEqual(index["news_months"], [year + "/" + month])
+            self.assertEqual(index["event_months"], [])
 
     def test_archive_expired_events_remain_searchable(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -155,7 +158,10 @@ class FetchPipelineTests(unittest.TestCase):
             month=date.strftime("%Y/%m");year,mon=month.split("/")
             archived=json.loads((root/"data/archive"/year/mon/"events.json").read_text())
             self.assertEqual(len(archived["data"]),1)
-            self.assertIn(month,json.loads((root/"data/archive/index.json").read_text())["months"])
+            index=json.loads((root/"data/archive/index.json").read_text())
+            self.assertIn(month,index["months"])
+            self.assertEqual(index["event_months"],[month])
+            self.assertEqual(index["news_months"],[])
 
     def test_source_failure_categories_and_official_page_parser(self):
         self.assertEqual(fetch_all.source_failure_status(ET.ParseError("bad xml")), "parse_failed")

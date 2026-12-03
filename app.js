@@ -720,7 +720,10 @@
       if (result[7]) renderSourceHealth(result[7]);
       if(result[8]){eventPayload=result[8];eventRows=(eventPayload.data||[]).slice();}
       if(result[11]&&Array.isArray(result[11].months)){
-        var archiveLoads=result[11].months.map(function(month){return Promise.all([optional("data/archive/"+month+"/news.json"),optional("data/archive/"+month+"/events.json")]);});
+        var newsMonths=Array.isArray(result[11].news_months)?result[11].news_months:result[11].months;
+        var eventMonths=Array.isArray(result[11].event_months)?result[11].event_months:[];
+        var archiveMonths=Array.from(new Set(newsMonths.concat(eventMonths)));
+        var archiveLoads=archiveMonths.map(function(month){return Promise.all([newsMonths.indexOf(month)>=0?optional("data/archive/"+month+"/news.json"):Promise.resolve(null),eventMonths.indexOf(month)>=0?optional("data/archive/"+month+"/events.json"):Promise.resolve(null)]);});
         Promise.all(archiveLoads).then(function(payloads){payloads.forEach(function(pair){(pair[0]&&pair[0].data||[]).forEach(function(row){var url=safeUrl(row.url);var same=eventRows.some(function(old){return url&&((old.sources||[]).some(function(source){return safeUrl(source.url)===url;}));});if(!same)eventRows.push({id:"arch_"+String(row.url).slice(-20),title:row.title,category:row.category,event_date:row.event_date||null,published_at:row.published_at,summary:row.summary,sources:[{name:row.source,url:row.url,published_at:row.published_at}],evidence_level:"C",verification_status:"封存公開報導，待交叉查證",attribution_status:"未確認",judicial_status:"未提供"});});(pair[1]&&pair[1].data||[]).forEach(function(row){var same=eventRows.some(function(old){return old.id===row.id||(row.sources||[]).some(function(source){return (old.sources||[]).some(function(prior){return safeUrl(prior.url)===safeUrl(source.url);});});});if(!same)eventRows.push(row);});});populateEventFilters();renderEventExplorer();renderUnifiedTimeline();});
       }
       renderEventCards("national-security-list",result[9]&&result[9].data,"尚無可驗證國安案件資料；請查看來源狀態與更新時間。 ");

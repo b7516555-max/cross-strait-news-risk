@@ -461,10 +461,15 @@ def archive_expired_news(rows):
             if url:by[url]=item
         archived=sorted(by.values(),key=lambda item:parse_date(item.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
         atomic_json(path,{"status":"success","month":month,"data":archived})
+    update_archive_index()
+
+def update_archive_index():
+    """分開列出新聞與事件封存月份，前端只請求實際存在的檔案。"""
     archive_root=ROOT/"data"/"archive"
-    # 年／月目錄名稱固定為數字，避免平台路徑差異。
-    months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/*.json") if p.name in ("news.json","events.json")})
-    atomic_json(archive_root/"index.json",{"status":"success","updated_at":stamp(now()),"months":months})
+    news_months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/news.json")})
+    event_months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/events.json")})
+    months=sorted(set(news_months+event_months))
+    atomic_json(archive_root/"index.json",{"status":"success","updated_at":stamp(now()),"months":months,"news_months":news_months,"event_months":event_months})
 
 def archive_expired_events(rows):
     """將統一事件超過首頁保留期的部分封存，供歷史搜尋使用。"""
@@ -486,9 +491,7 @@ def archive_expired_events(rows):
             else:merged.append(dict(item))
         merged.sort(key=lambda item:parse_date(item.get("event_date") or item.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
         atomic_json(path,{"status":"success","month":month,"data":merged})
-    archive_root=ROOT/"data"/"archive"
-    months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/*.json") if p.name in ("news.json","events.json")})
-    atomic_json(archive_root/"index.json",{"status":"success","updated_at":stamp(now()),"months":months})
+    update_archive_index()
 def party_label(text):
     for name,label in (("國民黨","#國民黨"),("中國國民黨","#國民黨"),("民眾黨","#民眾黨"),("台灣民眾黨","#民眾黨"),("民進黨","#民進黨"),("民主進步黨","#民進黨")):
         if name in text:return label
