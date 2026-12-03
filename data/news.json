@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T15:37:18Z",
+  "updated_at": "2026-12-03T15:47:05Z",
   "data": [
     {
       "title": "涉收賄、赴中旅遊縱放違建 北市建管處前工程員收押禁見",
@@ -35,7 +35,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:10:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:18Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "沈伯洋朝聖北市高價遮陽傘 「燦笑照」配文讓網友暴動",
@@ -158,7 +158,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:59:11Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:18Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "何欣純普發現金發多少？台中市議會藍綠黨團：不另提案",
@@ -315,13 +315,18 @@
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPMThpOEZITWNWNWpQcVpDYW1DNXhKeE1FUWNOQlpWZFZKVUpmNDFPOElZVTN6QWpEQV9WbEgtYzJsUHhRUUYyMzlGU3lhaGp0anlfMEdXbWZPaVU2WmNFdGVnd2thdjVKdEFFdkppUk5zd3JZR1RaX0V1bE85YmVvcy1hTVJMbmptVWdHNkY2Ul9FaER3MTBGVU5PczhzZ1Y0dnI0bmlvd3VOTXY3UVE0MjNqM0cwaVFrMTN2V045YXl2WmtaYVpicTdVSDJiQTFvQjQ0R3hkOHhOVmZJSnFwN2NyNV91R0tBWENQdHBsaVBkRmoyLVZrb3EzdWxFZVhyTmJwT3p1dUVzN1JRaThCODVNT3R6N0tlZEFRczJqNVI2X1ZLdW9RaHVrZDNrcXZJWWJOcnRkUFd1MktUbHlmR3JfWGYyMjY5YnU1QjhDLW1GWlFHZkI0c0RB",
       "published_at": "2026-12-03T12:41:04Z",
       "source": "新唐人亞太電視台",
+      "source_url": "https://www.ntdtv.com.tw",
       "summary": "紅色滲透宮廟疑上統戰課 學者揭第五縱隊風險 新唐人亞太電視台",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T14:59:28Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
@@ -545,7 +550,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:18Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
@@ -628,7 +633,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:18Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -1072,7 +1077,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:18Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -1151,7 +1156,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:18Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -1453,7 +1458,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T08:34:14Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:19Z",
+      "last_enriched_at": "2026-12-03T15:47:06Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -1580,7 +1585,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:59:11Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:19Z"
+      "last_enriched_at": "2026-12-03T15:47:06Z"
     },
     {
       "title": "秦慧珠兌現承諾發雞排 「中華民國派」支持者激動落淚相擁",
@@ -1588,11 +1593,12 @@
       "published_at": "2026-12-03T05:57:57Z",
       "source": "自由時報",
       "summary": "國民黨籍台北市議員秦慧珠曾說台北市長蔣萬安連任要發雞排，雖然她此次選舉未順利連任，今（3）日仍兌現承諾在市府旁發雞排。秦慧珠哽咽表示要跟工作多年的市議會告別，更有支持者送上花束.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661777_3_1.jpg",
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:47:07Z"
     },
     {
       "title": "黃仁勳赴中帶私人手機！法務長不知中共國安部 - 新唐人亞太電視台",
@@ -1604,7 +1610,8 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:47:07Z"
     },
     {
       "title": "台灣宮廟喊統戰口號 陸委會：若違法必查辦 - 新唐人亞太電視台",
@@ -1621,7 +1628,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:47:07Z"
     },
     {
       "title": "八炯揭雲林宮廟參統戰課喊「祖國統一」 陸委會：違法必辦 - TVBS新聞",
