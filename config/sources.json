@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "description": "目前更新腳本使用的公開 RSS 與 Google News 搜尋來源。網址沿用既有設定；部署前應依來源網站條款及可用性定期複核。",
+  "sources": [
+    {
+      "id": "cna-mainland-rss",
+      "name": "中央社",
+      "type": "rss",
+      "url": "https://feeds.feedburner.com/rsscna/mainland",
+      "category": "news",
+      "media_type": "news",
+      "enabled": true,
+      "timeout_seconds": 8,
+      "fallback": "google-news-cross-strait"
+    },
+    {
+      "id": "cna-politics-rss",
+      "name": "中央社",
+      "type": "rss",
+      "url": "https://feeds.feedburner.com/rsscna/politics",
+      "category": "news",
+      "media_type": "news",
+      "enabled": true,
+      "timeout_seconds": 8,
+      "fallback": "google-news-cross-strait"
+    },
+    {
+      "id": "pts-news-rss",
+      "name": "公視新聞網",
+      "type": "rss",
+      "url": "https://news.pts.org.tw/xml/newsfeed.xml",
+      "category": "news",
+      "media_type": "news",
+      "enabled": true,
+      "timeout_seconds": 8,
+      "fallback": "google-news-cross-strait"
+    },
+    {
+      "id": "ltn-all-rss",
+      "name": "自由時報",
+      "type": "rss",
+      "url": "https://news.ltn.com.tw/rss/all.xml",
+      "category": "news",
+      "media_type": "news",
+      "enabled": true,
+      "timeout_seconds": 8,
+      "fallback": "google-news-cross-strait"
+    },
+    {
+      "id": "cna-youtube-rss",
+      "name": "中央社影音",
+      "type": "rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7ymKGCl6EVLh7z6sq7TBZA",
+      "category": "news",
+      "media_type": "video",
+      "enabled": true,
+      "timeout_seconds": 8,
+      "fallback": null
+    },
+    {
+      "id": "google-news-cross-strait",
+      "name": "兩岸新聞搜尋",
+      "type": "google_news",
+      "query": "赴中 OR 赴陸 OR 旅遊警示 OR 中國海關 OR 手機檢查 OR 統戰 OR 台商 OR 紅色滲透",
+      "category": "news",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-political-visits",
+      "name": "政治人物赴中搜尋",
+      "type": "google_news",
+      "query": "(立委 OR 議員 OR 縣市長 OR 黨主席 OR 秘書長 OR 訪問團 OR 政黨) (赴中 OR 赴陸 OR 訪問北京 OR 國台辦 OR 海峽論壇 OR 雙城論壇 OR 兩岸交流)",
+      "category": "politicians",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-cyber-cognitive",
+      "name": "資安與認知作戰搜尋",
+      "type": "google_news",
+      "query": "認知作戰 OR 網路攻擊 OR 網軍 OR 假訊息 OR 錯假訊息 OR 資安威脅 OR 駭客攻擊 OR 境外勢力操弄 OR 資訊戰 OR AI深偽 OR Deepfake OR 深偽 OR AI變造 OR 介選 OR 藍色天空1010",
+      "category": "cyber",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-defense",
+      "name": "國防動態搜尋",
+      "type": "google_news",
+      "query": "site:mnd.gov.tw 共機 共艦 臺海周邊海空域動態",
+      "category": "military",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-mac",
+      "name": "陸委會新聞稿搜尋",
+      "type": "google_news",
+      "query": "site:mac.gov.tw/news.aspx 兩岸 新聞稿",
+      "category": "policy",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-nics",
+      "name": "國家資通安全研究院搜尋",
+      "type": "google_news",
+      "query": "site:nics.nat.gov.tw 資安威脅 網路攻擊",
+      "category": "cyber",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-mjib",
+      "name": "調查局公開資訊搜尋",
+      "type": "google_news",
+      "query": "site:調查局.gov.tw 認知作戰 假訊息 資安",
+      "category": "national-security",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-nsb",
+      "name": "國安局公開資訊搜尋",
+      "type": "google_news",
+      "query": "site:nsb.gov.tw 資訊戰 境外勢力",
+      "category": "national-security",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-tfc",
+      "name": "台灣事實查核中心搜尋",
+      "type": "google_news",
+      "query": "site:tfc-taiwan.org.tw 假訊息 查核",
+      "category": "factcheck",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-mygopen",
+      "name": "MyGoPen查核搜尋",
+      "type": "google_news",
+      "query": "site:mygopen.com 假訊息 查核",
+      "category": "factcheck",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-misinformation",
+      "name": "事實查核與選前造謠搜尋",
+      "type": "google_news",
+      "query": "\"藍色天空1010\" OR 深偽 OR Deepfake OR AI變造 OR 假訊息 OR 錯假訊息 OR 網軍 OR 介選 OR 認知作戰",
+      "category": "factcheck",
+      "enabled": true,
+      "timeout_seconds": 8
+    }
+  ]
+}

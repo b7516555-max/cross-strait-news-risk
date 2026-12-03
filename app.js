@@ -653,6 +653,22 @@
     var time = lastCheckAt ? new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(lastCheckAt)) : "—";
     status.textContent = "每 5 分鐘自動檢查｜上次檢查 " + time;
   }
+  function renderSourceHealth(payload) {
+    var node = document.getElementById("source-health");
+    if (!node || !payload || !payload.summary) return;
+    var summary = payload.summary;
+    var checked = Number(summary.checked) || 0;
+    var success = Number(summary.success) || 0;
+    var empty = Number(summary.empty) || 0;
+    var errors = Number(summary.error) || 0;
+    if (!checked) {
+      node.textContent = "來源狀態：尚無檢查紀錄";
+      node.dataset.state = "unknown";
+      return;
+    }
+    node.textContent = "來源狀態：成功 " + success + "、無新項目 " + empty + (errors ? "、暫時失敗 " + errors : "、失敗 0") + "（共檢查 " + checked + " 項）";
+    node.dataset.state = errors ? (success ? "partial" : "error") : "success";
+  }
   function refreshAllData(isManual) {
     if (refreshInFlight) return Promise.resolve(false);
     refreshInFlight = true;
@@ -662,10 +678,11 @@
     return Promise.all([
       getJson("data/news.json"), optional("data/pla_activity.json"), optional("data/politicians_visit.json"),
       optional("data/cyber_cognitive.json"), optional("data/party_contact.json"), optional("data/factcheck.json"),
-      optional("data/politician_ranking.json")
+      optional("data/politician_ranking.json"), optional("data/source_health.json")
     ]).then(function (result) {
       lastCheckAt = Date.now();
       updateRefreshStatus();
+      if (result[7]) renderSourceHealth(result[7]);
       var newsPayload = result[0];
       var updated = String(newsPayload.updated_at || "");
       if (lastUpdatedAt && updated === lastUpdatedAt) return false;

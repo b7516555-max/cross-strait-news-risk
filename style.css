@@ -93,6 +93,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   text-decoration: none;
   white-space: nowrap;
 }
+.brand-copy { display: grid; gap: 2px; }
+.brand-copy strong { font-size: inherit; }
+.brand-copy small { color: var(--muted); font-size: 10px; font-weight: 600; }
 .brand-mark { display: block; flex: 0 0 44px; width: 44px; height: 44px; object-fit: contain; }
 .top-nav { display: flex; justify-content: center; align-items: center; gap: 4px; min-width: 0; }
 .top-nav a {
@@ -200,6 +203,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .refresh-now:hover { border-color: var(--teal); transform: translateY(-1px); }
 .refresh-now:disabled { opacity: .65; cursor: progress; transform: none; }
 .auto-refresh-status { color: var(--muted); font-size: 11px; line-height: 1.5; }
+.source-health { color: var(--muted); font-size: 11px; line-height: 1.5; }
+.source-health[data-state="success"] { color: #28745f; }
+.source-health[data-state="partial"] { color: #8a5a0a; }
+.source-health[data-state="error"] { color: var(--danger); }
+[data-theme="dark"] .source-health[data-state="success"] { color: #82d3b5; }
+[data-theme="dark"] .source-health[data-state="partial"] { color: #f2c46d; }
 [data-theme="dark"] .refresh-now { background: var(--surface); color: var(--ink); border-color: var(--line); }
 @media (max-width: 560px) {
   .freshness-row { gap: 7px; }

@@ -1,6 +1,12 @@
-# 赴中風險與兩岸資訊彙整平台
+# 紅色滲透資訊網
+
+**台灣國家安全與社會韌性觀測平台**  
+*Taiwan Security & Resilience Observatory*  
+看見威脅・辨識資訊・守護民主
 
 GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊 RSS、JSON 資料、首頁預渲染內容及 sitemap。
+
+本平台以公開資料、來源可追溯及同一事件盡量去重為原則。警覺不等於恐慌，公開交流不等於滲透，政黨立場不等於國安風險；新聞分類與統計只供查證參考，不用來判定個人或組織違法與否。
 
 ## 專案結構
 
@@ -8,18 +14,21 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 - `style.css`、`app.js`：響應式頁面、深色模式、搜尋/分類、政黨統計、去重摘要、18 則分頁、行前檢查清單與每週摘要互動。
 - `assets/`：本地新聞縮圖、1200×630 社群預覽 SVG 與瀏覽器 favicon。
 - `scripts/fetch_all.py`：RSS/XML 解析、分類、30 日去重保留、摘要/縮圖擷取、專區統計與 HTML 預渲染。
+- `config/sources.json`：目前爬蟲採用的 RSS 及 Google News 查詢清單；每筆包含啟用狀態、用途分類、逾時與備援註記。
 - `data/news.json`：主要新聞資料。
 - `data/pla_activity.json`：共機動態與公告文字中的數字及區域標籤。
 - `data/politicians_visit.json`：政治人物赴中公開接觸新聞與政黨標籤。
 - `data/cyber_cognitive.json`：資安攻擊與認知作戰報導。
 - `data/party_contact.json`：30 日內按政黨統計的去重報導數與各黨最新五則明細。
+- `data/source_health.json`：每次排程的來源檢查時間、成功/失敗狀態、筆數及錯誤類型；單一來源失敗不會阻斷其餘來源。
+- `data/archive/YYYY/MM/news.json`：首頁 30 日視窗以外的新聞按月份封存，避免每次更新直接丟棄既有紀錄。
 - `robots.txt`、`sitemap.xml`：搜尋引擎索引設定。
 
 首頁新聞區每次預設顯示 18 則，可逐批載入更多；同週摘要及時間線會以標題相似度合併同事件報導。`index.html` 的 `GENERATED_SECTIONS`、`WEEKLY_*`、`TIMELINE`、`PLA_*`、`PARTY_*`、`FRESHNESS` 標記是排程預渲染界線，請保留標記並在此檔與 Python 生成腳本同步調整。
 
 ## 資料來源與解讀
 
-腳本訂閱中央社、公視新聞網、自由時報 RSS、中央社官方 YouTube RSS，以及 Google News 的繁體中文搜尋 RSS。搜尋 RSS 項目保留連回原始來源的網址。單一來源錯誤會記錄後繼續；全部來源失敗或沒有新項目時，不以空資料覆寫歷史資料。保留發布日期在 30 天內的去重項目，最多 200 則。
+腳本訂閱中央社、公視新聞網、自由時報 RSS、中央社官方 YouTube RSS，以及 Google News 的繁體中文搜尋 RSS。搜尋 RSS 項目保留連回原始來源的網址。各 RSS 來源使用有限重試並行抓取，錯誤狀態寫入 `source_health.json`；單一來源錯誤會記錄後繼續。空更新或資料格式錯誤不會覆蓋既有有效資料。首頁保留發布日期在 30 天內的去重項目，最多 200 則，逾期項目會依年月封存。
 
 各政黨數字是已收錄公開報導的篇數，不是對接觸事件總量的完整調查。共機架次僅從 RSS 標題/摘要中可見的數字擷取；沒有明確數字會顯示「未提供」，不推定為零。自動標籤可能有誤，請查看原始報導及官方公告。爬蟲搜尋詞同時保留「赴中」和媒體常見的「赴陸」。
 

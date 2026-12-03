@@ -7,7 +7,9 @@ import difflib
 import email.utils
 import html
 import json
+import os
 import re
+import tempfile
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -19,26 +21,27 @@ BASE = "https://b7516555-max.github.io/cross-strait-news-risk/"
 PLACEHOLDER = "assets/news-placeholder.svg?v=20261202-2"
 MAX_AGE = dt.timedelta(days=30)
 MAX_ITEMS = 200
-NEWS_FEEDS = [
-    ("中央社", "https://feeds.feedburner.com/rsscna/mainland", "news"),
-    ("中央社", "https://feeds.feedburner.com/rsscna/politics", "news"),
-    ("公視新聞網", "https://news.pts.org.tw/xml/newsfeed.xml", "news"),
-    ("自由時報", "https://news.ltn.com.tw/rss/all.xml", "news"),
-    ("中央社影音", "https://www.youtube.com/feeds/videos.xml?channel_id=UC7ymKGCl6EVLh7z6sq7TBZA", "video"),
-]
-GOOGLE_NEWS_QUERIES = [
-    ("兩岸新聞搜尋", '赴中 OR 赴陸 OR 旅遊警示 OR 中國海關 OR 手機檢查 OR 統戰 OR 台商 OR 紅色滲透'),
-    ("政治人物赴中搜尋", '(立委 OR 議員 OR 縣市長 OR 黨主席 OR 秘書長 OR 訪問團 OR 政黨) (赴中 OR 赴陸 OR 訪問北京 OR 國台辦 OR 海峽論壇 OR 雙城論壇 OR 兩岸交流)'),
-    ("資安與認知作戰搜尋", '認知作戰 OR 網路攻擊 OR 網軍 OR 假訊息 OR 錯假訊息 OR 資安威脅 OR 駭客攻擊 OR 境外勢力操弄 OR 資訊戰 OR AI深偽 OR Deepfake OR 深偽 OR AI變造 OR 介選 OR 藍色天空1010'),
-    ("國防動態搜尋", 'site:mnd.gov.tw 共機 共艦 臺海周邊海空域動態'),
-    ("陸委會新聞稿搜尋", 'site:mac.gov.tw/news.aspx 兩岸 新聞稿'),
-    ("國家資通安全研究院搜尋", 'site:nics.nat.gov.tw 資安威脅 網路攻擊'),
-    ("調查局公開資訊搜尋", 'site:調查局.gov.tw 認知作戰 假訊息 資安'),
-    ("國安局公開資訊搜尋", 'site:nsb.gov.tw 資訊戰 境外勢力'),
-    ("台灣事實查核中心搜尋", 'site:tfc-taiwan.org.tw 假訊息 查核'),
-    ("MyGoPen查核搜尋", 'site:mygopen.com 假訊息 查核'),
-    ("事實查核與選前造謠搜尋", '"藍色天空1010" OR 深偽 OR Deepfake OR AI變造 OR 假訊息 OR 錯假訊息 OR 網軍 OR 介選 OR 認知作戰'),
-]
+SOURCE_HEALTH = []
+SOURCE_CONFIG_PATH = ROOT / "config" / "sources.json"
+def read_source_config():
+    """讀取版本控制的公開來源清單；檔案缺失時不猜測來源，使用空清單並記錄錯誤。"""
+    try:
+        config=json.loads(SOURCE_CONFIG_PATH.read_text(encoding="utf-8"))
+        if not isinstance(config,dict) or not isinstance(config.get("sources"),list):raise ValueError("sources must be a list")
+        feeds=[];queries=[];timeouts={}
+        for item in config["sources"]:
+            if not isinstance(item,dict) or not item.get("enabled",True):continue
+            if item.get("type")=="rss" and item.get("url"):
+                feeds.append((item.get("name") or item.get("id") or "公開來源",item["url"],item.get("media_type","news")))
+                timeouts[item.get("name") or item.get("id") or "公開來源"]=max(5,min(10,int(item.get("timeout_seconds",8))))
+            elif item.get("type")=="google_news" and item.get("query"):
+                queries.append((item.get("name") or item.get("id") or "公開搜尋",item["query"]))
+                timeouts[item.get("name") or item.get("id") or "公開搜尋"]=max(5,min(10,int(item.get("timeout_seconds",8))))
+        return feeds,queries,timeouts
+    except Exception as exc:
+        print("Source configuration unavailable:",type(exc).__name__,str(exc)[:160])
+        return [],[],{}
+NEWS_FEEDS, GOOGLE_NEWS_QUERIES, SOURCE_TIMEOUTS = read_source_config()
 KEYWORDS = {
  "旅遊與出差風險": ["赴中", "赴陸", "旅遊警示", "盤查", "留置", "海關", "邊境", "手機檢查", "失聯", "台胞證", "安全提醒"],
  "統戰與政策動態": ["統戰", "惠台", "反間諜法", "懲獨", "國台辦", "軍演", "灰色地帶", "交流團", "落地招待", "認知作戰", "共機", "共艦", "臺海周邊", "海空域動態"],
@@ -280,8 +283,10 @@ def fetch_tfc_factchecks(fetcher=None):
             body=get(feed_url)
             feed_rows=parse_feed(body,"台灣事實查核中心","news")
             feed_rows=[row for row in feed_rows if "tfc-taiwan.org.tw" in urllib.parse.urlsplit(row.get("url","" )).hostname.lower()]
+            SOURCE_HEALTH.append({"source":"台灣事實查核中心 RSS","url":feed_url,"checked_at":stamp(now()),"status":"success" if feed_rows else "empty","records":len(feed_rows)})
             if feed_rows:break
         except Exception as exc:
+            SOURCE_HEALTH.append({"source":"台灣事實查核中心 RSS","url":feed_url,"checked_at":stamp(now()),"status":"error","error":type(exc).__name__})
             print("TFC feed unavailable; trying next source:",type(exc).__name__)
     if feed_rows:
         def article_from_feed(row):
@@ -303,38 +308,98 @@ def fetch_tfc_factchecks(fetcher=None):
             except Exception:return None
         with concurrent.futures.ThreadPoolExecutor(max_workers=min(4,max(1,len(candidates[:12])))) as pool:
             results=[item for item in pool.map(article_from_list,candidates[:12]) if item]
+        SOURCE_HEALTH.append({"source":"台灣事實查核中心官網列表","url":TFC_BASE,"checked_at":stamp(now()),"status":"success" if results else "empty","records":len(results)})
         if results:return merge_factchecks([],results,True),True
     except Exception as exc:
+        SOURCE_HEALTH.append({"source":"台灣事實查核中心官網列表","url":TFC_BASE,"checked_at":stamp(now()),"status":"error","error":type(exc).__name__})
         print("TFC list unavailable; preserving existing records:",type(exc).__name__,str(exc)[:160])
     return [],False
 
 def fetch_all():
-    records=[]; successful=0
+    records=[]; successful=0; SOURCE_HEALTH.clear()
     sources=list(NEWS_FEEDS)
     for label,q in GOOGLE_NEWS_QUERIES:
         url="https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
         sources.append((label,url,"news"))
     def fetch_source(spec):
         source,url,kind=spec
-        try:
-            req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
-            with urllib.request.urlopen(req,timeout=8) as response:
-                return source,parse_feed(response.read(),source,kind),True
-        except Exception as e: print("Source unavailable; preserving existing records:",source,type(e).__name__,str(e)[:160])
-        return source,[],False
+        # 每來源最多重試 3 次；短暫 429/5xx 或網路抖動不影響其他來源。
+        last_error=None
+        for attempt in range(3):
+            try:
+                req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
+                with urllib.request.urlopen(req,timeout=SOURCE_TIMEOUTS.get(source,8)) as response:
+                    rows=parse_feed(response.read(),source,kind)
+                    return source,url,rows,True,None
+            except Exception as exc:
+                last_error=exc
+                if attempt<2:
+                    import time
+                    time.sleep(0.5*(2**attempt))
+        print("Source unavailable; preserving existing records:",source,type(last_error).__name__,str(last_error)[:160])
+        return source,url,[],False,type(last_error).__name__
     workers=min(8,max(1,len(sources)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
-        for _source,rows,ok in pool.map(fetch_source,sources):
+        for _source,url,rows,ok,error in pool.map(fetch_source,sources):
             records.extend(rows)
             successful+=int(ok)
+            SOURCE_HEALTH.append({"source":_source,"url":url,"checked_at":stamp(now()),"status":("success" if rows else "empty") if ok else "error","records":len(rows),**({"error":error} if error else {})})
     return records,successful
 
 def classify(text):
     scores=[(sum(w.lower() in text.lower() for w in words),cat) for cat,words in KEYWORDS.items()]
     scores.sort(reverse=True);return scores[0][1] if scores and scores[0][0]>0 else ""
 def load_json(name):
-    try:return json.loads((ROOT/"data"/name).read_text(encoding="utf-8")).get("data",[])
+    try:
+        payload=json.loads((ROOT/"data"/name).read_text(encoding="utf-8"))
+        if not isinstance(payload,dict) or not isinstance(payload.get("data"),list):
+            raise ValueError("Expected JSON object with a data array")
+        if any(not isinstance(row,dict) for row in payload["data"]):
+            raise ValueError("Expected every data entry to be an object")
+        return payload["data"]
     except Exception:return []
+
+def merge_special_records(old,new):
+    """次分類資料採 URL 合併；本次無符合項目或部分來源失敗時保留 30 日舊資料。"""
+    by={norm_url(row.get("url","")):row for row in (old or []) if norm_url(row.get("url",""))}
+    for row in new or []:
+        url=norm_url(row.get("url",""))
+        if url:
+            previous=by.get(url,{})
+            by[url]={**previous,**row,"url":url}
+    cutoff=now()-MAX_AGE
+    rows=[row for row in by.values() if (parse_date(row.get("published_at")) or parse_date(row.get("fetched_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc))>=cutoff]
+    rows.sort(key=lambda row:parse_date(row.get("published_at")) or parse_date(row.get("fetched_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    return rows[:MAX_ITEMS]
+
+def atomic_json(path,payload):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    fd,temp_path=tempfile.mkstemp(prefix=path.name+".",suffix=".tmp",dir=str(path.parent))
+    try:
+        with os.fdopen(fd,"w",encoding="utf-8") as handle:
+            json.dump(payload,handle,ensure_ascii=False,indent=2);handle.write("\n");handle.flush();os.fsync(handle.fileno())
+        os.replace(temp_path,path)
+    finally:
+        if os.path.exists(temp_path):os.unlink(temp_path)
+
+def archive_expired_news(rows):
+    """將超過首頁保留期的已收錄新聞按月封存；保留原始來源資料。"""
+    cutoff=now()-MAX_AGE
+    grouped={}
+    for row in rows or []:
+        published=parse_date(row.get("published_at"))
+        if not published or published>=cutoff:continue
+        grouped.setdefault(published.strftime("%Y/%m"),[]).append(row)
+    for month,items in grouped.items():
+        year,mon=month.split("/");path=ROOT/"data"/"archive"/year/mon/"news.json"
+        try:existing=json.loads(path.read_text(encoding="utf-8")).get("data",[])
+        except Exception:existing=[]
+        by={norm_url(item.get("url","")):item for item in existing if norm_url(item.get("url",""))}
+        for item in items:
+            url=norm_url(item.get("url",""))
+            if url:by[url]=item
+        archived=sorted(by.values(),key=lambda item:parse_date(item.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+        atomic_json(path,{"status":"success","month":month,"data":archived})
 def party_label(text):
     for name,label in (("國民黨","#國民黨"),("中國國民黨","#國民黨"),("民眾黨","#民眾黨"),("台灣民眾黨","#民眾黨"),("民進黨","#民進黨"),("民主進步黨","#民進黨")):
         if name in text:return label
@@ -428,8 +493,24 @@ def merge_records(old,new,successful):
     return rows[:MAX_ITEMS]
 
 def write_data(name,rows,updated):
-    p=ROOT/"data"/name;p.parent.mkdir(parents=True,exist_ok=True)
-    p.write_text(json.dumps({"status":"success","updated_at":updated,"data":rows},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    p=ROOT/"data"/name
+    if not isinstance(rows,list):raise ValueError("Expected a list for "+name)
+    valid=[row for row in (rows or []) if isinstance(row,dict)]
+    if rows and len(valid)!=len(rows):raise ValueError("Invalid row schema for "+name)
+    if p.exists():
+        try:
+            previous_payload=json.loads(p.read_text(encoding="utf-8"))
+            previous=previous_payload.get("data") if isinstance(previous_payload,dict) else None
+            if not isinstance(previous,list) or any(not isinstance(row,dict) for row in previous):
+                raise ValueError("Existing file has an invalid data schema")
+            if not valid and previous:
+                print("Empty update rejected; retaining prior records:",name,len(previous))
+                return
+        except Exception as exc:
+            # 損壞或未知格式的舊檔不應被一次抓取結果覆蓋。
+            print("Existing data file is invalid; retaining it:",name,type(exc).__name__)
+            return
+    atomic_json(p,{"status":"success","updated_at":updated,"data":valid})
 def esc(s):return html.escape(str(s or ""),quote=True)
 def title_key(value):
     value=html.unescape(str(value or "")).lower()
@@ -651,7 +732,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     s=replace_marker(s,"TIMELINE",timeline_markup(weekly))
     s=replace_marker(s,"FRESHNESS","資料更新時間："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
     schema={"@context":"https://schema.org","@graph":[
-        {"@type":"CollectionPage","url":BASE,"name":"赴中風險與兩岸資訊彙整平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
+        {"@type":"CollectionPage","url":BASE,"name":"紅色滲透資訊網｜台灣國家安全與社會韌性觀測平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":question,"acceptedAnswer":{"@type":"Answer","text":answer}} for question,answer in FAQ_ITEMS]},
         {"@type":"Dataset","name":"台海周邊共機與共艦公開動態彙整","description":"彙整公開來源所載台海周邊共機、共艦動態與統計欄位；數據只代表已收錄報導。","url":BASE+"#pla-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/pla_activity.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
         {"@type":"Dataset","name":"台灣各政黨與中國公開接觸報導統計","description":"依公開報導整理政黨與中國公開接觸事件；同一報導涉及多黨時可能分別計數。","url":BASE+"#party-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/party_contact.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
@@ -666,8 +747,13 @@ def update_sitemap(updated):
 def main():
     new,successful=fetch_all();updated=stamp(now())
     names=("news.json","pla_activity.json","politicians_visit.json","cyber_cognitive.json")
-    combined=merge_records(load_json(names[0]),new,successful)
-    pla,visits,cyber=make_special(combined)
+    previous_news=load_json(names[0])
+    archive_expired_news(previous_news)
+    combined=merge_records(previous_news,new,successful)
+    pla_new,visits_new,cyber_new=make_special(combined)
+    pla=merge_special_records(load_json(names[1]),pla_new)
+    visits=merge_special_records(load_json(names[2]),visits_new)
+    cyber=merge_special_records(load_json(names[3]),cyber_new)
     factcheck_new,factcheck_success=fetch_tfc_factchecks()
     if not factcheck_success or not factcheck_new:
         backup=fallback_factchecks(combined,cyber)
@@ -678,6 +764,8 @@ def main():
     ranking=build_politician_ranking(visits)
     write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
     write_data("factcheck.json",factchecks,updated);write_data("politician_ranking.json",ranking,updated)
+    source_status={"status":"success","updated_at":updated,"summary":{"checked":len(SOURCE_HEALTH),"success":sum(1 for row in SOURCE_HEALTH if row.get("status")=="success"),"empty":sum(1 for row in SOURCE_HEALTH if row.get("status")=="empty"),"error":sum(1 for row in SOURCE_HEALTH if row.get("status")=="error")},"data":SOURCE_HEALTH}
+    atomic_json(ROOT/"data"/"source_health.json",source_status)
     render_site(combined,pla,visits,cyber,factchecks,ranking,updated);update_sitemap(updated)
     print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking))
 if __name__=="__main__":main()
