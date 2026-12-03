@@ -30,7 +30,8 @@ for (const width of widths) {
     expect(await page.locator('html').getAttribute('data-theme')).not.toBe(before);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
     expect(overflow, `horizontal overflow at ${width}px`).toBe(false);
-    await page.screenshot({ path: testInfo.outputPath(`${testInfo.project.name}-${width}.png`), fullPage: true });
+    await page.locator('#security-dashboard-title').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: testInfo.outputPath(`${testInfo.project.name}-${width}.png`) });
     expect(errors).toEqual([]);
     expect(badResponses).toEqual([]);
   });

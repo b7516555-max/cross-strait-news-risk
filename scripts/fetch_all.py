@@ -136,8 +136,8 @@ class MetaParser(HTMLParser):
         if tag.lower()=="meta":
             k=(a.get("property") or a.get("name") or "").lower()
             if k=="og:image": self.image=a.get("content","")
-            if k in ("og:description","description") and not self.description: self.description=a.get("content","")
-            if k in ("article:published_time","datepublished","date") and not self.published_at:self.published_at=a.get("content","")
+            if k in ("og:description","description","dc.description") and not self.description: self.description=a.get("content","")
+            if k in ("article:published_time","datepublished","date","dc.date") and not self.published_at:self.published_at=a.get("content","")
         if tag.lower()=="title":self.in_title=True
         if tag.lower()=="p": self.p=True; self.buf=[]
     def handle_data(self,d):
@@ -253,7 +253,9 @@ def fetch_official_records():
             # 官方案件頁面的前段可能先出現導覽或摘要標題；保留完整內文供事件分類，
             # 並優先用正文摘要，避免只把標題當成案件說明。
             page_text=" ".join(parser.ps)
-            summary=clean_summary(page_text or parser.description)
+            # 海巡署部分頁面以 Dublin Core meta 提供正文，未使用一般 <p> 段落。
+            description=clean_summary(parser.description)
+            summary=description if len(parser.description)>150 else clean_summary(page_text or parser.description)
             if not summary:summary=clean_summary("官方公開頁面已更新，請開啟原始資料查閱完整內容與程序狀態。")
             publication=parse_date(parser.published_at)
             if not publication:
