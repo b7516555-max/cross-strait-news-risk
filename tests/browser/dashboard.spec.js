@@ -45,8 +45,8 @@ for (const width of widths) {
     expect(overflow, `horizontal overflow at ${width}px`).toBe(false);
     await page.locator('#security-dashboard-title').scrollIntoViewIfNeeded();
     await page.screenshot({ path: testInfo.outputPath(`${testInfo.project.name}-${width}.png`) });
+    expect(badResponses, `404 responses: ${JSON.stringify(badResponses)}`).toEqual([]);
     expect(errors).toEqual([]);
-    expect(badResponses).toEqual([]);
   });
 }
 
@@ -72,7 +72,7 @@ for (const [path, heading] of [
       await expect(page.locator('#source-list .source-row').first()).toBeVisible();
     }
     expect(await page.evaluate(()=>document.documentElement.scrollWidth>document.documentElement.clientWidth)).toBe(false);
-    expect(errors).toEqual([]);expect(bad).toEqual([]);
+    expect(bad, `404 responses for ${path}: ${JSON.stringify(bad)}`).toEqual([]);expect(errors).toEqual([]);
   });
 }
 

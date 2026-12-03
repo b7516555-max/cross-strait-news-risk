@@ -88,6 +88,14 @@ class Phase3Tests(unittest.TestCase):
             self.assertNotIn('<script>alert(1)</script>',page)
             self.assertIn('&lt;script&gt;',page)
             self.assertIn('https://example.org/source',page)
+            self.assertIn('<base href="../../">',page)
+
+    def test_generated_page_asset_base_stays_on_current_origin(self):
+        root_page=build.wrapper('測試','摘要','內容',build.BASE+'economy.html')
+        nested_page=build.wrapper('測試','摘要','內容',build.BASE+'reports/daily/2026-12-03.html')
+        self.assertIn('<base href="./">',root_page)
+        self.assertIn('<base href="../../../">',nested_page)
+        self.assertNotIn('<base href="https://',root_page)
 
     def test_csv_formula_guard_remains_present(self):
         source=(ROOT/'app.js').read_text()
