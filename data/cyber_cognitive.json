@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:03:08Z",
+  "updated_at": "2026-12-03T14:10:36Z",
   "data": [
     {
       "title": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 - 太報 TaiSounds",
@@ -12,7 +12,8 @@
       "media_type": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T14:10:36Z"
     },
     {
       "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活",
@@ -20,11 +21,12 @@
       "published_at": "2026-12-03T13:08:01Z",
       "source": "自由時報",
       "summary": "〔娛樂頻道／綜合報導〕匿名帳號「藍色天空1010」近日引發社群熱議，41歲女星蘿莉塔也因談及沈伯洋的私人生活遭炎上，事後發文解釋失言始末。醫師吳欣岱今（3）日有感發文，指出當未經…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/03/phpzZIqq8.jpg",
       "media_type": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T14:10:38Z"
     },
     {
       "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活 - 自由娛樂",
@@ -36,7 +38,8 @@
       "media_type": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T14:10:38Z"
     },
     {
       "title": "選舉期間警受理假訊息316案 移送188件、多集中FB與Threads",
@@ -171,6 +174,18 @@
       "risk_type": "認知作戰與錯假訊息"
     },
     {
+      "title": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBMnhuU2hfWEJidVZISGVoZmIxWGhJNWFlM2tMVHhwaTRYcW1LMF8tdWZWRnptSUoyekJFMlVMSmdqaG9ZWDVJa3VrR082Ym5mOTdJZFVfQVg",
+      "published_at": "2026-12-03T10:06:36Z",
+      "source": "Techritual",
+      "summary": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 Techritual",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T14:10:36Z",
+      "risk_type": "網路資安攻擊"
+    },
+    {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
       "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQYUl6LXJIRVlKVlZLeUQzc1BNZEtWNExuWWUzS01YT3FxeDFSZkwtaW9yNlkwa0VPNnl4U1lQdnZJYk5vd2JLeVNLMkZkM1daV2xWbmxJemIzU000YzVCamdURlVlZDNSTVdEWENqZWhYZnktaFBtby1LU0dDb0ZQdWxEa3JlWExOVXBqU3JrWE1HMzB0eTZucVlERC0tb1pqaFdUVWQtUjBsTGF6ODdBZVlrRVFNc2lZbUIyREJrUGstWElla2k0SDB3MWM5ZXBVQ2xoVHlLUDYxOTFrWHRfSU9EU2YzQmJIZGVtUC1sZFJ3SldYSHpGc3g0d1lhRm1qV2cyaGE2YzBhMnlnelVBbXJpUllQdUl6TDdWNU5xdVBVaGVPNkxvbHlDbzIxYm5FRC1zZnZjcFNRYjUzVmtzVVdPZzQ2NkhGTTg0WUNtTVJRUlhDX1JaVTlHemNZYnhjejlBVk9XWXhvSV9kQlo4a19pbEVUdENQTlVzQzdTaGJVQlQyRmpDVm0yOWRMcUpMQ3dheWFOUDRZMmFERXNyaXQ0eFJKQ0tnMWZpcGVyc0RNRVJQVnZBXy12MlZzbDdleDRCYnBya1dDaXU3bGdlelJram4tSEs3Ni1aVTNrenhMY0dGZ0NsN0toLUpDdVZyeXI2b1UwbDRWRlNMTWhxVFlVVW1EQjVPdlNwa1FvNUhuQWdKS1QtOVhoR1pOODM2NG1kRkpZVDV5NE9PQlBZWWdaZUR3Zw",
       "published_at": "2026-12-03T09:24:00Z",
@@ -180,6 +195,18 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T14:03:08Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQcGpMamswcV8xSjRKVkRxWFpLNlJrZmxyUHlQekQ4VjQtQlNrLXJlLW5SVkRyWTRQdWxjNlIyYnN1OHBjX19hMmI1dWZiNjREOU84LXk1MWx3d2lHcDFucGhaZTY5VEVaU3pOclJTcGtmWDJURU8teUp1T25SczdwYnVpbE9GWW5tZ3FsNHhhM3NfcGVWcFo3cENJNVZkMlgxM3EyOExKLVRyWXlGZjRTSHkxeW54eTdTZC1WeDBpNF9rVzNlSjZpU0NzZ01YNTdKNkdOcWpSeTBvUzh4cEo1VHpLOTVxckxWR25MbkJqTnlHTnptMEZWaHdiSGxEa1QyVGFrM3ZwVFJDUzRaeGpmbnFjUTVkcmNhdV9DRkpjNnlJdDdFcmcwUVNqajF1VmlOV0ZLVFhZNUN4R3lYWEo2SUdlRVUza192Y05fUTBRX2tFNHNXT2JzUEFvRTdZQ0N1dldCVFBwZmpQN190SGs5VjQxU3BqYnFqX251ekotd1hJdWgyTjdqdldfS1VRSWdPMFEyTVBUc2JETS1TSUtjMmZ3aTJiTTJWOVJXQWo2X2VhLUMzb0ltTVFleGdVQmJJWkRmdTlKWFNocWpVSVhhand1MmpKZjlMN2tsXzFxZnFULVNrUS02RXczYTVfRTNxZWtTRjEtSmQtM2VLSlVmaGM4b1BBMjlpSFA0SXlGYjlBUlR6MnRWVDlOd3JWbEExSGtmUVVjMmJUZC1rVXQ2dGFQU2d4QQ",
+      "published_at": "2026-12-03T09:24:00Z",
+      "source": "Facebook",
+      "summary": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） Facebook",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T14:10:36Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
