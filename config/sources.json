@@ -155,6 +155,33 @@
       "category": "factcheck",
       "enabled": true,
       "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-judicial-national-security",
+      "name": "司法院國安案件公開資訊搜尋",
+      "type": "google_news",
+      "query": "site:judicial.gov.tw 國家安全法 OR 共諜 判決",
+      "category": "national-security",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-prosecutors-national-security",
+      "name": "檢察機關國安案件公開資訊搜尋",
+      "type": "google_news",
+      "query": "site:moj.gov.tw 共諜 OR 國安法 起訴",
+      "category": "national-security",
+      "enabled": true,
+      "timeout_seconds": 8
+    },
+    {
+      "id": "google-news-coast-guard-maritime",
+      "name": "海巡署海域安全公開資訊搜尋",
+      "type": "google_news",
+      "query": "site:cga.gov.tw 中國海警 OR 金門 OR 海纜 OR 海上民兵",
+      "category": "maritime",
+      "enabled": true,
+      "timeout_seconds": 8
     }
   ]
 }

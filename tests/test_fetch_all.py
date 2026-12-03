@@ -19,7 +19,7 @@ SPEC.loader.exec_module(fetch_all)
 class FetchPipelineTests(unittest.TestCase):
     def test_config_contains_existing_feed_and_search_sources(self):
         self.assertGreaterEqual(len(fetch_all.NEWS_FEEDS), 4)
-        self.assertGreaterEqual(len(fetch_all.GOOGLE_NEWS_QUERIES), 10)
+        self.assertGreaterEqual(len(fetch_all.GOOGLE_NEWS_QUERIES), 13)
         self.assertTrue(all(5 <= timeout <= 10 for timeout in fetch_all.SOURCE_TIMEOUTS.values()))
 
     def test_url_normalization_removes_tracking_parameters(self):
@@ -116,6 +116,16 @@ class FetchPipelineTests(unittest.TestCase):
         merged = fetch_all.merge_event_records([previous],[refreshed])
         self.assertEqual(len(merged),1)
         self.assertEqual(merged[0]["summary"],refreshed["summary"])
+
+    def test_existing_duplicate_event_rows_are_collapsed(self):
+        event = {"id":"evt_same","title":"海域事件","category":"海域安全","event_date":"2026-11-09T00:00:00Z","published_at":"2026-11-09T00:00:00Z","summary":"事件摘要","sources":[{"name":"來源","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"last_updated_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
+        self.assertEqual(len(fetch_all.merge_event_records([event,event],[])),1)
+
+    def test_dc_metadata_has_priority_over_generic_meta(self):
+        parser=fetch_all.MetaParser()
+        parser.feed('<html><head><meta property="og:description" content="網站介紹"><meta name="DC.Description" content="海巡署公開事件說明，包含足夠長的完整正文內容。"><meta name="DC.Date" content="2026-11-09 00:00:00.0"></head></html>')
+        self.assertIn("完整正文",parser.description)
+        self.assertEqual(parser.published_at,"2026-11-09 00:00:00.0")
 
     def test_event_schema_rejects_invalid_evidence_and_sources(self):
         valid = {"id":"evt_test","title":"公開事件","category":"國安案件","sources":[{"name":"來源","url":"https://example.org/a"}],"evidence_level":"C","verification_status":"待查證","attribution_status":"未確認","judicial_status":"偵查中"}

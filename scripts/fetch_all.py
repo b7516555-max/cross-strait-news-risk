@@ -136,8 +136,8 @@ class MetaParser(HTMLParser):
         if tag.lower()=="meta":
             k=(a.get("property") or a.get("name") or "").lower()
             if k=="og:image": self.image=a.get("content","")
-            if k in ("og:description","description","dc.description") and not self.description: self.description=a.get("content","")
-            if k in ("article:published_time","datepublished","date","dc.date") and not self.published_at:self.published_at=a.get("content","")
+            if k=="dc.description" or (k in ("og:description","description") and not self.description): self.description=a.get("content","")
+            if k=="dc.date" or (k in ("article:published_time","datepublished","date") and not self.published_at):self.published_at=a.get("content","")
         if tag.lower()=="title":self.in_title=True
         if tag.lower()=="p": self.p=True; self.buf=[]
     def handle_data(self,d):
@@ -688,7 +688,19 @@ def merge_event_records(old,new):
     """依事件識別及標題相似度跨媒體合併，保留首次收錄與更正紀錄。"""
     merged=[]
     for item in old or []:
-        if isinstance(item,dict):merged.append(dict(item))
+        if not isinstance(item,dict):continue
+        prior=next((x for x in merged if same_public_event(x,item)),None)
+        if not prior:
+            merged.append(dict(item));continue
+        prior_sources=prior.get("sources",[]);urls={norm_url(x.get("url","")) for x in prior_sources if isinstance(x,dict)}
+        for source in item.get("sources",[]):
+            url=norm_url(source.get("url","")) if isinstance(source,dict) else ""
+            if url and url not in urls:prior_sources.append(source);urls.add(url)
+        old_time=parse_date(prior.get("last_updated_at"));item_time=parse_date(item.get("last_updated_at"))
+        if item_time and (not old_time or item_time>old_time):
+            prior.update({k:v for k,v in item.items() if k not in ("sources","first_seen_at","corrections")})
+        prior["sources"]=prior_sources
+        prior["first_seen_at"]=min(filter(None,[prior.get("first_seen_at"),item.get("first_seen_at")]),key=lambda x:parse_date(x) or dt.datetime.max.replace(tzinfo=dt.timezone.utc),default=None)
     for item in new or []:
         prior=next((x for x in merged if same_public_event(x,item)),None)
         if not prior:
