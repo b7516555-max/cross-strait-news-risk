@@ -177,6 +177,35 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   font-weight: 700;
 }
 .freshness::before { width: 8px; height: 8px; border-radius: 50%; background: #32846c; content: ""; }
+.freshness-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.refresh-now {
+  min-height: 32px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color .18s ease, background .18s ease, transform .18s ease;
+}
+.refresh-now:hover { border-color: var(--teal); transform: translateY(-1px); }
+.refresh-now:disabled { opacity: .65; cursor: progress; transform: none; }
+.auto-refresh-status { color: var(--muted); font-size: 11px; line-height: 1.5; }
+[data-theme="dark"] .refresh-now { background: var(--surface); color: var(--ink); border-color: var(--line); }
+@media (max-width: 560px) {
+  .freshness-row { gap: 7px; }
+  .freshness { max-width: calc(100% - 94px); }
+  .auto-refresh-status { flex-basis: 100%; padding-left: 3px; }
+}
 
 .defense-card {
   position: relative;

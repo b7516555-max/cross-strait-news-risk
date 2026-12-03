@@ -6,6 +6,17 @@
   var query = "";
   var allNews = [];
   var partyData = [];
+  var plaPayload = null;
+  var visitsPayload = null;
+  var cyberPayload = null;
+  var factcheckPayload = null;
+  var partyLoaded = false;
+  var partyContactFilter = "";
+  var rankingPayload = null;
+  var rankingFilter = "全部";
+  var lastUpdatedAt = "";
+  var lastCheckAt = 0;
+  var refreshInFlight = false;
   var visibleLimit = 18;
   var pageSize = 18;
   var fallbackImage = "assets/news-placeholder.svg?v=20261202-2";
@@ -112,6 +123,7 @@
   function card(item) {
     var article = el("article", "card");
     article.dataset.category = item.category;
+    article.dataset.url = safeUrl(item.url);
     article.dataset.search = (item.title + " " + item.source).toLocaleLowerCase();
     var badges = el("div", "badges");
     badges.appendChild(el("span", "media-tag", item.media_type === "video" ? "影音" : "新聞"));
@@ -195,9 +207,23 @@
     var grid = section && section.querySelector(".grid");
     if (!grid) return;
     var unique = uniqueItems(items);
+    var playing = {};
+    Array.prototype.forEach.call(grid.querySelectorAll(".card .imagebox iframe"), function (frame) {
+      var cardNode = frame.closest(".card");
+      if (cardNode && cardNode.dataset.url) playing[cardNode.dataset.url] = cardNode;
+    });
     grid.textContent = "";
-    if (!unique.length) { grid.appendChild(emptyMessage("找不到符合篩選條件的報導。")); return; }
-    unique.forEach(function (item) { grid.appendChild(card(item)); });
+    if (!unique.length) {
+      grid.appendChild(emptyMessage("找不到符合篩選條件的報導。"));
+      Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
+      return;
+    }
+    unique.forEach(function (item) {
+      var url = safeUrl(item.url);
+      if (url && playing[url]) { grid.appendChild(playing[url]); delete playing[url]; }
+      else grid.appendChild(card(item));
+    });
+    Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
   }
   function updateFilterCounts() {
     var counts = { "全部": allNews.length };
@@ -217,12 +243,23 @@
       return (selected === "全部" || item.category === selected) && (item.title + " " + item.source).toLocaleLowerCase().indexOf(query) >= 0;
     });
     var unique = uniqueItems(matched);
+    var playing = {};
+    Array.prototype.forEach.call(grid.querySelectorAll(".card .imagebox iframe"), function (frame) {
+      var cardNode = frame.closest(".card");
+      if (cardNode && cardNode.dataset.url) playing[cardNode.dataset.url] = cardNode;
+    });
     grid.textContent = "";
     if (!unique.length) {
       grid.appendChild(emptyMessage(query ? "找不到符合關鍵字的報導。" : "找不到符合篩選條件的報導。"));
+      Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
     } else {
-      unique.slice(0, visibleLimit).forEach(function (item) { grid.appendChild(card(item)); });
+      unique.slice(0, visibleLimit).forEach(function (item) {
+        var url = safeUrl(item.url);
+        if (url && playing[url]) { grid.appendChild(playing[url]); delete playing[url]; }
+        else grid.appendChild(card(item));
+      });
     }
+    Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
     var more = document.getElementById("load-more");
     if (more) {
       var remaining = Math.max(0, unique.length - visibleLimit);
@@ -261,7 +298,7 @@
       track.appendChild(fill);
       row.appendChild(track);
       row.appendChild(el("span", "bar-count", count + " 則"));
-      row.addEventListener("click", function () { renderBars(party.key); });
+      row.addEventListener("click", function () { partyContactFilter = party.key; renderBars(partyContactFilter); });
       chart.appendChild(row);
     });
     var events = [];
@@ -377,16 +414,19 @@
     var reportNode = document.getElementById("hero-reports-7d");
     if (reportNode) reportNode.textContent = String(reports.length);
 
-    var rows = (plaData && plaData.data) || [];
-    var indicators = rows.length ? (rows[0].indicators || {}) : {};
-    var aircraft = indicators.aircraft == null ? "—" : String(indicators.aircraft);
-    var ships = indicators.ships == null ? "—" : String(indicators.ships);
-    var plaNode = document.getElementById("hero-pla");
-    if (plaNode) plaNode.textContent = aircraft + " / " + ships;
-
-    var partyTotal = (partyStats || []).reduce(function (total, entry) { return total + (Number(entry.count) || 0); }, 0);
-    var partyNode = document.getElementById("hero-party-count");
-    if (partyNode) partyNode.textContent = String(partyTotal);
+    if (plaData) {
+      var rows = plaData.data || [];
+      var indicators = rows.length ? (rows[0].indicators || {}) : {};
+      var aircraft = indicators.aircraft == null ? "—" : String(indicators.aircraft);
+      var ships = indicators.ships == null ? "—" : String(indicators.ships);
+      var plaNode = document.getElementById("hero-pla");
+      if (plaNode) plaNode.textContent = aircraft + " / " + ships;
+    }
+    if (partyStats) {
+      var partyTotal = partyStats.reduce(function (total, entry) { return total + (Number(entry.count) || 0); }, 0);
+      var partyNode = document.getElementById("hero-party-count");
+      if (partyNode) partyNode.textContent = String(partyTotal);
+    }
   }
   function renderWeekly(rows) {
     var summary = document.getElementById("weekly-summary");
@@ -526,7 +566,8 @@
     if (!rows.length) host.appendChild(el("p", "empty", "目前沒有符合此政黨篩選條件的人物。"));
   }
   function getJson(path) {
-    return fetch(path, { cache: "no-store" }).then(function (response) {
+    var separator = path.indexOf("?") >= 0 ? "&" : "?";
+    return fetch(path + separator + "_t=" + Date.now(), { cache: "no-store" }).then(function (response) {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
     });
@@ -586,39 +627,95 @@
     var search = document.getElementById("search");
     if (search) search.addEventListener("input", function (event) { query = event.target.value.trim().toLocaleLowerCase(); visibleLimit = pageSize; renderNews(); });
     var resetParty = document.getElementById("party-reset");
-    if (resetParty) resetParty.addEventListener("click", function () { renderBars(""); });
+    if (resetParty) resetParty.addEventListener("click", function () { partyContactFilter = ""; renderBars(partyContactFilter); });
     var loadMore = document.getElementById("load-more");
     if (loadMore) loadMore.addEventListener("click", function () { visibleLimit += pageSize; renderNews(); });
-    var rankingPayload = null;
     var rankingFilters = document.getElementById("ranking-party-filters");
     if (rankingFilters) rankingFilters.addEventListener("click", function (event) {
       var button = event.target.closest("button[data-ranking-party]");
       if (!button || !rankingPayload) return;
+      rankingFilter = button.dataset.rankingParty;
       Array.prototype.forEach.call(rankingFilters.querySelectorAll("button[data-ranking-party]"), function (node) { node.classList.toggle("is-active", node === button); node.setAttribute("aria-pressed", node === button ? "true" : "false"); });
-      renderRanking(rankingPayload, button.dataset.rankingParty);
+      renderRanking(rankingPayload, rankingFilter);
     });
+    var refreshButton = document.getElementById("refresh-now");
+    if (refreshButton) refreshButton.addEventListener("click", function () { refreshAllData(true); });
+    refreshAllData(false);
+    window.setInterval(function () { refreshAllData(false); }, 300000);
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden && Date.now() - lastCheckAt >= 300000) refreshAllData(false);
+    });
+  }
+
+  function updateRefreshStatus() {
+    var status = document.getElementById("auto-refresh-status");
+    if (!status) return;
+    var time = lastCheckAt ? new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(lastCheckAt)) : "—";
+    status.textContent = "每 5 分鐘自動檢查｜上次檢查 " + time;
+  }
+  function refreshAllData(isManual) {
+    if (refreshInFlight) return Promise.resolve(false);
+    refreshInFlight = true;
+    var button = document.getElementById("refresh-now");
+    if (button) { button.disabled = true; button.setAttribute("aria-busy", "true"); }
     function optional(path) { return getJson(path).catch(function () { return null; }); }
-    Promise.all([getJson("data/news.json"), getJson("data/pla_activity.json"), getJson("data/politicians_visit.json"), getJson("data/cyber_cognitive.json"), getJson("data/party_contact.json"), optional("data/factcheck.json"), optional("data/politician_ranking.json")]).then(function (result) {
-      allNews = uniqueItems(result[0].data || []);
+    return Promise.all([
+      getJson("data/news.json"), optional("data/pla_activity.json"), optional("data/politicians_visit.json"),
+      optional("data/cyber_cognitive.json"), optional("data/party_contact.json"), optional("data/factcheck.json"),
+      optional("data/politician_ranking.json")
+    ]).then(function (result) {
+      lastCheckAt = Date.now();
+      updateRefreshStatus();
+      var newsPayload = result[0];
+      var updated = String(newsPayload.updated_at || "");
+      if (lastUpdatedAt && updated === lastUpdatedAt) return false;
+      lastUpdatedAt = updated;
+      allNews = uniqueItems(newsPayload.data || []);
       renderNews();
-      showPla(result[1]);
-      renderGrid("pla-news", (result[1].data || []).map(normalize));
-      renderGrid("visit-news", (result[2].data || []).map(normalize));
-      renderGrid("cyber-news", (result[3].data || []).map(normalize));
-      partyData = result[4].data || [];
-      renderBars("");
-      renderHeroStats(allNews, result[1], partyData);
+      if (result[1]) plaPayload = result[1];
+      if (result[2]) visitsPayload = result[2];
+      if (result[3]) cyberPayload = result[3];
+      if (result[5]) factcheckPayload = result[5];
+      if (plaPayload) {
+        showPla(plaPayload);
+        renderGrid("pla-news", (plaPayload.data || []).map(normalize));
+      }
+      if (visitsPayload) renderGrid("visit-news", (visitsPayload.data || []).map(normalize));
+      if (cyberPayload) renderGrid("cyber-news", (cyberPayload.data || []).map(normalize));
+      if (result[4] && Array.isArray(result[4].data)) { partyData = result[4].data; partyLoaded = true; }
+      if (partyLoaded) renderBars(partyContactFilter);
+      renderHeroStats(allNews, plaPayload, partyLoaded ? partyData : null);
       renderWeekly(allNews);
-      if (result[5]) renderFactChecks(result[5]);
-      if (result[6]) { rankingPayload = result[6]; renderRanking(rankingPayload, "全部"); }
-      var updated = result[0].updated_at;
+      if (factcheckPayload) renderFactChecks(factcheckPayload);
+      if (result[6]) rankingPayload = result[6];
+      if (rankingPayload) {
+        renderRanking(rankingPayload, rankingFilter);
+        var rankingFilters = document.getElementById("ranking-party-filters");
+        if (rankingFilters) Array.prototype.forEach.call(rankingFilters.querySelectorAll("button[data-ranking-party]"), function (node) {
+          var active = node.dataset.rankingParty === rankingFilter;
+          node.classList.toggle("is-active", active); node.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+      }
       var freshness = document.getElementById("freshness");
-      if (updated && freshness) freshness.textContent = "資料更新：" + fmt(updated);
+      if (updated && freshness) freshness.textContent = "資料更新時間：" + fmt(updated);
       var footerUpdated = document.getElementById("updated-at");
       if (updated && footerUpdated) footerUpdated.textContent = "資料更新：" + fmt(updated);
+      updateRefreshStatus();
+      return true;
     }).catch(function () {
+      lastCheckAt = Date.now();
+      updateRefreshStatus();
       var freshness = document.getElementById("freshness");
-      if (freshness) freshness.textContent = "資料更新狀態：無法連線，顯示頁面預先收錄資料";
+      if (freshness && !lastUpdatedAt) freshness.textContent = "資料更新狀態：連線失敗，顯示預先收錄資料";
+      return false;
+    }).then(function (changed) {
+      if (button) { button.disabled = false; button.removeAttribute("aria-busy"); }
+      refreshInFlight = false;
+      return changed;
+    }, function (error) {
+      if (button) { button.disabled = false; button.removeAttribute("aria-busy"); }
+      refreshInFlight = false;
+      throw error;
     });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);

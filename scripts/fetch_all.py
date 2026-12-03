@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """公開資訊摘要管線：更新新聞、軍事動態、政治人物赴中與資安/認知作戰資料。"""
 import datetime as dt
+import concurrent.futures
 import difflib
 import email.utils
 import html
@@ -131,7 +132,7 @@ class MetaParser(HTMLParser):
             self.p=False
 def page_meta(url):
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
-    with urllib.request.urlopen(req,timeout=5) as r:
+    with urllib.request.urlopen(req,timeout=8) as r:
         p=MetaParser();p.feed(r.read(350000).decode("utf-8","replace"));return p.image,p.description or (p.ps[0] if p.ps else "")
 
 def parse_feed(body, source, media):
@@ -206,7 +207,7 @@ class TFCArticleParser(HTMLParser):
             if text:self.paragraphs.append(text)
             self.in_p=False
 
-def fetch_url(url, timeout=12):
+def fetch_url(url, timeout=8):
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
     with urllib.request.urlopen(req,timeout=timeout) as response:
         return response.read(1_500_000).decode("utf-8","replace")
@@ -258,10 +259,11 @@ def fetch_tfc_factchecks(fetcher=None):
         except Exception as exc:
             print("TFC feed unavailable; trying next source:",type(exc).__name__)
     if feed_rows:
-        results=[]
-        for row in feed_rows[:12]:
-            try:results.append(make_factcheck(row,get(row["url"])))
-            except Exception:results.append(make_factcheck(row))
+        def article_from_feed(row):
+            try:return make_factcheck(row,get(row["url"]))
+            except Exception:return make_factcheck(row)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(4,max(1,len(feed_rows[:12])))) as pool:
+            results=list(pool.map(article_from_feed,feed_rows[:12]))
         return merge_factchecks([],results,True),True
     try:
         listing=get(TFC_BASE)
@@ -271,10 +273,11 @@ def fetch_tfc_factchecks(fetcher=None):
             url=norm_url(link["url"])
             if url and url not in seen:
                 seen.add(url);candidates.append({"title":link["title"],"url":url,"source":"台灣事實查核中心","published_at":stamp(now()),"summary":"","thumbnail_url":""})
-        results=[]
-        for item in candidates[:12]:
-            try:results.append(make_factcheck(item,get(item["url"])))
-            except Exception:continue
+        def article_from_list(item):
+            try:return make_factcheck(item,get(item["url"]))
+            except Exception:return None
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(4,max(1,len(candidates[:12])))) as pool:
+            results=[item for item in pool.map(article_from_list,candidates[:12]) if item]
         if results:return merge_factchecks([],results,True),True
     except Exception as exc:
         print("TFC list unavailable; preserving existing records:",type(exc).__name__,str(exc)[:160])
@@ -286,12 +289,19 @@ def fetch_all():
     for label,q in GOOGLE_NEWS_QUERIES:
         url="https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
         sources.append((label,url,"news"))
-    for source,url,kind in sources:
+    def fetch_source(spec):
+        source,url,kind=spec
         try:
             req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
-            with urllib.request.urlopen(req,timeout=12) as response: records.extend(parse_feed(response.read(),source,kind))
-            successful+=1
+            with urllib.request.urlopen(req,timeout=8) as response:
+                return source,parse_feed(response.read(),source,kind),True
         except Exception as e: print("Source unavailable; preserving existing records:",source,type(e).__name__,str(e)[:160])
+        return source,[],False
+    workers=min(8,max(1,len(sources)))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        for _source,rows,ok in pool.map(fetch_source,sources):
+            records.extend(rows)
+            successful+=int(ok)
     return records,successful
 
 def classify(text):
@@ -363,7 +373,7 @@ def merge_records(old,new,successful):
         if prev:
             x["summary"]=x.get("summary") or prev.get("summary","");x["thumbnail_url"]=x.get("thumbnail_url") or prev.get("thumbnail_url","");x["fetched_at"]=prev.get("fetched_at",fetched)
         by[x["url"]]=x
-    cutoff=now()-MAX_AGE; rows=[]; enrichment_attempts=0
+    cutoff=now()-MAX_AGE; rows=[]; enrichment=[]
     for x in by.values():
         if "placehold.co" in str(x.get("thumbnail_url", "")) or "assets/news-placeholder.svg" in str(x.get("thumbnail_url", "")):
             x["thumbnail_url"]=PLACEHOLDER
@@ -371,15 +381,18 @@ def merge_records(old,new,successful):
         if d and d>=cutoff:
             x["thumbnail_url"]=x.get("thumbnail_url") or PLACEHOLDER
             last_enriched=parse_date(x.get("last_enriched_at"))
-            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)) and enrichment_attempts<12:
-                enrichment_attempts+=1
-                try:
-                    im,desc=page_meta(x["url"])
-                    if x["thumbnail_url"]==PLACEHOLDER and im:x["thumbnail_url"]=im
-                    if not x.get("summary"):x["summary"]=clean_summary(desc)
-                except Exception:pass
-                x["last_enriched_at"]=stamp(now())
+            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)) and len(enrichment)<12:
+                enrichment.append(x)
             if x.get("category"):rows.append(x)
+    def enrich(item):
+        try:return item,page_meta(item["url"]),None
+        except Exception as exc:return item,("", ""),exc
+    if enrichment:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(4,len(enrichment))) as pool:
+            for item,(image,description),_error in pool.map(enrich,enrichment):
+                if item["thumbnail_url"]==PLACEHOLDER and image:item["thumbnail_url"]=image
+                if not item.get("summary"):item["summary"]=clean_summary(description)
+                item["last_enriched_at"]=stamp(now())
     rows.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
     return rows[:MAX_ITEMS]
 
@@ -605,7 +618,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     weekly=recent_public_items(news,7);weekly_text,weekly_cards=weekly_markup(weekly)
     s=replace_marker(s,"WEEKLY_SUMMARY",esc(weekly_text));s=replace_marker(s,"WEEKLY_HIGHLIGHTS",weekly_cards)
     s=replace_marker(s,"TIMELINE",timeline_markup(weekly))
-    s=replace_marker(s,"FRESHNESS","資料更新："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
+    s=replace_marker(s,"FRESHNESS","資料更新時間："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
     schema={"@context":"https://schema.org","@graph":[
         {"@type":"CollectionPage","url":BASE,"name":"赴中風險與兩岸資訊彙整平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":question,"acceptedAnswer":{"@type":"Answer","text":answer}} for question,answer in FAQ_ITEMS]},
