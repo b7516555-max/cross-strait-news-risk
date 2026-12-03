@@ -484,15 +484,15 @@
       var content = el("div", "factcheck-content");
       content.appendChild(el("h4", "", "網傳說法"));
       content.appendChild(el("p", "", item.claim || "原文未能擷取獨立的網傳說法摘要，請查看完整查核報告。"));
-      content.appendChild(el("h4", "", "查核中心說明"));
-      var explanation = String(item.explanation || "請至原始查核報告閱讀說明。").replace(/。?來源：台灣事實查核中心$/, "");
+      content.appendChild(el("h4", "", "查核／報導說明"));
+      var explanation = String(item.explanation || "請至原始報導閱讀說明。").replace(/。?來源：[^。]+$/, "");
       content.appendChild(el("p", "", explanation));
       article.appendChild(content);
       var footer = el("div", "factcheck-footer");
       footer.appendChild(el("span", "", item.source || "台灣事實查核中心"));
       var link = safeUrl(item.url);
       if (link) {
-        var read = el("a", "read", "查看查核中心全文 ↗");
+        var read = el("a", "read", "查看原始報導 ↗");
         read.href = link; read.target = "_blank"; read.rel = "noopener noreferrer";
         footer.appendChild(read);
       }
