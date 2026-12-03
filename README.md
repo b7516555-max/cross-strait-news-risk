@@ -21,10 +21,20 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 - `data/cyber_cognitive.json`：資安攻擊與認知作戰報導。
 - `data/party_contact.json`：30 日內按政黨統計的去重報導數與各黨最新五則明細。
 - `data/source_health.json`：每次排程的來源檢查時間、成功/失敗狀態、筆數及錯誤類型；單一來源失敗不會阻斷其餘來源。
+- `data/source_audit.json`：來源網域、RSS/XML 解析、搜尋結果發布者、robots 端點及拒收數抽查；每週排程與手動工作流程更新。條款授權仍須依來源政策人工確認。
+- `data/events.json`：統一事件資料；國安、海域、軍事、經濟、交流、資安與查核分類依事件資料及原始來源收錄。
+- `data/national_security.json`、`data/maritime.json`：可驗證的公開案件／海域事件登錄，保存司法狀態或歸因狀態。現有歷史筆數有限，不代表事件總量。
+- `data/pla_history.json`：國防部公開報告的月資料及獨立期間累計數據；月份缺漏不補零，艦艇月平均不得解讀為艘次或與飛機架次合併。
+- `data/economy.json`、`data/legal_warfare.json`、`data/international.json`、`data/exchange_events.json`：經濟措施、法律文件、國際公開立場與公開交流活動資料。
+- `data/cybersecurity.json`、`data/information_operations.json`：嚴格依事件證據分流；一般假訊息不等於資訊操弄，資安事件不在缺少證據時歸因。
+- `data/event_classification_review.json`：舊資料重新分類與退出事件統計的理由；原新聞及事件永久網址保留。
+- `events/{event-id}/index.html`、`reports/{daily,weekly,monthly}/`：永久事件詳情與確定性摘要頁。
 - `data/archive/YYYY/MM/news.json`：首頁 30 日視窗以外的新聞按月份封存，避免每次更新直接丟棄既有紀錄。
 - `robots.txt`、`sitemap.xml`：搜尋引擎索引設定。
 
 首頁新聞區每次預設顯示 18 則，可逐批載入更多；同週摘要及時間線會以標題相似度合併同事件報導。`index.html` 的 `GENERATED_SECTIONS`、`WEEKLY_*`、`TIMELINE`、`PLA_*`、`PARTY_*`、`FRESHNESS` 標記是排程預渲染界線，請保留標記並在此檔與 Python 生成腳本同步調整。
+
+第三階段目前在 `phase3/full-observatory` 開發分支；新增專區與摘要由 `scripts/build_observatory.py` 靜態產生。`scripts/backfill_military.py` 只寫 `data/pla_history.json`，不覆寫每日軍事動態；來源稽核由 `.github/workflows/source-audit.yml` 每週及手動執行。正式站仍以 main 部署，第三階段須待 PR、Ubuntu 瀏覽器測試及資料檢查完成後才合併。
 
 ## 資料來源與解讀
 

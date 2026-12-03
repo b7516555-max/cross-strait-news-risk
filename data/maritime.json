@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:47:05Z",
   "data": [
     {
       "id": "evt_ffab5d13addc6d4a",
@@ -27,7 +27,7 @@
       "corrections": []
     },
     {
-      "id": "evt_110f793ceedd1759",
+      "id": "cga-2026-kinmen-latest",
       "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
       "category": "海域安全",
       "subcategory": "",
@@ -42,13 +42,14 @@
         }
       ],
       "evidence_level": "A",
-      "verification_status": "官方公開資料",
-      "attribution_status": "來源有明確記載",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     }
   ]
 }

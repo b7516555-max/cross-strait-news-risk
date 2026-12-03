@@ -1,0 +1,37 @@
+name: 手動更新國防部歷史月統計
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 輸入 BACKFILL 以更新官方月資料檔
+        required: true
+        type: string
+concurrency:
+  group: public-news-update-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  backfill:
+    if: inputs.confirm == 'BACKFILL'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 重建已由官方報告核對的月統計
+        run: python scripts/backfill_military.py
+      - name: 檢查 JSON 格式與缺漏口徑
+        run: python -c "import json; p=json.load(open('data/pla_history.json')); assert p['data'] and p['coverage']['valid_months'] == len(p['data']); assert all(r['aircraft_sorties'] >= 0 for r in p['data'])"
+      - name: 僅提交歷史軍事統計檔
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pla_history.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh verified official PLA monthly history"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

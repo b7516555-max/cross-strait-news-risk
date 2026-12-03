@@ -5,10 +5,14 @@ on:
     - cron: '*/5 * * * *'
   workflow_dispatch:
   push:
-    branches: [main, 'phase2/**']
+    branches: [main, 'phase2/**', 'phase3/**']
     paths:
       - 'scripts/fetch_all.py'
+      - 'scripts/refresh_domain_data.py'
+      - 'scripts/build_observatory.py'
+      - 'scripts/backfill_military.py'
       - 'config/**'
+      - 'data/event.schema.json'
       - '.github/workflows/update-news.yml'
 
 concurrency:
@@ -39,7 +43,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ index.html sitemap.xml
+          git add data/ index.html sitemap.xml events/ reports/ economy.html legal-warfare.html cybersecurity.html exchanges.html international.html knowledge.html reports.html
           if git diff --cached --quiet; then
             echo "資料未變更，略過提交。"
           else

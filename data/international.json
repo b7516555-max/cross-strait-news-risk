@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "data": [
+    {
+      "id":"international-japan-taiwan-strait-statement-2025",
+      "title":"日本外務省公開台海和平穩定相關聲明",
+      "category":"國際台海情勢","event_date":"2025-12-31","published_at":"2025-12-31",
+      "original_title":"Statement on the situation surrounding Taiwan Strait",
+      "original_language":"English","summary":"日本外務省就台海情勢發布公開聲明。本站摘要僅代表該份日本政府文件內容；應以原文核對日期、語境及政策表述。",
+      "evidence_level":"A","verification_status":"政府原始文件","attribution_status":"日本政府公開立場，不代表其他政府立場",
+      "sources":[{"name":"日本外務省公開聲明","url":"https://www.mofa.go.jp/press/release/pressite_000001_01973.html","source_type":"政府原始文件","is_primary_source":true}],
+      "first_seen_at":"2026-12-03T00:00:00Z","last_updated_at":"2026-12-03T00:00:00Z","corrections":[]
+    },
+    {
+      "id":"international-uk-taiwan-strait-statement-2025-12",
+      "title":"英國政府回應台海周邊軍事演訓",
+      "category":"國際台海情勢","event_date":null,"published_at":null,
+      "original_title":"Statement on China's military drills",
+      "original_language":"English","summary":"英國政府發布台海周邊軍事演訓相關聲明。內容作為英國政府公開立場存檔，不延伸推論其他國家政策或軍事行動。",
+      "evidence_level":"A","verification_status":"政府原始文件","attribution_status":"英國政府公開立場，不代表其他政府立場",
+      "sources":[{"name":"英國政府聲明","url":"https://www.gov.uk/government/news/statement-on-chinas-military-drills-december-2025","source_type":"政府原始文件","is_primary_source":true}],
+      "first_seen_at":"2026-12-03T00:00:00Z","last_updated_at":"2026-12-03T00:00:00Z","corrections":[]
+    }
+  ]
+}

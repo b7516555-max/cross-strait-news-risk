@@ -1,0 +1,395 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-03T15:47:15Z",
+  "unit": "公開活動/事件；不建立民間個人名單",
+  "data": [
+    {
+      "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+      "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
+      "url": "https://news.pts.org.tw/article/838526",
+      "source": "公視新聞網",
+      "published_at": "2026-12-03T12:59:26Z",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "itinerary_tag": "#官方會見",
+      "contact_types": [
+        "一般公開交流",
+        "涉及公開確認統戰職能組織"
+      ],
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "id": "exchange_2b981af80fb289",
+      "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+      "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
+      "person": "陳玉珍",
+      "activity_type": "#官方會見",
+      "contact_object": "宋濤",
+      "sources": [
+        {
+          "name": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/838526",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPN3drdjJpQ1RVSm9KbmhFVEh5V01rT2F1ZUVBbExzUnVvTFQzZy11cHlOS0V6blgybU9semN0WVhGRm54MXE1d1NETFJKdVVJenk1VTlQb0w4MHpuWDRhRTFsaTFPcFRWWkZtVFdUWF9tRDRIN1VKVjE5ckI5ODY0X0pMUFpOTUhJSjZVRmJEV1lqdXhhWDBBeGVKbG90Q29OQ2dLSEFuRkVWVTJRRElSNTA2RUJwLTZwYV8tdVdqT1FjUTZjbmhsTnJZS0JZdzdIMDdnaXBGV3pqRkFwWUxqSFZnRmNEa3JHUWhaNnIyV0l0WjF5ZC1CLW9CcF8xMjc0VnAwQzBnZi1jUW1FTzh1cFk0R3I5dEUzc28tZnozLW4xamF1WWhYWHlNSU4xekNKdWlVMkJlRm9fSE5PaGtyVUVRc3NqOUhpMmMtZ1FSTGcxMHlaTUJBd3FTejlMY0xJS1BRcHRRbzE4dnBrQjlyMGJ4OTI1WnJmd3FZV1o2dG04T3gxbWFBSjdQZDdwYWRHSXd5c1JMQ2d3SzAwMlh2cWdhZ0VJSGx0VVpnVnZkNDYwTEdMbGNEZWtuTUhPcW1lbXRKYUNyQUstakhVNzlPd2lCYlY",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "name": "蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lX0dJaVhHb0tia0k5bVktN0QwVkQyVzJxS1htZUtGREJNY05heFRHNU5Ja0VWVWZHWDdNaHo0X25kNmpaRFJBWmhnQndlNFl0RFE",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx",
+          "published_at": "2026-12-01T09:22:16Z"
+        }
+      ],
+      "related_reports": [
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        }
+      ],
+      "published_at": "2026-12-03T12:59:26Z",
+      "category": "公開交流活動",
+      "event_date": null,
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+      "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800",
+      "source": "自由時報",
+      "published_at": "2026-12-03T06:18:19Z",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "itinerary_tag": "#官方會見",
+      "contact_types": [
+        "一般公開交流",
+        "涉及公開確認統戰職能組織"
+      ],
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+      "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U",
+      "source": "自由時報",
+      "published_at": "2026-12-03T06:18:19Z",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "itinerary_tag": "#官方會見",
+      "contact_types": [
+        "一般公開交流",
+        "涉及公開確認統戰職能組織"
+      ],
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "id": "exchange_4c12069555b722",
+      "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+      "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
+      "person": "陳玉珍",
+      "activity_type": "#官方會見",
+      "contact_object": "國台辦",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U",
+          "published_at": "2026-12-03T06:18:19Z"
+        }
+      ],
+      "related_reports": [
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        }
+      ],
+      "published_at": "2026-12-03T06:18:19Z",
+      "category": "公開交流活動",
+      "event_date": null,
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
+      "summary": "（中央社記者葉素萍台北3日電）民進黨中國部今天說，九合一選舉落幕，金門縣長當選人陳玉珍赴北京會見中國國台辦主任宋濤，台北市長蔣萬安也向陸委會送件申辦雙城論壇，國民黨選後爭先恐後向…",
+      "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx",
+      "source": "中央社",
+      "published_at": "2026-12-03T02:20:54Z",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "itinerary_tag": "#論壇交流",
+      "contact_types": [
+        "一般公開交流",
+        "涉及公開確認統戰職能組織"
+      ],
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#論壇交流",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 - Yahoo新聞",
+      "summary": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNUnE5TG1Rb2tSZjlrSHhadjhXdlUxWmxwYXgyaGxkTVVtYXo4SGRBeXZoOXNoTWk5VC1GQW5zX1FSMnFvQjgyNlFYS2pHRGo1ay1ZdF9fTWUyS1ZOajlteGVIUUVpaDVDa3BGdkRxNm8xSHZOTDRrSHQxYUhUNzVaakY4N3R3MUtsZnFTUUFuaXhRM21yamw1VW01cDFaM2JNRzhZNnpYVmpyNXdEcVFQQWdFLUt3bnItSEc1TE9nS3FzX2Eyc1NHLVBDVWgtcHZ5ZUdzMXJCd0N1SDVLNFZzRkp5c1B3dlpNRXlXZXpKOW1hS2FYek1pOFRnUVBmZ2tYeWpCRFJENHVranZKRzh5YklsZno1S1BVTjFjSVMzdjdkYnU3WEFON3VVdEhlNlN0Sk5qZ3pFdmJQOURfbXpscHN1TEVzSWFfMGxNa1ZyRXhMTk9oYVJGSDFOM1BYdkVCRDhweWVBMkNfVVBWRHdCZ1lJYnZpSXhmMkVCU2o4YUZPMm8",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-02T05:14:38Z",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "itinerary_tag": "#官方會見",
+      "contact_types": [
+        "一般公開交流",
+        "涉及公開確認統戰職能組織"
+      ],
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+      "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPN3drdjJpQ1RVSm9KbmhFVEh5V01rT2F1ZUVBbExzUnVvTFQzZy11cHlOS0V6blgybU9semN0WVhGRm54MXE1d1NETFJKdVVJenk1VTlQb0w4MHpuWDRhRTFsaTFPcFRWWkZtVFdUWF9tRDRIN1VKVjE5ckI5ODY0X0pMUFpOTUhJSjZVRmJEV1lqdXhhWDBBeGVKbG90Q29OQ2dLSEFuRkVWVTJRRElSNTA2RUJwLTZwYV8tdVdqT1FjUTZjbmhsTnJZS0JZdzdIMDdnaXBGV3pqRkFwWUxqSFZnRmNEa3JHUWhaNnIyV0l0WjF5ZC1CLW9CcF8xMjc0VnAwQzBnZi1jUW1FTzh1cFk0R3I5dEUzc28tZnozLW4xamF1WWhYWHlNSU4xekNKdWlVMkJlRm9fSE5PaGtyVUVRc3NqOUhpMmMtZ1FSTGcxMHlaTUJBd3FTejlMY0xJS1BRcHRRbzE4dnBrQjlyMGJ4OTI1WnJmd3FZV1o2dG04T3gxbWFBSjdQZDdwYWRHSXd5c1JMQ2d3SzAwMlh2cWdhZ0VJSGx0VVpnVnZkNDYwTEdMbGNEZWtuTUhPcW1lbXRKYUNyQUstakhVNzlPd2lCYlY",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-01T10:25:07Z",
+      "fetched_at": "2026-12-02T02:16:37Z",
+      "itinerary_tag": "#官方會見",
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+      "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lX0dJaVhHb0tia0k5bVktN0QwVkQyVzJxS1htZUtGREJNY05heFRHNU5Ja0VWVWZHWDdNaHo0X25kNmpaRFJBWmhnQndlNFl0RFE",
+      "source": "蕃新聞",
+      "published_at": "2026-12-01T10:15:10Z",
+      "fetched_at": "2026-12-02T02:16:37Z",
+      "itinerary_tag": "#官方會見",
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
+    {
+      "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+      "summary": "（中央社記者王揚宇、劉冠廷台北1日電）國民黨副主席張榮恭在九合一選舉結束後，率金門縣長當選人陳玉珍等人赴北京，與中國國台辦主任宋濤會面。民進黨發言人林楚茵今天說，國民黨一行人接受…",
+      "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx",
+      "source": "中央社",
+      "published_at": "2026-12-01T09:22:16Z",
+      "fetched_at": "2026-12-02T02:16:37Z",
+      "itinerary_tag": "#官方會見",
+      "category": "公開交流活動",
+      "event_date": null,
+      "activity_type": "#官方會見",
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    }
+  ]
+}

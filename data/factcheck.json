@@ -1,7 +1,37 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:47:05Z",
   "data": [
+    {
+      "title": "網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數",
+      "verdict": "部分錯誤",
+      "claim": "多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數 網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段",
+      "explanation": "網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段。經過查證，當時確實記票有誤，但已當場修正並順利完成開票。來源：台灣事實查核中心",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-03T15:03:30Z",
+      "url": "https://tfc-taiwan.org.tw/fact-check-reports/chiang-wan-an-two-extra-votes-counting-marking-error-corrected/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4428-5.jpg"
+    },
+    {
+      "title": "網傳「葉黃素噴霧治療白內障」缺乏醫學根據",
+      "verdict": "部分錯誤",
+      "claim": "葉黃素噴霧治療白內障」缺乏醫學根據 近期網路流傳訊息，聲稱只要使用葉黃素眼部噴霧就能治療白內障，無須開刀",
+      "explanation": "近期網路流傳訊息，聲稱只要使用葉黃素眼部噴霧就能治療白內障，無須開刀。經查證，白內障無法用噴霧方式逆轉或治療，傳言說法並無醫學依據，且傳言所附的連結是可疑的一頁式購物網頁。來源：台灣事實查核中心",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-03T15:03:30Z",
+      "url": "https://tfc-taiwan.org.tw/fact-check-reports/lutein-spray-cataract-treatment-no-medical-evidence/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/11/4421-1.jpg"
+    },
+    {
+      "title": "「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數",
+      "verdict": "部分錯誤",
+      "claim": "訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票",
+      "explanation": "2026年地方選舉落幕。網路流傳訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票。經查，投開票所選務人員填寫「投開票報表」時誤植票數，台北市選委會已經通知中選會更正票數。來源：台灣事實查核中心",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-03T15:03:30Z",
+      "url": "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg"
+    },
     {
       "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解",
       "verdict": "錯誤",
@@ -101,6 +131,16 @@
       "published_at": "2026-11-23T11:46:42Z",
       "url": "https://tfc-taiwan.org.tw/top10_20261116_20261122/",
       "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/11/156801-1.jpg"
+    },
+    {
+      "title": "《新聞真假掰》首場Live Podcast登場  為AI時代寫下事實查核備忘錄",
+      "verdict": "查核報導",
+      "claim": "事件，駐大阪辦事處外交官不堪壓力輕生",
+      "explanation": "《新聞真假掰》Live Podcast登場，專家共議AI查核。來源：台灣事實查核中心",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-11-14T13:58:05Z",
+      "url": "https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/11/live-podcast.jpg"
     }
   ]
 }

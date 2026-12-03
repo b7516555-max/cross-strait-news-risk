@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:47:05Z",
   "data": [
     {
       "title": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 - 太報 TaiSounds",
@@ -162,6 +162,44 @@
       "risk_type": "認知作戰與錯假訊息"
     },
     {
+      "title": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNemc2aTJOajVNSktyNU9fR3dLdElTQU9mWXJIYnYyNG5ZVE8tbWk1aUttejNqSE9Va19OOUNNUGVodTZmcWk3TXFwY2tCa0ZRYWxfcVFaUE1Ea29JZTZvTFY5Zm42WDlkU1JOYnpja2ZxMnR2V2hPUE9LSlhhM0MtTjNhWQ",
+      "published_at": "2026-12-03T10:15:44Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證",
+      "last_enriched_at": "2026-12-03T15:06:45Z"
+    },
+    {
+      "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdG93bjVhMEFIc0pvZXQzR0RXLWRlUnJRZVRhZHdfSmE3aF9lV2YzMkJjakRoSlhlX2EyZmlrNl9fcC1vUUlTQmlpTzRrel9pbV9DTXBNMl9QbDdtS1ZKc3RnM1pYWE5XcVFva2k2b3o4Q3IteVI1azhHNVBsX1JhVlBR",
+      "published_at": "2026-12-03T10:12:33Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證",
+      "last_enriched_at": "2026-12-03T15:06:57Z"
+    },
+    {
       "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KY2VUZjZFdGNiM3NpZjItaUxDYmZSMUZZdjZRUV80cThkMXFuU3F5eUprMVZzaTFicjJTMUtTWDZXSDRlMEw4RmVMZnVRZDhWUUNZYVR0MUJkWjQ",
       "published_at": "2026-12-03T10:07:00Z",
@@ -184,6 +222,25 @@
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T14:10:36Z",
       "risk_type": "網路資安攻擊"
+    },
+    {
+      "title": "近期社群出現大量「選後送筆電」的詐騙文章 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlV4RHdPNy1rRDdDTzEyeHJ6dEpsVjVhNGZTZE5nc0ZQZndIMExfNVpqbktuNkVkd2tzNHBIR2dCTVV4d2FzYmhrVTF4UUdfWVR0bUZXVEZwNVZlZWlid1ZOS3FxYWpXN1gybEhTaG9XMGZmWHJZbkpJNVVoMXc3QVNB",
+      "published_at": "2026-12-03T09:59:40Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "近期社群出現大量「選後送筆電」的詐騙文章 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證",
+      "last_enriched_at": "2026-12-03T15:07:11Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -352,6 +409,24 @@
       "last_enriched_at": "2026-12-03T14:03:09Z"
     },
     {
+      "title": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVVLVWdVU0g3YU1HU0dDb0hmTlN2NWl4akpuQXIyQW1lRXlfU2diZ3VRdHR0Xzh5T0tVSDZRenhZYVFuMDF5TFA1Tl91NEtHRml3TGlWellwYk5rMFdQQUpGODVZaWNDck9GZlBMU202RE5VajZUWE96SV9vS0FmakU3TXV2MnBDSjc5ZDBCQVZwQlFUQUFaUFI5a2pKaTEx",
+      "published_at": "2026-12-03T06:57:51Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證"
+    },
+    {
       "title": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 - 東森新聞",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCWF9NOWVJM2ZDNWl6Y3JKWVZTSS00T3lKbWNhaFNpcXhmQUt6ZTBzTUlDNnNMMXVxdlJHZ3laRXhkRkxhV2FYMFBVSkRuSUVKWjRtUElDQQ",
       "published_at": "2026-12-03T06:37:00Z",
@@ -474,6 +549,24 @@
       "risk_type": "認知作戰與錯假訊息"
     },
     {
+      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERDa0xPdGtxM0JnMjAyRVJBU1ZGaDRkZVJUQ0hVdlFWOVJaZUc1a0staFVnQjhMTDVEbnNqQllNeks4eVBYamhnOFZNdjNKRlBhLWlLSWVEQy1uY3VxbnptN3pfS3IwM1V5VDE5cXE1SXVydEtuajNxSnZLellrV1NaeDNEQXdSNzdLb1J0SnYwLVU",
+      "published_at": "2026-12-03T04:57:56Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證"
+    },
+    {
       "title": "【即時新聞】鴻海證實部分資訊系統遭駭客攻擊，營運維持正常且財務業務未受影響 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkpRbGN6b1VLVUIxQTBXYWZNNUM0eGdwQ3dQSTluLXI2M0ZvNzdSVkh6U3FrcmU3eHBQb191UUthZExBMjdNd2NqSmt2c25XQUFlSldEblVQWUFrZm9pSG5NVWJ5QVotVE1tTnR5ZWhybUlmcWJUSHhzVjBvenB5QmhPLXlReXJVaGFiWVAwaEs",
       "published_at": "2026-12-03T04:55:00Z",
@@ -496,6 +589,24 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:03:08Z",
       "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFliYnhmQnZrbG1fVGJYNUxFcmdEM2I5d2hfeVN0WE9BMnhwMzlLcm13dWlhWmFfd2s4YS1NcWFuVXpkSmNKR2dVZjBfMFFKWEwyTlRuR0ZBZ3VBeEt4VGlJcFpXRm42RUdqTU9mVGx0T3dBWGx4MEU0SUtLTEN3YXNpaTZTRC1pSERjMVA0RkF4QQ",
+      "published_at": "2026-12-03T04:06:50Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證"
     },
     {
       "title": "選後新局／中共介選目標轉向 不求在地代理人勝選但求分化台灣 - Rti 中央廣播電臺",
@@ -630,6 +741,24 @@
       "risk_type": "認知作戰與錯假訊息"
     },
     {
+      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVg2UUx6UXRRbmJ6LXFnN05XRHN3eFV4Sy1Ua2tUQkdrTHJvRHNjbUJoRmFaRHJaelVtUU5HbENmaXdSemRXQ2g2VnRvNVFMM1d5UEJ6MGxZZWduN0ZUMzYwejkyeHFmQ1BiS21QanBZTXMyc2FPNlh3NU5ocG5WbnZOZ1FHYXZOTU1qbXBNX0stb0FicVZOU25FTFUwVjF1Y0FV",
+      "published_at": "2026-12-02T14:06:27Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證"
+    },
+    {
       "title": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQlJXbm15VnVXNFpPNW9TaVpYTWRLeG1lS29BTG9xMGQxNVQ0SUNXVjkxdERFX3k4SnhoYjI1M3N1aGM2bXl6ZXRiU255RFk",
       "published_at": "2026-12-02T14:05:04Z",
@@ -760,6 +889,24 @@
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
       "risk_type": "網路資安攻擊"
+    },
+    {
+      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlRBQUdBSE9laE4ySDlLSFF6aWFFWkV2WVBCc012Q1VmRG1ROFpXam1nbENjRDduaHB0SHZFaG1FN2h6UkhJYXpaYUplUVdCVFZ2VlF5NVRMV0FUZmdQRTFSWTZXOUJrYTJFSkd5OEY3VTRwYXZIa0IyRWFzSGFBcHRNbzVVQUxZ",
+      "published_at": "2026-12-02T09:38:02Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "事實查核／資訊查證"
     },
     {
       "title": "假帳號冒充小水滴喊「罷蔣」 賴總統：慎防錯假訊息傷害台灣民主 - Yahoo新聞",

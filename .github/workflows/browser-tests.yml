@@ -1,10 +1,21 @@
 name: 跨瀏覽器儀表板驗收
 on:
   push:
-    branches: [main, 'phase2/**']
+    branches: [main, 'phase2/**', 'phase3/**']
     paths:
       - 'index.html'
+      - 'economy.html'
+      - 'legal-warfare.html'
+      - 'cybersecurity.html'
+      - 'exchanges.html'
+      - 'international.html'
+      - 'knowledge.html'
+      - 'reports.html'
+      - 'events/**'
+      - 'reports/**'
       - 'transparency.html'
+      - 'transparency.js'
+      - 'observatory.js'
       - 'app.js'
       - 'style.css'
       - 'assets/**'
@@ -12,6 +23,7 @@ on:
       - 'config/**'
       - 'scripts/**'
       - 'tests/test_fetch_all.py'
+      - 'tests/test_phase3.py'
       - 'tests/browser/**'
       - '.github/workflows/browser-tests.yml'
   pull_request:
@@ -44,7 +56,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: phase2-browser-test-results
+          name: phase3-browser-test-results
           path: |
             tests/browser/test-results
             tests/browser/playwright-report

@@ -425,7 +425,10 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .toolbar { grid-template-columns: 1fr; }
 }
-@media (max-width: 760px) {
+@media (min-width: 761px) and (max-width: 1100px) {
+  .top-nav { justify-content: flex-start; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+}
+@media (max-width: 850px) {
   .topin { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding-block: 7px; }
   .top-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; width: calc(100vw - 18px); max-width: calc(100vw - 18px); margin-left: -9px; overflow-x: auto; overscroll-behavior-x: contain; padding: 2px 9px 5px; scrollbar-width: thin; }
   .top-nav a { flex: 0 0 auto; padding: 7px 10px; font-size: 12px; }
@@ -564,3 +567,27 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 @media(max-width:420px){.shortcut-grid{grid-template-columns:1fr;}}
 
 .event-types { margin: 6px 0; color: var(--muted); font-size: 12px; }
+
+/* Phase 3 靜態觀測專區 */
+.observatory { padding-block: 36px 72px; }
+.observatory h1 { max-width: 900px; font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.22; }
+.observatory .lead { max-width: 820px; color: var(--muted); font-size: 1.08rem; line-height: 1.8; }
+.observatory-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 24px; }
+.observatory-card { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); overflow-wrap: anywhere; }
+.observatory-card h2 { font-size: 1.12rem; line-height: 1.55; }
+.observatory-card p { line-height: 1.75; }
+.observatory-card .event-meta,.observatory .method-note { color: var(--muted); font-size: .9rem; }
+.observatory .method-note { padding: 14px 16px; border-left: 4px solid var(--brand); background: var(--surface-2); border-radius: 8px; line-height: 1.7; }
+.evidence-tags,.source-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.evidence-tags span { padding:4px 9px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:.78rem; }
+.source-links a,.observatory-card>a { display:inline-block; padding:7px 10px; border-radius:8px; background:var(--brand-soft); color:var(--brand-deep); font-weight:700; }
+:root[data-theme="dark"] .source-links a,:root[data-theme="dark"] .observatory-card>a { color:var(--ink); }
+.site-header { position:sticky; top:0; z-index:10; padding:10px max(16px,calc((100vw - 1200px)/2)); background:var(--surface); border-bottom:1px solid var(--line); }
+.site-brand { display:inline-flex; gap:10px; align-items:center; color:var(--ink); text-decoration:none; font-weight:800; }
+.site-brand small { display:block; color:var(--muted); font-size:.76rem; }
+.site-header nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+.site-header nav a { color:var(--brand-deep); text-decoration:none; font-size:.88rem; padding:5px 8px; border-radius:8px; }
+:root[data-theme="dark"] .site-header nav a { color:var(--ink); }
+.site-header nav a:hover { background:var(--brand-soft); }
+@media (max-width:700px) { .observatory-grid { grid-template-columns:minmax(0,1fr); } .observatory { padding-top:24px; } .observatory-card { padding:17px; } .site-header nav { flex-wrap:nowrap; overflow-x:auto; padding-bottom:5px; } .site-header nav a { white-space:nowrap; flex:0 0 auto; } }
+@media print { .site-header { position:static; } .site-header nav,.source-links { display:none; } .observatory-card { break-inside:avoid; box-shadow:none; } }

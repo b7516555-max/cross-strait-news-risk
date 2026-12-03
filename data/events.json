@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:47:05Z",
   "data": [
+    {
+      "id": "evt_18ef5ef5b433e0de",
+      "case_id": null,
+      "title": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 - 聚財網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-03T14:05:16Z",
+      "summary": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 聚財網",
+      "sources": [
+        {
+          "name": "聚財網",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wdEh3M2g4ME1SVkdLNU5ucUpUcVdGcTNDblg2eG0tRzBtVXFGUHc1YkdvZUVvcUZkcXVManVsRS1Td2FrZXBCdVV3Z2k",
+          "published_at": "2026-12-03T14:05:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T14:10:36Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
     {
       "id": "evt_7c2f8310d4f06ffe",
       "title": "以「時機尚不成熟」為由 金管會赴中金檢再落空 - Rti 中央廣播電臺",
@@ -27,27 +53,112 @@
       "corrections": []
     },
     {
-      "id": "evt_3aed7e090e21359c",
-      "title": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 - 太報 TaiSounds",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_7f14904f92183eb0",
+      "case_id": null,
+      "title": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 - 經濟日報",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-03T13:47:24Z",
-      "summary": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 太報 TaiSounds",
+      "published_at": "2026-12-03T13:45:40Z",
+      "summary": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 經濟日報",
       "sources": [
         {
-          "name": "太報 TaiSounds",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peVVzZFJ3dC1ZcFRKekx6SExvNi1sRGxWcEh0MnR6b0JScG0zTGFfUU5DM3ltdXBoTk8zTGJJSlVQeDFNUWl4Y0FRWjh3SmRNb09ZWUhnb1hZd3FI",
-          "published_at": "2026-12-03T13:47:24Z"
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUI2Sk04Ylc1TGQ3TmhsRHRnR1NZQ0dBUXhGTmVuU0hiSzF3VjZ4ZGVzOWpwQklsM0t4M0MycmZ0dFEtckg1UG9TV2ozVFQ5anZPLXd2NHJpN2hqZVlyVWs0YkxYNzcwU2tfWWhIT0Q3VTVlTUtDNWNiZVhQd0xGadIBX0FVX3lxTFBCX2ZxS1V5RndYZS1uU0VHSkhPSlNfdnJqX0pCcGdjVV9iLUp2aWQ1UWtUS0tlUi1KSUM2b0dpZ00tVjJLZkxqZ0hDLUtCTHVZdGRDeWJldkc3M2dhREt3",
+          "published_at": "2026-12-03T13:45:40Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ETDhBWWhOeVA4WVNJYm01QVlMMVZNaHhFalduaHBRTldQR2FvbHBSVHh3VnpaX3UzWTl5XzVVeFlDSENtb0diNTZBTVhNbTNzZVVWQUE5dzFaUGszanQtRmlfMHJicHZRSjhMRktQUTdTOHU5eWxn0gFfQVVfeXFMUEJfZnFLVXlGd1hlLW5TRUdKSE9KU192cmpfSkJwZ2NVX2ItSnZpZDVRa1RLS2VSLUpJQzZvR2lnTS1WMktmTGpnSEMtS0JMdVl0ZEN5YmV2RzczZ2FES3c",
+          "published_at": "2026-12-03T13:45:40Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1b702465a900ff41",
+      "case_id": null,
+      "title": "台商印度布局正在轉型 (圖) - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-03T13:40:16Z",
+      "summary": "台商印度布局正在轉型 (圖) Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ2d2M3JhUGR3bWkzMG5JMWdpeUdnUE9hcW1VQXF0amNldVBRU1d1Tzc3V0NZbWdKTENGY2k1MlpCWVg0d0psMUxQRUZSMTdWbnZ4dHV1dDE5ZTV2OUF3Y3Bkd1hWUElkajY5b1d4TTFIWEc4bTFET1p3TWZrcENmMnhiSVdveXhpYUhNTF9WM2M1Yjl2T0FZVHBja01DbmdScEVvYW40bl9qQ2lrWFRwOE5hRDdudUk2c09KRzlWM0lkaExSdndzRFlxSE5CUWIwWGdvWGlqOEI",
+          "published_at": "2026-12-03T13:40:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T14:03:08Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_82509a58ac001e48",
+      "case_id": null,
+      "title": "台商印度布局 搶攻當地市場 (圖) - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-03T13:39:13Z",
+      "summary": "台商印度布局 搶攻當地市場 (圖) Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV1paaW42NGxnVE85YVlOYnJyM2NYeTRBYV8zZXBsb2JlUXdTUDNSdXJtUmpWcS13em9fYU1wZm1sRE53b09kUkVuX1JCQWViY1JyZHZ6ZjU1SHlfY0NBNzFhYlBNZEdZeDVGZ0kyaElFWkJPYy01aG1XOTQ3emtWam9yeFc1ZERpZ2U1di00dkprSFFmMFdFT1RHeUpSTllBTzhPZWF4V05SSE9zN1ZwdEVIZU5YeHBfR1U2WTJ0X3d5X0g4VURiMXBxX1pSLVA1TnhTT3hhbVFwcVkwVnJrUnoyVi1GMTRUbDdTUzY1QTEzZw",
+          "published_at": "2026-12-03T13:39:13Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T14:03:08Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_be260a1fc7971419",
+      "case_id": null,
+      "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-03T13:36:00Z",
+      "summary": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc",
+          "published_at": "2026-12-03T13:36:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T14:59:11Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -63,35 +174,6 @@
           "name": "udn",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pZGZXejM5ZFM4YS1nd2cyVndveVIxY2dIQ3BqSWNxZUFsVjA5UVB6R1BCeGRSWlhfUHMxU2d6aS1fVXVCb3VDQmowWHBHQjI2VWtDMzRMR2VqcDBYLV9hVGRfZjFDc09SR055dm14V1NaUHFVamFOTnRkb0M",
           "published_at": "2026-12-03T13:15:26Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_6795e91fac2ff6c7",
-      "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T13:08:01Z",
-      "summary": "〔娛樂頻道／綜合報導〕匿名帳號「藍色天空1010」近日引發社群熱議，41歲女星蘿莉塔也因談及沈伯洋的私人生活遭炎上，事後發文解釋失言始末。醫師吳欣岱今（3）日有感發文，指出當未經…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5662351",
-          "published_at": "2026-12-03T13:08:01Z"
-        },
-        {
-          "name": "自由娛樂",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Oc24weU8wRUtZZE80MmdqSTFCSDJ6WlJmZUVxVVlYLUdqZ0pkYWpzT09RSWVIRFc5OG1qLVUxdkRnbUFGbnA3SEVRb3B1T1loWnBydnhoYzF5NjF00gFiQVVfeXFMUE95VlRNYUp2eTkyaF91djJVNlV5N0gwX3JodkY2UXF5TEk1M3oxbjdXN09tRUQyZ1pUVkRzR3R0NzRfZWJHeTdFemswSjRFN0piU2hMc1FsWjRkMWVYbERpWnc",
-          "published_at": "2026-12-03T13:08:01Z"
         }
       ],
       "evidence_level": "C",
@@ -124,37 +206,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_d2883b9bd7219d63",
-      "title": "選舉期間警受理假訊息316案 移送188件、多集中FB與Threads",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T12:45:44Z",
-      "summary": "九合一選舉期間，社群平台出現深偽影音、網路假訊息狀況，內政部今（3）日公布，警方受理選舉假訊息316案，移送188件、249人，多數集中在臉書跟Threads；另外，警方也查出2…",
-      "sources": [
-        {
-          "name": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838527",
-          "published_at": "2026-12-03T12:45:44Z"
-        },
-        {
-          "name": "公視新聞",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VTWtTSUhYaFhYbzVTMnlqamxmTVdXWG82OHhFckVyQ2hSM2JMU0l3UGZlUnlwZTBEWnJtYzZZeUt6a2M3RWVwdjNGeF9vN00",
-          "published_at": "2026-12-03T12:25:55Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_cdfa1ecdce2ea31e",
@@ -177,199 +231,34 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
-      "id": "evt_a2548cc95b589bb3",
-      "title": "【即時新聞】Cloudflare(NET)盤前大漲10%，八大巨頭示警AI資安威脅帶動資安股齊飆 - CMoney投資網誌",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_2e8b6087151dc17b",
+      "case_id": null,
+      "title": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
       "event_date": null,
-      "published_at": "2026-12-03T12:00:38Z",
-      "summary": "【即時新聞】Cloudflare(NET)盤前大漲10%，八大巨頭示警AI資安威脅帶動資安股齊飆 CMoney投資網誌",
+      "published_at": "2026-12-03T10:15:44Z",
+      "summary": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 台灣事實查核中心",
       "sources": [
         {
-          "name": "CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3R2SFVFNWUyd1VkNlJnUDJDVGpMcUhfOVNUVTN4WFEtQTN2bWJJdXdGaC01eGR0bXlndEdQNDRWLWo1cndpWkpIMXRCNW9HamtXVjktSHdqQTZwNFFuTTVnWjFxOVZCc0g2V2Qxek8tLTVmSWNOS05LTXpxNXp4T0t0dmU0dFVxZW9wZENEWTM",
-          "published_at": "2026-12-03T12:00:38Z"
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNemc2aTJOajVNSktyNU9fR3dLdElTQU9mWXJIYnYyNG5ZVE8tbWk1aUttejNqSE9Va19OOUNNUGVodTZmcWk3TXFwY2tCa0ZRYWxfcVFaUE1Ea29JZTZvTFY5Zm42WDlkU1JOYnpja2ZxMnR2V2hPUE9LSlhhM0MtTjNhWQ",
+          "published_at": "2026-12-03T10:15:44Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b52336208dd4a173",
-      "title": "內政部公布選舉查察成果 強化深偽影音及假訊息防制 - 內政部警政署警察廣播電臺",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T12:00:36Z",
-      "summary": "內政部公布選舉查察成果 強化深偽影音及假訊息防制 內政部警政署警察廣播電臺",
-      "sources": [
-        {
-          "name": "內政部警政署警察廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHMyMkZDTkhzV24tZF9GU0JPd1QtTG1MZEM2aTM1amNrLXJVYWFkMWw3Q3VfVWhFMVh5NTN0NTR3NkR0WjNkb2xoSDluUU11NExnZGNXS0NwTGFXMkhia084eGtwdmpDc2ZZOThtbWlHbkwzTEwyaWRsbjdEbVlJa0ZYN0ZVdFN4NnhPWGNHd3FpUXVLSGJCRlc5TF9iWGxUVVN0QmUzNHdkZVl5",
-          "published_at": "2026-12-03T12:00:36Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_7bd477951d073c54",
-      "title": "王顯瑜昔翻譯《紐約時報》紀錄片揭露假訊息戰 今嘆「從未過時」 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T11:58:54Z",
-      "summary": "王顯瑜昔翻譯《紐約時報》紀錄片揭露假訊息戰 今嘆「從未過時」 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPaWxtN013a0RWQ3N2MHBvMHJoVERvUXdZdGViMS1iQV9oQ25OZG91ZC1GaGpyVm5YM19qU25hcW9wWmZZYkxKb2JCTE9uamgyUXhXdm9RTlhZR0RDQkVHME1LaWlEUEVERHpHM215YnNUM2h6TzdwTnBaSTdfQXNMWFhvMkMyNXF6eG9yeGNuZ2xwd0ZWSmhZZ3dmVmlPdFczVVo4RDZTOEdVZjJVZGVCUGNTR3U3WU1udzM3VHFOT2JhRWdlekdWTG5TZzFqdVdCNVpCWFJLWV9icWkxRmJTYS1lZ19EeEtoWkhrM1MyWXl4VjljaC1UN05kM0JDT2RRSW12SFBwQzBFRzJWdzJvdm10WFk0N1FoTEgyeWgyT2FlQmttYzNDSC0tU1Y5Vk1qNEwyYTZrd3dQLXpjNklfUkgwMGVxTlFwVzJYRWlNQWlDZ3VLUU9BMF81OXpaZmFseVJwZERRYkNJcUxFNjktRDUwYXVGSV9zOTZlOEd6Y1p1NXdu",
-          "published_at": "2026-12-03T11:58:54Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_8bbca2fe77833cb5",
-      "title": "王顯瑜遭爆私密片！留職停薪後再發聲 翻8年前「假訊息」舊作嘆：更精準了 - TVBS新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T11:48:00Z",
-      "summary": "王顯瑜遭爆私密片！留職停薪後再發聲 翻8年前「假訊息」舊作嘆：更精準了 TVBS新聞",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wYi1UNXp4eDlZSGZtYzBBVzJyNHhYQUJPRnNPUVh2eXJJUDREOExiQ3REaGFMUFVqNVBvY3huemp0VzFUS1htUnM0TG1ud1l6T2RhQ1E4bVBoRmpkMDNCdkZUVFc",
-          "published_at": "2026-12-03T11:48:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_3125bd023c79b749",
-      "title": "影／鄭麗文親中路線成最大戰犯？ 蕭旭岑：綠營認知作戰 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T11:34:32Z",
-      "summary": "影／鄭麗文親中路線成最大戰犯？ 蕭旭岑：綠營認知作戰 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOeGZma1U5cjNLZmFlMk9oQTdOX19XR1o4bVo0Y3ZCWHdTdkUwQzhPQlJDREFBTWh3YWVkMWlSMWhWLVVmTDR2WU10b2RLbVczN0k2eTFPRnpibVlZcHBNcU1uZGw4Q1Y1UU1Xazd6cV9Ma092RGQ4WkVZV21nWF9pUTM2UjBIU0ZkU2tEOEhtbjBZamZQSEE2U3VWRENjdXlYSDVRcE1KeWtPc3NXMTJFSDZHd2hGX2dJM0ZSb1ZZeTc3ZFl3NExjZUVqUWtBcE84ajZMRE9PRUFPNUp5UUJ0b19Da2JJVFB5eHNoTnp5Z0JIRHhDR2VncTZHdE05SVU3VVYwX0F5NTJocG9RZkhQUUE4OFNfaTRub2tWUXh2RGdQS2NqV2s5ZnBEWDd0V0JLQXJHeDllWEx6dWpqdlByLTgyVTZCdmJUaUk3X0hsM2xmTktFVHQtbkp0OFN5THc",
-          "published_at": "2026-12-03T11:34:32Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b5ced8fdea80f6dd",
-      "title": "賄選移送312件、假訊息通報188件 內政部：選舉法制不能停在舊時代 - 新華報導",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T10:51:00Z",
-      "summary": "賄選移送312件、假訊息通報188件 內政部：選舉法制不能停在舊時代 新華報導",
-      "sources": [
-        {
-          "name": "新華報導",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NOWp0T21uNlVLVks1WmJqeW9QaDVEdE5BVjA2TWpGVV9wV1lnUEhoWkhkdEdtU3ZnVmJTQlZteHBrb2tTcHhiTTRpblF5NDBzTS1rZGRYVC1yd0FIc1E",
-          "published_at": "2026-12-03T10:51:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_034dda2162bc61cb",
-      "title": "王顯瑜留職停薪再發聲！曾翻譯《紐約時報》紀錄片揭假訊息戰- 綜合星聞 - 中時新聞網",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T10:22:07Z",
-      "summary": "王顯瑜留職停薪再發聲！曾翻譯《紐約時報》紀錄片揭假訊息戰- 綜合星聞 中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oclBsZ3JqZ3R1bDhldHpfSU42TGhFM19zYWg0bVg0ZFFwZmJ0eURQTDdQSWdqYk5Ta0J3N3lPcy0zNURlWjRjSnJOYmtlN3dvV1l4QWJJdW1Ua2lsb1dmWTBpSWhtWk9NME5nZnhR",
-          "published_at": "2026-12-03T10:22:07Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_bb4e29aa0b6b7da9",
-      "title": "侯漢廷爆民進黨操弄「亡國感」介選挨告 聲請陳智菡作證理由曝 - ETtoday新聞雲",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T10:20:00Z",
-      "summary": "侯漢廷爆民進黨操弄「亡國感」介選挨告 聲請陳智菡作證理由曝 ETtoday新聞雲",
-      "sources": [
-        {
-          "name": "ETtoday新聞雲",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lYjJIa1d6VUhEMnJSWHlvQnFLSWcxbU9kdVprZkRTdnV0b2llVVRRM29rMlpNRWVMeVo1MkswYUtrTEJXYnJHWFV5S0VGWWo2ZmdJLTQ3ZTNqU0xicWfSAUtBVV95cUxPR3ZWdDg5YnZ4SF9vbXRZbkZSOUdaOG0zbUxOZ2wxV0hsUlI5U1cxWHdCRGpIVTh0Y3luWTJCVDMwYVV2QTJFM2tueGs",
-          "published_at": "2026-12-03T10:20:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T15:02:38Z",
+      "last_updated_at": "2026-12-03T15:11:31Z",
       "corrections": []
     },
     {
@@ -393,204 +282,86 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
-      "id": "evt_a1b0a5bd0eb14e22",
-      "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_a653fa6f24ba56ca",
+      "case_id": null,
+      "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
       "event_date": null,
-      "published_at": "2026-12-03T10:07:00Z",
-      "summary": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 鏡週刊Mirror Media",
+      "published_at": "2026-12-03T10:12:33Z",
+      "summary": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 台灣事實查核中心",
       "sources": [
         {
-          "name": "鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KY2VUZjZFdGNiM3NpZjItaUxDYmZSMUZZdjZRUV80cThkMXFuU3F5eUprMVZzaTFicjJTMUtTWDZXSDRlMEw4RmVMZnVRZDhWUUNZYVR0MUJkWjQ",
-          "published_at": "2026-12-03T10:07:00Z"
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdG93bjVhMEFIc0pvZXQzR0RXLWRlUnJRZVRhZHdfSmE3aF9lV2YzMkJjakRoSlhlX2EyZmlrNl9fcC1vUUlTQmlpTzRrel9pbV9DTXBNMl9QbDdtS1ZKc3RnM1pYWE5XcVFva2k2b3o4Q3IteVI1azhHNVBsX1JhVlBR",
+          "published_at": "2026-12-03T10:12:33Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T15:02:38Z",
+      "last_updated_at": "2026-12-03T15:11:31Z",
       "corrections": []
     },
     {
-      "id": "evt_103ac249697b21d8",
-      "title": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 - Techritual",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_1ca48414a26cd71c",
+      "case_id": null,
+      "title": "近期社群出現大量「選後送筆電」的詐騙文章 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
       "event_date": null,
-      "published_at": "2026-12-03T10:06:36Z",
-      "summary": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 Techritual",
+      "published_at": "2026-12-03T09:59:40Z",
+      "summary": "近期社群出現大量「選後送筆電」的詐騙文章 台灣事實查核中心",
       "sources": [
         {
-          "name": "Techritual",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBMnhuU2hfWEJidVZISGVoZmIxWGhJNWFlM2tMVHhwaTRYcW1LMF8tdWZWRnptSUoyekJFMlVMSmdqaG9ZWDVJa3VrR082Ym5mOTdJZFVfQVg",
-          "published_at": "2026-12-03T10:06:36Z"
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlV4RHdPNy1rRDdDTzEyeHJ6dEpsVjVhNGZTZE5nc0ZQZndIMExfNVpqbktuNkVkd2tzNHBIR2dCTVV4d2FzYmhrVTF4UUdfWVR0bUZXVEZwNVZlZWlid1ZOS3FxYWpXN1gybEhTaG9XMGZmWHJZbkpJNVVoMXc3QVNB",
+          "published_at": "2026-12-03T09:59:40Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:10:36Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T15:02:38Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
-      "id": "evt_d9fbfa4abb990be0",
-      "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_24532519797546d8",
+      "case_id": null,
+      "title": "中國官媒才控BBC抹黑！假環衛工擺拍跳舞 真環衛工遭欠薪20個月",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-03T09:24:00Z",
-      "summary": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQYUl6LXJIRVlKVlZLeUQzc1BNZEtWNExuWWUzS01YT3FxeDFSZkwtaW9yNlkwa0VPNnl4U1lQdnZJYk5vd2JLeVNLMkZkM1daV2xWbmxJemIzU000YzVCamdURlVlZDNSTVdEWENqZWhYZnktaFBtby1LU0dDb0ZQdWxEa3JlWExOVXBqU3JrWE1HMzB0eTZucVlERC0tb1pqaFdUVWQtUjBsTGF6ODdBZVlrRVFNc2lZbUIyREJrUGstWElla2k0SDB3MWM5ZXBVQ2xoVHlLUDYxOTFrWHRfSU9EU2YzQmJIZGVtUC1sZFJ3SldYSHpGc3g0d1lhRm1qV2cyaGE2YzBhMnlnelVBbXJpUllQdUl6TDdWNU5xdVBVaGVPNkxvbHlDbzIxYm5FRC1zZnZjcFNRYjUzVmtzVVdPZzQ2NkhGTTg0WUNtTVJRUlhDX1JaVTlHemNZYnhjejlBVk9XWXhvSV9kQlo4a19pbEVUdENQTlVzQzdTaGJVQlQyRmpDVm0yOWRMcUpMQ3dheWFOUDRZMmFERXNyaXQ0eFJKQ0tnMWZpcGVyc0RNRVJQVnZBXy12MlZzbDdleDRCYnBya1dDaXU3bGdlelJram4tSEs3Ni1aVTNrenhMY0dGZ0NsN0toLUpDdVZyeXI2b1UwbDRWRlNMTWhxVFlVVW1EQjVPdlNwa1FvNUhuQWdKS1QtOVhoR1pOODM2NG1kRkpZVDV5NE9PQlBZWWdaZUR3Zw",
-          "published_at": "2026-12-03T09:24:00Z"
-        },
-        {
-          "name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQcGpMamswcV8xSjRKVkRxWFpLNlJrZmxyUHlQekQ4VjQtQlNrLXJlLW5SVkRyWTRQdWxjNlIyYnN1OHBjX19hMmI1dWZiNjREOU84LXk1MWx3d2lHcDFucGhaZTY5VEVaU3pOclJTcGtmWDJURU8teUp1T25SczdwYnVpbE9GWW5tZ3FsNHhhM3NfcGVWcFo3cENJNVZkMlgxM3EyOExKLVRyWXlGZjRTSHkxeW54eTdTZC1WeDBpNF9rVzNlSjZpU0NzZ01YNTdKNkdOcWpSeTBvUzh4cEo1VHpLOTVxckxWR25MbkJqTnlHTnptMEZWaHdiSGxEa1QyVGFrM3ZwVFJDUzRaeGpmbnFjUTVkcmNhdV9DRkpjNnlJdDdFcmcwUVNqajF1VmlOV0ZLVFhZNUN4R3lYWEo2SUdlRVUza192Y05fUTBRX2tFNHNXT2JzUEFvRTdZQ0N1dldCVFBwZmpQN190SGs5VjQxU3BqYnFqX251ekotd1hJdWgyTjdqdldfS1VRSWdPMFEyTVBUc2JETS1TSUtjMmZ3aTJiTTJWOVJXQWo2X2VhLUMzb0ltTVFleGdVQmJJWkRmdTlKWFNocWpVSVhhand1MmpKZjlMN2tsXzFxZnFULVNrUS02RXczYTVfRTNxZWtTRjEtSmQtM2VLSlVmaGM4b1BBMjlpSFA0SXlGYjlBUlR6MnRWVDlOd3JWbEExSGtmUVVjMmJUZC1rVXQ2dGFQU2d4QQ",
-          "published_at": "2026-12-03T09:24:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b69093c91112f6d0",
-      "title": "王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲 - ETtoday星光雲| ETtoday新聞雲",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:56:00Z",
-      "summary": "王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲 ETtoday星光雲| ETtoday新聞雲",
-      "sources": [
-        {
-          "name": "ETtoday星光雲| ETtoday新聞雲",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lNzZtWjE0Rko1bHZKZnJUT05SMGpfOEdKN1hQUEVGWEJxYmxDTmRFeVhYOU45VmxHNURLNTVFVjZDekxoM2ViazdadlJNd9IBTEFVX3lxTE5KT1dwMUFrMW9vd1lwdm1aUWZhUlJSWWg3X1lsTG9sVE9tbldRR05ENW5lTEJRNXIwWW5vYUdPbUI1NjVRMndfRmxrdlg",
-          "published_at": "2026-12-03T08:56:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T09:05:50Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_4e6562d3e2f7fee4",
-      "title": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 - 太報 TaiSounds",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:44:07Z",
-      "summary": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 太報 TaiSounds",
-      "sources": [
-        {
-          "name": "太報 TaiSounds",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdVlkZExxdmFnVVFBeVAyRHJabHZndnJGTzhHdVdpUC1mdS1xZDhlQnM5N0s2YWpmZy1aRXlqTGc5VGxkczF6VzMtWVFocTFlZ2VwSks1eS1adENE",
-          "published_at": "2026-12-03T08:44:07Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:52:39Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_865c4933b6d0f0c4",
-      "title": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:44:07Z",
-      "summary": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNbnN3SVZvdTlxT1k2T09UcHVMMTRSV3NNaVNjcEhrSlJLc0hId19FeDRtUGZWMF9rTC0yTU1pZjljWjlXNy12WlBMeF83ZjhkR2RyUHV1Yms2R19GTGphc2pmcWx3RVlBdzBDT1lXQ3VsXy1hemVndGRpekNTS1ZJdktLRE54MG5xZ0lXYWF6RVdxSWZJeEFVSWRscW0wbkl5Q1NMbUlCWnZaUk95MV9uWmZoQjhWRHd4N0V0VjRyT0NWd2txa2F3NDRrTEdibV8xcUhxUkhFWjcyazRhYkJ0OUQtemFoNVlNd0VJbXJ3cHJEcUdqSGVzRlhkUHg3c2NhVHRqdGYwSzFDV2xRN0dmVWVna2g3VVFvd1kyWk1tZEhaNHdyazk5WXFsbjJrTExTRjlsa2VMMjdkamVRYlRtZE5ha0EyUFhTSGtkeE1aS21VQndVN3F5eWpXZFZveG5lM0FmWkt4M0RPalJYOGlLS21sbDVaYURLRjg1YVI3ZGZ2Q0JBV0wxYXJOWEJOcXVVY24wcGx4NXFMVUstWklka1RVWE5xaWw1clNLcW5fTWxXWDA2UXpUUGZIeEg3c1FP",
-          "published_at": "2026-12-03T08:44:07Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_43a96a73eef2f2c6",
-      "title": "地方選舉落幕 內政部：移送312賄選案、227賭盤案、9案境外勢力介選",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:41:33Z",
-      "summary": "內政部今（3日）部務會報，安排警政署及民政司報告本次地方民選公職人員選舉境外勢力介選、賄選查察情形，與選政精進方向。本次選舉期間，全國警察機關共移送賄選案件312件、1712人.…",
+      "published_at": "2026-12-03T08:38:33Z",
+      "summary": "中國廣東深圳11月舉辦亞太經合組織（APEC）領袖峰會期間，英國廣播公司（BBC）報導揭露深圳科技繁榮背後的基層生活與失業困境，隨即遭官媒《環球時報》指控抹黑並要求道歉。網紅「李…",
       "sources": [
         {
           "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662025",
-          "published_at": "2026-12-03T08:41:33Z"
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5661920",
+          "published_at": "2026-12-03T08:38:33Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:52:39Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c8a2bc709fbfefc2",
-      "title": "資安威脅堪比二戰前夕 英國監管首長籲提防金融癱瘓 - 商傳媒",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-03T08:39:11Z",
-      "summary": "資安威脅堪比二戰前夕 英國監管首長籲提防金融癱瘓 商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPLWg4UEhjM2YzTGNGVVpVNmtyeUtoSU11TkpBTjdRWFVRdU5WX2czQm53SVdRWUVHUDBrTUloWHBrSk5PVE54elBZaFFsNmt2b0dFMFlQWHlmZWdZcmVCN1dBTUNUNGlFcWliN1BUU0k3a05zUE9SR0cwUkZKZUhMRHBjS1BWQVZSZVU3QTZ2eWc0ZGdYQlhJd185alUtWVk3ZjB6MW81OWxKUHNZZmd6NVRyWW4wYnU3aUpldEpFVjd2OTRuNVlobUZ4Ty1Ic1hhX09NSlA2OVJPTXV6TnNMZHpIeDlYa1hyemtXWG1CTWlpcEZUR25tOEptQnZmVHk3aW5wSkZ0Q0lvendTTnQzNmVVSEl0MTFQZk15M3NuNkwyY3A2WERtbldTMGZoTUpkbU9jbXdkejQ2OERUNy1jU1g2MjNNVE1QdmdkZTJYYlR1Y1ZQTC1rbnBZeTYwZjkwUy0weUEybGNJaXZCaFNMLVhjX1FVTHM",
-          "published_at": "2026-12-03T08:39:11Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -624,78 +395,6 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_be27819f9437ce82",
-      "title": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:26:00Z",
-      "summary": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPeGtvcTJ1S2VmdVA1R2ppNmVLX250d19KemtNejRNTFRibFFtWkJZZ19OcGlKZGkzcXpoVl84bmp0SzE0ZHJicGZSd2FxWE9Ra2xkM0RVcHBmT1FCUFdKdzd6aFhWb3d4VHhVSXNGV2N6emU0RDMweXozQ0laYUw5dE9XOUs1MWt5eUZCUjBUSDM0bEF0TXhGX3I2Vy1mdFZoUm8ySzJUOE1MdEMzS3JBY1Vjc3lXNGw0NWt4S2FrY2RCZUs1RFRJdmdGRUxDQzNGUlVETVpKOUpkTl9HdGl1Z05OUlp0OEpzQmkzZzFaTDlpV2pwblh6YTlCaUFPV2pieUM2Tmo4eFFWcDFyUGRXUlFZRkt4cDlPc085cHB6aF85ZXd5QVVRbG5BRmtuOWswN1lKZS1XaFBKMGg4VHRzUjBUSi1Pbk5FTjR4cmNqSFVHeXpFM1dVdHhvc1Y3d0pRdXo3eDI4UV9MY0NrVTNlQ05NbVAzekpiZ2I0ZFQ5aGxMSk5WNXdOc25Pb3RxZnM",
-          "published_at": "2026-12-03T08:26:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:52:39Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_45a82a7082582585",
-      "title": "可疑廣告是誰買的？Google官方教6招防詐 政治廣告專區也能查",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:25:23Z",
-      "summary": "詐騙手法日新月異，Google公布6項防詐技巧，提醒民眾在年末購物旺季，特別留意AI深偽冒充、假冒網路商店及不實促銷等陷阱。根據Google全球內部資料，2025年在Ge...…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5662018",
-          "published_at": "2026-12-03T08:25:23Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_eda6bacb365fd7c8",
-      "title": "防堵深偽影音與假訊息介選 內政部出手了 - 鏡週刊Mirror Media",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T08:21:00Z",
-      "summary": "防堵深偽影音與假訊息介選 內政部出手了 鏡週刊Mirror Media",
-      "sources": [
-        {
-          "name": "鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSi1SM25wTjZBLVVJZlUzNEpPaWJ4VXlwQUVXZXo2YzNvWTRadkQ1aWZVMENPMDMxZk5SRnlNZnlsbVFEaGdnR2xzSThJRkp3ckFHU2F2NnQ2WTRG",
-          "published_at": "2026-12-03T08:21:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
       "last_updated_at": "2026-12-03T14:10:49Z",
       "corrections": []
     },
@@ -748,54 +447,6 @@
       "corrections": []
     },
     {
-      "id": "evt_89ee1a07fd56e19c",
-      "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-03T07:40:17Z",
-      "summary": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 TEEPR 亮新聞",
-      "sources": [
-        {
-          "name": "TEEPR 亮新聞",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94bXdMWlJOUDBKR0R3MlN0c1VHYmpzZE4xVnFmVkM1aDZJQ051RDdnSDh2SHpLY2tSQ0U1SDJmMEx1T3NxOVN1WUZ5cXdCQkJwallCaXBzZlRoWDZhaGYyaGQ4ZFJVaGZHMk1uZjVuUm4yYU1FV01B",
-          "published_at": "2026-12-03T07:40:17Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_1135f08bc950a687",
-      "title": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 - 梅花新聞網",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T07:21:00Z",
-      "summary": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 梅花新聞網",
-      "sources": [
-        {
-          "name": "梅花新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KdG1lcmlSWjFQek1YYmFSblZoMFkwQWc0aVhVTnFYLVlHMUNZclJmYkIybzB3Rm5RcHFHeV95R05KbFhnSlhKNUJkN2tMOHpaRW1XNmJGWXc",
-          "published_at": "2026-12-03T07:21:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
       "id": "evt_afc3e3b521b4abfe",
       "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
       "category": "兩岸交流",
@@ -821,8 +472,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_565ac0042a190246",
@@ -849,27 +501,29 @@
       "corrections": []
     },
     {
-      "id": "evt_35a1bfde4a1dc5ea",
-      "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 - iThome",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_7ffed9c19af5e6f9",
+      "case_id": null,
+      "title": "森崴能源遭資遣員工控欠薪 勞動部安排調解會議",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-03T07:04:19Z",
-      "summary": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 iThome",
+      "published_at": "2026-12-03T07:01:04Z",
+      "summary": "發展綠能等產業的森崴能源公司，再爆出勞資風波。森崴及其子公司富崴能源的多名前員工，今（3）日在勞團陪同下，到勞動部前抗議，不滿公司自10月陸續資遣員工後，至今都沒有領到資遣費，桃…",
       "sources": [
         {
-          "name": "iThome",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05RXA2RXNzbTlxTGcwc0JDQTZvT05RazBDVURieW1Fb1hycUpGajB1TkNWbTlKZnhzTlVGRWtXenBtQXh1c2ZqVHRrbzNkdw",
-          "published_at": "2026-12-03T07:01:25Z"
+          "name": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/838432",
+          "published_at": "2026-12-03T07:01:04Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -893,103 +547,34 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
-      "id": "evt_0c9ad847aecf95ed",
-      "title": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 - 東森新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_94a66b97145178b7",
+      "case_id": null,
+      "title": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
       "event_date": null,
-      "published_at": "2026-12-03T06:37:00Z",
-      "summary": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 東森新聞",
+      "published_at": "2026-12-03T06:57:51Z",
+      "summary": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 台灣事實查核中心",
       "sources": [
         {
-          "name": "東森新聞",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCWF9NOWVJM2ZDNWl6Y3JKWVZTSS00T3lKbWNhaFNpcXhmQUt6ZTBzTUlDNnNMMXVxdlJHZ3laRXhkRkxhV2FYMFBVSkRuSUVKWjRtUElDQQ",
-          "published_at": "2026-12-03T06:37:00Z"
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVVLVWdVU0g3YU1HU0dDb0hmTlN2NWl4akpuQXIyQW1lRXlfU2diZ3VRdHR0Xzh5T0tVSDZRenhZYVFuMDF5TFA1Tl91NEtHRml3TGlWellwYk5rMFdQQUpGODVZaWNDck9GZlBMU202RE5VajZUWE96SV9vS0FmakU3TXV2MnBDSjc5ZDBCQVZwQlFUQUFaUFI5a2pKaTEx",
+          "published_at": "2026-12-03T06:57:51Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_bcdac509bca08c33",
-      "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - Yahoo股市",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T06:33:19Z",
-      "summary": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 Yahoo股市",
-      "sources": [
-        {
-          "name": "Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPQXc5YW5VaFYxeVhKXzVtQkx3UmtkSVhubUx1V2lPRGViMHE1cC1nRnVmY3hXMFprVldkOE9NNnBTNi1FSjlKZzlnYUEyR0xSZ0NNcTVxU0JGRzU0c0xoaUUxR1FFd3A1S0k2cEtaM05GN3JiaURZQVR6aFkwMm1WdmFMekhvSlE0OGRERzVTUkNYbGM3d1hWTDEzWGFaZF9xYWJMYlVucFdrbHV2TkI5WmVyYjBySmgxbVFOUkdZVTYtNmJST0NnMUd0cHBta1JQXzJMbFYwZEh2TzU0aE56WFIzZnlKMTRkdGJTTy1SVGtzbnRVTm1ncFVOMmJvT3Jvc0t5NzZzaTI5a3FhT043blB2aERlcno1cHNGVDRrM3k0aHI3QnZfNEo1MjNKclhIT2F3b3BfdFlGNC1sRkJ5Nlc4d19HX242ekJ6UFkwSEptby1qeGVfXzdEUDcwN0xaWkFnT3I2LUVYNDJuSTBaaDREaw",
-          "published_at": "2026-12-03T06:33:19Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_5ddfea020dd6a6a8",
-      "title": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 - TradingView",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-03T06:27:08Z",
-      "summary": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WeUVOX1VHaHAzX3NkS3pkb2pmemhyYnV2VWVYV3d3U253aGIwdFJ5WDRtc0RhSmM0TWF5SmhXVWpXQVJ6YjZ5bEFjaklGZFdleE5YcFR4dEt2RXEtX3pmbkJXczQydXgzQWU5VmhWcw",
-          "published_at": "2026-12-03T06:27:08Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ed4a201c2a3c7d40",
-      "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - 商傳媒",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T06:26:11Z",
-      "summary": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOOHZTSXBpZDJsZnFTMDFpVUtocE03T05WWHF5ZFJ0NVd4R0Npc3hlb19tRmozemNnZ3RjazdqTDdQUGlwaFVHXzZWV0V2T01KYlhVRlZBUGd5SlMxV0VsR1FFUnkzLUNUT3hRZHFUaGlYZzg2SEZJdVVycXh3QVA0TloxMEE2d2NfRmo5SjlvcnhkWGtTMGp5YXJfMFdoSDc0RGc5WTY5Z2lfellGQ3lNOFhiZV8ySHowd29zajI0OUk0WHRRWnJvWHlxdzRWeXlzSGVfcFQ3ZjVtSmNDVkRGd245S0ZDcGpMNGR6ZFBDQ2x1MDRxakNJcHA2M1ZVX19XYjU2Z1ZjbER2WVlUd0tfbkEya0tmSUJRbC1pNzh5VkV5eVBJSzdMaTgxc2JURGluNXlDOFlibVQ3RFQ5X0NVNjY4UU0zU0FlbXI4M3BEQmhldVVQRVllQmlhRkR6c281UVVHQWhySWV1eHlOMkI0WTJwLWlfVms4WE81OUVB",
-          "published_at": "2026-12-03T06:26:11Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T15:02:38Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -1018,8 +603,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_84cb0feb8bd46ba5",
@@ -1070,27 +656,29 @@
       "corrections": []
     },
     {
-      "id": "evt_c132f2022bf4753e",
-      "title": "藍色天空風波 刑事局揭境外IP來源、政院喊修法防中共介選 - UDN",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_ea89219a1c2dbc1c",
+      "case_id": null,
+      "title": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機 - 富聯網",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-03T05:30:19Z",
-      "summary": "藍色天空風波 刑事局揭境外IP來源、政院喊修法防中共介選 UDN",
+      "published_at": "2026-12-03T05:40:00Z",
+      "summary": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機 富聯網",
       "sources": [
         {
-          "name": "UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qRGx5eHhiZEM2U2I0bTR6SFpjdHlIelp4d1E0OFVyZTd1SFpJVDd5MWs5SVhVc2ZRdURpU2FQZXF2QVAzZ3NSbjFMdWV3UGFv0gFWQVVfeXFMTm1VNDdJTFdvUXRRWGhoU0R0WkYxbTNOVUhvRkItZWV5ZXBDSmw0V05LbmtDaUV4RURyYWJPbXVGSUo4amZXSWxfV0t6Nm00NDNuclVxTUE",
-          "published_at": "2026-12-03T05:30:19Z"
+          "name": "富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYllKWVFOQ1BxM2tncXdQVU1DbFFqSjdTUUVzUW1JcllDUTkyNVJfNVM0cXlMdlNIV2lKSGdyV0stSWZUdDE5elZPYzlOLWRkV3NCMmEwUXl5bnMyWHpSZjAyaXV3YU5EWHJWWVB2eU9taVVraTZHQnAtZXY1c2JiTzVpVkF0eWhr",
+          "published_at": "2026-12-03T05:40:00Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -1106,102 +694,6 @@
           "name": "中央社",
           "url": "https://www.cna.com.tw/news/acn/202612030133.aspx",
           "published_at": "2026-12-03T05:28:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_616c105c6a60ab26",
-      "title": "鴻海集團系統遭網路攻擊，駭客聲稱竊取55 GB數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-03T05:24:52Z",
-      "summary": "鴻海集團系統遭網路攻擊，駭客聲稱竊取55 GB數據 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
-      "sources": [
-        {
-          "name": "Investing.com 香港 - 股市報價& 財經新聞",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95ODVlSnQ5WThqMWs3cTRuVndpa0hnVUNqVGNkajE2WlVkZlljOUpzTnN6bnJ1cUI3SHEzUm5CTWh6X0p4b2tsU194Yms5T0gyR2J2OEpNQldEN0llbDlVWEx5U0phdE9yZlpkOEtmZXI",
-          "published_at": "2026-12-03T05:24:52Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_171407b019e7358f",
-      "title": "菲軍駁黃岩島警巡 指中方散布假訊息 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T05:05:03Z",
-      "summary": "菲軍駁黃岩島警巡 指中方散布假訊息 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPakM1d1JNWnpyLW95SFZqZnZ2dGpRNmstd2dycTAtS0tYMVd2UXdodVRfTDNyY0JLS2JWXzRqQnBmbzRRb3JsOVBxX3pCOUJaTDl5WDBscHlzVnAzU01UaDBvWHk4NjJ2dXJUc3BZT3BsLXlIZk9pNm00RTJoRXVReE9lcV81SlJyWnA0eU50X29aOWpfaVpkS2QtM0V0eWZ1ZVhycm9VR29uRDYzYVNwcTUyUFdnQ2RZeU05aXdLUm94eGxZNi1DVnNCdXVnV3hucnkzOC1rZktFbnlIYWlPMDFGYjBLX0dqZnI5aGJiNU9SWFNHS3lDZGhOc2lBTGE4NlMzdU5DWnJpX2JuTHZnanBKREc",
-          "published_at": "2026-12-03T05:05:03Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_aef4c682a7669c85",
-      "title": "鄭盧選後路線之爭白熱化 台人愛脆中資訊新戰場2／Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰 - 鏡新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T05:04:00Z",
-      "summary": "鄭盧選後路線之爭白熱化 台人愛脆中資訊新戰場2／Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰 鏡新聞",
-      "sources": [
-        {
-          "name": "鏡新聞",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zYzgwSWZGYl8xUGhKZm94ZDNvX2hTM2ZkVWdDclBscGlMbUk2TmkwOWNDLWM5TFVQTmtneE1UOFVPS29TMlktallhaGEzTWNiaWFpd2ZPREbSAV5BVV95cUxNejJwN2FIbXJJUk81QThaSWZ0QnVhNHFfZHpTWmxXN2YxTjlvNjNxSXJab1pkOFprSkRBcVlTWFpNZTFaZXRja3l4MEhRZ3RmU3ZTcllJbjBIOU5aNkZB",
-          "published_at": "2026-12-03T04:35:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_f56ccc6ae0b0b577",
-      "title": "Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰｜#鏡新聞 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T05:03:47Z",
-      "summary": "Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰｜#鏡新聞 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNZFBFRFN1Vi1SUWZOZUpVaFY5TnBHVk0wMU42R19OQ0RJazZoNTRFSDZGT09wdFAtaDlyN3luNUtoWm1lbVluY0gzYUowd0Z0U0JGV3ZTRS0zemQtQ0o5bEs2dXJtY0FvdWpodDBSX0FpakJ3M3kzR2hGMi04VmdsRXZYUXV3RmJOWXhyWjF5OVE2QXppWjdfRnhtZXEzR2J5WFF4bHZZeHJOWXdSNjF1Nkp3T2Jqb2cyNjlsbHktcHZTOGNwMjlaNGM5eFhfLUw3LXhYOXNBcFdRUjRuWjZkQnJqaXR5MkdTXzlIaVRwYXBodzBHSnpib2R2Sl9sc2VsVVFpMlNiYng3S0V0VURvLUpWSjZORWhVVUxyc3hHMEpFcTJPNTVySTdRcUlFSUVLLXRzb21qdUt0YWlNY2dVRFp0Qm1UYllOVzU0S1lzeGh3a01NQ1g1UmtJTXZRU1hnQnVoa2JHRQ",
-          "published_at": "2026-12-03T05:03:47Z"
         }
       ],
       "evidence_level": "C",
@@ -1250,6 +742,11 @@
           "name": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOXzJ3UVRZODVDaWFpWm1LaUJ6ZXdRQXFwMHViM3JXTmN0ZWNmeDNROE8zMFlSRDlBSFQ3ejY1UXQtNFZOaDN2elNDV0hVV25lbkFBWnlQa2s2QXRJVzJXM0tVY3V1dDQwVjJhM3YyS3FQYjFQMlRqYlpWWHJHZm9hcGNfY0U3SW0xX0dnQjFlVjl1eVNTX2NPQjVCWmdNWnpibXFyZ3Njb21iQThQRUVTRUFaeGE0RUxCdjI1eWRFNHhVVlVPbXdNVEkyLUFXclY2eGpwSExlN2h3Z2tEV19vWE1OWXA0MEFKYmxwRHNDSGk4LWpUcWctRGFsTGlKcFp1RHZESnZ3em5oMks0VmdZV1JUdnl3R0ZWcGx3dm80V3RHa2h4ZEU5ekl0T3BYVEp5bzEyV1FjaHpfVFh6T2RxTXhEdVdQNUppY0h0dTdYNkh0dm9udlViR0ZfTHRqRFo2ZExnb2E1WDhaYjdFdmJmbElBdnRxcHFTTXJ4X3JWNEJhWXk5dU5MVXVkTzFJdE8wdGZldWEycDUtYWxBMEVfLXc5Zjk4cGJFV1pnQU84bTdhcmlhTGpaOG81aDRRUmh1SnByVC11SlJPZw",
           "published_at": "2026-12-03T05:01:42Z"
+        },
+        {
+          "name": "FTNN新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FaE53REMtc2c5cWdrdDF1RldDTkpnLVpXQ0JNOEVFYzNMT1pHM0NuVlA3UThRdFJISk1EcWw0ZEpiTzRjUE9KblJjVQ",
+          "published_at": "2026-12-03T04:49:00Z"
         }
       ],
       "evidence_level": "C",
@@ -1258,79 +755,39 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
-      "id": "evt_ce9cd5007fd700a1",
-      "title": "菲軍駁黃岩島警巡 指中方散布假訊息 - 短新聞SHOTNEWS",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_e051f50ded84894d",
+      "case_id": null,
+      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
       "event_date": null,
-      "published_at": "2026-12-03T05:00:00Z",
-      "summary": "菲軍駁黃岩島警巡 指中方散布假訊息 短新聞SHOTNEWS",
+      "published_at": "2026-12-03T04:57:56Z",
+      "summary": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 台灣事實查核中心",
       "sources": [
         {
-          "name": "短新聞SHOTNEWS",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBna0E3RjhCUExaOTJDRHZhVnZ0Rjh3eDMzd1BBMG54YWJLcWN2bm1DTjNvWWlpd0F1X0d5VHM2WWF2TWtDRjRPVVQ3WkRZNXRTdXU3cQ",
-          "published_at": "2026-12-03T05:00:00Z"
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERDa0xPdGtxM0JnMjAyRVJBU1ZGaDRkZVJUQ0hVdlFWOVJaZUc1a0staFVnQjhMTDVEbnNqQllNeks4eVBYamhnOFZNdjNKRlBhLWlLSWVEQy1uY3VxbnptN3pfS3IwM1V5VDE5cXE1SXVydEtuajNxSnZLellrV1NaeDNEQXdSNzdLb1J0SnYwLVU",
+          "published_at": "2026-12-03T04:57:56Z"
+        },
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFliYnhmQnZrbG1fVGJYNUxFcmdEM2I5d2hfeVN0WE9BMnhwMzlLcm13dWlhWmFfd2s4YS1NcWFuVXpkSmNKR2dVZjBfMFFKWEwyTlRuR0ZBZ3VBeEt4VGlJcFpXRm42RUdqTU9mVGx0T3dBWGx4MEU0SUtLTEN3YXNpaTZTRC1pSERjMVA0RkF4QQ",
+          "published_at": "2026-12-03T04:06:50Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_16af6fcb3c0375a1",
-      "title": "【即時新聞】鴻海證實部分資訊系統遭駭客攻擊，營運維持正常且財務業務未受影響 - CMoney投資網誌",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-03T04:55:00Z",
-      "summary": "【即時新聞】鴻海證實部分資訊系統遭駭客攻擊，營運維持正常且財務業務未受影響 CMoney投資網誌",
-      "sources": [
-        {
-          "name": "CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkpRbGN6b1VLVUIxQTBXYWZNNUM0eGdwQ3dQSTluLXI2M0ZvNzdSVkh6U3FrcmU3eHBQb191UUthZExBMjdNd2NqSmt2c25XQUFlSldEblVQWUFrZm9pSG5NVWJ5QVotVE1tTnR5ZWhybUlmcWJUSHhzVjBvenB5QmhPLXlReXJVaGFiWVAwaEs",
-          "published_at": "2026-12-03T04:55:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_37fa0b7093edb2e8",
-      "title": "台股選前一週跌7,641點，陸資假扮外資介選？周玉蔻追問，李鎮宇：台韓日股市同跌，數據難證實 - 放言Fount Media",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T04:22:25Z",
-      "summary": "台股選前一週跌7,641點，陸資假扮外資介選？周玉蔻追問，李鎮宇：台韓日股市同跌，數據難證實 放言Fount Media",
-      "sources": [
-        {
-          "name": "放言Fount Media",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YTFozRDMzTmtzc1FULU1kMUpCUjZnSGVXZlp0RlpvUmI1QkxHREo0ay1WRmtobVo4ZWdPRUxzY2NoQVJwc2hiZUVhQy0yZ3VoVlE",
-          "published_at": "2026-12-03T04:22:25Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T14:59:11Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -1354,8 +811,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_cbcd8e68a3b3c05f",
@@ -1378,32 +836,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ec429b1fa35cd33b",
-      "title": "選後新局／中共介選目標轉向 不求在地代理人勝選但求分化台灣 - Rti 中央廣播電臺",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T03:13:50Z",
-      "summary": "選後新局／中共介選目標轉向 不求在地代理人勝選但求分化台灣 Rti 中央廣播電臺",
-      "sources": [
-        {
-          "name": "Rti 中央廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SLXNISmpHaHZfZzFQblhNVmI0RVVPbGVzWWlIbEZyYWhNZlhDbW0wd05ORWNNa2h6VC1HbjRmQlh2QlVPZWVCMXZpWXQ4Qkp0el9ZcFB2eWI",
-          "published_at": "2026-12-03T03:13:50Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_0bd8f63118cfc012",
@@ -1426,61 +861,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ca9716d9930b9e7c",
-      "title": "173票之差落敗！張嘉郡突進軍Threads再喊「窩要驗牌」：網軍消停吧 | 自由電子報 - LINE TODAY",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T02:52:28Z",
-      "summary": "173票之差落敗！張嘉郡突進軍Threads再喊「窩要驗牌」：網軍消停吧 | 自由電子報 LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mTDN3NVNZLU1LYWdZSzVvcS1lR2trTHFITnluNTZEYkg0a1lsNEVIM3luVjhPMTk5VEhyWFlhTVlQUTc3dmFTOXBRRkw5LWM3bzlSQU5n",
-          "published_at": "2026-12-03T02:52:28Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_01a0ea3b510c95da",
-      "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | CTWANT - LINE TODAY",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T02:26:07Z",
-      "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | CTWANT LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fRGVYc011UjJacXdIWmZCbXVkZXUwaWpCT1VMNkE3M0FRa3NybzFZSWFLeVhSQ0xKbHBFUGdQZExwNFRGUjFGUmJKc1hrVmg4MmhTeWVR",
-          "published_at": "2026-12-03T02:26:07Z"
-        },
-        {
-          "name": "CTWANT",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mODVMX2FfbXhrbm5zNWVDdEpZWHNEV3Z2a09US0dKcVRWd3FzZDNFV09rRnByTE40RzJiRy1pekpnb0ZUa1NfVkRxUWZHREnSAVRBVV95cUxNc3JTLWFORFhaTVJ0YWZiR05vQXhiOHVVLTNuVnJwcWJORms4YkJ3R2ZpX0tSQ0VLS2VHZWI2ZzNmYXZIaEc2Q1I4TmxxM0dDOTN6Ykg",
-          "published_at": "2026-12-03T01:53:31Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_c530171d0e3d7011",
@@ -1503,61 +886,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_46a80eb78cc16958",
-      "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T02:14:41Z",
-      "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbnhOekJ5UDNmSkswSm5sNndrTllGdHBVNmdqUF9iOGdHeF9VN2ZtWnRuZU1MRGlxclc0OUhtUjRDUURRa2JwMVlaQ3hVWW1NMjNoR3loSTh4TXEwYno3X0tYUTVqcUFXVWE0NjRrem9ReFhSanRZbFpEU0tWMWdtSXY3VUxadkgxallrbGNpWEhfdjA0amRpTGVseElhaEdka19HdUY5UWk1YlNncEFYYWlIRVRHYm4tUjBBXzFValdjN3VSVWhHbEkyYlhINEgxUmpkNHVja3hzdzJ0b1U0cEFKRHgya1FtVGlBQXF6b1h0dlJXNElRMjZOMlFLT3Z3eDI1Qm5IbFdBeURCcVJoVUdjOWRPV21vMjFja25mWTNrNDgwQVNoVWpxTW1CU3RQNXVhc0V1dHQ1X2Y0RkZJN21tUjNpcHVsWTAtaUoyMm84NE81TE05WlhjWVRHWGdKbXRQbGJ1cHNsTGtxaHF6WjBOZ0xYVVZU",
-          "published_at": "2026-12-03T02:14:41Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_e80220fbf59875ee",
-      "title": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-03T01:57:26Z",
-      "summary": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPS2RnaFVJUXhfaXhZUFVSdEFVc3RBczhzVlpqMV9pWDZNT2p6cVMyaVdUX3JuZGdUck1maGEzOVhkSDl6dzBadEFUbnpBZkFZRDhZTmNYclJ6QTdKQUx3VnkwbWZod2llb09aZHFneWUxalBQMDlIVTVrRUkxRU00VG5kWXdlQXcyaERFc3dtVFQ1ZTFwV3gzaF9VaFVyRGEySTVPUUpKNXBMMG5ETWhtdlRQSHNPQ2xCekVhNkNjVGJwVHZPTGZTVzFCSk5XTV9PMmw3OHZMZlBtdVpxUG96dERKMkFwQjNUdEh6OXpUOExoZXppUGVNa1FrZndodkFCWVBhSkZiU00tLWZ0U1MzbTd3VDFNbV83VjRyS1N6M2ltcWprWU5iTEhfa0FtNnJHcmxlUnlqQnR0aXFGY3czZmtJZW5YTkdUdFQ0eEViVFRFeS1QOTZDTFBDUmFqVVppaEt3WVhjRUhFUW5NTWtIYjc2Vkszdm11T0xsU2NZSmVKWW9ra0NoNWpqWXZDbXpDSmVNc1d3dC1XUks5VDhfeW81YmJ0WVFFSEV2M240aEduWFRn",
-          "published_at": "2026-12-03T01:57:26Z"
-        },
-        {
-          "name": "三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41SUs4WmhtVnp1UHdDUE12OVUzYXV5ZVhTYXZjcXhDLWVtclVzTmlvaEVkZUFsUTc2T0FweG9kSUNxZy00VWpzaNIBTEFVX3lxTE9zZTNITHVQcXZvV1NWdkZmS3BINndWaDEtazRvT2VfTW1WYWdiNW1wbUVqODhWdDdrWG1pbUFCMTVNQWs1NTkzVDROMUE",
-          "published_at": "2026-12-03T01:46:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_462e604c2a87e55b",
@@ -1580,32 +911,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_4db2fa1b63f8bc41",
-      "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 - iThome",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-03T00:35:32Z",
-      "summary": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 iThome",
-      "sources": [
-        {
-          "name": "iThome",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50S0xzTmtmclhsUnAzWWNNa0tzNnhaMmpkMFRqR0t4M2lLdjJVYURudXVzQ0ZNb3JJN0ZnYmlkU08xWUJiTjhXTGV3YWJGQQ",
-          "published_at": "2026-12-03T00:35:32Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_db18c79b3139da0b",
@@ -1705,31 +1013,86 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
-      "id": "evt_1b59abec4dc72941",
-      "title": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 - 網路資訊雜誌",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_50e312d6b2b77ac3",
+      "case_id": null,
+      "title": "休士頓台商會將舉辦高科技金融考察團歡迎晚宴 - 大紀元",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-02T22:17:03Z",
-      "summary": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 網路資訊雜誌",
+      "published_at": "2026-12-02T23:10:00Z",
+      "summary": "休士頓台商會將舉辦高科技金融考察團歡迎晚宴 大紀元",
       "sources": [
         {
-          "name": "網路資訊雜誌",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORERjZWYxVmdUeHE5akxjR0g2aTdjVlIydHNUdFF5S3hHTzVIdHBVOGdGSmwtblktYkxvUUtrZUVpNGpNTHQ3QzFzVUE2ZGVkMVJRZURCYm5BTHBRWjhGblNjaWc3cmxJNUZVOVhmQk5fNHdJcXYwM2VObDIxZlJvTDhNcw",
-          "published_at": "2026-12-02T22:17:03Z"
+          "name": "大紀元",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0VXhjcW96Q3ZnMW5CX3lEYW4wNVQwNUIzdnNPeWVQb2Zmakltc3FZdjFLYk1mNnh2VW5tWkxUWW9sckVJWmxXTDBFbnFQeUZaUnZFTEJPVDQ5blVVMnlGT9IBZkFVX3lxTE5yMEpzODlnemRmSkRfdGFBRFBxUnRMLVRZSWQ2MDZwWmgwb0JMZEhZQjViZ1lmbGhJNTNmbTRyNGpxbXZTTGlObjZhSEJCbjkwbnk5azROcm5HemJwTllNVFJISURDUQ",
+          "published_at": "2026-12-02T23:10:00Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T06:38:33Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_bea1fac6acf3b338",
+      "case_id": null,
+      "title": "謠言終結站》大法官謝銘洋擔任中國政協委員？ MyGoPen：影片不實 混淆同名台商 | 自由電子報 - LINE TODAY",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-02T21:35:40Z",
+      "summary": "謠言終結站》大法官謝銘洋擔任中國政協委員？ MyGoPen：影片不實 混淆同名台商 | 自由電子報 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjQXZHSGpqb3kxN3F5dF9oMEZ0YmJiYWhZYU9hTWpRSUtzUEIybEthVmVFVHZ6MEtHQ0V1XzlNLU5qdlFrMWZZUFJQdmR6TEV3a291Uzdn",
+          "published_at": "2026-12-02T21:35:40Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T14:59:11Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_10dd928f701ec0b3",
+      "case_id": null,
+      "title": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 - 海基會兩岸經貿網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-02T21:33:36Z",
+      "summary": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 海基會兩岸經貿網",
+      "sources": [
+        {
+          "name": "海基會兩岸經貿網",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nNktUeDJOREoydzNYTTd4dkR0VGNMbTFIdWxCbUxqV1hSOU9lQmo3NWt6bkdXMGYtRjZUODZXR01JTmE2T2IyUVpDcjRSMkx2WmlyT1k2UQ",
+          "published_at": "2026-12-02T21:33:36Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T08:34:14Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -1757,152 +1120,91 @@
       "corrections": []
     },
     {
-      "id": "evt_08e31288bb5df704",
-      "title": "Perplexity 擋下為期兩週的自主 AI 駭客攻擊行動 - BigGo 財經",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_a37a7cf2a02b7717",
+      "case_id": null,
+      "title": "第一屆卓越傑出台商獎表揚九企業- 產業特刊- 工商時報 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-02T20:55:00Z",
-      "summary": "Perplexity 擋下為期兩週的自主 AI 駭客攻擊行動 BigGo 財經",
+      "published_at": "2026-12-02T20:10:00Z",
+      "summary": "第一屆卓越傑出台商獎表揚九企業- 產業特刊- 工商時報 中時新聞網",
       "sources": [
         {
-          "name": "BigGo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NTC1xWFVIUU0wU1JoaDJaMXpuSUhmSHNtektyamtzSEJqYVNZVnpKVGFHandONXZPODQ5ZzRCNGxLMlM5b28tbS1udlNsaWN2QVNpZDh2N09hbk01aWlUN2p5R3gxb25KUWlUdExVaTRReUFkQ0Y5LXFn",
-          "published_at": "2026-12-02T20:55:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_84accbfead4d21b1",
-      "title": "美國千萬補助流向台灣 涉及認知作戰介選 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T18:53:45Z",
-      "summary": "美國千萬補助流向台灣 涉及認知作戰介選 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVkx0aHhoZWV1ZjFKZ2dIN0JtUXhIOUtiRUQ4YzFJYXpFaHgwTG5xdXkyXy1FeTM2cDdmaERkVWxTMjNFTW5KNGRUTW12MHQ3NFh0Z0dJVzMtMG9vaEpaaHF6bE1PZXZHMUNmdG4xRnNmMFBRSll1b1p4dE52bElUc1FrVExEZHRkcWZXNUVVYmhJZkpVT2luY0FRNktFUFBXcXFQdktDNVdiWllVT0hoakNJWnRMR1UzRUQ5QnM0WEhHZU5TZVhpd2N4X2JIUUF3UnNqRWlibHMwMzlTbzFBN24yakRIWHRpYllKY1AtcXM4RUJmLWlHY05iQUZPQXJ3eWd0ZXhiWkxxelBKX240LWpSS2xtZFV6WWlkdXpUams2aHNfVTFYUHZ6Q2k",
-          "published_at": "2026-12-02T18:53:45Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ec2d8c33e0fdbe58",
-      "title": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 - 鉅亨網",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T14:05:04Z",
-      "summary": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 鉅亨網",
-      "sources": [
-        {
-          "name": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQlJXbm15VnVXNFpPNW9TaVpYTWRLeG1lS29BTG9xMGQxNVQ0SUNXVjkxdERFX3k4SnhoYjI1M3N1aGM2bXl6ZXRiU255RFk",
-          "published_at": "2026-12-02T14:05:04Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_6551fb8d976d742d",
-      "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T13:43:41Z",
-      "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQdlZyVFBxVVYtWDBGUnh2dm9OV0FyN1FsY2NPaUVwdmozRWNoNjZSTjNqM083bFVFSm81NlZxNTUyN1otRm52LURhZDRNNVo4X2trRmFCSDZ5RW5rYmtBeG1ESnpxMTROSlpzcXUwZkE5bnFaYWVBWm13TldSUGNXeU1ra3diNnJFaVVVWFptUzc5aGdISXpLd1NlaERGTEZGMWlWd25ObVppTWpsMzVad2hsTVpuN3drRmZ1WEx1bzRXMnN5dG9lWnU1WElweGdjbHRTZlNuOVVEeldac0JwNkdnVEVYaFJjQldRcjdmV2lHV0hDRm1UREhzQjEtcEx6b1pYM0VvaWlGY05wNEpXbzBpMHE1QjN4TTRnNE9XaHJJT0k1TXFwWjRCNlBhMmxsNkdMN3lQRHZmcHE2VENMS3FpZ3kwNW9Mbk9uaG1yUzZvWU84Ylk0UzR5V2JKM3BiNGZ4VU9jZUpQZ3BpUWpCU1JMdXY5U3BSSjdtd3VlcGYteWxnWkwyZU5NREJrNF9qd0R5S0FFN0k4dWpPc0hWajBzZw",
-          "published_at": "2026-12-02T13:43:41Z"
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTHQtMEl5LUFZYVJhaXhzMFJtS0FOTy1nTFA4S1pabm1IT0laU3R6NmEyOFVnTVN1SkFuZGRSU1NmWWNQVGRfUy02TUViVHBJSGtFTlVuX1lJWHhZc2Iwbl8yYk84VFhOQ0FR",
+          "published_at": "2026-12-02T20:10:00Z"
         },
         {
-          "name": "風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zOUs4T0N4a1FoMDZXM1JBd25ocFotNkRHSk1RcndhR3htQmxEU2NIV2ZmSVNNaWVnRkYzRFNrNEdFUVlCSVo5V2p6LUJzUQ",
-          "published_at": "2026-12-02T11:43:00Z"
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rcU5KcE4yZFBkaXJKZzc3VnpmNGhZOWM3bGZXZ0tYUFl6elhacDYyMHRYZ0Zpc1ZtdVFwcHZTbDIwcFczaF9qbDc2MGpvMlVIYnJscGFjVWNyUi1QYjBF",
+          "published_at": "2026-12-02T19:00:00Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
-      "id": "evt_db2d5a87e50f53c2",
-      "title": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 - 自由時報",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
+      "id": "evt_35f0b37766141172",
+      "case_id": null,
+      "title": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 - 經濟日報",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-02T13:15:04Z",
-      "summary": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 自由時報",
+      "published_at": "2026-12-02T16:54:43Z",
+      "summary": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 經濟日報",
       "sources": [
         {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iRTZzNU9LOFg2YUhYUDVuR3I4UFZ2UFJCSklFNzNwUV83STdpQzVxVWkzZ0VhN1lNXy10WUk5TGszZ05qMWRKUTFEYVltWl9XNWI2MkRBZjE0TkZySzRRSVpIbnZCcXpmZEHSAW9BVV95cUxNVHVlQnBoN2hlNlFDRThFQXlGUG1JSWRUUlZtVl85UzBRZkhHc0podjBkV1p0NUQ0MVFwZXZoY0syeGJ3U2x2aWpudEsxd25UMXJsWFlnZ2NKNUhHTUVOa1hzLWxBV1hDY1Q4WF84aUk",
-          "published_at": "2026-12-02T13:15:04Z"
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NDNaTE5xTWJXT0dxWEtsNzROQXY3NTN0eDFlSzkxeXRmZkI1TVhzQ3dCYnEwejhTdy1MZ0FhZGNqWHVPX2lRemhlT1U3Y2FwNWxoNlRiLXNxZ9IBX0FVX3lxTE5LaVhiSXctNDlaUXptSHU1bkVkTkxYM0VTQmlTT0c5S0xJRHhad3BZVURmU3cxYS14M0E1M0dDTHB1Mk10MnlBLTdmZk9wRDBfYzVOTUNuZEtZcUhMenJJ",
+          "published_at": "2026-12-02T16:54:43Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
-      "id": "evt_4f8e638cde6446fc",
-      "title": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 - 東森新聞",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_044a86f96b850679",
+      "case_id": null,
+      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
       "event_date": null,
-      "published_at": "2026-12-02T13:05:00Z",
-      "summary": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 東森新聞",
+      "published_at": "2026-12-02T14:06:27Z",
+      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 台灣事實查核中心",
       "sources": [
         {
-          "name": "東森新聞",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlNWtod3Q5YzV4dlFHU2YwM2JlWFc4OTQwMURvVXVuWXBEQ3lSUUFIUDk1bGtkSUhLMnQ1T2RNSG95cVFLTDZYVGY1Ujg4TWFpeEJDZTN5WQ",
-          "published_at": "2026-12-02T13:05:00Z"
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVg2UUx6UXRRbmJ6LXFnN05XRHN3eFV4Sy1Ua2tUQkdrTHJvRHNjbUJoRmFaRHJaelVtUU5HbENmaXdSemRXQ2g2VnRvNVFMM1d5UEJ6MGxZZWduN0ZUMzYwejkyeHFmQ1BiS21QanBZTXMyc2FPNlh3NU5ocG5WbnZOZ1FHYXZOTU1qbXBNX0stb0FicVZOU25FTFUwVjF1Y0FV",
+          "published_at": "2026-12-02T14:06:27Z"
+        },
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlRBQUdBSE9laE4ySDlLSFF6aWFFWkV2WVBCc012Q1VmRG1ROFpXam1nbENjRDduaHB0SHZFaG1FN2h6UkhJYXpaYUplUVdCVFZ2VlF5NVRMV0FUZmdQRTFSWTZXOUJrYTJFSkd5OEY3VTRwYXZIa0IyRWFzSGFBcHRNbzVVQUxZ",
+          "published_at": "2026-12-02T09:38:02Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "first_seen_at": "2026-12-03T15:02:38Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
@@ -2002,147 +1304,55 @@
       "corrections": []
     },
     {
-      "id": "evt_0d7a082819fb386a",
-      "title": "鴻海集團遭駭客攻擊勒索？公司回應了 - 聚財網",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_f2d45c9c0e65f814",
+      "case_id": null,
+      "title": "對話10大國際經濟組織 李強：融入世界經濟決心不變",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-02T11:20:14Z",
-      "summary": "鴻海集團遭駭客攻擊勒索？公司回應了 聚財網",
+      "published_at": "2026-12-02T10:58:50Z",
+      "summary": "（中央社台北2日電）中國國務院總理李強今天在廈門與10位國際經濟組織負責人舉行「1+10」對話會。李強表示，中國經濟融入世界經濟、與世界共同發展的決心不會變。國際經濟組織負責人則…",
       "sources": [
         {
-          "name": "聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHNzFhTFpWcl9PaFVzSUZZMlFSeGVsNE8zRk1adHY1TThPQ1kxbzAtZ0lsRzAxbGJrTWoya3MyTGpsUHVmcm5BZXRjVkE",
-          "published_at": "2026-12-02T11:20:14Z"
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612020288.aspx",
+          "published_at": "2026-12-02T10:58:50Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     },
     {
-      "id": "evt_1d84efe8d0daf5ab",
-      "title": "證實部分系統遭駭客攻擊！鴻海：系統服務正常 對財務無影響 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
+      "id": "evt_4c1f3245ca687e9a",
+      "case_id": null,
+      "title": "長榮開航德里直航 台商盼拓展班加羅爾航線 - Rti 中央廣播電臺",
+      "category": "經濟措施",
+      "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-02T11:16:20Z",
-      "summary": "證實部分系統遭駭客攻擊！鴻海：系統服務正常 對財務無影響 Yahoo新聞",
+      "published_at": "2026-12-02T09:35:35Z",
+      "summary": "長榮開航德里直航 台商盼拓展班加羅爾航線 Rti 中央廣播電臺",
       "sources": [
         {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOMkxWVVZBX0psazY0YkFSa3FtcHFtS3FtUFBkZWZDbFRwOHBqZmlzN3Q0dGNLc1dzOENhVEowZ2NIaDNzMGprd1BVMFg5V0lNMEE3TEhkNWxOVGZOMzA1LTVxWjc1bFdmMGVJa1c3bm5JVC1ROWlQR09jRF95Q0hJejFqZkk2NmdUMHN6bnJwSkVnUjBDVW9uM3RNV2JuVU9LM0V2VE16dEJ4OThETzI5TUxzQm85a01iZGdUWm5vR2owY2wySi1YRDc1alNvcllKYTBqcTdKbzhEeWhRQ2JsZGI4NS1oRTNlcVl2WGIzOFBfWUdGUVJjVnVtTERYSm4tSVBQcXVDMGpmSko4c3V6OVFDdGNUUWdLZHAyR2pZQnZhMVRlcG1kWVU0N2xmdHNIQ09DWkFuV3BUSDdHVzJsUGpzd0JYRXVjbGlLRFVmV3ZrdDgwT2NMNEZjeUhHWGItZHE0ZHNacnFXNmJBX2FHNEZ1c1RwckIzVllwbHJieEY5R2M",
-          "published_at": "2026-12-02T11:16:20Z"
+          "name": "Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fOGVnSWJIemlGajl3dkxPUTBOVHVFaEhBYTdoMVhvUVd5Y3JRV0lkUTNCR29CMXRSNUtPWFFWWjZJYWd3NzY1X05mSVI0dEw0Qmt4eFE0RFQ",
+          "published_at": "2026-12-02T09:35:35Z"
         }
       ],
       "evidence_level": "C",
       "verification_status": "單一公開來源，待交叉查證",
       "attribution_status": "未確認",
       "judicial_status": "未提供",
+      "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_fa87e1831ff9f58f",
-      "title": "鴻海遭駭客攻擊勒索近5億！ 公司今晚急發重訊回應處置方式 - 知新聞",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T11:16:00Z",
-      "summary": "鴻海遭駭客攻擊勒索近5億！ 公司今晚急發重訊回應處置方式 知新聞",
-      "sources": [
-        {
-          "name": "知新聞",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ES0lLdy1GdFI0aHBidnNSWFRheXI0THUwN0N6bFNJSldLRW1mQzNDVDljVC1DYV94aUxybmlBUHJ5bkJwdlVTU2tvTnZfUVVrZEYtTHY0TnRtZjRkTE1EZE9teF9ZRHFjRnlrbGEzNA",
-          "published_at": "2026-12-02T11:16:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_e2f8c72baba0c52d",
-      "title": "鴻海集團遭駭客攻擊勒索？公司回應了 - 經濟日報",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T11:14:03Z",
-      "summary": "鴻海集團遭駭客攻擊勒索？公司回應了 經濟日報",
-      "sources": [
-        {
-          "name": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZHY2WXpIOWd3SzlDTEpqVDRDaEdqUTl5WThOVWFHY3JkcEgzVEFzWEo1ZnVPNTdNb0VjbmtaVXBkUlFHOWNWQUNyTmJ1YVVwRDVnSVNOd0ZLd9IBX0FVX3lxTE5JdHhremVPSmFxYnVEQXpWVmpyOTJ6WXR1cFA2a1FxVWRxMmthWEpVcXFPMjZZU1NrNVVlWlg1bldlNlE4cVdYeXF3Y3lkdHNrYUUyTWpzQWR4Y3VxdU0w",
-          "published_at": "2026-12-02T11:14:03Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b5101d3551e6d192",
-      "title": "鍾東錦公開批判網軍、側翼手段惡劣 - 臺灣導報",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T11:06:41Z",
-      "summary": "鍾東錦公開批判網軍、側翼手段惡劣 臺灣導報",
-      "sources": [
-        {
-          "name": "臺灣導報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoYXYxZEpuUHNXY0hoTUNHNVdYLU9nWk5pb1YwNG9GeUpqanl1OWpfcUVJQ0pRaE1FQVpWZ2VOS2hod21VX0c3UDN0UGJ6TE1vN2FBMQ",
-          "published_at": "2026-12-02T11:06:41Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c6f0f7faa858bdd4",
-      "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊 - 自由財經",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T11:00:42Z",
-      "summary": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊 自由財經",
-      "sources": [
-        {
-          "name": "自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UEhnMVE0N2w5RFJ5ai1sam1HYUZvWndPMTRJLTVVQW9zT2wzby1CV3RmWXdiSUltU21wN1pyTnBtT0FpV1FYWlJJb0sxa0hmVzZ5N2RNLUUzZWpIUHJJ0gFkQVVfeXFMTi1QU09ZNS1wb05CTzczSmhtdXRnY3BOcEp0UzFSbWtMbEV0Nl92MEdGZU40Q29hWG54UUlUMG9qaWwzTV8yOUtHc0ptUDJ1M2lZZG0wcW5tS2tZNnN3eDZrSkktag",
-          "published_at": "2026-12-02T11:00:42Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:11:31Z",
       "corrections": []
     },
     {
@@ -2166,446 +1376,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_8ba0529050f331e1",
-      "title": "假帳號冒充小水滴喊「罷蔣」 賴總統：慎防錯假訊息傷害台灣民主 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T09:01:03Z",
-      "summary": "假帳號冒充小水滴喊「罷蔣」 賴總統：慎防錯假訊息傷害台灣民主 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQeVdwQ2hrWjFub1pvMk54OWVMY3JkSl81eExaWHlDYjZkVE84RXFtQmd4R28xTjg3MGJsSTBIQVlEWExZUmU5VDVBcm1GYkZZVy1PTFJXZGF2d1NralJYWnZjTm1OMzdDNXQ0Q1VlUjJTaHc1dHo3WkZCM2RHMy1ib1loVTFiVF9oeUNlYmNfTkxGanFOcHFCYWh0MmtGRTVIVG5oVG92TGNScnhZNi1lcmJBRWdSTWJpVnRKLUMydDQ5WVlYZkxEcjhNdGtJdWFTTHZPYWZlU0Nsb3JDSmVnbGw5NllKS2NWVGdSUGl4Q3RnYnQ4ajVsLXdaXzdMblNxX1BfWGNzUXBPQlZqWktXUmxLOXpkUENGQVRYUFJMVm1jS095VG1fRERpWXM5NG5yM25sdGNGVjlhaGthdnA5a01Tb0ZYbTdMLUkyWnlndHUtTGNPUF9JUWtvV2ZvRGVWcEI2N1JYelA5dnp1enI1c3JZQ0NydFJfWXVPUjhMbWlGTEx6cVdyMTFfZmc0WTQ",
-          "published_at": "2026-12-02T09:01:03Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_65147a5297241e52",
-      "title": "鍾東錦轟網軍側翼：明明是黑熊也是青鳥 一下子變暖男 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:59:46Z",
-      "summary": "鍾東錦轟網軍側翼：明明是黑熊也是青鳥 一下子變暖男 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPY0poV1JxeTVMd0hZZEJIUVZ4eC1qMWY4REMxM1dMUGJDTXFrd0JJRjVLQ0pGaFRTZjZzdlJvYzlNbmxpRXMtVXVHcE42ajZpdi1TcHNBdkZ0UlhWcnRIend3c1c2QWR6Q2FyNThoNzdVWFpTZG1zMWhIYW9QNm53ZG9FY2pHeDlqaHlITHJvTHFmaTRuR0tkZ0JyUkJvY1RLTlFaeTBuQUJ5RFRTUE9ubmJiejBoUGVqdlhCbzcyREpNSWdmSjZhYzZDaVFFN2ZDTEhIcHJIRmtNVEJla0xrWU1saHhFci1wR0NZMThFdkhxNTdnZlBXVExJckFLdlFGUFlCREw5M1JqRTl3N0d1eTNQSEZVN2dfbzYyZ1d2cDd2ZTNUZ1dQang3TW9qV0drekZDd0I4Y2JMVDVlLWpPRVI0MGN1dzVvX1VyYlM4MGdLcXdFeGZRR0ZwMEhGdw",
-          "published_at": "2026-12-02T08:59:46Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b0fd81bff872368a",
-      "title": "中共介選抓到了！台共中央委員「招待里民赴中」選里長 2度交保逆轉收押 - 三立新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:54:00Z",
-      "summary": "中共介選抓到了！台共中央委員「招待里民赴中」選里長 2度交保逆轉收押 三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kSXk5QlBJWXRRZFg2cjVkNWI1QlRRZ29qaGlCMHN0RUFFdWZKTjRFU0p0VlFBQWxXZGZmLW1qNENvVDF4amluVNIBTEFVX3lxTFByRU1NTFM3dVZEdl96YzZJVnBGNTZfWDg5SXI5OVhNOFY5MktQUEVqemt4RWxybXBpQmxaS3l4QnFybkhqNXctRjBWNGU",
-          "published_at": "2026-12-02T08:54:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_bd8c479b187eb46d",
-      "title": "影/鍾東錦批網軍、側翼是麻煩「黑熊、青鳥變暖男？很好笑！」 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:52:27Z",
-      "summary": "影/鍾東錦批網軍、側翼是麻煩「黑熊、青鳥變暖男？很好笑！」 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZWVOalZ2RkNuODI1MGY5eEUtOW5CT2pvSFU4U2UxVXpHV05JUHZxcWhScDVwd2FzWmEtSGxQMFNhbmVWRlgyMjRTbV9xZDNuMTVvOThNMDk3VUdSRUZQZThEWHpDemtDTzBubmtBMzJSVGQtSU90X0dzZV9ueGl6c2F1RnRNTGE2RzktbjQ0QmJqNFRqWlpsQ2pqSjZyV095TGJhR25YelN3RlliQVFuNEhVelpZOWd4d1BBbTh1elFSTGZUTzFadjMyUTZvV29rOWdLR3d5ZU1EZ0FfWng0Z0JvSzVJNFZEaWloeGN4VWNlUWk4RTlPTi1TbmZCbUtkZDFHbVNBckk1Z1BFbHJnWWxYSTBZOGdhbnZJTzRVNFVuZkI0Zk5YWGRSdkZKdmUycTlPdXg5d25aZFgw",
-          "published_at": "2026-12-02T08:52:27Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_863a59d2c1bda115",
-      "title": "網傳「小水滴」罷免蔣萬安？ 賴清德：慎防假訊息傷害台灣 - 自由時報",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:46:00Z",
-      "summary": "網傳「小水滴」罷免蔣萬安？ 賴清德：慎防假訊息傷害台灣 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzQxSWdzdGR5a2pNbmxKMVpScGZkQVJoYjlYMW5YSkRrSW53M3MteGZmZnJMVkowdkQyeU45c2pvVVdRcmxXZ05pS1BLOVdoM21zTGpldjVtc09lOXJ0OFlMOUIzX19HVzZBcks0N09iMXlNc2lJV09sejE2UDhxWEsyQndxUQ",
-          "published_at": "2026-12-02T08:46:00Z"
-        },
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iUkdUc1V3amQxaTlkMHdqcjJNaFJrblRzUVFORkhKX3NiWXJuWWw5LU00QjBUUTF2VlBScUF6WUk5b2RpTEt2VDdRc1NPbEtzc2V3d1YwZnNfOGhpeGJSSGJrdzE3UFpFZ0HSAW9BVV95cUxPeE1pVHJqOU02Q3gwVmdfYm53UG85Qng4Z05VcmNWTm5pdjZwZno1WU81eTJ2TEpxdjE4aE1tbFRPN2syS2VKdWluWnRDSGgtM0hJb1owNTZEbk9PQldUamg5UFIyMTZCbWpSS1ZLMVU",
-          "published_at": "2026-12-02T07:35:27Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_2e36abd64cb42934",
-      "title": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 - 聚財網",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T08:29:26Z",
-      "summary": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 聚財網",
-      "sources": [
-        {
-          "name": "聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wRjVYQmpEU1dWU2hYQ2cyTGhTOTVST2NNNk5hT2tjUGcyeExwQkhlbUl4X1djaWhIRVMtb2d0Q3lscjVsbG13alJ5bUc",
-          "published_at": "2026-12-02T08:29:26Z"
-        },
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ERXhHZlpsMmRVZUFGdUF6X2J4U3VVTDJGQkpMb09aT3BwLUZ1Z3ItNzVnejF6d0VRYjFEc2UzTlZqWjN3b0tKTVpmU1JpeUlTLWE5My1OaFo",
-          "published_at": "2026-12-02T08:23:21Z"
-        },
-        {
-          "name": "自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUaG9lMjItMHhmMFBxb2VfNEZnVXpyNjlRWjRQUFQ0MFEyUkdVMkZ5UHpTOHl6dGlNNEdkMGFYazlfTGFtcFZ3Sm5MNnJYd29MdmZodmplVTZLM0RtVUNn",
-          "published_at": "2026-12-02T08:23:21Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_d3d57a2431315b99",
-      "title": "中共網軍再抹黑沈伯洋！重炒1年前「這研究」謠言 主持人出面駁斥了 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:10:29Z",
-      "summary": "中共網軍再抹黑沈伯洋！重炒1年前「這研究」謠言 主持人出面駁斥了 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQeElrdGdST2F4YVRuUUlkS3QwMEFzOFZQNE13TVhrMDhkYjBIcUxLM2tEZU1ZcXMyYUJxcTlGekxrNGthcG00Q1JqVEdBcERzTkRfa3FuQWkwM1JhN01NOWw2TFFxaWRJWVo2RkliOUktbnc5QzJncURyRVF6TVhzV3BoMC1tVzdvcWxWR2w4UXpDVHpBaWZKOG1hdmlCRHVENjhnTnZGVEtBQk1HckdDUHh1SmhnMmhqYXZ1UHpEWW1KQk5wM1N4clVvRlFDamE3R3RyZnVYTFZ4b2dLTjZEa19PODJZWHBCZ0dTMVpRQ0FMY0xBY3JwY1FhNFo0MHZQWmR5VktRWGZzNEVHRkUwdGJzSUNRTUgteGlHYlcwejk3WkpwWGlRWVRSWnlVbzBNbm1rZG9obzJsNkttdkdPSmVYOXFTdDhLWjltNFFzZVlQN2t0aTczTE5MZjJVWm9CTENIMWZPbFFhb2tCb1RJNzY5YVpXNFFoZEVXUWJ4M0FoYWVpOWgyWUdTNmtENDF5STBpd2xiR3dvUERFV3c",
-          "published_at": "2026-12-02T08:10:29Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_e99bbeed805c9f9c",
-      "title": "喊話支持者整理心情 賴清德：嚴防錯假訊息傷害台灣民主 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:04:25Z",
-      "summary": "喊話支持者整理心情 賴清德：嚴防錯假訊息傷害台灣民主 Yahoo新聞",
-      "sources": [
-        {
-          "name": "中天新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05T2QzaGI0WjV4X0R3bEljMV9BQ0ZjZ1lSTWxOMUllVnU5ZHhEbW9XcHRZZm9SY3U5LXEtc19uVlpwdk85aHAtbWpXY0MtcGM5a3JR",
-          "published_at": "2026-12-02T07:55:00Z"
-        },
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNZTZ2VmFXeE9sRjRwa2xLUmVaTGZXOUJjM0ZlS2E3VlVoNzg0V21kLWg4bTVyeXFXR2VLSXJ0cDU0VWFicU1CNklSSVhFRF9QdmY3cUhCRjhxeEdnX3EwY29Mb0p4dXVyR2h2VFhzcHZQX0JfWjhhYUxidHJXZmFpbm1YTlF3M0tjQjhwdWljMklsX2hWTnFUUDV3R0s1aXIxenRtTHg4QWxKZ194MmZsX0FEM2lmUEw1TVhOeDVBT3dNYnVfOGtrR250eVNRdWZYT2xRR21jZ3RWaWkwV01kYU02d2dzdDJtT3R0RWl4akk4R01QZWFUUGpTUVNOUFlPZVoyelR3WDc1Y2hZdUV2OEFHLW8yejByR2N5bEUteFJnYl9QZFZ5RV9VZnBjam9FZ1hLUEZxdlNkeTQ2VHBSbHBuUUZhRXQxVlMzNzVzRVhLQXF4THpPX2tBQU9SaEY5R0hzSlBhcUtJZTB3emYzcm9oWjE4QQ",
-          "published_at": "2026-12-02T08:04:25Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:03:25Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ebe8f2318acbb376",
-      "title": "快新聞／中共認知作戰再起！竟拿「政府研究案」抹黑沈伯洋 經濟部嚴正澄清 - 民視新聞網",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T08:00:37Z",
-      "summary": "快新聞／中共認知作戰再起！竟拿「政府研究案」抹黑沈伯洋 經濟部嚴正澄清 民視新聞網",
-      "sources": [
-        {
-          "name": "民視新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OaVNqVHNQVXdaSEhPX093MU50OWdFTkpZanZKUXFIcGFhRnVnWURCMG1ackpXRS0tNW1BX2dlR2FlRFRMSEx2MXhlYmRlT0VVOC1DcGtDSWM4TW1iUmRsSA",
-          "published_at": "2026-12-02T08:00:37Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:03:25Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_36264826e055c0d0",
-      "title": "鍾東錦酸綠營網軍側翼令人頭痛 「黑熊、青鳥一下變暖男很好笑」 - UDN",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T07:55:06Z",
-      "summary": "鍾東錦酸綠營網軍側翼令人頭痛 「黑熊、青鳥一下變暖男很好笑」 UDN",
-      "sources": [
-        {
-          "name": "UDN",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LUllDUkJWTGtXTEhLZnFxSVZXTGpjcU1IVnozbUlYSmxlNTI3LVNBcUwybi0ya0VNQjZ0dGNYVWlBZF8wXzVhR1Q0Y2poeld1MlF30gFYQVVfeXFMTkNWcDVlT1Y3cUgta2lRSUNYb216dUxmSWNPbXVESkFkLXp6bU54Zk9QVVN6NWN3dVljZHNJSHhoSjBHTHNBRER1YldweGdFdWxzMDkwOXV5bg",
-          "published_at": "2026-12-02T07:55:06Z"
-        },
-        {
-          "name": "UDN",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmp1RG1jYkN6VHZZdWgxdjVGRjl1NDFFRWlFbXhBd1Y3V3p4OVpoN0RiVlVOdkVZSy1qU3pCdWF5WGVDUEhaWVJGSnlfbERTWi1fcXlFbm0",
-          "published_at": "2026-12-02T07:54:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:03:25Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b45450f1acf45437",
-      "title": "西柏資訊系統疑遭駭客攻擊，已委外資安公司協助調查 - iThome",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T07:37:02Z",
-      "summary": "西柏資訊系統疑遭駭客攻擊，已委外資安公司協助調查 iThome",
-      "sources": [
-        {
-          "name": "iThome",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydVdVYWMyQi1YMHp6M0ZnTWt4MW8tb3JxUjFQR0R4Vm9aQ1otXzktTWN3NHhVZW1IX1o1aElpUkQzU2oxUEJCVkc5YUpsdw",
-          "published_at": "2026-12-02T07:37:02Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_d93ae463f808e40c",
-      "title": "九合一選舉落幕！賴清德：堅定民主信念、持續為台灣打拚 籲民眾慎防錯假訊息 - FTNN新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T07:33:00Z",
-      "summary": "九合一選舉落幕！賴清德：堅定民主信念、持續為台灣打拚 籲民眾慎防錯假訊息 FTNN新聞",
-      "sources": [
-        {
-          "name": "FTNN新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZN2h1WWo0dXR0OHU3WTc1U2Z0cUtWTGJZN1BWVHZ2dFNWUXdkeXlkbGRWMHFjVFZsakRmbUJVcXBQMHoyTk5HcjBQVQ",
-          "published_at": "2026-12-02T07:33:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_84f75fdd8af4eeb0",
-      "title": "賴清德謝國人參與民主選舉 籲慎防錯假訊息「影響公共事務判斷」 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T07:15:32Z",
-      "summary": "賴清德謝國人參與民主選舉 籲慎防錯假訊息「影響公共事務判斷」 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQc1lvQkxfQjdnTE1keG5yemM0YUhTR0dRWHE4Vkx2X1FKc3BITm9KRjNyTTlsenFrWmg3WEo3VEl6Z05tNll4X1J4STFwUmxFdWNzV0hGQk1rdnRXRlhvcmlIQkFSTU5PaHRrM2FfSnVmb0FJT2VKYktiUGNxb2ZwOGpGWG1FY3hHSjdDVGVSb09qTGxZbE5DbS00YlRneGFiQnFRVHAwM2dMa1JGTjZzOVV6bTdEQ3ZteHRTTzNacW9pSGtzaTlmcnBjbUx3OUtFMmpvTU1TV0l3QzJDeExYcGo3Nkh5ZW1WRzlhWmF6NzdLMm5wejkzdjBhY1d0dmltSzFHR0ZxLXUzVFI5dlBVc2hTSTNjTE9ZVnpkLTRxT0IwbzlGc0dvdEFOYndTdC1LVkZIMWdQUW9fWm91WFNFNVhpTWhXT3dtbGMzSlFNd3F0c3lSbW1ZcTFUcUVhTlBlN1UxZnJzYTZ2Rld5TlVtYW1BemNzMUdNbXB2MHBXbDJtY3NEcG05RVZRdmdaWWgzMmlQVjhLa3dKQQ",
-          "published_at": "2026-12-02T07:15:32Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_5dbc7c84b650d6ff",
-      "title": "地方大選落幕！賴清德籲提高警覺：錯假訊息傷害民主 - NOWnews今日新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T07:04:01Z",
-      "summary": "地方大選落幕！賴清德籲提高警覺：錯假訊息傷害民主 NOWnews今日新聞",
-      "sources": [
-        {
-          "name": "NOWnews今日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OWnpBRUw4OWRSYzd0SDluTkVXT3JkaWNOSUpJT25JNXRKSDI5OUM3SkFnYkR5M2ROTHBEMTA0NU9lcUVYbDRZS2hCV3LSAVJBVV95cUxPN3RiWDRSTVR1ZUZpUlRzeXNoeEhpZFFzNmpmX0RPU1VuUFpEMTgwdUh6WUFEMjNMbmFVeVpNcGpjM3U3Wk14Q3Y4YVlyc0VuMnFn",
-          "published_at": "2026-12-02T07:04:01Z"
-        },
-        {
-          "name": "NOWnews今日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83dGJYNFJNVHVlRmlSVHN5c2h4SGlkUXM2amZfRE9TVW5QWkQxODB1SHpZQUQyM0xuYVV5Wk1wamMzdTdaTXhDdjhhWXJzRW4ycWfSAVJBVV95cUxPN3RiWDRSTVR1ZUZpUlRzeXNoeEhpZFFzNmpmX0RPU1VuUFpEMTgwdUh6WUFEMjNMbmFVeVpNcGpjM3U3Wk14Q3Y4YVlyc0VuMnFn",
-          "published_at": "2026-12-02T07:04:01Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c07dc72d2381147e",
-      "title": "地方選舉落幕...賴清德盼支持者整理心情 籲各界嚴防錯假訊息 - UDN",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T07:02:27Z",
-      "summary": "地方選舉落幕...賴清德盼支持者整理心情 籲各界嚴防錯假訊息 UDN",
-      "sources": [
-        {
-          "name": "UDN",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMLUtBMnd3Q2NGMFM0cm1KYlNlZFlLdmdGYzFMdktMWmEtX1p0OC15bmlvdjBYMWhUbGRpcFFiYmNoN1FnSTl0TUZBckF1VzI2bGpn0gFYQVVfeXFMTXZRYUw3VnZUUzVFRXNFSlpxYmlSTFJwQXlOTV9XMUFzWnV1c1YwVTJYZm9aaEpGdERudkdHUVFGQnFWU0NMX1dqMkZOM1JTMGxEdlZqMEVWaw",
-          "published_at": "2026-12-02T07:02:27Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_4d0acaec31112ced",
-      "title": "inline 遭網路攻擊！用戶姓名、電話及訂位紀錄遭存取 信用卡末四碼也可能外洩 - 電獺少女",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T06:56:53Z",
-      "summary": "inline 遭網路攻擊！用戶姓名、電話及訂位紀錄遭存取 信用卡末四碼也可能外洩 電獺少女",
-      "sources": [
-        {
-          "name": "電獺少女",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WVVhuV2pPUUxkZ1RMTEhsOHZBZFFldmN2LXNkY25icTNoWElHX3RWM2JDSXFnSS11SnJGM1B2dEtiOWtsQ241MDhQT18",
-          "published_at": "2026-12-02T06:56:53Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ac427f9838615c69",
-      "title": "台灣人民共產黨主席涉中共介選、進口陸製快篩 無罪確定 - 中時新聞網",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T06:36:54Z",
-      "summary": "台灣人民共產黨主席涉中共介選、進口陸製快篩 無罪確定 中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oUTE3N2phS2twZ0tHaElPVll0WnFQT0tBMkQ3SDZ5c2MxakZTeVBVcVQ2NFRlMkpxVEF4OWlpaVdKeHlKUXUtaGtJeG9waDBjc2R1WnY1YmJ4RThiMElMZEpqRE43cTYwelZKclZ3",
-          "published_at": "2026-12-02T06:36:54Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:11:31Z",
+      "corrections": [],
+      "judicial_history": []
     },
     {
       "id": "evt_5dc671e08659bc2f",
@@ -2800,30 +1573,6 @@
       "corrections": []
     },
     {
-      "id": "evt_b954ccf829fe7052",
-      "title": "英國退休金部門遭網路攻擊 首相證實涉及AI技術介入 - 商傳媒",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T04:55:39Z",
-      "summary": "英國退休金部門遭網路攻擊 首相證實涉及AI技術介入 商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNamNyY1E4ZmVtcE9MZ3lXU0RQcmZIYmhyRExVekhMSHBvck56aVNOTmxLcmRFTExxRGwzWE9rVko0TVoxdHk4bVRjSlRYQU9ONGhWMVpKQ0xUTzd5XzY0OW9lTW9PNkdRUFlPU1VUUUN0S0RYT2VnV1NjSkp0MGZBY2ozVUhEY3dOYnpoX2VoOFA4NmxLcFZUWTlUcDlnREpUYnhkVF9lZDRiU1FBTGJBODN6ZkxiNFhQdmpSY0RIRGNtSVBjS1h5a2lwT0pmMjBNeFBxcEc1M2ppcVZoQXBRRXZpSnlSSmdveFFtMmpWd2d0SjFlVHpUamUzNFpMX01kemthY1R5X0FEVEM3b05SczZIWnIydUZNWml0NXg2RW9qU0tNaHFwZ0pjWjhoRkZfLUh1QnZxdFhDUVlydTdBUjE0RFRESk5ISDNfYWlocXJmZ0JNSkxaMGFUQkY5MHg2X2U5cEpPZ0ZBaVRMWFN3TTBR",
-          "published_at": "2026-12-02T04:55:39Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
       "id": "evt_8a8260e55338784a",
       "title": "台陸委會指大陸以「交朋友推動統戰」圖消除台灣「主體性」 國台辦︰污蔑抹黑 - i-CABLE",
       "category": "兩岸交流",
@@ -2916,30 +1665,6 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ec9bd50a6509a45b",
-      "title": "北京踢鐵板！假訊息網攻恐嚇全出動 美智庫：2028介選恐換新招 - 自由時報",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T04:08:52Z",
-      "summary": "北京踢鐵板！假訊息網攻恐嚇全出動 美智庫：2028介選恐換新招 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpR2U2RGF1WmpZTE5FMEZiT2xTbEJCYnRBTzAtOC1SM25aNlM2ZFFCRGNkR0hvSkRUVlVCYmc2dWdvd0lnMEZjT011Rm1oQ0k2M3BncDZHbmpRNUcwRjJMNzB0b3lIOEI0VnfSAW9BVV95cUxOTWxSeE9VeVA4THB0S1BpMjFjYzlfR25RMUp5MWloTURrZWdlX1dSamlQV2paNk5JMkFobnhqdTBHZTdCMUtRb25PMDdleXVRMUJocHR6TjBuOWdQcUVOSDVkQjJVTXByX1hubzI0Q1k",
-          "published_at": "2026-12-02T04:08:52Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T09:10:40Z",
       "corrections": []
     },
@@ -3064,54 +1789,6 @@
       "corrections": []
     },
     {
-      "id": "evt_50a22699581ccd45",
-      "title": "資安大廠發布2027預測 警告AI加速網路攻擊威脅 - 商傳媒",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T02:11:52Z",
-      "summary": "資安大廠發布2027預測 警告AI加速網路攻擊威脅 商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQazltQS1ZZDlWQnRQLWxxeXV0a1ZNMnk1OHJDYmdMdVIyYVdVTzAxNE10VElsSzFyWWN1empOWXFmMjZUeVFpSGd4VndsUG1yMndKRFI1ZXQxM01NQjRocjFGczFHYTVNSGNESllvMFBraUdIY0g0Zk1Kc29YMkthbzUyZTNzNEVNQ0hFeGxyMzd1ZTZrTHRRcmZOdEg5a0lyNWY1ODN6RVhjX1VBN2VZVmgteG94SnZZOExNZjNXTDIyZmlseWhaOEhLVEpyVEJkbWZNMVBMUVdHZDVmNWIwNFVzekVhN0tLVGJIY0ZYVlFFQlVVa1BnVDZDRS1PSlAwWWF6SlNOa0RmRDNMV2xvQXVvN0dzdkd1YXByX3FFanJvNnhxd2NPM0pkWXBCeF9GX0ZrVXd1eWpjRm1UMGxxQVBlZm9wMWM",
-          "published_at": "2026-12-02T02:11:52Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:06:06Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b1e5a982ee30cab4",
-      "title": "AI加速網路攻擊，FBI啟動全美防禦行動 - 鉅聞天下",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T01:57:00Z",
-      "summary": "AI加速網路攻擊，FBI啟動全美防禦行動 鉅聞天下",
-      "sources": [
-        {
-          "name": "鉅聞天下",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QcmdUQkFXdy0xMTRfYXU1NkNoRjE5SW5tVUdsNFN3U1dXYXZzdVVOenM3V0trbXBTejZBeVlpYW9pLUJPZGtrdTNOakxJRnJrcEJ5OVhRRzk3cm9JSHc",
-          "published_at": "2026-12-02T01:57:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:00:54Z",
-      "corrections": []
-    },
-    {
       "id": "evt_44baa87c24e0cb48",
       "title": "中共16機艦擾台 國軍適切應處",
       "category": "軍事動態",
@@ -3132,30 +1809,6 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T09:00:54Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_9dbd1d14199c735d",
-      "title": "交通違規檢舉要收100元 高市警：假訊息！ - 自由時報",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T01:25:19Z",
-      "summary": "交通違規檢舉要收100元 高市警：假訊息！ 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94STA4UFVpb1VsUlZJU3lkeHVkOWlYYUtKWm0wQkdkY01BcFZqUlRtQW9Iak9NZVBfNFBWM2dyRjNoVldPbkhzV3pUWFowLW9jRXF4U3RWZWZTYlRMaTg4clExTmxfc0ZM0gFuQVVfeXFMTjl2OXN6YkFLODZaX25aLUpxdFNaX25vdlJnd3RoZ2w0VFFTeDBBbk81UWpqMmJueWVoQ2ptWEhGMFBmYkU4RmZGcVZBQXF6SnZfa2NuMTFyYWV0V1hvNXdxZEJhdHYwc1VraDNLaXc",
-          "published_at": "2026-12-02T01:25:19Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T09:00:54Z",
       "corrections": []
     },
@@ -3181,102 +1834,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
       "last_updated_at": "2026-12-03T08:56:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c143f9fb78415211",
-      "title": "台灣選戰AI生成內容多於美國 學者：中國模型廣泛使用恐是原因",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-02T01:10:40Z",
-      "summary": "（中央社記者張欣瑜舊金山1日專電）美國智庫胡佛研究所舉行台灣九合一選後座談，與會者關注中國介選、AI影響，旅美學者張賀鈞指出，相較美國期中選舉，台灣九合一選戰出現更多AI生成內容…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612020036.aspx",
-          "published_at": "2026-12-02T01:10:40Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T08:56:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_933d0132ab24e483",
-      "title": "2027資安威脅預測 - iThome",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T00:31:18Z",
-      "summary": "2027資安威脅預測 iThome",
-      "sources": [
-        {
-          "name": "iThome",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemFmRXlTVEFLaHZhS0hNTjB1bEhGak5MM2tHaUsxVkVyRjEwVl81My1MMS1wb3hhdmRTZzEtNXJIaklOdmNXYlRpSm1mWVkwNHRkN0pkNHdxQlhfUllaS1pvYmlvWWNNUVZFdkd6UTdyWktZdWtRaGdXcUxHbGJfNXhWdGRYTkE1b2NLNFBGVm1OM0U",
-          "published_at": "2026-12-02T00:31:18Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_02505772d2aca3ff",
-      "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標 - iThome",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-02T00:31:10Z",
-      "summary": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標 iThome",
-      "sources": [
-        {
-          "name": "iThome",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUQWtTaGowbExXZVBNMXdHVlU0WHQxZGFQSU1FWXA0aHoteTJ3c3JuVmVYVDFBeUx2QmkyUENpYmt0Z2FZaWNjVWZSZEJ6UQ",
-          "published_at": "2026-12-02T00:31:10Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_97ff7e3f04455bf7",
-      "title": "選前2天網軍狂刷！徐嶔煌現身還原「藍天」抹黃沈伯洋始末 - Yahoo新聞",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-01T23:04:00Z",
-      "summary": "選前2天網軍狂刷！徐嶔煌現身還原「藍天」抹黃沈伯洋始末 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPZEY2WEJUcnBFcGM3T29fYldmLWhlRTg2b0pUajY2V2tTMGw2Ymo0SUlZVFI1NlNMTkFOcG1ybDRDa3R6LTdndFgzRG82TktYZFRXN2MzQVRPYnQzTUVXY2RMTDM4VVRTaUtzNFl3MmRwVHFQa0VMSU1jcHc3UXRweTdXUUdNTjVzQmxFa2Zqamt3QUZzOGJnVnR0QTdseXBwRXBVOTJKMmczUl9MSmJXbFVNaXdUTDAxcHpFQTNERlRJa0JNekRGcHF5cVRTNXFaOW9TZ1lGNXlvZG01amNSSlM4Z3I4WVhTMWVJRzhpTm4tVTk2YlFaaTJKYVRIYlUtN0ZiVm5OUGFKWmt0dS1sUWtVSFZFN3pVU2VqYnNWR1A4djRfZUFGYTRMNk5NOVVPbUs4bl9GeldiRVhQTGswcXlTQ3ZEcThxenE0VmxqUzBYSmsxSjlGM3Fsb2lFUk9IRGF5YUFsbjVCUG54",
-          "published_at": "2026-12-01T23:04:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:43:09Z",
       "corrections": []
     },
     {
@@ -3324,30 +1881,6 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T08:43:09Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_dfb0eff954c0a3a5",
-      "title": "商用不動產頻遭駭 近六成建築業者面臨資安威脅恐重創工期 - 商傳媒",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-01T18:58:40Z",
-      "summary": "商用不動產頻遭駭 近六成建築業者面臨資安威脅恐重創工期 商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOYjN6RnBVU3NPV2N1dkpDdGtIdnlhSF9oeE14Wkc5UEUxOEZQcHgzaG9MRnFFNDB5aDQ1ZGpwXzRHbzdyUmNSRHVtclBGeDFQQ29ydFl3bWZEUC1UWFVpQjFwaTJIZk05ZUo5aDRNNGhSTmUzakQ5Z0VLcUdaVXUwQjhNYlVhX0lGdkxMVkRSM0FtNjhCZXRZNjZBWXd1TEM2dm9WbUhFSWJiRU9Ib1Bub3BFOGlDS1RHMmF6V291Wm9lVGNseVQ4QnRmaGZvS1RILThUNWFJT2xpbnF0LVRUQ3JuX2gtR05EUGlsZzl6djhRY1J3Q0JmYjlPVTY1S2t4d0xiSjZ4QXd1ZXRvOFNGVlZXdGZIVE45TlotbHNUOVNWWmxNUTQ0RGtwSjlLSjFzREMwVXUtRUlGSnNMNTdTMVFhYTh2eEstUGdvUHJ1ZEJnQmlZQkFOMGpTRjZXcnppcEVoR1Z3VTFzRWVGa1lBNmI0RkhxbDF3YWE5eGY4eEhmczNRUXNOZ3BGZWJRQllGR1JpQ0ZjaXNKMUZvYW9N",
-          "published_at": "2026-12-01T18:58:40Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T08:43:09Z",
       "corrections": []
     },
@@ -3400,30 +1933,6 @@
       "corrections": []
     },
     {
-      "id": "evt_73abeba8921c7824",
-      "title": "駭客強升超市冷凍溫至50度 歐洲民生與能源設施遭網路攻擊 - 商傳媒",
-      "category": "資安事件",
-      "subcategory": "網路資安攻擊",
-      "event_date": null,
-      "published_at": "2026-12-01T15:30:45Z",
-      "summary": "駭客強升超市冷凍溫至50度 歐洲民生與能源設施遭網路攻擊 商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOT0w0cE9VYkg5M3Rhck1XSjhJa0RxdU0zWEpHSHRPNWVYaHVfTkl6Vm95UjdKeEJac21BUmpxQkt2VHdLcnRXV0t5ejRPc3N4eXpiT0xSX3pFbUF2VlMxSTNvazJjSjB1aGxaR0VrdmRqdU1OUlJXMzVfVDJReTJCak1wNEZXN3Vfb2s0aUxnbEhNSVM5X19LeFhBOWlRQkhmTmpCdGczcjFYSGM3b2xUcHozckZGMEIxOVBMS2JuZ19JZG1oU2taYXNVLXRITHF5S01rZHU0ZG03dFlPS0pVd3ZVVm13QW15bDdXUkM5elRhTnpLZWJmajdOVnlLWDNlWnllZ3Q4Wm82NWhxZ3NPa1dldXFvbGR6Y1M5RHN6VjJ0WTh1UFIwTDV0MldBNF9ab0xpQXVyUWRyQlpxaGNXRkVZWlNBVXE5ZnRsXy1BWWVpclF4WTNVdUtNM0dFWjY3ZlZ2Vm1idTJIdHpLdW9fcnU0Z1UtSktxLVZhM3NDU1BOSDctWU5Xd1NiU2U4bVN3OXpR",
-          "published_at": "2026-12-01T15:30:45Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:38:46Z",
-      "corrections": []
-    },
-    {
       "id": "evt_afa42f6ac2a24aca",
       "title": "陳玉珍選後赴中會宋濤邱垂正：兩岸交流應注意國安、國際視聽| 台灣即時| 台灣 | 世界新聞網 - 世界新聞網",
       "category": "兩岸交流",
@@ -3448,31 +1957,7 @@
       "corrections": []
     },
     {
-      "id": "evt_54ca8834ec36b018",
-      "title": "立委：選後抹黑不止 中共介選戰線延伸 - 大紀元",
-      "category": "資安事件",
-      "subcategory": "認知作戰與錯假訊息",
-      "event_date": null,
-      "published_at": "2026-12-01T14:37:00Z",
-      "summary": "立委：選後抹黑不止 中共介選戰線延伸 大紀元",
-      "sources": [
-        {
-          "name": "大紀元",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWjJyeDlsTTgzVU9pOU5nbE15SjNDWjVsR1l5X2VyWUxHZ3BVRDNYd3htVnhKVW51ejBYMUp3aTE4WjNrb2M3YTQ0WHZwWWFnSFk4S3dsb1hsdTRLWmpCR9IBZkFVX3lxTE1yWG1ScGE4RXF2SUM3UlZkVkJRT0IwamJacWU4UFB4c1E1WmpaZ0RSdGxITnhmc2xCSG4zbmJpNFJiaXBLUEpVMGZjOTJCdkRKcGg2TkNiVGlfcnhwaGl1Q0JiOU9iZw",
-          "published_at": "2026-12-01T14:37:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:38:46Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_bc3c700a106aae71",
+      "id": "judicial-2026-natl-115-1",
       "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-臺灣高等法院臺南分院115年度國訴字第1號被告馬○○違反國家安全法等案件新聞稿",
       "category": "國安案件",
       "subcategory": "",
@@ -3487,16 +1972,24 @@
         }
       ],
       "evidence_level": "A",
-      "verification_status": "官方公開資料",
-      "attribution_status": "來源有明確記載",
-      "judicial_status": "判決（官方公告載明得上訴；審級依原文）",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "case_id": "115年度國訴字第1號",
+      "judicial_history": [
+        {
+          "date": "2026-11-26",
+          "status": "一審宣判；公告載明得上訴",
+          "source": "司法院／臺灣高等法院臺南分院"
+        }
+      ]
     },
     {
-      "id": "evt_110f793ceedd1759",
+      "id": "cga-2026-kinmen-latest",
       "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
       "category": "海域安全",
       "subcategory": "",
@@ -3511,12 +2004,77 @@
         }
       ],
       "evidence_level": "A",
-      "verification_status": "官方公開資料",
-      "attribution_status": "來源有明確記載",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": [],
+      "judicial_history": []
+    },
+    {
+      "id": "judicial-2023-natl-112-191",
+      "case_id": "112年度訴字第191號",
+      "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-高雄地方法院112年度訴字第191號共諜案件新聞稿",
+      "category": "國安案件",
+      "subcategory": "",
+      "event_date": "2023-07-21T00:00:00Z",
+      "published_at": null,
+      "summary": "臺灣高雄地方法院公告，112年度訴字第191號於2023年7月21日宣判。官方新聞稿分別列出有罪與無罪部分；此筆保留該一審公告摘要，不推定其後續審級或確定狀態，並以裁判原本為準。",
+      "sources": [
+        {
+          "name": "司法院／臺灣高雄地方法院",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-907577-e93c1-1.html",
+          "published_at": null
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "一審公告：部分有罪、部分無罪；後續審級與確定狀態未核對",
+      "judicial_history": [
+        {
+          "date": "2023-07-21",
+          "status": "一審宣判；部分有罪、部分無罪",
+          "source": "臺灣高雄地方法院"
+        }
+      ],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T15:04:04Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
+      "corrections": []
+    },
+    {
+      "id": "judicial-2021-natl-109-772",
+      "case_id": "109年度訴字第772號",
+      "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-本院109年度訴字第772號違反國安法案件新聞稿",
+      "category": "國安案件",
+      "subcategory": "",
+      "event_date": "2021-05-10T00:00:00Z",
+      "published_at": null,
+      "summary": "臺灣臺北地方法院公告，109年度訴字第772號於2021年5月10日宣判，新聞稿列出被告陳惟仁、林雍達部分違反修正前國家安全法等判決內容，並註明得上訴。此為一審公告摘要；後續審級…",
+      "sources": [
+        {
+          "name": "司法院／臺灣臺北地方法院",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-423623-f3371-1.html",
+          "published_at": null
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "一審公告載明判決並得上訴；後續審級與確定狀態未核對",
+      "judicial_history": [
+        {
+          "date": "2021-05-10",
+          "status": "一審宣判；當時公告載明得上訴",
+          "source": "臺灣臺北地方法院"
+        }
+      ],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T15:11:26Z",
+      "last_updated_at": "2026-12-03T15:47:14Z",
       "corrections": []
     }
   ]
