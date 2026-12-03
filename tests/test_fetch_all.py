@@ -146,6 +146,17 @@ class FetchPipelineTests(unittest.TestCase):
             self.assertEqual(len(archived["data"]), 1)
             self.assertEqual(json.loads((root / "data/archive/index.json").read_text())["months"], [year + "/" + month])
 
+    def test_archive_expired_events_remain_searchable(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=pathlib.Path(directory);(root/"data").mkdir();fetch_all.ROOT=root
+            date=(fetch_all.now()-fetch_all.dt.timedelta(days=45)).replace(day=1)
+            row={"id":"evt_old","title":"舊國安案件","category":"國安案件","event_date":fetch_all.stamp(date),"published_at":fetch_all.stamp(date),"summary":"官方公開事件摘要","sources":[{"name":"司法院","url":"https://judicial.gov.tw/case/old"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"判決確定","first_seen_at":fetch_all.stamp(date),"last_updated_at":fetch_all.stamp(date),"corrections":[]}
+            fetch_all.archive_expired_events([row])
+            month=date.strftime("%Y/%m");year,mon=month.split("/")
+            archived=json.loads((root/"data/archive"/year/mon/"events.json").read_text())
+            self.assertEqual(len(archived["data"]),1)
+            self.assertIn(month,json.loads((root/"data/archive/index.json").read_text())["months"])
+
     def test_source_failure_categories_and_official_page_parser(self):
         self.assertEqual(fetch_all.source_failure_status(ET.ParseError("bad xml")), "parse_failed")
         self.assertEqual(fetch_all.source_failure_status(urllib.error.HTTPError("https://x", 404, "not found", {}, None)), "service_stopped")

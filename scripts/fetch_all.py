@@ -463,7 +463,31 @@ def archive_expired_news(rows):
         atomic_json(path,{"status":"success","month":month,"data":archived})
     archive_root=ROOT/"data"/"archive"
     # 年／月目錄名稱固定為數字，避免平台路徑差異。
-    months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/news.json")})
+    months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/*.json") if p.name in ("news.json","events.json")})
+    atomic_json(archive_root/"index.json",{"status":"success","updated_at":stamp(now()),"months":months})
+
+def archive_expired_events(rows):
+    """將統一事件超過首頁保留期的部分封存，供歷史搜尋使用。"""
+    cutoff=now()-MAX_AGE;grouped={}
+    for row in rows or []:
+        if not isinstance(row,dict) or "menu-none" in str(row.get("summary","")) or "常用關鍵字搜尋" in str(row.get("summary","")):continue
+        published=parse_date(row.get("event_date")) or parse_date(row.get("published_at"))
+        if not published or published>=cutoff:continue
+        grouped.setdefault(published.strftime("%Y/%m"),[]).append(row)
+    for month,items in grouped.items():
+        year,mon=month.split("/");path=ROOT/"data"/"archive"/year/mon/"events.json"
+        try:existing=json.loads(path.read_text(encoding="utf-8")).get("data",[])
+        except Exception:existing=[]
+        merged=[]
+        for item in existing+items:
+            prior=next((x for x in merged if same_public_event(x,item)),None)
+            if prior:
+                prior.update(item)
+            else:merged.append(dict(item))
+        merged.sort(key=lambda item:parse_date(item.get("event_date") or item.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+        atomic_json(path,{"status":"success","month":month,"data":merged})
+    archive_root=ROOT/"data"/"archive"
+    months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/*.json") if p.name in ("news.json","events.json")})
     atomic_json(archive_root/"index.json",{"status":"success","updated_at":stamp(now()),"months":months})
 def party_label(text):
     for name,label in (("國民黨","#國民黨"),("中國國民黨","#國民黨"),("民眾黨","#民眾黨"),("台灣民眾黨","#民眾黨"),("民進黨","#民進黨"),("民主進步黨","#民進黨")):
@@ -688,7 +712,7 @@ def merge_event_records(old,new):
     """依事件識別及標題相似度跨媒體合併，保留首次收錄與更正紀錄。"""
     merged=[]
     for item in old or []:
-        if not isinstance(item,dict):continue
+        if not isinstance(item,dict) or "menu-none" in str(item.get("summary","")) or "常用關鍵字搜尋" in str(item.get("summary","")):continue
         prior=next((x for x in merged if same_public_event(x,item)),None)
         if not prior:
             merged.append(dict(item));continue
@@ -969,7 +993,9 @@ def main():
     write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
     write_data("factcheck.json",factchecks,updated);write_data("politician_ranking.json",ranking,updated)
     official=fetch_official_records()
-    unified=merge_event_records(load_json("events.json"),build_unified_events(combined+official))
+    previous_events=load_json("events.json");fresh_events=build_unified_events(combined+official)
+    archive_expired_events(previous_events+fresh_events)
+    unified=merge_event_records(previous_events,fresh_events)
     national=merge_event_records(load_json("national_security.json"),[row for row in unified if row["category"]=="國安案件"])
     maritime=merge_event_records(load_json("maritime.json"),[row for row in unified if row["category"]=="海域安全"])
     write_data("events.json",unified,updated);write_data("national_security.json",national,updated);write_data("maritime.json",maritime,updated)
