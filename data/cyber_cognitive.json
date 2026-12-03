@@ -1,7 +1,79 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T06:38:33Z",
+  "updated_at": "2026-12-03T08:34:14Z",
   "data": [
+    {
+      "title": "可疑廣告是誰買的？Google官方教6招防詐 政治廣告專區也能查",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5662018",
+      "published_at": "2026-12-03T08:25:23Z",
+      "source": "自由時報",
+      "summary": "詐騙手法日新月異，Google公布6項防詐技巧，提醒民眾在年末購物旺季，特別留意AI深偽冒充、假冒網路商店及不實促銷等陷阱。根據Google全球內部資料，2025年在Ge...…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "防堵深偽影音與假訊息介選 內政部出手了 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSi1SM25wTjZBLVVJZlUzNEpPaWJ4VXlwQUVXZXo2YzNvWTRadkQ1aWZVMENPMDMxZk5SRnlNZnlsbVFEaGdnR2xzSThJRkp3ckFHU2F2NnQ2WTRG",
+      "published_at": "2026-12-03T08:21:00Z",
+      "source": "鏡週刊Mirror Media",
+      "summary": "防堵深偽影音與假訊息介選 內政部出手了 鏡週刊Mirror Media",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94bXdMWlJOUDBKR0R3MlN0c1VHYmpzZE4xVnFmVkM1aDZJQ051RDdnSDh2SHpLY2tSQ0U1SDJmMEx1T3NxOVN1WUZ5cXdCQkJwallCaXBzZlRoWDZhaGYyaGQ4ZFJVaGZHMk1uZjVuUm4yYU1FV01B",
+      "published_at": "2026-12-03T07:40:17Z",
+      "source": "TEEPR 亮新聞",
+      "summary": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 TEEPR 亮新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "網路資安攻擊"
+    },
+    {
+      "title": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 - 梅花新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KdG1lcmlSWjFQek1YYmFSblZoMFkwQWc0aVhVTnFYLVlHMUNZclJmYkIybzB3Rm5RcHFHeV95R05KbFhnSlhKNUJkN2tMOHpaRW1XNmJGWXc",
+      "published_at": "2026-12-03T07:21:00Z",
+      "source": "梅花新聞網",
+      "summary": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 梅花新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05RXA2RXNzbTlxTGcwc0JDQTZvT05RazBDVURieW1Fb1hycUpGajB1TkNWbTlKZnhzTlVGRWtXenBtQXh1c2ZqVHRrbzNkdw",
+      "published_at": "2026-12-03T07:01:25Z",
+      "source": "iThome",
+      "summary": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 iThome",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "網路資安攻擊"
+    },
+    {
+      "title": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 - 東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCWF9NOWVJM2ZDNWl6Y3JKWVZTSS00T3lKbWNhaFNpcXhmQUt6ZTBzTUlDNnNMMXVxdlJHZ3laRXhkRkxhV2FYMFBVSkRuSUVKWjRtUElDQQ",
+      "published_at": "2026-12-03T06:37:00Z",
+      "source": "東森新聞",
+      "summary": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 東森新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
     {
       "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPQXc5YW5VaFYxeVhKXzVtQkx3UmtkSVhubUx1V2lPRGViMHE1cC1nRnVmY3hXMFprVldkOE9NNnBTNi1FSjlKZzlnYUEyR0xSZ0NNcTVxU0JGRzU0c0xoaUUxR1FFd3A1S0k2cEtaM05GN3JiaURZQVR6aFkwMm1WdmFMekhvSlE0OGRERzVTUkNYbGM3d1hWTDEzWGFaZF9xYWJMYlVucFdrbHV2TkI5WmVyYjBySmgxbVFOUkdZVTYtNmJST0NnMUd0cHBta1JQXzJMbFYwZEh2TzU0aE56WFIzZnlKMTRkdGJTTy1SVGtzbnRVTm1ncFVOMmJvT3Jvc0t5NzZzaTI5a3FhT043blB2aERlcno1cHNGVDRrM3k0aHI3QnZfNEo1MjNKclhIT2F3b3BfdFlGNC1sRkJ5Nlc4d19HX242ekJ6UFkwSEptby1qeGVfXzdEUDcwN0xaWkFnT3I2LUVYNDJuSTBaaDREaw",
@@ -12,7 +84,8 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T08:34:14Z"
     },
     {
       "title": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 - TradingView",
@@ -24,7 +97,20 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "last_enriched_at": "2026-12-03T08:34:15Z"
+    },
+    {
+      "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOOHZTSXBpZDJsZnFTMDFpVUtocE03T05WWHF5ZFJ0NVd4R0Npc3hlb19tRmozemNnZ3RjazdqTDdQUGlwaFVHXzZWV0V2T01KYlhVRlZBUGd5SlMxV0VsR1FFUnkzLUNUT3hRZHFUaGlYZzg2SEZJdVVycXh3QVA0TloxMEE2d2NfRmo5SjlvcnhkWGtTMGp5YXJfMFdoSDc0RGc5WTY5Z2lfellGQ3lNOFhiZV8ySHowd29zajI0OUk0WHRRWnJvWHlxdzRWeXlzSGVfcFQ3ZjVtSmNDVkRGd245S0ZDcGpMNGR6ZFBDQ2x1MDRxakNJcHA2M1ZVX19XYjU2Z1ZjbER2WVlUd0tfbkEya0tmSUJRbC1pNzh5VkV5eVBJSzdMaTgxc2JURGluNXlDOFlibVQ3RFQ5X0NVNjY4UU0zU0FlbXI4M3BEQmhldVVQRVllQmlhRkR6c281UVVHQWhySWV1eHlOMkI0WTJwLWlfVms4WE81OUVB",
+      "published_at": "2026-12-03T06:26:11Z",
+      "source": "商傳媒",
+      "summary": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 商傳媒",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "認知作戰與錯假訊息"
     },
     {
       "title": "藍色天空風波 刑事局揭境外IP來源、政院喊修法防中共介選 - UDN",
@@ -72,6 +158,18 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "菲軍駁黃岩島警巡 指中方散布假訊息 - 短新聞SHOTNEWS",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBna0E3RjhCUExaOTJDRHZhVnZ0Rjh3eDMzd1BBMG54YWJLcWN2bm1DTjNvWWlpd0F1X0d5VHM2WWF2TWtDRjRPVVQ3WkRZNXRTdXU3cQ",
+      "published_at": "2026-12-03T05:00:00Z",
+      "source": "短新聞SHOTNEWS",
+      "summary": "菲軍駁黃岩島警巡 指中方散布假訊息 短新聞SHOTNEWS",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -123,6 +221,18 @@
       "risk_type": "認知作戰與錯假訊息"
     },
     {
+      "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | CTWANT - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fRGVYc011UjJacXdIWmZCbXVkZXUwaWpCT1VMNkE3M0FRa3NybzFZSWFLeVhSQ0xKbHBFUGdQZExwNFRGUjFGUmJKc1hrVmg4MmhTeWVR",
+      "published_at": "2026-12-03T02:26:07Z",
+      "source": "LINE TODAY",
+      "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | CTWANT LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
       "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbnhOekJ5UDNmSkswSm5sNndrTllGdHBVNmdqUF9iOGdHeF9VN2ZtWnRuZU1MRGlxclc0OUhtUjRDUURRa2JwMVlaQ3hVWW1NMjNoR3loSTh4TXEwYno3X0tYUTVqcUFXVWE0NjRrem9ReFhSanRZbFpEU0tWMWdtSXY3VUxadkgxallrbGNpWEhfdjA0amRpTGVseElhaEdka19HdUY5UWk1YlNncEFYYWlIRVRHYm4tUjBBXzFValdjN3VSVWhHbEkyYlhINEgxUmpkNHVja3hzdzJ0b1U0cEFKRHgya1FtVGlBQXF6b1h0dlJXNElRMjZOMlFLT3Z3eDI1Qm5IbFdBeURCcVJoVUdjOWRPV21vMjFja25mWTNrNDgwQVNoVWpxTW1CU3RQNXVhc0V1dHQ1X2Y0RkZJN21tUjNpcHVsWTAtaUoyMm84NE81TE05WlhjWVRHWGdKbXRQbGJ1cHNsTGtxaHF6WjBOZ0xYVVZU",
       "published_at": "2026-12-03T02:14:41Z",
@@ -132,6 +242,18 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPS2RnaFVJUXhfaXhZUFVSdEFVc3RBczhzVlpqMV9pWDZNT2p6cVMyaVdUX3JuZGdUck1maGEzOVhkSDl6dzBadEFUbnpBZkFZRDhZTmNYclJ6QTdKQUx3VnkwbWZod2llb09aZHFneWUxalBQMDlIVTVrRUkxRU00VG5kWXdlQXcyaERFc3dtVFQ1ZTFwV3gzaF9VaFVyRGEySTVPUUpKNXBMMG5ETWhtdlRQSHNPQ2xCekVhNkNjVGJwVHZPTGZTVzFCSk5XTV9PMmw3OHZMZlBtdVpxUG96dERKMkFwQjNUdEh6OXpUOExoZXppUGVNa1FrZndodkFCWVBhSkZiU00tLWZ0U1MzbTd3VDFNbV83VjRyS1N6M2ltcWprWU5iTEhfa0FtNnJHcmxlUnlqQnR0aXFGY3czZmtJZW5YTkdUdFQ0eEViVFRFeS1QOTZDTFBDUmFqVVppaEt3WVhjRUhFUW5NTWtIYjc2Vkszdm11T0xsU2NZSmVKWW9ra0NoNWpqWXZDbXpDSmVNc1d3dC1XUks5VDhfeW81YmJ0WVFFSEV2M240aEduWFRn",
+      "published_at": "2026-12-03T01:57:26Z",
+      "source": "Yahoo新聞",
+      "summary": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -387,6 +509,18 @@
       "risk_type": "網路資安攻擊"
     },
     {
+      "title": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUaG9lMjItMHhmMFBxb2VfNEZnVXpyNjlRWjRQUFQ0MFEyUkdVMkZ5UHpTOHl6dGlNNEdkMGFYazlfTGFtcFZ3Sm5MNnJYd29MdmZodmplVTZLM0RtVUNn",
+      "published_at": "2026-12-02T08:23:21Z",
+      "source": "自由財經",
+      "summary": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 自由財經",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "risk_type": "網路資安攻擊"
+    },
+    {
       "title": "中共網軍再抹黑沈伯洋！重炒1年前「這研究」謠言 主持人出面駁斥了 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQeElrdGdST2F4YVRuUUlkS3QwMEFzOFZQNE13TVhrMDhkYjBIcUxLM2tEZU1ZcXMyYUJxcTlGekxrNGthcG00Q1JqVEdBcERzTkRfa3FuQWkwM1JhN01NOWw2TFFxaWRJWVo2RkliOUktbnc5QzJncURyRVF6TVhzV3BoMC1tVzdvcWxWR2w4UXpDVHpBaWZKOG1hdmlCRHVENjhnTnZGVEtBQk1HckdDUHh1SmhnMmhqYXZ1UHpEWW1KQk5wM1N4clVvRlFDamE3R3RyZnVYTFZ4b2dLTjZEa19PODJZWHBCZ0dTMVpRQ0FMY0xBY3JwY1FhNFo0MHZQWmR5VktRWGZzNEVHRkUwdGJzSUNRTUgteGlHYlcwejk3WkpwWGlRWVRSWnlVbzBNbm1rZG9obzJsNkttdkdPSmVYOXFTdDhLWjltNFFzZVlQN2t0aTczTE5MZjJVWm9CTENIMWZPbFFhb2tCb1RJNzY5YVpXNFFoZEVXUWJ4M0FoYWVpOWgyWUdTNmtENDF5STBpd2xiR3dvUERFV3c",
       "published_at": "2026-12-02T08:10:29Z",
@@ -432,6 +566,18 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "鍾東錦酸綠營網軍側翼令人頭痛 「黑熊、青鳥一下變暖男很好笑」 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmp1RG1jYkN6VHZZdWgxdjVGRjl1NDFFRWlFbXhBd1Y3V3p4OVpoN0RiVlVOdkVZSy1qU3pCdWF5WGVDUEhaWVJGSnlfbERTWi1fcXlFbm0",
+      "published_at": "2026-12-02T07:54:00Z",
+      "source": "UDN",
+      "summary": "鍾東錦酸綠營網軍側翼令人頭痛 「黑熊、青鳥一下變暖男很好笑」 UDN",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {

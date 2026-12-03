@@ -1,7 +1,27 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T06:38:33Z",
+  "updated_at": "2026-12-03T08:34:14Z",
   "data": [
+    {
+      "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
+      "url": "https://news.pts.org.tw/article/838431",
+      "published_at": "2026-12-03T07:00:40Z",
+      "source": "公視新聞網",
+      "summary": "立法院外交及國防委員會上午繼續審查116年國防總預算，今（3）日聚焦空軍預算，對於我方向美採購4架MQ-9B無人機，空軍表示，已接收2架次，進度超前；至於國民黨立委馬文君批評陸軍…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "7艘共艦6架次共機擾台 國軍嚴密監控",
       "url": "https://www.cna.com.tw/news/aipl/202612030035.aspx",
@@ -23,6 +43,26 @@
         "西南空域"
       ],
       "response_summary": "任務機"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態（115年12月2日） - 空軍",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FU2ZTU0FvM2tyWTRkU1UyTVR3bkw3U1FOVGNtbUs3SzgtZHNfRTZrUEl6X0JlWnU1dGRNSjdPcjJXLXFIYl9USVA2LWtDV0dIcTlMQnRwQW81QXpqYjJzWmNXTUtKSFlidzhXaHFWUDM2QQ",
+      "published_at": "2026-12-02T02:46:23Z",
+      "source": "空軍",
+      "summary": "中共解放軍臺海周邊海、空域動態（115年12月2日） 空軍",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "中共16機艦擾台 國軍適切應處",

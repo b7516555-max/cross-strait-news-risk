@@ -1,13 +1,20 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T06:38:33Z",
+  "updated_at": "2026-12-03T08:34:14Z",
   "data": [
     {
       "name": "陳玉珍",
       "party": "中國國民黨",
       "photo_url": "",
-      "contact_count": 28,
+      "contact_count": 29,
       "recent_contacts": [
+        {
+          "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
+          "date": "2026-12-03T07:19:35Z",
+          "itinerary_tag": "#交流行程",
+          "source": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk"
+        },
         {
           "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
           "date": "2026-12-03T06:18:19Z",
@@ -21,19 +28,12 @@
           "itinerary_tag": "#交流行程",
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOXzJ3UVRZODVDaWFpWm1LaUJ6ZXdRQXFwMHViM3JXTmN0ZWNmeDNROE8zMFlSRDlBSFQ3ejY1UXQtNFZOaDN2elNDV0hVV25lbkFBWnlQa2s2QXRJVzJXM0tVY3V1dDQwVjJhM3YyS3FQYjFQMlRqYlpWWHJHZm9hcGNfY0U3SW0xX0dnQjFlVjl1eVNTX2NPQjVCWmdNWnpibXFyZ3Njb21iQThQRUVTRUFaeGE0RUxCdjI1eWRFNHhVVlVPbXdNVEkyLUFXclY2eGpwSExlN2h3Z2tEV19vWE1OWXA0MEFKYmxwRHNDSGk4LWpUcWctRGFsTGlKcFp1RHZESnZ3em5oMks0VmdZV1JUdnl3R0ZWcGx3dm80V3RHa2h4ZEU5ekl0T3BYVEp5bzEyV1FjaHpfVFh6T2RxTXhEdVdQNUppY0h0dTdYNkh0dm9udlViR0ZfTHRqRFo2ZExnb2E1WDhaYjdFdmJmbElBdnRxcHFTTXJ4X3JWNEJhWXk5dU5MVXVkTzFJdE8wdGZldWEycDUtYWxBMEVfLXc5Zjk4cGJFV1pnQU84bTdhcmlhTGpaOG81aDRRUmh1SnByVC11SlJPZw"
-        },
-        {
-          "title": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 - 鏡週刊Mirror Media",
-          "date": "2026-12-03T04:03:00Z",
-          "itinerary_tag": "#交流行程",
-          "source": "鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yT2ZMc1JXN1lXNHFLN3VQaXJnVEpjbVBUd2EwNGQ4eVFxUDRfRG15NG4xOU1ablJBcDNVTDFXZVFRb01pUk1YVEdSTVdTSDJfb3VWcFBNTHdSRjhf"
         }
       ],
       "risk_index": 100,
       "risk_level": "高",
       "index_basis": [
-        "接觸次數：28 則 × 10 分（上限 50，得 50 分）",
+        "接觸次數：29 則 × 10 分（上限 50，得 50 分）",
         "國台辦／官方層級會見：是，+20 分",
         "具公職或政黨高層身分：是，+30 分"
       ],

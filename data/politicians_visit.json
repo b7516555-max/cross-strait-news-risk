@@ -1,20 +1,53 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T06:38:33Z",
+  "updated_at": "2026-12-03T08:34:14Z",
   "data": [
+    {
+      "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk",
+      "published_at": "2026-12-03T07:19:35Z",
+      "source": "中國評論新聞",
+      "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程"
+    },
     {
       "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800",
       "published_at": "2026-12-03T06:18:19Z",
       "source": "自由時報",
       "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661800_1_1.jpg",
       "media_type": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨",
         "民主進步黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#官方會見",
+      "last_enriched_at": "2026-12-03T08:34:16Z"
+    },
+    {
+      "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U",
+      "published_at": "2026-12-03T06:18:19Z",
+      "source": "自由時報",
+      "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "party_tags": [
+        "中國國民黨"
       ],
       "party_tag": "#中國國民黨",
       "itinerary_tag": "#官方會見"
@@ -25,7 +58,7 @@
       "published_at": "2026-12-03T06:05:13Z",
       "source": "自由時報",
       "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661784_1_1.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
@@ -34,7 +67,8 @@
         "民主進步黨"
       ],
       "party_tag": "#中國國民黨",
-      "itinerary_tag": "#論壇交流"
+      "itinerary_tag": "#論壇交流",
+      "last_enriched_at": "2026-12-03T08:34:16Z"
     },
     {
       "title": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 - Yahoo新聞",

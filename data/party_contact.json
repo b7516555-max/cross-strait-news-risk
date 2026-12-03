@@ -1,11 +1,19 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T06:38:33Z",
+  "updated_at": "2026-12-03T08:34:14Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 34,
+      "count": 36,
       "events": [
+        {
+          "date": "2026-12-03T07:19:35Z",
+          "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
+          "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
+          "itinerary_tag": "#交流行程",
+          "source": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk"
+        },
         {
           "date": "2026-12-03T06:18:19Z",
           "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
@@ -13,6 +21,14 @@
           "itinerary_tag": "#官方會見",
           "source": "自由時報",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
+        },
+        {
+          "date": "2026-12-03T06:18:19Z",
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
+          "itinerary_tag": "#官方會見",
+          "source": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U"
         },
         {
           "date": "2026-12-03T06:05:13Z",
@@ -29,22 +45,6 @@
           "itinerary_tag": "#交流行程",
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOXzJ3UVRZODVDaWFpWm1LaUJ6ZXdRQXFwMHViM3JXTmN0ZWNmeDNROE8zMFlSRDlBSFQ3ejY1UXQtNFZOaDN2elNDV0hVV25lbkFBWnlQa2s2QXRJVzJXM0tVY3V1dDQwVjJhM3YyS3FQYjFQMlRqYlpWWHJHZm9hcGNfY0U3SW0xX0dnQjFlVjl1eVNTX2NPQjVCWmdNWnpibXFyZ3Njb21iQThQRUVTRUFaeGE0RUxCdjI1eWRFNHhVVlVPbXdNVEkyLUFXclY2eGpwSExlN2h3Z2tEV19vWE1OWXA0MEFKYmxwRHNDSGk4LWpUcWctRGFsTGlKcFp1RHZESnZ3em5oMks0VmdZV1JUdnl3R0ZWcGx3dm80V3RHa2h4ZEU5ekl0T3BYVEp5bzEyV1FjaHpfVFh6T2RxTXhEdVdQNUppY0h0dTdYNkh0dm9udlViR0ZfTHRqRFo2ZExnb2E1WDhaYjdFdmJmbElBdnRxcHFTTXJ4X3JWNEJhWXk5dU5MVXVkTzFJdE8wdGZldWEycDUtYWxBMEVfLXc5Zjk4cGJFV1pnQU84bTdhcmlhTGpaOG81aDRRUmh1SnByVC11SlJPZw"
-        },
-        {
-          "date": "2026-12-03T04:03:00Z",
-          "title": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 - 鏡週刊Mirror Media",
-          "summary": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 鏡週刊Mirror Media",
-          "itinerary_tag": "#交流行程",
-          "source": "鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yT2ZMc1JXN1lXNHFLN3VQaXJnVEpjbVBUd2EwNGQ4eVFxUDRfRG15NG4xOU1ablJBcDNVTDFXZVFRb01pUk1YVEdSTVdTSDJfb3VWcFBNTHdSRjhf"
-        },
-        {
-          "date": "2026-12-03T03:19:00Z",
-          "title": "陳玉珍當選秒赴陸見國台辦 梁文傑驚訝：別觸及中央管轄範圍 - 鏡週刊Mirror Media",
-          "summary": "陳玉珍當選秒赴陸見國台辦 梁文傑驚訝：別觸及中央管轄範圍 鏡週刊Mirror Media",
-          "itinerary_tag": "#官方會見",
-          "source": "鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoWEY3NUs2NkozRE1ZcXNMVUxLcDVNMWlJSHpsNUJkaHRVN2s4NDd6VmpqWlRwZnJRZlN5UlRqNzExWnRvWGNVM3NqTDdNV1JmOFNOdE5lTUItczh4eDhtazN6aXY"
         }
       ]
     },
