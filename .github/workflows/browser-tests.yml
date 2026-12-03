@@ -4,6 +4,7 @@ on:
     branches: [main, 'phase2/**']
     paths:
       - 'index.html'
+      - 'transparency.html'
       - 'app.js'
       - 'style.css'
       - 'assets/**'

@@ -250,8 +250,10 @@ def fetch_official_records():
             body=fetch_url(url,timeout=8);parser=MetaParser();parser.feed(body)
             title=html.unescape(parser.title).strip()
             if not title:raise ValueError("官方頁面沒有標題")
-            page_text=" ".join(parser.ps[:8])
-            summary=clean_summary(parser.description or page_text)
+            # 官方案件頁面的前段可能先出現導覽或摘要標題；保留完整內文供事件分類，
+            # 並優先用正文摘要，避免只把標題當成案件說明。
+            page_text=" ".join(parser.ps)
+            summary=clean_summary(page_text or parser.description)
             if not summary:summary=clean_summary("官方公開頁面已更新，請開啟原始資料查閱完整內容與程序狀態。")
             publication=parse_date(parser.published_at)
             if not publication:
@@ -627,7 +629,7 @@ def build_unified_events(rows):
     for row in rows:
         title=str(row.get("title") or "");summary=str(row.get("summary") or "");text=title+" "+summary
         category=""
-        if any(term in text for term in national_terms) and any(term in text for term in case_terms):category="國安案件"
+        if row.get("record_type")=="national_security" or (any(term in text for term in national_terms) and any(term in text for term in case_terms)):category="國安案件"
         elif any(term in text for term in maritime_terms):category="海域安全"
         else:
             category=next((key for key,terms in (("軍事動態",PLA),("資安事件",CYBER),("事實查核",FACTCHECK_TERMS),("兩岸交流",VISIT),("經濟措施",("制裁","經濟措施","貿易限制","惠台政策"))) if any(t.lower() in text.lower() for t in terms)),"")
@@ -641,7 +643,8 @@ def build_unified_events(rows):
         attribution="未確認" if category=="海域安全" and not official else ("來源有明確記載" if official else "未確認")
         judicial="未提供";low=text.lower()
         if category=="國安案件":
-            if "不起訴" in text:judicial="不起訴"
+            if row.get("official_record") and "國訴" in text and "宣示判決" in text:judicial="判決（官方公告載明得上訴；審級依原文）"
+            elif "不起訴" in text:judicial="不起訴"
             elif "無罪" in text:judicial="無罪"
             elif "判決確定" in text or "定讞" in text:judicial="判決確定"
             elif "最高法院" in text and "撤銷" in text:judicial="最高法院撤銷發回更審"

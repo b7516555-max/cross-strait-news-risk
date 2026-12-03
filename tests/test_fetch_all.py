@@ -93,6 +93,23 @@ class FetchPipelineTests(unittest.TestCase):
         self.assertEqual(maritime[0]["evidence_level"], "A")
         self.assertEqual(maritime[0]["attribution_status"], "來源有明確記載")
 
+    def test_curated_official_national_security_record_is_included(self):
+        row = {
+            "title": "臺灣高等法院臺南分院115年度國訴字第1號被告馬○○違反國家安全法等案件新聞稿",
+            "summary": "本院於民國115年11月26日宣示判決，案件得上訴。",
+            "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
+            "source": "司法院／臺灣高等法院臺南分院",
+            "published_at": None,
+            "event_date": "2026-11-26T00:00:00Z",
+            "official_record": True,
+            "record_type": "national_security",
+        }
+        events = fetch_all.build_unified_events([row])
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["category"], "國安案件")
+        self.assertEqual(events[0]["judicial_status"], "判決（官方公告載明得上訴；審級依原文）")
+        self.assertEqual(events[0]["evidence_level"], "A")
+
     def test_event_schema_rejects_invalid_evidence_and_sources(self):
         valid = {"id":"evt_test","title":"公開事件","category":"國安案件","sources":[{"name":"來源","url":"https://example.org/a"}],"evidence_level":"C","verification_status":"待查證","attribution_status":"未確認","judicial_status":"偵查中"}
         fetch_all.validate_data_rows("events.json", [valid])
