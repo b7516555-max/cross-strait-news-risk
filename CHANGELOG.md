@@ -13,3 +13,4 @@
 - 擴充司法院、檢察機關、海巡署公開搜尋；更新來源健康狀態與官方頁解析。
 - 新增 Ubuntu 24.04 Playwright workflow；Chromium、Firefox、WebKit 的 4 種視窗尺寸共 12 組測試通過。
 - 完整測試數據、資料筆數與限制見 `reports/v2.0_phase2_report.md`。尚未發布正式 `v2.0.0` 標籤。
+- 第二階段程式已合併並部署至既有 GitHub Pages；部署資料 commit `3bba20445d75a31c4c921ac5d15d3c853beeaec0`，Pages run `47123744885` 成功。完整 2.0 尚未完成，未建立 `v2.0.0` 標籤。
