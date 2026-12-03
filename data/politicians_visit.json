@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:29:28Z",
   "data": [
     {
       "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
@@ -8,20 +8,26 @@
       "published_at": "2026-12-03T12:59:26Z",
       "source": "公視新聞網",
       "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303762/conversions/GIYbUPk16DT0YOlowsGUcn8qwHH1ESAVJbIQlEJP-og_jpg.jpg",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "party_tags": [
-        "中國國民黨",
-        "民主進步黨"
+        "中國國民黨"
       ],
       "party_tag": "#中國國民黨",
       "itinerary_tag": "#官方會見",
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "source_url": "",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T14:59:19Z"
     },
     {
       "title": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 - Newtalk新聞",
@@ -89,11 +95,10 @@
       "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661800_1_1.jpg",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
-        "中國國民黨",
-        "民主進步黨"
+        "中國國民黨"
       ],
       "party_tag": "#中國國民黨",
       "itinerary_tag": "#官方會見",
@@ -101,7 +106,8 @@
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
@@ -111,7 +117,7 @@
       "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T08:34:14Z",
       "party_tags": [
         "中國國民黨"
@@ -121,7 +127,13 @@
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "source_url": "https://news.ltn.com.tw",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",

@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "data": [
+    {
+      "id": "legal-un-ga-2758",
+      "title": "聯合國大會第2758號決議（A/RES/2758(XXVI)）",
+      "category": "法律與國際地位",
+      "document_type": "決議原文",
+      "event_date": "1971-10-25",
+      "published_at": "1971-10-25",
+      "summary": "決議處理中國在聯合國的代表權，原文可在聯合國數位圖書館查閱。決議對台灣地位及台灣參與國際組織的法律意涵，各方存在不同解釋；本資料庫將決議原文與各方立場分列，不把爭議解釋呈現為一致事實。",
+      "verified_facts": ["決議原文及表決紀錄可由聯合國數位圖書館查閱"],
+      "disputed_questions": ["決議對台灣地位及台灣參與國際組織的意涵仍有不同公開解釋"],
+      "evidence_level": "A",
+      "verification_status": "原始決議文件",
+      "attribution_status": "不適用；此筆為文件原文索引",
+      "sources": [{"name":"United Nations Digital Library: A/RES/2758(XXVI)","url":"https://digitallibrary.un.org/record/192054","source_type":"國際組織原始文件","is_primary_source":true}],
+      "first_seen_at":"2026-12-03T00:00:00Z","last_updated_at":"2026-12-03T00:00:00Z","corrections":[]
+    },
+    {
+      "id":"legal-mac-2758-statement-2026",
+      "title":"大陸委員會對聯大第2758號決議解釋爭議的公開說明",
+      "category":"法律與國際地位","document_type":"台灣政府立場文件","event_date":null,"published_at":null,
+      "summary":"本筆只呈現大陸委員會對相關爭議的公開立場，不等同聯合國決議原文或其他政府立場。讀者應將其與第2758號決議原文、其他國家公開文件及法律研究分開比較。",
+      "verified_facts":["此為台灣主管機關公開說明"],"disputed_questions":["決議是否及如何涉及台灣地位與國際參與，需分別檢視原文與各方論證"],
+      "evidence_level":"A","verification_status":"主管機關立場文件","attribution_status":"明確標示為大陸委員會立場",
+      "sources":[{"name":"大陸委員會：聯大第2758號決議相關公開說明","url":"https://www.mac.gov.tw/News_Content.aspx?n=DED5DAB0D6C7BED6&s=FC56D21B70A99145&sms=8E0A247A631E0960","source_type":"政府立場文件","is_primary_source":true}],
+      "first_seen_at":"2026-12-03T00:00:00Z","last_updated_at":"2026-12-03T00:00:00Z","corrections":[]
+    }
+  ]
+}

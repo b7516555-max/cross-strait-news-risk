@@ -1,17 +1,42 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:29:28Z",
   "data": [
+    {
+      "title": "涉收賄、赴中旅遊縱放違建 北市建管處前工程員收押禁見",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5662416",
+      "published_at": "2026-12-03T15:11:43Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "台北市政府建築管理工程處違建處理科前工程員邱華光，疑接受建商許為城等人招待，前往中國海南島旅遊，另疑收受200萬餘元款項，助許男拖延、不查報其士林區豪宅或以不實理由結案等，台北.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpI7h0P5.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-03T15:24:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:32Z"
+    },
     {
       "title": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wdEh3M2g4ME1SVkdLNU5ucUpUcVdGcTNDblg2eG0tRzBtVXFGUHc1YkdvZUVvcUZkcXVManVsRS1Td2FrZXBCdVV3Z2k",
       "published_at": "2026-12-03T14:05:16Z",
       "source": "聚財網",
+      "source_url": "https://news.wearn.com",
       "summary": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 聚財網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T14:10:36Z"
+      "fetched_at": "2026-12-03T14:10:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:42Z"
     },
     {
       "title": "沈伯洋朝聖北市高價遮陽傘 「燦笑照」配文讓網友暴動",
@@ -21,8 +46,10 @@
       "summary": "台北市長蔣萬安連任後第5天，信義區造價逾740萬元的天價「秀珍菇」遮陽傘進場施工，引發熱議。民進黨籍立委沈伯洋今（3）日晚間也到現場朝聖並發文，酸度爆表，再度引發網友熱烈討論。.…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:10:36Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:10:36Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:19Z"
     },
     {
       "title": "以「時機尚不成熟」為由 金管會赴中金檢再落空 - Rti 中央廣播電臺",
@@ -32,9 +59,10 @@
       "summary": "以「時機尚不成熟」為由 金管會赴中金檢再落空 Rti 中央廣播電臺",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:36Z"
+      "last_enriched_at": "2026-12-03T14:10:36Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 - 太報 TaiSounds",
@@ -44,10 +72,11 @@
       "summary": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 太報 TaiSounds",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
       "last_enriched_at": "2026-12-03T14:10:36Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 - 經濟日報",
@@ -59,7 +88,8 @@
       "media_type": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:36Z"
+      "last_enriched_at": "2026-12-03T14:10:36Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 - 經濟日報",
@@ -70,7 +100,9 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T14:10:36Z"
+      "fetched_at": "2026-12-03T14:10:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T14:59:19Z"
     },
     {
       "title": "鄭麗文面臨逼宮、黨內決裂？ 蕭旭岑曝「這決定」她承擔很大壓力",
@@ -80,9 +112,10 @@
       "summary": "國民黨主席鄭麗文昨率一級主管為2026敗選鞠躬道歉，副主席蕭旭岑今天在「飛碟晚餐」節目被問到，是否會有逼宮或黨內決裂的情況發生時，他強調，國民黨不可能決裂，鄭麗文的決定（不辭職.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662369_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:37Z"
+      "last_enriched_at": "2026-12-03T14:10:37Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台商印度布局正在轉型 (圖) - Yahoo新聞",
@@ -94,7 +127,8 @@
       "media_type": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z"
+      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台商印度布局 搶攻當地市場 (圖) - Yahoo新聞",
@@ -106,7 +140,26 @@
       "media_type": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z"
+      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc",
+      "published_at": "2026-12-03T13:36:00Z",
+      "source": "中央社 CNA",
+      "source_url": "https://www.cna.com.tw",
+      "summary": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 中央社 CNA",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:42Z"
     },
     {
       "title": "何欣純普發現金發多少？台中市議會藍綠黨團：不另提案",
@@ -116,9 +169,27 @@
       "summary": "台中市長當選人何欣純提出普發現金政見，去年民進黨台中市議會黨團諷台中市長盧秀燕任內賣地、稅收超徵等，一度提案「普發5萬還稅於民」。藍綠黨團今天表態，新會期不會另提案普發現金，交.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpEGicu6.png",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z"
+      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "太空軍備競賽升溫！德擬砸2400億建立太空作戰能力",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5662364",
+      "published_at": "2026-12-03T13:29:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "太空軍事布局正愈加受到重視，德國國防部預計向國會提案，計畫斥資67億歐元（約2371億台幣），強化其太空軍事能力，包括取得可部署於太空及地面的武器，使敵方衛星失效、甚至將其摧毀.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662364_1_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "民進黨台南議長之爭升溫！明黨團會議突喊卡 3關鍵少數成焦點",
@@ -128,9 +199,10 @@
       "summary": "民進黨台南市議會下屆正副議長之爭浮上檯面，現任議長邱莉莉爭取連任，副議長林志展也有意爭取更上一層樓，形成「妃系」、「非妃系」暗中較勁。民進黨團原訂明（4日）召開黨團會議，今天下.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662361_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z"
+      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟| 金融要聞| 產經 - udn",
@@ -140,9 +212,10 @@
       "summary": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟| 金融要聞| 產經 udn",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z"
+      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "孫淑媚無助發文「姐姐突然腦溢血」 邱議瑩暖回：我處理中",
@@ -152,9 +225,10 @@
       "summary": "台語歌后孫淑媚今（3）晚突然在社群發文，提到「姐姐（姊姊） 突然腦溢血在內湖三軍總醫院，現正昏迷。」直言感到很無助，向網友求助可以怎麼辦，立委邱議瑩則留言回應「我處理中」...…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/03/php4o46ps.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z"
+      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活",
@@ -164,10 +238,11 @@
       "summary": "〔娛樂頻道／綜合報導〕匿名帳號「藍色天空1010」近日引發社群熱議，41歲女星蘿莉塔也因談及沈伯洋的私人生活遭炎上，事後發文解釋失言始末。醫師吳欣岱今（3）日有感發文，指出當未經…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/03/phpzZIqq8.jpg",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
       "last_enriched_at": "2026-12-03T14:10:38Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活 - 自由娛樂",
@@ -177,24 +252,30 @@
       "summary": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活 自由娛樂",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
       "last_enriched_at": "2026-12-03T14:10:38Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
       "url": "https://news.pts.org.tw/article/838526",
       "published_at": "2026-12-03T12:59:26Z",
       "source": "公視新聞網",
+      "source_url": "",
       "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303762/conversions/GIYbUPk16DT0YOlowsGUcn8qwHH1ESAVJbIQlEJP-og_jpg.jpg",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "依事件與公開來源規則分類",
       "party_tags": [
-        "中國國民黨",
-        "民主進步黨"
+        "中國國民黨"
       ],
       "party_tag": "#中國國民黨",
       "itinerary_tag": "#官方會見",
@@ -209,11 +290,13 @@
       "published_at": "2026-12-03T12:45:44Z",
       "source": "公視新聞網",
       "summary": "九合一選舉期間，社群平台出現深偽影音、網路假訊息狀況，內政部今（3）日公布，警方受理選舉假訊息316案，移送188件、249人，多數集中在臉書跟Threads；另外，警方也查出2…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303775/conversions/cKJKaW3PW9v1cP4y16nJMVJosvx0FhnFMEahvNJt-og_jpg.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:19Z"
     },
     {
       "title": "秦慧珠兌現承諾發雞排！張育萌轟：犧牲老將、用過就丟？",
@@ -223,8 +306,10 @@
       "summary": "國民黨籍台北市議員秦慧珠過去立下承諾，台北市長蔣萬安連任要發500片雞排，雖然她這次連任失利，今（3日）仍兌現承諾發放。對此，台灣青年世代共好協會理事長張育萌說，秦慧珠發雞排，象…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:27Z"
     },
     {
       "title": "紅色滲透宮廟疑上統戰課 學者揭第五縱隊風險 - 新唐人亞太電視台",
@@ -235,7 +320,9 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T14:59:28Z"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
@@ -245,7 +332,7 @@
       "summary": "針對明年度國防部預算，立法院國防外交委員會已於昨日、今日兩天初審完畢。民進黨立委林楚茵批評，國民黨立委針對無人載具預算，買多嫌多，買少又嫌少；潛艦國造，從原型艦到後續艦還都要刪.…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
       "indicators": {
         "aircraft": null,
@@ -255,7 +342,9 @@
       "activity_areas": [
         "無人機"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T14:59:28Z"
     },
     {
       "title": "中國更新境外中企安全指南 新增地緣政治風險管理",
@@ -263,10 +352,12 @@
       "published_at": "2026-12-03T12:30:19Z",
       "source": "中央社",
       "summary": "（中央社記者張淑伶北京3日電）中國商務部今天發布第4版「境外中資企業機構和人員安全管理指南」，其中新增「地緣政治風險防範與管理」章節，在當前的國際形勢下，給予中資企業合規審查和法…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:28Z"
     },
     {
       "title": "選舉期間警受理假訊息316案 移送188件、多集中FB與Threads - 公視新聞",
@@ -276,9 +367,11 @@
       "summary": "選舉期間警受理假訊息316案 移送188件、多集中FB與Threads 公視新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:31Z"
     },
     {
       "title": "參選立委戶籍資格 行政區住滿4月且公告發布日前遷至選區",
@@ -286,10 +379,12 @@
       "published_at": "2026-12-03T12:15:06Z",
       "source": "中央社",
       "summary": "（中央社記者吳書緯台北3日電）九合一選舉落幕，有8位區域立委當選縣市長，須進行補選。針對立委補選參選戶籍資格，內政部今天說明，候選人需要居住在選舉區的縣市4個月以上，且最晚須在選…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:31Z"
     },
     {
       "title": "民眾黨：選後4天收到超過1000份入黨申請",
@@ -297,10 +392,12 @@
       "published_at": "2026-12-03T12:10:00Z",
       "source": "中央社",
       "summary": "（中央社記者許維庭台北3日電）九合一選舉落幕，民眾黨取得34席縣市議員席次。民眾黨今天表示，自11月29日至昨天，已收到超過1000份入黨申請，感謝支持者肯定，也期待有更多夥伴加…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1200x898_wmky_372641330232_202611280272000000.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T14:59:31Z"
     },
     {
       "title": "【即時新聞】Cloudflare(NET)盤前大漲10%，八大巨頭示警AI資安威脅帶動資安股齊飆 - CMoney投資網誌",
@@ -310,9 +407,11 @@
       "summary": "【即時新聞】Cloudflare(NET)盤前大漲10%，八大巨頭示警AI資安威脅帶動資安股齊飆 CMoney投資網誌",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:02:46Z"
     },
     {
       "title": "內政部公布選舉查察成果 強化深偽影音及假訊息防制 - 內政部警政署警察廣播電臺",
@@ -322,9 +421,11 @@
       "summary": "內政部公布選舉查察成果 強化深偽影音及假訊息防制 內政部警政署警察廣播電臺",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:02:56Z"
     },
     {
       "title": "王顯瑜昔翻譯《紐約時報》紀錄片揭露假訊息戰 今嘆「從未過時」 - Yahoo新聞",
@@ -334,9 +435,11 @@
       "summary": "王顯瑜昔翻譯《紐約時報》紀錄片揭露假訊息戰 今嘆「從未過時」 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:02:56Z"
     },
     {
       "title": "王顯瑜遭爆私密片！留職停薪後再發聲 翻8年前「假訊息」舊作嘆：更精準了 - TVBS新聞",
@@ -346,9 +449,11 @@
       "summary": "王顯瑜遭爆私密片！留職停薪後再發聲 翻8年前「假訊息」舊作嘆：更精準了 TVBS新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:02:56Z"
     },
     {
       "title": "影／鄭麗文親中路線成最大戰犯？ 蕭旭岑：綠營認知作戰 - Yahoo新聞",
@@ -358,9 +463,11 @@
       "summary": "影／鄭麗文親中路線成最大戰犯？ 蕭旭岑：綠營認知作戰 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:02:56Z"
     },
     {
       "title": "賄選移送312件、假訊息通報188件 內政部：選舉法制不能停在舊時代 - 新華報導",
@@ -370,9 +477,11 @@
       "summary": "賄選移送312件、假訊息通報188件 內政部：選舉法制不能停在舊時代 新華報導",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:03:09Z"
     },
     {
       "title": "王顯瑜留職停薪再發聲！曾翻譯《紐約時報》紀錄片揭假訊息戰- 綜合星聞 - 中時新聞網",
@@ -382,9 +491,11 @@
       "summary": "王顯瑜留職停薪再發聲！曾翻譯《紐約時報》紀錄片揭假訊息戰- 綜合星聞 中時新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:03:09Z"
     },
     {
       "title": "侯漢廷爆民進黨操弄「亡國感」介選挨告 聲請陳智菡作證理由曝 - ETtoday新聞雲",
@@ -394,28 +505,67 @@
       "summary": "侯漢廷爆民進黨操弄「亡國感」介選挨告 聲請陳智菡作證理由曝 ETtoday新聞雲",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:03:09Z"
+    },
+    {
+      "title": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNemc2aTJOajVNSktyNU9fR3dLdElTQU9mWXJIYnYyNG5ZVE8tbWk1aUttejNqSE9Va19OOUNNUGVodTZmcWk3TXFwY2tCa0ZRYWxfcVFaUE1Ea29JZTZvTFY5Zm42WDlkU1JOYnpja2ZxMnR2V2hPUE9LSlhhM0MtTjNhWQ",
+      "published_at": "2026-12-03T10:15:44Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:06:45Z",
+      "risk_type": "事實查核／資訊查證"
     },
     {
       "title": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 - Newtalk新聞",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NmJFbmtscXpDbVFRYTFKQWNVY0dGT2E5cGh0NDBMN2ZhMnYzd0hkdXQtenBHOVU5b2thelNZdE5xOFBHYWVNQmVmQjVQanltRV9vWGJUcklDdlE",
       "published_at": "2026-12-03T10:15:17Z",
       "source": "Newtalk新聞",
+      "source_url": "https://newtalk.tw",
       "summary": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 Newtalk新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "contact_types": [
-        "一般公開交流"
-      ]
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:42Z"
+    },
+    {
+      "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdG93bjVhMEFIc0pvZXQzR0RXLWRlUnJRZVRhZHdfSmE3aF9lV2YzMkJjakRoSlhlX2EyZmlrNl9fcC1vUUlTQmlpTzRrel9pbV9DTXBNMl9QbDdtS1ZKc3RnM1pYWE5XcVFva2k2b3o4Q3IteVI1azhHNVBsX1JhVlBR",
+      "published_at": "2026-12-03T10:12:33Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:06:57Z",
+      "risk_type": "事實查核／資訊查證"
     },
     {
       "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
@@ -425,9 +575,11 @@
       "summary": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 鏡週刊Mirror Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:06:57Z"
     },
     {
       "title": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 - Techritual",
@@ -437,20 +589,47 @@
       "summary": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 Techritual",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:10:36Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:06:57Z"
+    },
+    {
+      "title": "近期社群出現大量「選後送筆電」的詐騙文章 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlV4RHdPNy1rRDdDTzEyeHJ6dEpsVjVhNGZTZE5nc0ZQZndIMExfNVpqbktuNkVkd2tzNHBIR2dCTVV4d2FzYmhrVTF4UUdfWVR0bUZXVEZwNVZlZWlid1ZOS3FxYWpXN1gybEhTaG9XMGZmWHJZbkpJNVVoMXc3QVNB",
+      "published_at": "2026-12-03T09:59:40Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "近期社群出現大量「選後送筆電」的詐騙文章 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:42Z"
     },
     {
       "title": "不敢去泰國！中國發布旅遊警示 陸客赴泰人數大減16.5% 韓客也嚇跑 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TcXVKUWtySkpPU3BfSGN5NzlMVGFFaGh5RWFNMzRLS0U0THhaMUNxRUg0UkNXYWlsNURhOUdHdV9iSWZvT1NEUHh3NVZzLWs",
       "published_at": "2026-12-03T09:28:00Z",
       "source": "TVBS新聞",
+      "source_url": "https://news.tvbs.com.tw",
       "summary": "不敢去泰國！中國發布旅遊警示 陸客赴泰人數大減16.5% 韓客也嚇跑 TVBS新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:52Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -460,9 +639,11 @@
       "summary": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） Facebook",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:07:11Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -472,9 +653,11 @@
       "summary": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） Facebook",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:10:36Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:07:11Z"
     },
     {
       "title": "在押當選人能否外出宣誓就職 鄭銘謙：尊重法院職權",
@@ -482,10 +665,12 @@
       "published_at": "2026-12-03T09:02:21Z",
       "source": "中央社",
       "summary": "（中央社記者李念庭台北3日電）法務部長鄭銘謙今天被立委問到在押當選人能否請假外出宣誓就職時表示，在押當選人能否在看守所宣誓或請假外出，非法務部管轄，尊重內政部及法院職權，會全力配…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:38Z"
     },
     {
       "title": "南韓人瘋赴日「醫療觀光」打便宜瘦瘦針 當地物流業者凍未條",
@@ -495,9 +680,10 @@
       "summary": "由於南韓政府上月鬆綁包括減肥藥在內的藥品進口限制，再加上日本售價比南韓便宜，大批南韓人近日瘋赴1座日本邊境島嶼採購與施打瘦瘦針「猛健樂」（Mounjaro），當地飯店與物流業者.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662068_1_1.jpg",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T09:05:50Z",
-      "last_enriched_at": "2026-12-03T09:10:25Z"
+      "last_enriched_at": "2026-12-03T09:10:25Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "加害者識別及處置專法草案已送政院 鄭銘謙：設獨立機構、追究犯案者刑責",
@@ -507,8 +693,9 @@
       "summary": "立法院司法及法制委員會今審查2027年度中央政府總預算案，民進黨立委張雅琳、范雲皆針對轉型正義立法進度表達關切。法務部長鄭銘謙表示，加害者識別及處置專法草案已於11月4日送行政.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpmHUeF5.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T09:00:43Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T09:00:43Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "《日經》兵推：即使中國非武力統一台灣 日本也難置身事外",
@@ -519,7 +706,8 @@
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpP0TuxE.jpg",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T09:00:43Z"
+      "fetched_at": "2026-12-03T09:00:43Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲 - ETtoday星光雲| ETtoday新聞雲",
@@ -529,9 +717,11 @@
       "summary": "王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲 ETtoday星光雲| ETtoday新聞雲",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T09:05:50Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:39Z"
     },
     {
       "title": "民進黨選後6天新增3508名黨員 40歲以下逾7成",
@@ -541,8 +731,9 @@
       "summary": "（中央社記者葉素萍台北3日電）九合一選舉落幕，民進黨今天統計，自11月28日投開票結束至今天，短短6天內，全國新增3508名黨員，其中40歲以下年輕人占比超過7成。",
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T09:05:50Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T09:05:50Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "凱基金現增案遇市場亂流 年底前完成時程生變",
@@ -552,8 +743,9 @@
       "summary": "凱基金控（2883）的現金增資案甫於11月 3 日取得申報生效，但遭遇近期國內外資本市場「亂流」，是否影響增資定價？凱基金表示，依據法令現增有 6 個月的彈性時間，原先規...…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/5662081_1.jpg",
       "media_type": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T09:00:43Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T09:00:43Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "外資買超363億前10大揭曉！友達買1.96萬張僅排第2 第1竟是「它」",
@@ -563,8 +755,9 @@
       "summary": "〔財經頻道／綜合報導〕台股週四（3日）在台光電、台達電等熱門電子股領逾1600家上市櫃同樂下，指數終場漲791點，收42043點，外資由賣轉買，買超363.21億元，而擁有逾39…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/phpaQ5dhv.jpg",
       "media_type": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:56:34Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:56:34Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "留學生變失聯移工「工頭」！越男落網打給女友淚崩：回去馬上結婚",
@@ -574,8 +767,9 @@
       "summary": "從留學生變失聯移工「工頭」，一個下意識關車窗的動作，讓越南籍高姓男子4年半的滯台生活畫下句點。高男因經濟壓力輟學後非法打工，近期落網時竟淚崩打電話給女友，哭喊：「回去越南，我們.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662040_2_1.jpg",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 - 太報 TaiSounds",
@@ -585,10 +779,11 @@
       "summary": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 太報 TaiSounds",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:52:39Z",
       "last_enriched_at": "2026-12-03T09:10:27Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 - Yahoo新聞",
@@ -598,9 +793,11 @@
       "summary": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:39Z"
     },
     {
       "title": "地方選舉落幕 內政部：移送312賄選案、227賭盤案、9案境外勢力介選",
@@ -610,9 +807,10 @@
       "summary": "內政部今（3日）部務會報，安排警政署及民政司報告本次地方民選公職人員選舉境外勢力介選、賄選查察情形，與選政精進方向。本次選舉期間，全國警察機關共移送賄選案件312件、1712人.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662025_2_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "犯保協會短絀3613萬扛32萬人次服務 翁曉玲批兩會資源失衡",
@@ -622,8 +820,9 @@
       "summary": "立法院司法法制委員會今（3日）審查「犯罪被害人保護協會」與「台灣更生保護會」116年度預算。國民黨立委翁曉玲說，更保會期末淨值近16.9億元，2027年度仍編列2.55億元政府.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpQfKErM.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "關注核電公投 李四川質疑：卓榮泰要的最高共識是什麼？",
@@ -633,8 +832,9 @@
       "summary": "國民黨籍新北市準市長李四川今（3）日謝票行程中受訪，被問及行政院長卓榮泰針對廢除非核家園公投主張有待更高的社會共識，李四川說，共識本身除公投以外，法治應該是最高共識，他也不曉得.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661993_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "資安威脅堪比二戰前夕 英國監管首長籲提防金融癱瘓 - 商傳媒",
@@ -644,9 +844,11 @@
       "summary": "資安威脅堪比二戰前夕 英國監管首長籲提防金融癱瘓 商傳媒",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:42:55Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:39Z"
     },
     {
       "title": "中國官媒才控BBC抹黑！假環衛工擺拍跳舞 真環衛工遭欠薪20個月",
@@ -657,7 +859,8 @@
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpqUaOue.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:42:55Z"
+      "fetched_at": "2026-12-03T08:42:55Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "外資買超363億也救不了！鎖定「這檔」金融股 狂砍4.91萬張霸榜",
@@ -667,8 +870,9 @@
       "summary": "〔財經頻道／綜合報導〕台股週四（3日）在台光電、台達電等熱門電子股領逾1600家上市櫃同樂下，指數終場漲791點，收42043點，外資由賣轉買，買超363.21億元，卻對第一金大…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/phpSL8smZ.jpg",
       "media_type": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:42:55Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:42:55Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "吳秀華：中國採購台東鳳梨釋迦 訂單逾2000萬元",
@@ -676,10 +880,12 @@
       "published_at": "2026-12-03T08:34:49Z",
       "source": "中央社",
       "summary": "（中央社記者盧太城台東縣3日電）國民黨台東縣長當選人、縣議會議長吳秀華今天宣布，中國湖南紅星集團預計明年1月前採購總金額逾新台幣2000萬元的台東鳳梨釋迦。",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1200x900_wmky_0_C20261203000102.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:44Z"
     },
     {
       "title": "李四川談小內閣：還沒問張溫德意見 藍白合作人才不設限",
@@ -689,8 +895,9 @@
       "summary": "國民黨籍新北市準市長李四川今（3）日到瑞芳區謝票，被問到小內閣人事，是否可能徵詢台北市副市長張溫德等台北人才加入新的新北市府團隊？李四川說，目前還沒詢問張溫德的意見，還在籌劃，.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661966_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "回應「民調不準」質疑！ 戴立安爆國民黨今年曾請他當顧問",
@@ -700,8 +907,9 @@
       "summary": "2026九合一大選前，台北市長候選人沈伯洋掀起「洋流」帶動全台選舉熱度。信民協會曾做出沈伯洋支持度大幅領先台北市長蔣萬安的民調結果，結果最後沈敗選，該民調也飽受攻擊。對此，信民協…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpKxunEu.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "馬文君祭266案刪凍預算 民進黨批：連年對國防自主下重手",
@@ -711,8 +919,9 @@
       "summary": "立法院外交及國防委員會審查116年度國防部主管預算，民進黨發言人林楚茵今（3日）指出，國民黨立委馬文君1人就提出266案，擬刪凍逾500億元，首輪凍結金額逾7成來自馬文君主提案.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661984_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 - DIGITIMES",
@@ -722,9 +931,10 @@
       "summary": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 DIGITIMES",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:42:55Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "last_enriched_at": "2026-12-03T08:52:40Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 - DIGITIMES",
@@ -734,9 +944,10 @@
       "summary": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 DIGITIMES",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "last_enriched_at": "2026-12-03T08:56:35Z"
+      "last_enriched_at": "2026-12-03T08:56:35Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 - DIGITIMES",
@@ -746,8 +957,10 @@
       "summary": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 DIGITIMES",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:56:34Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:56:34Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:51Z"
     },
     {
       "title": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 - Yahoo新聞",
@@ -757,9 +970,11 @@
       "summary": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:10:51Z"
     },
     {
       "title": "可疑廣告是誰買的？Google官方教6招防詐 政治廣告專區也能查",
@@ -769,9 +984,10 @@
       "summary": "詐騙手法日新月異，Google公布6項防詐技巧，提醒民眾在年末購物旺季，特別留意AI深偽冒充、假冒網路商店及不實促銷等陷阱。根據Google全球內部資料，2025年在Ge...…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/5662018_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "綠酸蔣萬安天價遮陽傘選後才做 詹為元：選舉已結束請回歸理性討論",
@@ -781,8 +997,9 @@
       "summary": "台北市長蔣萬安連任後第5天，造價逾740萬元的行人遮陽設施現身信義區市府路及松高路口，引發熱議。民進黨籍台北市議員簡舒培今（3）日批評，遮陽傘工程選前不敢做，選後效率卻突然變好.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661963_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "幕後》民進黨入黨潮升溫！單日暴增1244人、6天破3千大關",
@@ -792,8 +1009,9 @@
       "summary": "民進黨今年九合一選戰挾「洋流慧聚」聲勢，縣市長席次倍增至十席，選後更掀起驚人的入黨潮。據了解，全國新增入黨人數，從12月2日的2264人，一舉攀升至3日的3508人，短短一天就.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662028_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "防堵深偽影音與假訊息介選 內政部出手了 - 鏡週刊Mirror Media",
@@ -803,10 +1021,11 @@
       "summary": "防堵深偽影音與假訊息介選 內政部出手了 鏡週刊Mirror Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
       "last_enriched_at": "2026-12-03T08:42:56Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "竹縣新埔鎮長選戰僅差19票 新竹地院12/10啟動驗票",
@@ -816,31 +1035,45 @@
       "summary": "新竹縣新埔鎮長選舉開票結果，國民黨籍現任鎮長陳英樓以19票的微小差距勝出順利連任，敗選的無黨籍候選人楊興和向新竹地方法院遞狀聲請重新計票；縣選委會今（3）日表示，新竹地院將在7.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661950_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:42:56Z"
+      "last_enriched_at": "2026-12-03T08:42:56Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意",
       "url": "https://www.cna.com.tw/news/acn/202612030202.aspx",
       "published_at": "2026-12-03T08:12:32Z",
       "source": "中央社",
+      "source_url": "",
       "summary": "（中央社記者廖文綺台北3日電）今年「小三通」客運量突破200萬人次創新高，陸委會副主委兼發言人梁文傑今天表示，推估其中85%都是透過小三通中轉至中國旅遊，只有15%是金馬當地居民…",
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261203/1473x773_127352470041.jpg",
       "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意| 兩岸 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IZk5IdlVPNUpyVjFpc0FyZWx2ay1jcXhBZlgzbHVqenpsVnl6OXdsVS1zLW1GbnZWcFdhcGxTYTNqWlcyeF91enRmcHk3czBvV0NZSWRkOG50ZFo4ZVE",
       "published_at": "2026-12-03T08:12:00Z",
       "source": "中央社 CNA",
+      "source_url": "https://www.cna.com.tw",
       "summary": "小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意| 兩岸 中央社 CNA",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:52Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -850,9 +1083,11 @@
       "summary": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 TEEPR 亮新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:24:40Z"
     },
     {
       "title": "盧秀燕、韓國瑜投入立委補選？沈伯洋：優秀人才",
@@ -862,8 +1097,9 @@
       "summary": "（中央社記者陳俊華台北3日電）國民黨中常委主張，派台中市長盧秀燕、立法院長韓國瑜等人投入立委補選。民進黨立委沈伯洋今天說，國民黨要推出如此優秀的人才，他心中感到非常地雀躍，國民黨…",
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T09:05:50Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T09:05:50Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 - 梅花新聞網",
@@ -873,9 +1109,11 @@
       "summary": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 梅花新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:24:40Z"
     },
     {
       "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
@@ -885,7 +1123,7 @@
       "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T08:34:14Z",
       "last_enriched_at": "2026-12-03T09:10:27Z",
       "party_tags": [
@@ -895,26 +1133,26 @@
       "itinerary_tag": "#交流行程",
       "contact_types": [
         "一般公開交流"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NV3c0dGRweC1pclh1UzNHdjlrS1l4cjlXYW91bkFqNWFOT09JMGRpS3BGajdwbUNRb0NRN0pwdHlwNXhOSmdTbjZwZ1pxVUF0d1JhamdsTWo3U0hRODVLSll1aHNLTDA",
       "published_at": "2026-12-03T07:15:33Z",
       "source": "中國評論新聞",
+      "source_url": "https://hk.crntt.com",
       "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "contact_types": [
-        "一般公開交流"
-      ]
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:52Z"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -924,8 +1162,9 @@
       "summary": "（中央社記者曾以寧台北3日電）九合一落幕，雲林、花蓮將驗票；中選會主委游盈隆指雲林廢票數較前次少，且民主國家「沒有完美的選舉」。民眾黨主席黃國昌今天表示，游盈隆在疑點未釐清前，就…",
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1200x932_wmky_434664772311_202611280270000000.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "東京車站命案掀抗議 日議員率眾赴中使館 - 力報",
@@ -935,8 +1174,10 @@
       "summary": "東京車站命案掀抗議 日議員率眾赴中使館 力報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:24:54Z"
     },
     {
       "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 - iThome",
@@ -946,9 +1187,11 @@
       "summary": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 iThome",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:24:54Z"
     },
     {
       "title": "民進黨備戰正副議長選舉 徐國勇林錫耀掌督導小組",
@@ -958,8 +1201,9 @@
       "summary": "（中央社記者葉素萍台北3日電）各地方議會25日將舉行正副議長選舉，民進黨今天公布選舉督導小組名單，由秘書長徐國勇、新境界智庫副董事長林錫耀擔任總召負責協調工作；並要求各縣市議會黨…",
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1200x900_wmky_525135734093_202509080040000000.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "森崴能源遭資遣員工控欠薪 勞動部安排調解會議",
@@ -970,7 +1214,8 @@
       "thumbnail_url": "https://news-data.pts.org.tw/media/303693/conversions/aPZEueZYm7dVE61OjOO38L9JJJfmhd4JskAd7ywD-og_jpg.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
@@ -980,7 +1225,7 @@
       "summary": "立法院外交及國防委員會上午繼續審查116年國防總預算，今（3）日聚焦空軍預算，對於我方向美採購4架MQ-9B無人機，空軍表示，已接收2架次，進度超前；至於國民黨立委馬文君批評陸軍…",
       "thumbnail_url": "https://news-data.pts.org.tw/media/303694/conversions/DBRs7CCLTVjrVU6ILOGqEU1Wvi099zFR6AY0eQ2H-og_jpg.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
       "indicators": {
         "aircraft": null,
@@ -991,7 +1236,8 @@
         "無人機"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-03T14:03:09Z"
+      "last_enriched_at": "2026-12-03T14:03:09Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台南男子疑酒駕失控 撞斷消防栓水流不止逾2小時",
@@ -1001,9 +1247,28 @@
       "summary": "台南接連發2起酒駕車禍。東區清晨有男子疑似酒後開車，剛駛出地下停車場就失控，撞斷早餐店前的消防栓，水柱狂噴2個多小時；另外在仁德則是一名越南籍失聯移工酒駕逆向，2度衝撞道駕教練車…",
       "thumbnail_url": "https://news-data.pts.org.tw/media/303697/conversions/ffML2GDAVA8GRafyMPrk7GnBnAeaLsQv6iqIUWg2-og_jpg.jpg",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T14:03:09Z"
+      "last_enriched_at": "2026-12-03T14:03:09Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVVLVWdVU0g3YU1HU0dDb0hmTlN2NWl4akpuQXIyQW1lRXlfU2diZ3VRdHR0Xzh5T0tVSDZRenhZYVFuMDF5TFA1Tl91NEtHRml3TGlWellwYk5rMFdQQUpGODVZaWNDck9GZlBMU202RE5VajZUWE96SV9vS0FmakU3TXV2MnBDSjc5ZDBCQVZwQlFUQUFaUFI5a2pKaTEx",
+      "published_at": "2026-12-03T06:57:51Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:29:52Z"
     },
     {
       "title": "選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙",
@@ -1013,8 +1278,9 @@
       "summary": "（中央社記者廖文綺台北3日電）中國海關總署在11月30日公布40家台東釋迦包裝廠及果園的註冊名單，陸委會副主委兼發言人梁文傑今天表示，宣布的時間點抓得非常巧妙，顯示中共近年操控利…",
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 - 東森新聞",
@@ -1024,9 +1290,11 @@
       "summary": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 東森新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:30:04Z"
     },
     {
       "title": "台中立委補選 何欣純：依照中央黨部提名徵召程序",
@@ -1034,10 +1302,12 @@
       "published_at": "2026-12-03T06:33:56Z",
       "source": "中央社",
       "summary": "（中央社記者郝雪卿台中3日電）對於台中市立委補選民進黨提名人選，台中市長當選人何欣純今天表示，中央黨部有提名徵召程序，一定會提出最強人選。至於未來副市長人選，還在積極尋覓人才中。",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1542x900_wmkn_0_C20261203000078.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:30:04Z"
     },
     {
       "title": "政院：研議修反滲透法 納外國人代理人登記制度",
@@ -1045,10 +1315,12 @@
       "published_at": "2026-12-03T06:33:54Z",
       "source": "中央社",
       "summary": "（中央社記者賴于榛台北3日電）行政院發言人李慧芝今天表示，行政團隊與國安單位皆注意到九合一大選期間，中國官媒透過社群、訊息操弄等樣態介入大選的相關資訊，政府也正研議修正反滲透法…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261203/853x639_090446216865.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:30:04Z"
     },
     {
       "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - Yahoo股市",
@@ -1058,10 +1330,11 @@
       "summary": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 Yahoo股市",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
       "risk_type": "認知作戰與錯假訊息",
-      "last_enriched_at": "2026-12-03T08:34:14Z"
+      "last_enriched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "蔣萬安守住 、「大母雞」卻毛掉光！ 溫朗東：國民黨付出了代價",
@@ -1071,9 +1344,10 @@
       "summary": "九合一大選落幕，台北市長蔣萬安成功連任。政治評論員溫朗東表示，國民黨守住北北基桃，2028的總統人選卻陷入混沌。民進黨縣市長增加5席，藍營原本寄望的「大母雞」台中市長盧秀燕卻羽毛…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpYJ8To1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:15Z"
+      "last_enriched_at": "2026-12-03T08:34:15Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "修憲公聽會 學者談立委選制、提案增加支出應經政院同意",
@@ -1083,8 +1357,9 @@
       "summary": "（中央社記者黎婧、許維庭台北3日電）立法院修憲委員會今天召開公聽會，討論立委席次、行政與立法互動模式等。有學者認為，應修法明定立委提案若涉及增加政府支出，未經行政院同意不得進入二…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 - TradingView",
@@ -1094,9 +1369,10 @@
       "summary": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 TradingView",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - 商傳媒",
@@ -1106,9 +1382,10 @@
       "summary": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 商傳媒",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "黃智賢開轟國民黨！怒批藍白合「割肉餵鷹」 警告恐遭民眾黨反噬",
@@ -1118,9 +1395,10 @@
       "summary": "〔娛樂頻道／綜合報導〕資深媒體人黃智賢昨（2日）在YouTube頻道《黃智賢夜問》直播中，針對國民黨與民眾黨合作提出嚴厲批評，認為國民黨為了與民眾黨聯手對抗民進黨，一再妥協、放棄…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/03/5661834_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:15Z"
+      "last_enriched_at": "2026-12-03T08:34:15Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "沈伯洋見藍營補選名單留言吸8.6萬讚！遭批製造對立再回3字笑翻網",
@@ -1130,9 +1408,10 @@
       "summary": "國民黨昨（2）日召開九合一選後首場中常會，黨主席鄭麗文率領黨務主管為選舉失利鞠躬道歉，並透露已徵詢嘉義市長黃敏惠投入立委補選；藍營中常委、立委羅明才則表示，多名中常委擬提案徵召立…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpOnp4Zg.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:16Z"
+      "last_enriched_at": "2026-12-03T08:34:16Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
@@ -1142,11 +1421,10 @@
       "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661800_1_1.jpg",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
-        "中國國民黨",
-        "民主進步黨"
+        "中國國民黨"
       ],
       "party_tag": "#中國國民黨",
       "itinerary_tag": "#官方會見",
@@ -1154,18 +1432,25 @@
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U",
       "published_at": "2026-12-03T06:18:19Z",
       "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
       "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類",
       "party_tags": [
         "中國國民黨"
       ],
@@ -1184,9 +1469,10 @@
       "summary": "立委陳亭妃當選台南市長，原屬南市第3選區立委補選，其胞妹市議員陳怡珍長期深耕地方，被視為熱門理想人選，但「妃系接棒」引發黨內外不同聲音，有憂心台南恐形成類似「雲林張家」的地方勢.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661837_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:16Z"
+      "last_enriched_at": "2026-12-03T08:34:16Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "花蓮雲林聲請驗票！ 游盈隆稱「沒有完美選舉」 黃國昌轟高傲卸責：當了官嘴臉都變",
@@ -1196,9 +1482,10 @@
       "summary": "九合一選舉落幕，花蓮縣與雲林縣因票數拉鋸向法院聲請驗票。面對藍營批評中選會螺絲掉滿地，中選會主委游盈隆稱沒有完美的選舉，只有趨近完美的選務。對此，民眾黨主席黃國昌今（3日）痛批.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661758_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:16Z"
+      "last_enriched_at": "2026-12-03T08:34:16Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "謝票車掃平溪雙溪貢寮 李四川：做好建設讓市民感受新北進步",
@@ -1208,9 +1495,10 @@
       "summary": "國民黨新北市長當選人李四川持續展開29區感恩車掃與茶會行程，他今早在社群發了早安圖後，接連走訪平溪、雙溪及貢寮表達謝意，沿途除有市民、登山民眾熱情揮手，還有來自日本、韓國的遊客.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661788_2_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:16Z"
+      "last_enriched_at": "2026-12-03T08:34:16Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
@@ -1220,7 +1508,7 @@
       "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661784_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨",
@@ -1231,7 +1519,8 @@
       "last_enriched_at": "2026-12-03T08:34:16Z",
       "contact_types": [
         "一般公開交流"
-      ]
+      ],
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "車掃首站鎖定尖石五峰橫山 鄭朝方：以實事求是與施政成績回應期待",
@@ -1241,9 +1530,10 @@
       "summary": "民進黨新竹縣長當選人鄭朝方今（3）日鎖定五峰鄉，作為他3天全縣大車掃的起點，向支持者與鄉親致意；雖然這次勝選狂吸逾17萬張選票，但鄭朝方表示，這次看到票數的那一刻，少了興奮卻多.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661756_3_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:16Z"
+      "last_enriched_at": "2026-12-03T08:34:16Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "說到做到！賴瑞隆捐1500多萬選舉補助款做公益",
@@ -1253,9 +1543,10 @@
       "summary": "高雄市長當選人賴瑞隆今（3）日宣布將把選舉補助款餘額捐作公益，用於助學獎學金、弱勢關懷及各項社會公益服務。粗估此次他可獲得約2324萬元補助款，依民進黨規定，將繳回1/3給中央.…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661826_1_1.jpg",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:17Z"
+      "last_enriched_at": "2026-12-03T08:34:17Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo新聞",
@@ -1266,7 +1557,25 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxPa3ZtRURubF90M1ZGdWtOaUpkZ1BYMFMwQWlZYjI4WlpRQ3RacElJNTA5MFBrUlBPNy1rRXNUempPUTNBX1d6WFZieHFWRldWdkVqV1E3Tmw0aUd0ZG9TQkx5Wi1Hb0xxRFhTSUFFdTRrUlZ0QXRFc3NPLUFHcFBGTXlFM2JvS2NkcFJlbDNtbGw5OHZSN0JIWlJCYWdlS3YyOWdfSVRsSTFyUHZGeXIyRXhobzl5UlVEYjJ2ZlJGQlQzWThfaVJnbEliTmZjVjFsVHVrM1VrM0dzNVJvdjVWekFseVViUGdtUC03RlFuaVRmTFl3NWRFOU53UXAwZ2JjdV92am8yR1E5cVpvNHFHd21UTm54eEFqV1dHOGJteFVzRm4yR0hzWG1UaWV0RGN5TjUyVk4yOEhyT3RsdzY2NENfQUUzbFlZX1lNVEtIY0xPTEs1Wl82bEQtNm8zaENGc2N1cjY0a1ZNaHYtSENfU0JxN25JeWdvUHVWOVQ1ZDFHWFY0MEtXUzhBYjJDaldtWkJ2MHBDMDZzMVMwTHVQSTkwM3lwN2RVbV9famh4d0FtZ2xSTEZyLVlHYnMyVEZKSnExU1pKM3VfOFpFTmhBSTFENzlnSGg3RVB6dnlKRGY4a1N0QTV4M3YwNHZfRnluVWlFSWdZR2Z4TzBmcXNTbndSbk1neHFvU0VyZ2FQcnFMTUl3UWNJMXF3bDZXbTZS",
+      "published_at": "2026-12-03T06:00:02Z",
+      "source": "Yahoo股市",
+      "source_url": "https://tw.stock.yahoo.com",
+      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 Yahoo股市",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "秦慧珠兌現承諾發雞排 「中華民國派」支持者激動落淚相擁",
@@ -1276,8 +1585,9 @@
       "summary": "國民黨籍台北市議員秦慧珠曾說台北市長蔣萬安連任要發雞排，雖然她此次選舉未順利連任，今（3）日仍兌現承諾在市府旁發雞排。秦慧珠哽咽表示要跟工作多年的市議會告別，更有支持者送上花束.…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "黃仁勳赴中帶私人手機！法務長不知中共國安部 - 新唐人亞太電視台",
@@ -1287,19 +1597,26 @@
       "summary": "黃仁勳赴中帶私人手機！法務長不知中共國安部 新唐人亞太電視台",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台灣宮廟喊統戰口號 陸委會：若違法必查辦 - 新唐人亞太電視台",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBNXNkemgyMjVHdWZtQWY4NmJwazl2dzdSV3dmR1RTb2d4cndxajZEQU9WQmFEOG8xZEM3NEVWSV95cnpEVDVmOE1kU0d3WHNvZHBiVUtuSVc4TDNoVnpENDBQbzY",
       "published_at": "2026-12-03T05:52:59Z",
       "source": "新唐人亞太電視台",
+      "source_url": "https://www.ntdtv.com.tw",
       "summary": "台灣宮廟喊統戰口號 陸委會：若違法必查辦 新唐人亞太電視台",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "八炯揭雲林宮廟參統戰課喊「祖國統一」 陸委會：違法必辦 - TVBS新聞",
@@ -1310,7 +1627,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "八炯揭雲林宮廟「參加統戰課喊祖國統一」 陸委會：違法必辦 - TVBS新聞",
@@ -1321,18 +1639,25 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "選完秒變「統戰工具」？民進黨怒「點名國民黨這3人」：急著向中共交心 - 民視新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYSWhSQmtsZ0EtSGpzVmFIWkdqc0pQeEtuNHNuNl9JNjNQWDZCdXFKT3hWNWhMZzVjcEdqRFdDZ1EwR2FHeVlnczNxbkY3Rjh1WHVnWUFaa2pfZkg3SFFJWA",
       "published_at": "2026-12-03T05:45:53Z",
       "source": "民視新聞網",
+      "source_url": "https://www.ftvnews.com.tw",
       "summary": "選完秒變「統戰工具」？民進黨怒「點名國民黨這3人」：急著向中共交心 民視新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機 - 富聯網",
@@ -1343,7 +1668,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "藍色天空風波 刑事局揭境外IP來源、政院喊修法防中共介選 - UDN",
@@ -1353,20 +1679,27 @@
       "summary": "藍色天空風波 刑事局揭境外IP來源、政院喊修法防中共介選 UDN",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "國台辦批沈伯洋是外部勢力棋子 梁文傑：典型說法勿隨中共起舞",
       "url": "https://www.cna.com.tw/news/acn/202612030133.aspx",
       "published_at": "2026-12-03T05:28:00Z",
       "source": "中央社",
+      "source_url": "",
       "summary": "（中央社記者廖文綺台北3日電）中國大陸國台辦指民進黨立委沈伯洋是「外部勢力安插在台灣的棋子」，陸委會副主委兼發言人梁文傑今天表示，這是典型的中共及威權國家說法，攻擊索羅斯基金會的…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "鴻海集團系統遭網路攻擊，駭客聲稱竊取55 GB數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
@@ -1376,9 +1709,10 @@
       "summary": "鴻海集團系統遭網路攻擊，駭客聲稱竊取55 GB數據 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "陸選後放行40家台東釋迦果園 陸委會揭統戰套路 - 中時新聞網",
@@ -1389,7 +1723,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣宮廟喊統戰口號 陸委會：若違法必查辦 - 新唐人亞太電視台",
@@ -1400,7 +1735,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "菲軍駁黃岩島警巡 指中方散布假訊息 - Yahoo新聞",
@@ -1410,9 +1746,10 @@
       "summary": "菲軍駁黃岩島警巡 指中方散布假訊息 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "鄭盧選後路線之爭白熱化 台人愛脆中資訊新戰場2／Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰 - 鏡新聞",
@@ -1422,9 +1759,10 @@
       "summary": "鄭盧選後路線之爭白熱化 台人愛脆中資訊新戰場2／Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰 鏡新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰｜#鏡新聞 - Yahoo新聞",
@@ -1434,9 +1772,10 @@
       "summary": "Threads網軍多？ 華盛頓郵報點名中國已鎖定資訊作戰｜#鏡新聞 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "昔喊放棄台籍赴中！女星回台參選慘敗「又慘遭老公封鎖」超慘近況曝 她急向中國人求救 - 民視新聞網",
@@ -1446,8 +1785,9 @@
       "summary": "昔喊放棄台籍赴中！女星回台參選慘敗「又慘遭老公封鎖」超慘近況曝 她急向中國人求救 民視新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 - Yahoo新聞",
@@ -1457,7 +1797,7 @@
       "summary": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨"
@@ -1466,7 +1806,8 @@
       "itinerary_tag": "#交流行程",
       "contact_types": [
         "一般公開交流"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "菲軍駁黃岩島警巡 指中方散布假訊息 - 短新聞SHOTNEWS",
@@ -1476,9 +1817,27 @@
       "summary": "菲軍駁黃岩島警巡 指中方散布假訊息 短新聞SHOTNEWS",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERDa0xPdGtxM0JnMjAyRVJBU1ZGaDRkZVJUQ0hVdlFWOVJaZUc1a0staFVnQjhMTDVEbnNqQllNeks4eVBYamhnOFZNdjNKRlBhLWlLSWVEQy1uY3VxbnptN3pfS3IwM1V5VDE5cXE1SXVydEtuajNxSnZLellrV1NaeDNEQXdSNzdLb1J0SnYwLVU",
+      "published_at": "2026-12-03T04:57:56Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "【即時新聞】鴻海證實部分資訊系統遭駭客攻擊，營運維持正常且財務業務未受影響 - CMoney投資網誌",
@@ -1488,9 +1847,27 @@
       "summary": "【即時新聞】鴻海證實部分資訊系統遭駭客攻擊，營運維持正常且財務業務未受影響 CMoney投資網誌",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 - FTNN新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FaE53REMtc2c5cWdrdDF1RldDTkpnLVpXQ0JNOEVFYzNMT1pHM0NuVlA3UThRdFJISk1EcWw0ZEpiTzRjUE9KblJjVQ",
+      "published_at": "2026-12-03T04:49:00Z",
+      "source": "FTNN新聞",
+      "source_url": "https://www.ftnn.com.tw",
+      "summary": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 FTNN新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "雲林財神廟遭爆參加統戰課程！廟方否認上課 陸委會：依法查辦 - Yahoo新聞",
@@ -1501,7 +1878,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台股選前一週跌7,641點，陸資假扮外資介選？周玉蔻追問，李鎮宇：台韓日股市同跌，數據難證實 - 放言Fount Media",
@@ -1511,9 +1889,27 @@
       "summary": "台股選前一週跌7,641點，陸資假扮外資介選？周玉蔻追問，李鎮宇：台韓日股市同跌，數據難證實 放言Fount Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFliYnhmQnZrbG1fVGJYNUxFcmdEM2I5d2hfeVN0WE9BMnhwMzlLcm13dWlhWmFfd2s4YS1NcWFuVXpkSmNKR2dVZjBfMFFKWEwyTlRuR0ZBZ3VBeEt4VGlJcFpXRm42RUdqTU9mVGx0T3dBWGx4MEU0SUtLTEN3YXNpaTZTRC1pSERjMVA0RkF4QQ",
+      "published_at": "2026-12-03T04:06:50Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 - 鏡週刊Mirror Media",
@@ -1523,7 +1919,7 @@
       "summary": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 鏡週刊Mirror Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨"
@@ -1532,18 +1928,25 @@
       "itinerary_tag": "#交流行程",
       "contact_types": [
         "一般公開交流"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "雲林財神廟遭爆參加統戰課程！廟方否認上課陸委會：依法查辦| 社會 - Newtalk新聞",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TM3RjeHYxbWoxM3pyZ2JXY1dDM0dHcjBqWU1FWm9aclhnZGVHZ0NrVlFuc3ZHQk1yTFltUFU1OFNHbWdIVUJmR0g4VGhielRDN2k1M1FCMGdxakU",
       "published_at": "2026-12-03T03:56:04Z",
       "source": "Newtalk新聞",
+      "source_url": "https://newtalk.tw",
       "summary": "雲林財神廟遭爆參加統戰課程！廟方否認上課陸委會：依法查辦| 社會 Newtalk新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "遭藍中常委點名投入立委補選 柯志恩：我不會接受",
@@ -1553,8 +1956,9 @@
       "summary": "（中央社記者王承中台北3日電）國民黨立委柯志恩參選高雄市長失利，國民黨中常委羅明才建議黨中央徵召柯志恩投入高雄市立委補選。柯志恩今天表示，她覺得這只是玩笑話，她個人不會接受這樣的…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "陳玉珍當選秒赴陸見國台辦 梁文傑驚訝：別觸及中央管轄範圍 - 鏡週刊Mirror Media",
@@ -1564,7 +1968,7 @@
       "summary": "陳玉珍當選秒赴陸見國台辦 梁文傑驚訝：別觸及中央管轄範圍 鏡週刊Mirror Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨"
@@ -1574,7 +1978,8 @@
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "選後新局／中共介選目標轉向 不求在地代理人勝選但求分化台灣 - Rti 中央廣播電臺",
@@ -1584,9 +1989,10 @@
       "summary": "選後新局／中共介選目標轉向 不求在地代理人勝選但求分化台灣 Rti 中央廣播電臺",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "小英擅統戰 賴清德管組織！九合一選後藍綠消長：民進黨向下扎根 國民黨2028恐陷苦戰 - 蕃新聞",
@@ -1596,8 +2002,9 @@
       "summary": "小英擅統戰 賴清德管組織！九合一選後藍綠消長：民進黨向下扎根 國民黨2028恐陷苦戰 蕃新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "趙少康喊鄭麗文檢討路線！周軒揭陳玉珍選後赴中：國民黨已積重難返 | 自由電子報 - LINE TODAY",
@@ -1607,7 +2014,7 @@
       "summary": "趙少康喊鄭麗文檢討路線！周軒揭陳玉珍選後赴中：國民黨已積重難返 | 自由電子報 LINE TODAY",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨"
@@ -1616,7 +2023,8 @@
       "itinerary_tag": "#交流行程",
       "contact_types": [
         "一般公開交流"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "173票之差落敗！張嘉郡突進軍Threads再喊「窩要驗牌」：網軍消停吧 | 自由電子報 - LINE TODAY",
@@ -1626,9 +2034,10 @@
       "summary": "173票之差落敗！張嘉郡突進軍Threads再喊「窩要驗牌」：網軍消停吧 | 自由電子報 LINE TODAY",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "八炯揭宮廟人員上統戰課 陸委會：涉違法必查 - ETtoday新聞雲",
@@ -1639,18 +2048,25 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "雲林宮廟上統戰課喊「祖國萬歲」？廟方否認：僅拜訪張安樂 未曾去中國 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GSEhpbVpsNVZEcHhoVG9yZHUwaVZFYk12OG1QdUdBM1hmTDBSYjBPd25FdEwzRFE2dkFqb2Q2SW83NkZFZDlCM9IBTEFVX3lxTFBRZ2F5OG1pUmNWY2drQUF0WFFnbHlPSURqS0UwQzFFeldMemkzOU1BYVp1eHMzRndtZS1SZEZEXzRzUk50cWFHZVdNQUs",
       "published_at": "2026-12-03T02:32:00Z",
       "source": "三立新聞",
+      "source_url": "https://www.setn.com",
       "summary": "雲林宮廟上統戰課喊「祖國萬歲」？廟方否認：僅拜訪張安樂 未曾去中國 三立新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | CTWANT - LINE TODAY",
@@ -1660,9 +2076,10 @@
       "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | CTWANT LINE TODAY",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
@@ -1672,7 +2089,7 @@
       "summary": "（中央社記者葉素萍台北3日電）民進黨中國部今天說，九合一選舉落幕，金門縣長當選人陳玉珍赴北京會見中國國台辦主任宋濤，台北市長蔣萬安也向陸委會送件申辦雙城論壇，國民黨選後爭先恐後向…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
       "party_tags": [
         "中國國民黨",
@@ -1683,7 +2100,8 @@
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 - Yahoo新聞",
@@ -1693,9 +2111,10 @@
       "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 - Yahoo新聞",
@@ -1705,9 +2124,10 @@
       "summary": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | 政治 | CTWANT - CTWANT",
@@ -1717,9 +2137,10 @@
       "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | 政治 | CTWANT CTWANT",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "立委指阿帕契模擬器維護預算超支 顧立雄：檢討處分",
@@ -1729,8 +2150,9 @@
       "summary": "（中央社記者游凱翔台北3日電）國民黨立委馬文君昨天審查國防預算時批評，陸軍AH-64E阿帕契攻擊直升機模擬器維護費超支586倍。國防部長顧立雄今天表示，此案是在同科目、同用途下編…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國民黨當選台灣民選首長，馬上急著促統？ - 鏡週刊Mirror Media",
@@ -1740,8 +2162,9 @@
       "summary": "國民黨當選台灣民選首長，馬上急著促統？ 鏡週刊Mirror Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 - 三立新聞",
@@ -1751,9 +2174,10 @@
       "summary": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 三立新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "7艘共艦6架次共機擾台 國軍嚴密監控",
@@ -1775,7 +2199,8 @@
         "共艦",
         "西南空域"
       ],
-      "response_summary": "任務機"
+      "response_summary": "任務機",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 - iThome",
@@ -1785,9 +2210,10 @@
       "summary": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 iThome",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "涉收賄、赴中旅遊護航違建北市建管處前工程員聲押禁見- 股市爆料同學會 - CMoney",
@@ -1798,18 +2224,25 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "洪浦釗專欄》宮廟統戰課程 培養對中國的忠誠 - Rti 中央廣播電臺",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVjNIMFpFZjR5Sm4wMU5oOXZDUnpNV1BkVnl2Qk8zU09VYUwwRF9RTGkyS29yY3BZMWEtb19Ma0E3cmVVak5uS05peHlZbWFjVDE5MWhXR3o",
       "published_at": "2026-12-03T00:24:12Z",
       "source": "Rti 中央廣播電臺",
+      "source_url": "https://www.rti.org.tw",
       "summary": "洪浦釗專欄》宮廟統戰課程 培養對中國的忠誠 Rti 中央廣播電臺",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "涉收賄、赴中旅遊護航違建 北市建管處前工程員聲押禁見 - 自由時報",
@@ -1820,7 +2253,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍急什麼？剛選上金門縣長就衝中國 學者揭背後算計：獲國台辦認可 - 三立新聞",
@@ -1840,57 +2274,59 @@
       "contact_types": [
         "一般公開交流",
         "涉及公開確認統戰職能組織"
-      ]
+      ],
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍剛當選縣長就赴中 他揭國民黨動機 - 鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yTmF4eUdON2V4ZzFOOHBQNkJqVGM0djYxd18zZ1FJWXpvOXY5YVd0SzdTYUJRSWNjQzZCYmstdHZiNmN6REJyZ0xGYjZvWldVeG5vR3A1dVN1WjU4",
       "published_at": "2026-12-03T00:05:00Z",
       "source": "鏡週刊Mirror Media",
+      "source_url": "https://www.mirrormedia.mg",
       "summary": "陳玉珍剛當選縣長就赴中 他揭國民黨動機 鏡週刊Mirror Media",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "contact_types": [
-        "一般公開交流"
-      ]
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "陳玉珍急什麼？剛選上金門縣長就衝中國學者揭背後算計：獲國台辦認可| 政治 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WWJnUUpUemlGbFhLTlhzYmVQWlBERFl2eGpuXzRDQzVZQkY0OGpfMENDVDZhNEZ0azVpVkJxSldjRUNvNjVndg",
       "published_at": "2026-12-03T00:05:00Z",
       "source": "三立新聞",
+      "source_url": "https://www.setn.com",
       "summary": "陳玉珍急什麼？剛選上金門縣長就衝中國學者揭背後算計：獲國台辦認可| 政治 三立新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#官方會見",
-      "contact_types": [
-        "一般公開交流",
-        "涉及公開確認統戰職能組織"
-      ]
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "休士頓台商會將舉辦高科技金融考察團歡迎晚宴 - 大紀元",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0VXhjcW96Q3ZnMW5CX3lEYW4wNVQwNUIzdnNPeWVQb2Zmakltc3FZdjFLYk1mNnh2VW5tWkxUWW9sckVJWmxXTDBFbnFQeUZaUnZFTEJPVDQ5blVVMnlGT9IBZkFVX3lxTE5yMEpzODlnemRmSkRfdGFBRFBxUnRMLVRZSWQ2MDZwWmgwb0JMZEhZQjViZ1lmbGhJNTNmbTRyNGpxbXZTTGlObjZhSEJCbjkwbnk5azROcm5HemJwTllNVFJISURDUQ",
       "published_at": "2026-12-02T23:10:00Z",
       "source": "大紀元",
+      "source_url": "https://www.epochtimes.com",
       "summary": "休士頓台商會將舉辦高科技金融考察團歡迎晚宴 大紀元",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 - 網路資訊雜誌",
@@ -1900,31 +2336,61 @@
       "summary": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 網路資訊雜誌",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "謠言終結站》大法官謝銘洋擔任中國政協委員？ MyGoPen：影片不實 混淆同名台商 | 自由電子報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjQXZHSGpqb3kxN3F5dF9oMEZ0YmJiYWhZYU9hTWpRSUtzUEIybEthVmVFVHZ6MEtHQ0V1XzlNLU5qdlFrMWZZUFJQdmR6TEV3a291Uzdn",
+      "published_at": "2026-12-02T21:35:40Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "謠言終結站》大法官謝銘洋擔任中國政協委員？ MyGoPen：影片不實 混淆同名台商 | 自由電子報 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-03T14:59:11Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 - 海基會兩岸經貿網",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nNktUeDJOREoydzNYTTd4dkR0VGNMbTFIdWxCbUxqV1hSOU9lQmo3NWt6bkdXMGYtRjZUODZXR01JTmE2T2IyUVpDcjRSMkx2WmlyT1k2UQ",
       "published_at": "2026-12-02T21:33:36Z",
       "source": "海基會兩岸經貿網",
+      "source_url": "https://www.seftb.org",
       "summary": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 海基會兩岸經貿網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "雲林宮廟爆上統戰課 陸委會：依法查辦 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vWkE4aHlNQnI2MmNKdEpXbnRUd3I4em9qZnVzU0xhTExVelM4LXFmamFpRXgwZGVKb1NIcmhBeWdfVDZNeWJQc3FHdVdoYlVVRzRzbzZlWXZkSVh1VXJ1TtIBZkFVX3lxTE1YUjVjNTU1aG9vQi1hMGwzQkRjWHBLNHQyZ3VhclVfNnJmcjVtd0Y1d1NmVE5vS05jZEJXUHdaYVF6bXQwLTVodHl5U2p2UmVURl9JWF9faWV4cXY0amVrSnJqdXU0Zw",
       "published_at": "2026-12-02T21:30:00Z",
       "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
       "summary": "雲林宮廟爆上統戰課 陸委會：依法查辦 自由時報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟- 股市爆料同學會 - CMoney",
@@ -1934,8 +2400,9 @@
       "summary": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟- 股市爆料同學會 CMoney",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T14:03:08Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "Perplexity 擋下為期兩週的自主 AI 駭客攻擊行動 - BigGo 財經",
@@ -1945,9 +2412,10 @@
       "summary": "Perplexity 擋下為期兩週的自主 AI 駭客攻擊行動 BigGo 財經",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "第一屆卓越傑出台商獎表揚九企業- 產業特刊- 工商時報 - 中時新聞網",
@@ -1958,7 +2426,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "第一屆卓越傑出台商獎表揚九企業- 日報 - 工商時報",
@@ -1969,7 +2438,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美國千萬補助流向台灣 涉及認知作戰介選 - Yahoo新聞",
@@ -1979,9 +2449,10 @@
       "summary": "美國千萬補助流向台灣 涉及認知作戰介選 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 - 經濟日報",
@@ -1992,7 +2463,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "政院：依法落實廢除非核家園公投內容 外界勿片面解讀",
@@ -2002,8 +2474,26 @@
       "summary": "（中央社記者賴于榛台北2日電）國民黨今天批評行政院長卓榮泰藐視廢除非核家園公投結果，行政院晚間表示，卓榮泰是說明公投通過後，政府會依法落實，也將審慎規劃未來能源政策，同時也堅持核…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+    },
+    {
+      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVg2UUx6UXRRbmJ6LXFnN05XRHN3eFV4Sy1Ua2tUQkdrTHJvRHNjbUJoRmFaRHJaelVtUU5HbENmaXdSemRXQ2g2VnRvNVFMM1d5UEJ6MGxZZWduN0ZUMzYwejkyeHFmQ1BiS21QanBZTXMyc2FPNlh3NU5ocG5WbnZOZ1FHYXZOTU1qbXBNX0stb0FicVZOU25FTFUwVjF1Y0FV",
+      "published_at": "2026-12-02T14:06:27Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 - 鉅亨網",
@@ -2013,20 +2503,27 @@
       "summary": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 鉅亨網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台灣地方選舉甫落幕 中共拋農產輸中統戰 - 新唐人亞太電視台",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNc2pLOGFlbWgtRkt6eW5Wa09LNEFSQVlYVWxuN3ZGQTBEcFdya0licFoyTk9Cc3prRmNFaHVZS3JGa0V0SC1iUHg1YUhlQUZaM0hTSlJhTUJIeXdCakJwbTVUdlhwTmRWQmd6UU5BSUpLdW1tRHVZTkhubmRZbHFyNlpJdzJzRm0zYjY0ZGRhdXNYaTFMcjJ4NUZyMUlKN0FqV0pEUGpmMHBwREd1LWkyOW4wX3A4anMzbEctMHJ0bnhLM0liZmFnOG45QW13UUFYaEd1a05HLXhwYmxFaDlyaUQ5SFJ0Q1BpRXR4RUc2QXY3VExQT0p6d0t6eGdtdEl4emV2STBLbE1YdUNxMjh4X2xkcDJzV1pNX0VPNmhscXlnVExNMkZvZXFzQ0s5b3A1S2RlUzJPMlM3VlRTRWxncmln",
       "published_at": "2026-12-02T13:44:22Z",
       "source": "新唐人亞太電視台",
+      "source_url": "https://www.ntdtv.com.tw",
       "summary": "台灣地方選舉甫落幕 中共拋農產輸中統戰 新唐人亞太電視台",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:42:55Z"
+      "fetched_at": "2026-12-03T08:42:55Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 - Yahoo新聞",
@@ -2036,9 +2533,10 @@
       "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 - 自由時報",
@@ -2048,9 +2546,10 @@
       "summary": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 自由時報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "八炯爆廟參加統戰課程 董座喊冤「白狼邀喝茶」 - Yahoo新聞",
@@ -2061,7 +2560,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:34:14Z"
+      "fetched_at": "2026-12-03T08:34:14Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "八炯爆廟參加統戰課程 董座喊冤「白狼邀喝茶」 - 三立新聞",
@@ -2072,7 +2572,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 - 東森新聞",
@@ -2082,9 +2583,10 @@
       "summary": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 東森新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "沈榮欽國際視野》選後2天急赴京：國民黨一行在圖什麼？ - 自由評論網",
@@ -2094,19 +2596,26 @@
       "summary": "沈榮欽國際視野》選後2天急赴京：國民黨一行在圖什麼？ 自由評論網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:42:55Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T08:42:55Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台當局長期污名化統戰 國台辦：統戰本質是大團結 - www.hkcna.hk",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZmlfMkdfUl93aG52RjdPVXV1UUNNNFlPdEZidGVLdFJJalhiSWZWeG1leG1CaGFHbnJpU2F3a2syZWZvWi02RU5rMW00QkxjOEcwSG42Y2dvSzVzaVZ5UVdXVjV4U1F6aGwyb3Nibw",
       "published_at": "2026-12-02T12:46:00Z",
       "source": "www.hkcna.hk",
+      "source_url": "https://www.hkcna.hk",
       "summary": "台當局長期污名化統戰 國台辦：統戰本質是大團結 www.hkcna.hk",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "選後中國新增釋迦輸入名單 40家台東業者入列",
@@ -2116,8 +2625,9 @@
       "summary": "中國海關總署公布最新一批台灣釋迦果園，以及包裝廠註冊名單，新增40家業者，全數都在台東，包括39家生產型果園，以及1家包裝加工業者。農業部表示，中國過去對我國農產品進口時停時開…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "鄭麗文為選戰鞠躬道歉 盧秀燕籲國民黨大力改革",
@@ -2127,8 +2637,9 @@
       "summary": "九合一大選落幕，不過6個縣市由藍轉綠，藍營執政縣市版圖縮減為11席，黨內陷入焦慮。國民黨主席鄭麗文今（2）日在中常會為敗選鞠躬道歉，也表示將展開全台請益與通盤檢討。台中市長盧秀燕…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "九合一後8席立委需補選 藍擬推「五虎將」搶攻",
@@ -2138,8 +2649,9 @@
       "summary": "縣市長選舉結果出爐，也牽動國會版圖，包括台中、雲林、嘉義、金門等，共有8個縣市需要進行立委補選，其中7席是綠營立委轉任地方首長。民進黨將舉行中執會討論籌備事宜；國民黨方面，則有中…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃",
@@ -2150,7 +2662,25 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "宮廟參加統戰課？ 陸委會要查了 | 鏡週刊 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNDBKQnJjaHlOUjB0N0F2emRCNzFaNmpYdnlXVkdkdTJPQ1p6ZjJrdkp5SnBmTFZzenAzblJqYkNNQlpLZ3FBWVktLVVkckNmNjQybFJ3",
+      "published_at": "2026-12-02T11:55:07Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "宮廟參加統戰課？ 陸委會要查了 | 鏡週刊 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T15:24:20Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標| 魏鑫陽 | 財經 - 風傳媒",
@@ -2160,9 +2690,10 @@
       "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標| 魏鑫陽 | 財經 風傳媒",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "疑收紅錢！新竹里長候選人帶里民赴中 遭裁定羈押禁見 - Yahoo新聞",
@@ -2172,8 +2703,9 @@
       "summary": "疑收紅錢！新竹里長候選人帶里民赴中 遭裁定羈押禁見 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "昔放棄台籍赴中發展！台大女星返台參選 竟遭中國尪「懷疑外遇」封鎖 - 娛樂星聞",
@@ -2183,8 +2715,9 @@
       "summary": "昔放棄台籍赴中發展！台大女星返台參選 竟遭中國尪「懷疑外遇」封鎖 娛樂星聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "category": "待分類公開報導",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "雲林宮廟爆上統戰課「掛五星旗、高喊祖國萬歲」 陸委會：依法查辦 - 三立新聞",
@@ -2195,7 +2728,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "鴻海集團遭駭客攻擊勒索？公司回應了 - 聚財網",
@@ -2205,9 +2739,10 @@
       "summary": "鴻海集團遭駭客攻擊勒索？公司回應了 聚財網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "證實部分系統遭駭客攻擊！鴻海：系統服務正常 對財務無影響 - Yahoo新聞",
@@ -2217,9 +2752,10 @@
       "summary": "證實部分系統遭駭客攻擊！鴻海：系統服務正常 對財務無影響 Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "鴻海遭駭客攻擊勒索近5億！ 公司今晚急發重訊回應處置方式 - 知新聞",
@@ -2229,9 +2765,10 @@
       "summary": "鴻海遭駭客攻擊勒索近5億！ 公司今晚急發重訊回應處置方式 知新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "鴻海集團遭駭客攻擊勒索？公司回應了 - 經濟日報",
@@ -2241,9 +2778,10 @@
       "summary": "鴻海集團遭駭客攻擊勒索？公司回應了 經濟日報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "宮廟參加統戰課？ 陸委會要查了 - 鏡週刊Mirror Media",
@@ -2254,7 +2792,8 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "鍾東錦公開批判網軍、側翼手段惡劣 - 臺灣導報",
@@ -2264,9 +2803,10 @@
       "summary": "鍾東錦公開批判網軍、側翼手段惡劣 臺灣導報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊 - 自由財經",
@@ -2276,9 +2816,10 @@
       "summary": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊 自由財經",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
+      "risk_type": "網路資安攻擊",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "對話10大國際經濟組織 李強：融入世界經濟決心不變",
@@ -2289,189 +2830,25 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "長榮開航德里直航 台商盼拓展班加羅爾航線 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fOGVnSWJIemlGajl3dkxPUTBOVHVFaEhBYTdoMVhvUVd5Y3JRV0lkUTNCR29CMXRSNUtPWFFWWjZJYWd3NzY1X05mSVI0dEw0Qmt4eFE0RFQ",
-      "published_at": "2026-12-02T09:35:35Z",
-      "source": "Rti 中央廣播電臺",
-      "summary": "長榮開航德里直航 台商盼拓展班加羅爾航線 Rti 中央廣播電臺",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "自由開講》陳玉珍選後赴中會宋濤 看中共對金門的政治操作力 - 自由評論網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAybHdjc0lVMWR6YXlWMnhsZ3lBR2Q1NHdMODlLSURfdTlJczVrTTg1UEE4UU9GVXVVQ1dYVUlOUnRjQkIyRThmSjlPcWxSN0VSaW5UdW9HVEFHOEpJRHJOXzNn0gFnQVVfeXFMUDN1dmtva05HMGVfVHhudjlLNnFhZGpWMHMzLXAxSXZzWHl6aklXNTlYQ2JXNDY1RE5aOW5RSFo2QXlucV9LRzAyNXRjQU03U2ozVEZpb3hEZlQ3OTBTOXBQel94emhHdw",
-      "published_at": "2026-12-02T09:30:00Z",
-      "source": "自由評論網",
-      "summary": "自由開講》陳玉珍選後赴中會宋濤 看中共對金門的政治操作力 自由評論網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "party_tags": [
-        "中國國民黨"
-      ],
-      "party_tag": "#中國國民黨",
-      "itinerary_tag": "#交流行程",
-      "contact_types": [
-        "一般公開交流"
-      ]
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "八炯點名斗六五路財神宮參加統戰課程 董座喊冤：去張安樂家泡茶 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzdVdrYmFVcFFsLTRSWm5nOU41ZXNub3pUR0gtLU41UmlNWm9lN0FpMTA4enVEZE83TkRlMTl1VnNTSEpKRkxwOWRaa1lWODRYZXhraG81c1U5d1ZkTTk4a3FwMFVPRjhkTEHSAW9BVV95cUxPeDNYalhXakd3QXlkTXlPbEUzcTE0ek1WN0tfdGNEQ1Z5Z0FxQjNnajVMSGszS2NGZmJ6SkMwSWFKTXAwTGYwMjFwNjBVOExkSGtyRlN3cF95WGRtczJyaFNkU3ZNNjByZXhyWDFYZFU",
-      "published_at": "2026-12-02T09:26:26Z",
-      "source": "自由時報",
-      "summary": "八炯點名斗六五路財神宮參加統戰課程 董座喊冤：去張安樂家泡茶 自由時報",
+      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlRBQUdBSE9laE4ySDlLSFF6aWFFWkV2WVBCc012Q1VmRG1ROFpXam1nbENjRDduaHB0SHZFaG1FN2h6UkhJYXpaYUplUVdCVFZ2VlF5NVRMV0FUZmdQRTFSWTZXOUJrYTJFSkd5OEY3VTRwYXZIa0IyRWFzSGFBcHRNbzVVQUxZ",
+      "published_at": "2026-12-02T09:38:02Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解 台灣事實查核中心",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "八炯控雲林五路財神宮上統戰課 地點原是統促黨中央黨部 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SYWVzclprVlM4X3l6ZFVPQ2RNZms2dERMQ25jckhISm84X2pjaVlCY1dPdG55MWpnUWdXQXRMTFlZeDZPSlJJanJYLUpqSjJtck9lR0ZYLXVvc29wb05QY0I0V2ZsZw",
-      "published_at": "2026-12-02T09:08:00Z",
-      "source": "鏡週刊Mirror Media",
-      "summary": "八炯控雲林五路財神宮上統戰課 地點原是統促黨中央黨部 鏡週刊Mirror Media",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "假帳號冒充小水滴喊「罷蔣」 賴總統：慎防錯假訊息傷害台灣民主 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQeVdwQ2hrWjFub1pvMk54OWVMY3JkSl81eExaWHlDYjZkVE84RXFtQmd4R28xTjg3MGJsSTBIQVlEWExZUmU5VDVBcm1GYkZZVy1PTFJXZGF2d1NralJYWnZjTm1OMzdDNXQ0Q1VlUjJTaHc1dHo3WkZCM2RHMy1ib1loVTFiVF9oeUNlYmNfTkxGanFOcHFCYWh0MmtGRTVIVG5oVG92TGNScnhZNi1lcmJBRWdSTWJpVnRKLUMydDQ5WVlYZkxEcjhNdGtJdWFTTHZPYWZlU0Nsb3JDSmVnbGw5NllKS2NWVGdSUGl4Q3RnYnQ4ajVsLXdaXzdMblNxX1BfWGNzUXBPQlZqWktXUmxLOXpkUENGQVRYUFJMVm1jS095VG1fRERpWXM5NG5yM25sdGNGVjlhaGthdnA5a01Tb0ZYbTdMLUkyWnlndHUtTGNPUF9JUWtvV2ZvRGVWcEI2N1JYelA5dnp1enI1c3JZQ0NydFJfWXVPUjhMbWlGTEx6cVdyMTFfZmc0WTQ",
-      "published_at": "2026-12-02T09:01:03Z",
-      "source": "Yahoo新聞",
-      "summary": "假帳號冒充小水滴喊「罷蔣」 賴總統：慎防錯假訊息傷害台灣民主 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "鍾東錦轟網軍側翼：明明是黑熊也是青鳥 一下子變暖男 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPY0poV1JxeTVMd0hZZEJIUVZ4eC1qMWY4REMxM1dMUGJDTXFrd0JJRjVLQ0pGaFRTZjZzdlJvYzlNbmxpRXMtVXVHcE42ajZpdi1TcHNBdkZ0UlhWcnRIend3c1c2QWR6Q2FyNThoNzdVWFpTZG1zMWhIYW9QNm53ZG9FY2pHeDlqaHlITHJvTHFmaTRuR0tkZ0JyUkJvY1RLTlFaeTBuQUJ5RFRTUE9ubmJiejBoUGVqdlhCbzcyREpNSWdmSjZhYzZDaVFFN2ZDTEhIcHJIRmtNVEJla0xrWU1saHhFci1wR0NZMThFdkhxNTdnZlBXVExJckFLdlFGUFlCREw5M1JqRTl3N0d1eTNQSEZVN2dfbzYyZ1d2cDd2ZTNUZ1dQang3TW9qV0drekZDd0I4Y2JMVDVlLWpPRVI0MGN1dzVvX1VyYlM4MGdLcXdFeGZRR0ZwMEhGdw",
-      "published_at": "2026-12-02T08:59:46Z",
-      "source": "Yahoo新聞",
-      "summary": "鍾東錦轟網軍側翼：明明是黑熊也是青鳥 一下子變暖男 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "中共介選抓到了！台共中央委員「招待里民赴中」選里長 2度交保逆轉收押 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kSXk5QlBJWXRRZFg2cjVkNWI1QlRRZ29qaGlCMHN0RUFFdWZKTjRFU0p0VlFBQWxXZGZmLW1qNENvVDF4amluVNIBTEFVX3lxTFByRU1NTFM3dVZEdl96YzZJVnBGNTZfWDg5SXI5OVhNOFY5MktQUEVqemt4RWxybXBpQmxaS3l4QnFybkhqNXctRjBWNGU",
-      "published_at": "2026-12-02T08:54:00Z",
-      "source": "三立新聞",
-      "summary": "中共介選抓到了！台共中央委員「招待里民赴中」選里長 2度交保逆轉收押 三立新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "影/鍾東錦批網軍、側翼是麻煩「黑熊、青鳥變暖男？很好笑！」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZWVOalZ2RkNuODI1MGY5eEUtOW5CT2pvSFU4U2UxVXpHV05JUHZxcWhScDVwd2FzWmEtSGxQMFNhbmVWRlgyMjRTbV9xZDNuMTVvOThNMDk3VUdSRUZQZThEWHpDemtDTzBubmtBMzJSVGQtSU90X0dzZV9ueGl6c2F1RnRNTGE2RzktbjQ0QmJqNFRqWlpsQ2pqSjZyV095TGJhR25YelN3RlliQVFuNEhVelpZOWd4d1BBbTh1elFSTGZUTzFadjMyUTZvV29rOWdLR3d5ZU1EZ0FfWng0Z0JvSzVJNFZEaWloeGN4VWNlUWk4RTlPTi1TbmZCbUtkZDFHbVNBckk1Z1BFbHJnWWxYSTBZOGdhbnZJTzRVNFVuZkI0Zk5YWGRSdkZKdmUycTlPdXg5d25aZFgw",
-      "published_at": "2026-12-02T08:52:27Z",
-      "source": "Yahoo新聞",
-      "summary": "影/鍾東錦批網軍、側翼是麻煩「黑熊、青鳥變暖男？很好笑！」 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "網傳「小水滴」罷免蔣萬安？ 賴清德：慎防假訊息傷害台灣 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzQxSWdzdGR5a2pNbmxKMVpScGZkQVJoYjlYMW5YSkRrSW53M3MteGZmZnJMVkowdkQyeU45c2pvVVdRcmxXZ05pS1BLOVdoM21zTGpldjVtc09lOXJ0OFlMOUIzX19HVzZBcks0N09iMXlNc2lJV09sejE2UDhxWEsyQndxUQ",
-      "published_at": "2026-12-02T08:46:00Z",
-      "source": "自由時報",
-      "summary": "網傳「小水滴」罷免蔣萬安？ 賴清德：慎防假訊息傷害台灣 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "宮廟仔參加中共統戰課程 學者：一步步養成第五縱隊 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUl9oY2ZuQ2l4djlCMHZqR1dVQ3RKaWR2Zm45LWNIeWkza0lLa1pxU09rTzM4QWFCdW9KeUVQYTc3TU00NkZWZVlLQnF0eFpKMFpVOVAxUDVicVpqeWRITXRLNlRjYl9wZVHSAW9BVV95cUxQODJjNEhKZzdnMWtYcnQyVFZrUnRLOXFhTFAySjNFa3dBWll3UEgxSDNWQzdMYnNTMS1LRW9tWFZEV3pmUmg0eUl6VlRnZ2dveEh3ckg5M1NzV1JzYjlydm5vSkVqeHF4Z2g4ODJVWlk",
-      "published_at": "2026-12-02T08:43:32Z",
-      "source": "自由時報",
-      "summary": "宮廟仔參加中共統戰課程 學者：一步步養成第五縱隊 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "許富賢： 大陸創新實力為台商提供更大空間 - 台灣中評網",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1R244QXlzNG5NSVNfQnNYMm84ZC11eXNtNnBuY2pIRHpKa3Y5YXJfRnMwajd5OGNEbm1Va2dlME9xWS01bC11ZEhkeFZMSnVxbDdaNzBid0tJcFhWMDNYcVc0LVhZeE8tWnM0YnpDNUlSSTgxZWkwNXhrcHY",
-      "published_at": "2026-12-02T08:37:54Z",
-      "source": "台灣中評網",
-      "summary": "許富賢： 大陸創新實力為台商提供更大空間 台灣中評網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wRjVYQmpEU1dWU2hYQ2cyTGhTOTVST2NNNk5hT2tjUGcyeExwQkhlbUl4X1djaWhIRVMtb2d0Q3lscjVsbG13alJ5bUc",
-      "published_at": "2026-12-02T08:29:26Z",
-      "source": "聚財網",
-      "summary": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 聚財網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ERXhHZlpsMmRVZUFGdUF6X2J4U3VVTDJGQkpMb09aT3BwLUZ1Z3ItNzVnejF6d0VRYjFEc2UzTlZqWjN3b0tKTVpmU1JpeUlTLWE5My1OaFo",
-      "published_at": "2026-12-02T08:23:21Z",
-      "source": "自由時報",
-      "summary": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUaG9lMjItMHhmMFBxb2VfNEZnVXpyNjlRWjRQUFQ0MFEyUkdVMkZ5UHpTOHl6dGlNNEdkMGFYazlfTGFtcFZ3Sm5MNnJYd29MdmZodmplVTZLM0RtVUNn",
-      "published_at": "2026-12-02T08:23:21Z",
-      "source": "自由財經",
-      "summary": "訂位平台inline遭駭客攻擊 今年2月前訂位個資恐外洩 自由財經",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "中共網軍再抹黑沈伯洋！重炒1年前「這研究」謠言 主持人出面駁斥了 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQeElrdGdST2F4YVRuUUlkS3QwMEFzOFZQNE13TVhrMDhkYjBIcUxLM2tEZU1ZcXMyYUJxcTlGekxrNGthcG00Q1JqVEdBcERzTkRfa3FuQWkwM1JhN01NOWw2TFFxaWRJWVo2RkliOUktbnc5QzJncURyRVF6TVhzV3BoMC1tVzdvcWxWR2w4UXpDVHpBaWZKOG1hdmlCRHVENjhnTnZGVEtBQk1HckdDUHh1SmhnMmhqYXZ1UHpEWW1KQk5wM1N4clVvRlFDamE3R3RyZnVYTFZ4b2dLTjZEa19PODJZWHBCZ0dTMVpRQ0FMY0xBY3JwY1FhNFo0MHZQWmR5VktRWGZzNEVHRkUwdGJzSUNRTUgteGlHYlcwejk3WkpwWGlRWVRSWnlVbzBNbm1rZG9obzJsNkttdkdPSmVYOXFTdDhLWjltNFFzZVlQN2t0aTczTE5MZjJVWm9CTENIMWZPbFFhb2tCb1RJNzY5YVpXNFFoZEVXUWJ4M0FoYWVpOWgyWUdTNmtENDF5STBpd2xiR3dvUERFV3c",
-      "published_at": "2026-12-02T08:10:29Z",
-      "source": "Yahoo新聞",
-      "summary": "中共網軍再抹黑沈伯洋！重炒1年前「這研究」謠言 主持人出面駁斥了 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }

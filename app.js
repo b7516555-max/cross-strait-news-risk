@@ -650,7 +650,7 @@
     var host=document.getElementById(targetId);if(!host)return;host.textContent="";
     if(!rows||!rows.length){host.appendChild(el("p","empty",emptyText||"資料尚未取得"));return;}
     rows.slice(0,30).forEach(function(row){
-      var cardNode=el("article","event-card");var title=el("h3","",row.title||"未提供標題");cardNode.appendChild(title);
+      var cardNode=el("article","event-card");var title=el("h3","",row.title||"未提供標題");if(row.id){var detail=el("a","event-detail-link","查看事件詳情 ↗");detail.href="events/"+encodeURIComponent(row.id)+"/";title.appendChild(document.createTextNode(" "));title.appendChild(detail);}cardNode.appendChild(title);
       cardNode.appendChild(el("p","event-summary",row.summary||"原始來源未提供摘要。"));
       var tags=el("div","event-tags");tags.appendChild(el("span","tag","佐證 "+(row.evidence_level||"D")));tags.appendChild(el("span","tag",row.verification_status||"待查證"));
       if(row.judicial_status&&row.judicial_status!=="未提供")tags.appendChild(el("span","tag",row.judicial_status));
@@ -699,8 +699,9 @@
     if(!rows.length){host.appendChild(el("p","empty","尚無可列入時間軸的事件資料。"));return;}
     rows.forEach(function(row){var item=el("article","timeline-item");var eventDate=row.event_date?fmt(row.event_date,true):"事件日未提供";item.appendChild(el("time","timeline-date",eventDate+"｜發布 "+fmt(row.published_at,true)));var body=el("div");body.appendChild(el("span","tag",row.category||"公開事件"));body.appendChild(el("h3","",row.title||"未提供標題"));if(row.summary)body.appendChild(el("p","summary",row.summary));var src=(row.sources||[])[0];if(src&&safeUrl(src.url)){var a=el("a","","查看原始來源 ↗");a.href=safeUrl(src.url);a.target="_blank";a.rel="noopener noreferrer";body.appendChild(a);}item.appendChild(body);host.appendChild(item);});
   }
+  function csvCell(value){var text=String(value==null?"":value);if(/^[\u0000-\u0020]*[=+\-@]/.test(text))text="\'"+text;return '"'+text.replace(/"/g,'""')+'"';}
   function exportEventsCsv(){var rows=renderEventExplorer();var columns=["id","title","category","subcategory","event_date","published_at","summary","evidence_level","verification_status","attribution_status","judicial_status","sources"];
-    var csv=[columns.join(",")].concat(rows.map(function(row){return columns.map(function(key){var value=key==="sources"?(row.sources||[]).map(function(s){return s.name+" <"+s.url+">";}).join(" | "):row[key];return '"'+String(value==null?"":value).replace(/"/g,'""')+'"';}).join(",");}));
+    var csv=[columns.map(csvCell).join(",")].concat(rows.map(function(row){return columns.map(function(key){var value=key==="sources"?(row.sources||[]).map(function(s){return s.name+" <"+s.url+">";}).join(" | "):row[key];return csvCell(value);}).join(",");}));
     var blob=new Blob(["\ufeff"+csv.join("\r\n")],{type:"text/csv;charset=utf-8"});var url=URL.createObjectURL(blob);var a=el("a");a.href=url;a.download="cross-strait-events.csv";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
   }
   function refreshAllData(isManual) {
@@ -713,7 +714,8 @@
       getJson("data/news.json"), optional("data/pla_activity.json"), optional("data/politicians_visit.json"),
       optional("data/cyber_cognitive.json"), optional("data/party_contact.json"), optional("data/factcheck.json"),
       optional("data/politician_ranking.json"), optional("data/source_health.json"), optional("data/events.json"),
-      optional("data/national_security.json"), optional("data/maritime.json"), optional("data/archive/index.json")
+      optional("data/national_security.json"), optional("data/maritime.json"), optional("data/archive/index.json"),
+      optional("data/cybersecurity.json"), optional("data/information_operations.json")
     ]).then(function (result) {
       lastCheckAt = Date.now();
       updateRefreshStatus();
@@ -737,14 +739,16 @@
       renderNews();
       if (result[1]) plaPayload = result[1];
       if (result[2]) visitsPayload = result[2];
-      if (result[3]) cyberPayload = result[3];
       if (result[5]) factcheckPayload = result[5];
       if (plaPayload) {
         showPla(plaPayload);
         renderGrid("pla-news", (plaPayload.data || []).map(normalize));
       }
       if (visitsPayload) renderGrid("visit-news", (visitsPayload.data || []).map(normalize));
-      if (cyberPayload) renderGrid("cyber-news", (cyberPayload.data || []).map(normalize));
+      var verifiedCyber=[];
+      [result[12],result[13]].forEach(function(payload){(payload&&payload.data||[]).forEach(function(item){var source=(item.sources||[])[0]||{};verifiedCyber.push(Object.assign({},item,{source:item.source||source.name||"公開來源",url:item.url||source.url||"",published_at:item.published_at||item.event_date||""}));});});
+      cyberPayload={data:verifiedCyber};
+      renderGrid("cyber-news", verifiedCyber.map(normalize));
       if (result[4] && Array.isArray(result[4].data)) { partyData = result[4].data; partyLoaded = true; }
       if (partyLoaded) renderBars(partyContactFilter);
       renderHeroStats(allNews, plaPayload, partyLoaded ? partyData : null);

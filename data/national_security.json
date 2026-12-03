@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T14:10:36Z",
+  "updated_at": "2026-12-03T15:29:28Z",
   "data": [
     {
-      "id": "evt_bc3c700a106aae71",
+      "id": "judicial-2026-natl-115-1",
       "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-臺灣高等法院臺南分院115年度國訴字第1號被告馬○○違反國家安全法等案件新聞稿",
       "category": "國安案件",
       "subcategory": "",
@@ -18,13 +18,129 @@
         }
       ],
       "evidence_level": "A",
-      "verification_status": "官方公開資料",
-      "attribution_status": "來源有明確記載",
-      "judicial_status": "判決（官方公告載明得上訴；審級依原文）",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
+      "last_updated_at": "2026-12-03T15:30:48Z",
+      "corrections": [],
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
+      "source": "司法院／臺灣高等法院臺南分院",
+      "source_url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
+      "fetched_at": "2026-12-03T15:00:07Z",
+      "thumbnail_url": "https://www.judicial.gov.tw/Styles/Unit001/images/favicon.png",
+      "official_record": true,
+      "record_type": "national_security",
+      "case_id": "115年度國訴字第1號",
+      "judicial_history": [
+        {
+          "date": "2026-11-26",
+          "status": "一審宣判；公告載明得上訴",
+          "source": "司法院／臺灣高等法院臺南分院"
+        }
+      ]
+    },
+    {
+      "id": "mjib-2025-national-security-indictment-7",
+      "title": "調查局協同國安團隊偵辦「港籍陸人丁○等涉犯國家安全法等罪案」 臺灣高等檢察署起訴被告7人、臺灣臺北地方檢察署起訴被告3人 - 法務部調查局",
+      "category": "國安案件",
+      "subcategory": "國家安全法／起訴",
+      "event_date": "2025-11-18T00:00:00Z",
+      "published_at": "2015-11-30T00:00:00Z",
+      "summary": "調查局協同國安團隊偵辦「港籍陸人丁○等涉犯國家安全法等罪案」 臺灣高等檢察署起訴被告7人、臺灣臺北地方檢察署起訴被告3人 發布日期： 2025/11/18 上午 11:27:45…",
+      "sources": [
+        {
+          "name": "法務部調查局",
+          "url": "https://www.mjib.gov.tw/news/Details/1/1141",
+          "published_at": "2025-11-18T00:00:00Z"
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方新聞稿；僅反映起訴資訊",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "已起訴；法院程序及被告責任依後續裁判更新",
+      "judicial_history": [
+        {
+          "date": "2025-11-18",
+          "status": "官方新聞稿稱移送起訴；起訴不等於有罪",
+          "source": "法務部調查局"
+        }
+      ],
+      "first_seen_at": "2026-12-03T00:00:00Z",
+      "last_updated_at": "2026-12-03T00:00:00Z",
+      "corrections": [],
+      "url": "https://www.mjib.gov.tw/news/Details/1/1141",
+      "source": "法務部調查局／臺灣高等檢察署",
+      "source_url": "https://www.mjib.gov.tw/news/Details/1/1141",
+      "fetched_at": "2026-12-03T15:00:27Z",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "official_record": true,
+      "record_type": "national_security"
+    },
+    {
+      "id": "judicial-2023-natl-112-191",
+      "case_id": "112年度訴字第191號",
+      "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-高雄地方法院112年度訴字第191號共諜案件新聞稿",
+      "category": "國安案件",
+      "subcategory": "國家安全法／一審判決",
+      "event_date": "2023-07-21T00:00:00Z",
+      "published_at": "2023-07-21T00:00:00Z",
+      "summary": "臺灣高雄地方法院公告，112年度訴字第191號於2023年7月21日宣判。官方新聞稿分別列出有罪與無罪部分；此筆保留該一審公告摘要，不推定其後續審級或確定狀態，並以裁判原本為準。",
+      "sources": [
+        {
+          "name": "臺灣高雄地方法院",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-907577-e93c1-1.html",
+          "published_at": "2023-07-21T00:00:00Z"
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "一審公告：部分有罪、部分無罪；後續審級與確定狀態未核對",
+      "judicial_history": [
+        {
+          "date": "2023-07-21",
+          "status": "一審宣判；部分有罪、部分無罪",
+          "source": "臺灣高雄地方法院"
+        }
+      ],
+      "first_seen_at": "2026-12-03T00:00:00Z",
+      "last_updated_at": "2026-12-03T15:30:48Z",
+      "corrections": [],
+      "related_event_ids": []
+    },
+    {
+      "id": "judicial-2021-natl-109-772",
+      "case_id": "109年度訴字第772號",
+      "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-本院109年度訴字第772號違反國安法案件新聞稿",
+      "category": "國安案件",
+      "subcategory": "國家安全法／一審判決",
+      "event_date": "2021-05-10T00:00:00Z",
+      "published_at": "2021-05-11T00:00:00Z",
+      "summary": "臺灣臺北地方法院公告，109年度訴字第772號於2021年5月10日宣判，新聞稿列出被告陳惟仁、林雍達部分違反修正前國家安全法等判決內容，並註明得上訴。此為一審公告摘要；後續審級…",
+      "sources": [
+        {
+          "name": "臺灣臺北地方法院",
+          "url": "https://www.judicial.gov.tw/tw/cp-1888-423623-f3371-1.html",
+          "published_at": "2021-05-11T00:00:00Z"
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方頁面可讀；案件涵蓋度有限",
+      "attribution_status": "依原始機關公告記載",
+      "judicial_status": "一審公告載明判決並得上訴；後續審級與確定狀態未核對",
+      "judicial_history": [
+        {
+          "date": "2021-05-10",
+          "status": "一審宣判；當時公告載明得上訴",
+          "source": "臺灣臺北地方法院"
+        }
+      ],
+      "first_seen_at": "2026-12-03T00:00:00Z",
+      "last_updated_at": "2026-12-03T15:30:48Z",
+      "corrections": [],
+      "related_event_ids": []
     }
   ]
 }

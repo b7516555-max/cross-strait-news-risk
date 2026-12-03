@@ -2,7 +2,10 @@
   "schema_version": 1,
   "description": "公開官方案件／海域事件頁面索引。每輪由爬蟲重新讀取頁面文字與更新時間，來源失敗時沿用先前成功資料。",
   "records": [
-    {"id":"judicial-2026-natl-115-1","source":"司法院／臺灣高等法院臺南分院","category":"national_security","url":"https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html","enabled":true},
+    {"id":"judicial-2026-natl-115-1","case_id":"115年度國訴字第1號","source":"司法院／臺灣高等法院臺南分院","category":"national_security","url":"https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html","event_date":"2026-11-26","judicial_status":"一審判決；官方公告載明得上訴，非判決確定","judicial_history":[{"date":"2026-11-26","status":"一審宣判；公告載明得上訴","source":"司法院／臺灣高等法院臺南分院"}],"enabled":true},
+    {"id":"judicial-2023-natl-112-191","case_id":"112年度訴字第191號","source":"司法院／臺灣高雄地方法院","category":"national_security","url":"https://www.judicial.gov.tw/tw/cp-1888-907577-e93c1-1.html","event_date":"2023-07-21","summary_override":"臺灣高雄地方法院公告，112年度訴字第191號於2023年7月21日宣判。官方新聞稿分別列出有罪與無罪部分；此筆保留該一審公告摘要，不推定其後續審級或確定狀態，並以裁判原本為準。","judicial_status":"一審公告：部分有罪、部分無罪；後續審級與確定狀態未核對","judicial_history":[{"date":"2023-07-21","status":"一審宣判；部分有罪、部分無罪","source":"臺灣高雄地方法院"}],"enabled":true},
+    {"id":"judicial-2021-natl-109-772","case_id":"109年度訴字第772號","source":"司法院／臺灣臺北地方法院","category":"national_security","url":"https://www.judicial.gov.tw/tw/cp-1888-423623-f3371-1.html","event_date":"2021-05-10","summary_override":"臺灣臺北地方法院公告，109年度訴字第772號於2021年5月10日宣判，新聞稿列出被告陳惟仁、林雍達部分違反修正前國家安全法等判決內容，並註明得上訴。此為一審公告摘要；後續審級及確定狀態未核對。","judicial_status":"一審公告載明判決並得上訴；後續審級與確定狀態未核對","judicial_history":[{"date":"2021-05-10","status":"一審宣判；當時公告載明得上訴","source":"臺灣臺北地方法院"}],"enabled":true},
+    {"id":"mjib-2025-national-security-indictment-7","source":"法務部調查局／臺灣高等檢察署","category":"national_security","url":"https://www.mjib.gov.tw/news/Details/1/1141","event_date":"2025-11-18","judicial_status":"已起訴；法院程序及被告責任依後續裁判更新","judicial_history":[{"date":"2025-11-18","status":"官方新聞稿稱移送起訴；起訴不等於有罪","source":"法務部調查局"}],"verification_status":"官方新聞稿；僅反映起訴資訊","enabled":true},
     {"id":"cga-2026-kinmen-latest","source":"海洋委員會海巡署","category":"maritime","url":"https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469","enabled":true},
     {"id":"cga-2026-cable-judgment","source":"海洋委員會海巡署","category":"maritime","url":"https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=10619&mp=9998&xItem=166730","enabled":true}
   ]

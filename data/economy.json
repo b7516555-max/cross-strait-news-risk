@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "data": [
+    {
+      "id": "economy-cn-tariff-lines-2024-01",
+      "title": "中國自2024年起中止部分對台產品關稅減讓",
+      "category": "經濟措施",
+      "subcategory": "關稅與貿易措施",
+      "event_date": "2024-01-01",
+      "published_at": "2023-12-21",
+      "summary": "大陸委員會公開說明，中國宣布自2024年1月1日起中止ECFA項下12項石化產品關稅減讓。本站記錄措施日期及主管機關說明；是否構成經濟脅迫屬來源立場，並非本站自行認定。",
+      "industry": "石化產品",
+      "official_reason": "中方公開理由及措施原文請以相關公告為準；陸委會對措施性質另有說明。",
+      "measure_status": "已公告生效；後續變化需查官方公告",
+      "attribution_status": "措施由中國主管機關公告；政治性質為台灣主管機關的公開判斷",
+      "evidence_level": "A",
+      "verification_status": "官方公告與主管機關說明可查",
+      "sources": [
+        {"name": "大陸委員會：中止ECFA部分產品關稅減讓說明", "url": "https://www.mac.gov.tw/cp.aspx?n=51B78A46DE7D24E1&s=CD2550F164C96A37", "source_type": "政府說明", "is_primary_source": true},
+        {"name": "經濟部國際貿易署：中國對台貿易措施資料", "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=40&pid=784730", "source_type": "政府資料", "is_primary_source": true}
+      ],
+      "first_seen_at": "2026-12-03T00:00:00Z",
+      "last_updated_at": "2026-12-03T00:00:00Z",
+      "corrections": []
+    },
+    {
+      "id":"economy-cn-ecfa-134-items-2024-06",
+      "title":"中國公告自2024年6月15日起對台134項產品中止ECFA稅率",
+      "category":"經濟措施","subcategory":"關稅與貿易措施","event_date":"2024-06-15","published_at":"2024-05-31",
+      "summary":"大陸委員會公開資料記載，中國於2024年5月31日公告自6月15日起，對134項原產於台灣的進口產品中止適用ECFA協定稅率。本站分開記錄措施事實、官方理由與各方對性質的判斷，不將所有貿易措施直接定性為經濟脅迫。",
+      "industry":"134項產品；官方公開資料列示品項","official_reason":"中方公告與理由應以原始公告查閱","measure_status":"已公告生效；後續狀態依官方資料更新","attribution_status":"措施公告可確認；政治目的不由本站推定","evidence_level":"A","verification_status":"官方原始資料可查",
+      "sources":[{"name":"大陸委員會：ECFA第二批產品措施說明","url":"https://www.mac.gov.tw/News_Content.aspx?n=5654361B474B8EFF&s=F8181427EC22B19E&sms=35FA2C4073CF4DFB","source_type":"政府說明及原公告引述","is_primary_source":true},{"name":"兩岸經濟統計月報382期相關資料","url":"https://ws.mac.gov.tw/001/Upload/295/relfile/7819/81181/33cbe72a-347e-4c52-81b5-b029f2dcf1c3.pdf#page=86","source_type":"政府統計文件","is_primary_source":true}],
+      "first_seen_at":"2026-12-03T00:00:00Z","last_updated_at":"2026-12-03T00:00:00Z","corrections":[]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-03T15:30:48Z",
+  "classification_note": "僅納入明確攻擊事件、明確受影響對象及可靠公開來源；無法確認攻擊者時歸因標示未確認。政府年度威脅情資統計另標示為統計而非成功入侵事件。",
+  "data": [
+    {
+      "id": "moda-government-threat-stats-2025",
+      "title": "數發部公布114年度政府資安威脅統計",
+      "category": "資安威脅統計",
+      "event_date": null,
+      "published_at": null,
+      "summary": "數發部資通安全署114年政府資安威脅統計列示：資訊蒐集36.5%、入侵攻擊27.8%、入侵嘗試19.8%，另有惡意內容、惡意程式、服務阻斷、資訊內容安全、詐欺攻擊及系統弱點等類型。該統計是威脅情資分類，不等於已確認成功入侵事件，也不對攻擊者作來源歸因。",
+      "evidence_level": "A",
+      "verification_status": "政府年度統計文件",
+      "attribution_status": "未提供攻擊者歸因；不得據此推定",
+      "source": "數發部資通安全署",
+      "url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/xcIAJQzhitab5T1#page=16",
+      "sources": [
+        {
+          "name": "數發部資通安全署114年政府資安威脅統計",
+          "url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/xcIAJQzhitab5T1#page=16",
+          "source_type": "政府統計文件",
+          "is_primary_source": true
+        }
+      ]
+    }
+  ]
+}
