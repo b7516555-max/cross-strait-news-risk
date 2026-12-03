@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T09:00:43Z",
+  "updated_at": "2026-12-03T09:05:50Z",
   "summary": {
-    "checked": 20,
-    "success": 19,
+    "checked": 23,
+    "success": 22,
     "no_new_items": 1,
     "connection_failed": 0,
     "parse_failed": 0,
@@ -14,140 +14,161 @@
     {
       "source": "中央社",
       "url": "https://feeds.feedburner.com/rsscna/mainland",
-      "checked_at": "2026-12-03T09:00:42Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 20
     },
     {
       "source": "中央社",
       "url": "https://feeds.feedburner.com/rsscna/politics",
-      "checked_at": "2026-12-03T09:00:42Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 20
     },
     {
       "source": "公視新聞網",
       "url": "https://news.pts.org.tw/xml/newsfeed.xml",
-      "checked_at": "2026-12-03T09:00:42Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 25
     },
     {
       "source": "自由時報",
       "url": "https://news.ltn.com.tw/rss/all.xml",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 40
     },
     {
       "source": "中央社影音",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7ymKGCl6EVLh7z6sq7TBZA",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 15
     },
     {
       "source": "兩岸新聞搜尋",
       "url": "https://news.google.com/rss/search?q=%E8%B5%B4%E4%B8%AD%20OR%20%E8%B5%B4%E9%99%B8%20OR%20%E6%97%85%E9%81%8A%E8%AD%A6%E7%A4%BA%20OR%20%E4%B8%AD%E5%9C%8B%E6%B5%B7%E9%97%9C%20OR%20%E6%89%8B%E6%A9%9F%E6%AA%A2%E6%9F%A5%20OR%20%E7%B5%B1%E6%88%B0%20OR%20%E5%8F%B0%E5%95%86%20OR%20%E7%B4%85%E8%89%B2%E6%BB%B2%E9%80%8F&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 100
     },
     {
       "source": "政治人物赴中搜尋",
       "url": "https://news.google.com/rss/search?q=%28%E7%AB%8B%E5%A7%94%20OR%20%E8%AD%B0%E5%93%A1%20OR%20%E7%B8%A3%E5%B8%82%E9%95%B7%20OR%20%E9%BB%A8%E4%B8%BB%E5%B8%AD%20OR%20%E7%A7%98%E6%9B%B8%E9%95%B7%20OR%20%E8%A8%AA%E5%95%8F%E5%9C%98%20OR%20%E6%94%BF%E9%BB%A8%29%20%28%E8%B5%B4%E4%B8%AD%20OR%20%E8%B5%B4%E9%99%B8%20OR%20%E8%A8%AA%E5%95%8F%E5%8C%97%E4%BA%AC%20OR%20%E5%9C%8B%E5%8F%B0%E8%BE%A6%20OR%20%E6%B5%B7%E5%B3%BD%E8%AB%96%E5%A3%87%20OR%20%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87%20OR%20%E5%85%A9%E5%B2%B8%E4%BA%A4%E6%B5%81%29&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
-      "records": 76
+      "records": 75
     },
     {
       "source": "資安與認知作戰搜尋",
       "url": "https://news.google.com/rss/search?q=%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0%20OR%20%E7%B6%B2%E8%B7%AF%E6%94%BB%E6%93%8A%20OR%20%E7%B6%B2%E8%BB%8D%20OR%20%E5%81%87%E8%A8%8A%E6%81%AF%20OR%20%E9%8C%AF%E5%81%87%E8%A8%8A%E6%81%AF%20OR%20%E8%B3%87%E5%AE%89%E5%A8%81%E8%84%85%20OR%20%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A%20OR%20%E5%A2%83%E5%A4%96%E5%8B%A2%E5%8A%9B%E6%93%8D%E5%BC%84%20OR%20%E8%B3%87%E8%A8%8A%E6%88%B0%20OR%20AI%E6%B7%B1%E5%81%BD%20OR%20Deepfake%20OR%20%E6%B7%B1%E5%81%BD%20OR%20AI%E8%AE%8A%E9%80%A0%20OR%20%E4%BB%8B%E9%81%B8%20OR%20%E8%97%8D%E8%89%B2%E5%A4%A9%E7%A9%BA1010&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 100
     },
     {
       "source": "國防動態搜尋",
       "url": "https://news.google.com/rss/search?q=site%3Amnd.gov.tw%20%E5%85%B1%E6%A9%9F%20%E5%85%B1%E8%89%A6%20%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E7%A9%BA%E5%9F%9F%E5%8B%95%E6%85%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 100
     },
     {
       "source": "陸委會新聞稿搜尋",
       "url": "https://news.google.com/rss/search?q=site%3Amac.gov.tw/news.aspx%20%E5%85%A9%E5%B2%B8%20%E6%96%B0%E8%81%9E%E7%A8%BF&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 52
     },
     {
       "source": "國家資通安全研究院搜尋",
       "url": "https://news.google.com/rss/search?q=site%3Anics.nat.gov.tw%20%E8%B3%87%E5%AE%89%E5%A8%81%E8%84%85%20%E7%B6%B2%E8%B7%AF%E6%94%BB%E6%93%8A&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
-      "records": 60
+      "records": 100
     },
     {
       "source": "調查局公開資訊搜尋",
       "url": "https://news.google.com/rss/search?q=site%3A%E8%AA%BF%E6%9F%A5%E5%B1%80.gov.tw%20%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0%20%E5%81%87%E8%A8%8A%E6%81%AF%20%E8%B3%87%E5%AE%89&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "no_new_items",
       "records": 0
     },
     {
       "source": "國安局公開資訊搜尋",
       "url": "https://news.google.com/rss/search?q=site%3Ansb.gov.tw%20%E8%B3%87%E8%A8%8A%E6%88%B0%20%E5%A2%83%E5%A4%96%E5%8B%A2%E5%8A%9B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 1
     },
     {
       "source": "台灣事實查核中心搜尋",
       "url": "https://news.google.com/rss/search?q=site%3Atfc-taiwan.org.tw%20%E5%81%87%E8%A8%8A%E6%81%AF%20%E6%9F%A5%E6%A0%B8&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
-      "records": 100
+      "records": 88
     },
     {
       "source": "MyGoPen查核搜尋",
       "url": "https://news.google.com/rss/search?q=site%3Amygopen.com%20%E5%81%87%E8%A8%8A%E6%81%AF%20%E6%9F%A5%E6%A0%B8&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
-      "records": 75
+      "records": 74
     },
     {
       "source": "事實查核與選前造謠搜尋",
       "url": "https://news.google.com/rss/search?q=%22%E8%97%8D%E8%89%B2%E5%A4%A9%E7%A9%BA1010%22%20OR%20%E6%B7%B1%E5%81%BD%20OR%20Deepfake%20OR%20AI%E8%AE%8A%E9%80%A0%20OR%20%E5%81%87%E8%A8%8A%E6%81%AF%20OR%20%E9%8C%AF%E5%81%87%E8%A8%8A%E6%81%AF%20OR%20%E7%B6%B2%E8%BB%8D%20OR%20%E4%BB%8B%E9%81%B8%20OR%20%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-      "checked_at": "2026-12-03T09:00:43Z",
+      "checked_at": "2026-12-03T09:05:50Z",
+      "status": "success",
+      "records": 100
+    },
+    {
+      "source": "司法院國安案件公開資訊搜尋",
+      "url": "https://news.google.com/rss/search?q=site%3Ajudicial.gov.tw%20%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%E6%B3%95%20OR%20%E5%85%B1%E8%AB%9C%20%E5%88%A4%E6%B1%BA&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "checked_at": "2026-12-03T09:05:50Z",
+      "status": "success",
+      "records": 53
+    },
+    {
+      "source": "檢察機關國安案件公開資訊搜尋",
+      "url": "https://news.google.com/rss/search?q=site%3Amoj.gov.tw%20%E5%85%B1%E8%AB%9C%20OR%20%E5%9C%8B%E5%AE%89%E6%B3%95%20%E8%B5%B7%E8%A8%B4&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "checked_at": "2026-12-03T09:05:50Z",
+      "status": "success",
+      "records": 57
+    },
+    {
+      "source": "海巡署海域安全公開資訊搜尋",
+      "url": "https://news.google.com/rss/search?q=site%3Acga.gov.tw%20%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A6%20OR%20%E9%87%91%E9%96%80%20OR%20%E6%B5%B7%E7%BA%9C%20OR%20%E6%B5%B7%E4%B8%8A%E6%B0%91%E5%85%B5&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "checked_at": "2026-12-03T09:05:50Z",
       "status": "success",
       "records": 100
     },
     {
       "source": "台灣事實查核中心 RSS",
       "url": "https://tfc-taiwan.org.tw/feed/",
-      "checked_at": "2026-12-03T09:00:45Z",
+      "checked_at": "2026-12-03T09:05:53Z",
       "status": "success",
       "records": 10
     },
     {
       "source": "司法院／臺灣高等法院臺南分院",
       "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
-      "checked_at": "2026-12-03T09:00:50Z",
+      "checked_at": "2026-12-03T09:06:01Z",
       "status": "success",
       "records": 1
     },
     {
       "source": "海洋委員會海巡署",
       "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
-      "checked_at": "2026-12-03T09:00:52Z",
+      "checked_at": "2026-12-03T09:06:04Z",
       "status": "success",
       "records": 1
     },
     {
       "source": "海洋委員會海巡署",
       "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=10619&mp=9998&xItem=166730",
-      "checked_at": "2026-12-03T09:00:53Z",
+      "checked_at": "2026-12-03T09:06:06Z",
       "status": "success",
       "records": 1
     }

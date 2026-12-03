@@ -1,17 +1,29 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T09:00:43Z",
+  "updated_at": "2026-12-03T09:05:50Z",
   "data": [
+    {
+      "title": "南韓人瘋赴日「醫療觀光」打便宜瘦瘦針 當地物流業者凍未條",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5662068",
+      "published_at": "2026-12-03T08:59:58Z",
+      "source": "自由時報",
+      "summary": "由於南韓政府上月鬆綁包括減肥藥在內的藥品進口限制，再加上日本售價比南韓便宜，大批南韓人近日瘋赴1座日本邊境島嶼採購與施打瘦瘦針「猛健樂」（Mounjaro），當地飯店與物流業者.…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-03T09:05:50Z"
+    },
     {
       "title": "加害者識別及處置專法草案已送政院 鄭銘謙：設獨立機構、追究犯案者刑責",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662032",
       "published_at": "2026-12-03T08:57:10Z",
       "source": "自由時報",
       "summary": "立法院司法及法制委員會今審查2027年度中央政府總預算案，民進黨立委張雅琳、范雲皆針對轉型正義立法進度表達關切。法務部長鄭銘謙表示，加害者識別及處置專法草案已於11月4日送行政.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpmHUeF5.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T09:00:43Z"
+      "fetched_at": "2026-12-03T09:00:43Z",
+      "last_enriched_at": "2026-12-03T09:05:51Z"
     },
     {
       "title": "《日經》兵推：即使中國非武力統一台灣 日本也難置身事外",
@@ -19,10 +31,34 @@
       "published_at": "2026-12-03T08:56:13Z",
       "source": "自由時報",
       "summary": "台灣即使未爆發戰爭，遭中國以非武力方式統一，也可能對日本安全保障造成重大衝擊。《日本經濟新聞》舉辦的「台灣危機模擬推演」，除了模擬灰色地帶及武力衝突等情境，也針對中國...…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpP0TuxE.jpg",
       "media_type": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T09:00:43Z"
+      "fetched_at": "2026-12-03T09:00:43Z",
+      "last_enriched_at": "2026-12-03T09:05:51Z"
+    },
+    {
+      "title": "王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲 - ETtoday星光雲| ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lNzZtWjE0Rko1bHZKZnJUT05SMGpfOEdKN1hQUEVGWEJxYmxDTmRFeVhYOU45VmxHNURLNTVFVjZDekxoM2ViazdadlJNd9IBTEFVX3lxTE5KT1dwMUFrMW9vd1lwdm1aUWZhUlJSWWg3X1lsTG9sVE9tbldRR05ENW5lTEJRNXIwWW5vYUdPbUI1NjVRMndfRmxrdlg",
+      "published_at": "2026-12-03T08:56:00Z",
+      "source": "ETtoday星光雲| ETtoday新聞雲",
+      "summary": "王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲 ETtoday星光雲| ETtoday新聞雲",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T09:05:50Z",
+      "risk_type": "認知作戰與錯假訊息"
+    },
+    {
+      "title": "民進黨選後6天新增3508名黨員 40歲以下逾7成",
+      "url": "https://www.cna.com.tw/news/aipl/202612030220.aspx",
+      "published_at": "2026-12-03T08:55:10Z",
+      "source": "中央社",
+      "summary": "（中央社記者葉素萍台北3日電）九合一選舉落幕，民進黨今天統計，自11月28日投開票結束至今天，短短6天內，全國新增3508名黨員，其中40歲以下年輕人占比超過7成。",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T09:05:50Z"
     },
     {
       "title": "凱基金現增案遇市場亂流 年底前完成時程生變",
@@ -30,10 +66,11 @@
       "published_at": "2026-12-03T08:54:45Z",
       "source": "自由時報",
       "summary": "凱基金控（2883）的現金增資案甫於11月 3 日取得申報生效，但遭遇近期國內外資本市場「亂流」，是否影響增資定價？凱基金表示，依據法令現增有 6 個月的彈性時間，原先規...…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/5662081_1.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T09:00:43Z"
+      "fetched_at": "2026-12-03T09:00:43Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z"
     },
     {
       "title": "外資買超363億前10大揭曉！友達買1.96萬張僅排第2 第1竟是「它」",
@@ -44,8 +81,7 @@
       "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/phpaQ5dhv.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:56:34Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z"
+      "fetched_at": "2026-12-03T08:56:34Z"
     },
     {
       "title": "留學生變失聯移工「工頭」！越男落網打給女友淚崩：回去馬上結婚",
@@ -68,7 +104,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -115,7 +151,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:42:55Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z",
       "risk_type": "網路資安攻擊"
     },
     {
@@ -207,7 +243,7 @@
       "media_type": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:56:34Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z"
+      "last_enriched_at": "2026-12-03T09:05:52Z"
     },
     {
       "title": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 - Yahoo新聞",
@@ -219,7 +255,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -302,7 +338,7 @@
       "media_type": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z"
+      "last_enriched_at": "2026-12-03T09:05:52Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -314,8 +350,19 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z",
       "risk_type": "網路資安攻擊"
+    },
+    {
+      "title": "盧秀燕、韓國瑜投入立委補選？沈伯洋：優秀人才",
+      "url": "https://www.cna.com.tw/news/aipl/202612030182.aspx",
+      "published_at": "2026-12-03T07:22:46Z",
+      "source": "中央社",
+      "summary": "（中央社記者陳俊華台北3日電）國民黨中常委主張，派台中市長盧秀燕、立法院長韓國瑜等人投入立委補選。民進黨立委沈伯洋今天說，國民黨要推出如此優秀的人才，他心中感到非常地雀躍，國民黨…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T09:05:50Z"
     },
     {
       "title": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 - 梅花新聞網",
@@ -327,7 +374,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -340,7 +387,7 @@
       "media_type": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
+      "last_enriched_at": "2026-12-03T09:05:52Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -371,7 +418,7 @@
       "media_type": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z"
+      "last_enriched_at": "2026-12-03T09:05:52Z"
     },
     {
       "title": "民進黨備戰正副議長選舉 徐國勇林錫耀掌督導小組",
@@ -394,7 +441,6 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z",
       "risk_type": "網路資安攻擊"
     },
     {
@@ -406,8 +452,7 @@
       "thumbnail_url": "https://news-data.pts.org.tw/media/303693/conversions/aPZEueZYm7dVE61OjOO38L9JJJfmhd4JskAd7ywD-og_jpg.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T09:00:44Z"
+      "fetched_at": "2026-12-03T08:34:14Z"
     },
     {
       "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
@@ -2444,67 +2489,6 @@
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
       "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "AI加速網路攻擊，FBI啟動全美防禦行動 - 鉅聞天下",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QcmdUQkFXdy0xMTRfYXU1NkNoRjE5SW5tVUdsNFN3U1dXYXZzdVVOenM3V0trbXBTejZBeVlpYW9pLUJPZGtrdTNOakxJRnJrcEJ5OVhRRzk3cm9JSHc",
-      "published_at": "2026-12-02T01:57:00Z",
-      "source": "鉅聞天下",
-      "summary": "AI加速網路攻擊，FBI啟動全美防禦行動 鉅聞天下",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "中共16機艦擾台 國軍適切應處",
-      "url": "https://news.ltn.com.tw/news/def/breakingnews/5660226",
-      "published_at": "2026-12-02T01:48:34Z",
-      "source": "自由時報",
-      "publisher_url": "",
-      "link_kind": "direct",
-      "summary": "中國持續對台灣軍事施壓及灰色地帶襲擾，國防部今天（2日）公布最新台海周邊海、空域動態，自昨（1）日上午6時起至今天上午6時止，國軍共偵獲共機7架次、共艦8艘及公務船1艘，...…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/02/5660226_1.jpg",
-      "media_type": "news",
-      "fetched_at": "2026-12-02T02:16:37Z",
-      "category": "統戰與政策動態",
-      "last_enriched_at": "2026-12-02T02:21:34Z",
-      "indicators": {
-        "aircraft": 7,
-        "median_line_or_adiz": null,
-        "ships": 8
-      },
-      "activity_areas": [
-        "共機",
-        "共艦",
-        "台海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字",
-      "classification_note": "數字與活動標籤由公開標題／摘要擷取；請以原始公告為準。"
-    },
-    {
-      "title": "美國示警埃及恐怖主義風險 邊境西奈列最高旅遊警示 - 商傳媒",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNV0VIejNxeUpnUDJJa1M4Rms0aHk5X3RkZXNRZFlhdWxBem9kQVlYVEFmUmM1Qm5NYWZ3MnZkWXduQ0FNNl9rUXNKVFh0bHB4VFQ0RzZrSmJ5U2hSdlh5MFRKVG5SbUNfOG1pLS1TNE1CWmhJblVfdGJxd1NmMjRWRHFWZDlJd0oyX3dFbTdJb0hMT1hnanVQcWpLU0lIQlNRTGt5RjVsaTh5cDNvRElwazJGeTJxQVN2b2FMcVNOdUNVMm5JX2JZWEQ2TnptOUg0d01kZXVMR3c1X1ZMYThrWmNZaDdtT1RrNDJvTy1aRTZvTWl2a2x5RVNXZUI4a0tOdDhSeUhwbEZVdVBaOE5tNDlEUXp3Sm1jdFUxZ0plV1FyWUZMWkktODdKalVLQVo4ai1PUGlBR21SeDN1QjhaYlhRNG5MZnBFcVQxZTdQVjJnX3RlaUxZbUxRUXB4YVA4aWlIdWRJX1pjbWNTTG44RHVCMkZEdHVN",
-      "published_at": "2026-12-02T01:28:14Z",
-      "source": "商傳媒",
-      "summary": "美國示警埃及恐怖主義風險 邊境西奈列最高旅遊警示 商傳媒",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z"
-    },
-    {
-      "title": "交通違規檢舉要收100元 高市警：假訊息！ - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94STA4UFVpb1VsUlZJU3lkeHVkOWlYYUtKWm0wQkdkY01BcFZqUlRtQW9Iak9NZVBfNFBWM2dyRjNoVldPbkhzV3pUWFowLW9jRXF4U3RWZWZTYlRMaTg4clExTmxfc0ZM0gFuQVVfeXFMTjl2OXN6YkFLODZaX25aLUpxdFNaX25vdlJnd3RoZ2w0VFFTeDBBbk81UWpqMmJueWVoQ2ptWEhGMFBmYkU4RmZGcVZBQXF6SnZfa2NuMTFyYWV0V1hvNXdxZEJhdHYwc1VraDNLaXc",
-      "published_at": "2026-12-02T01:25:19Z",
-      "source": "自由時報",
-      "summary": "交通違規檢舉要收100元 高市警：假訊息！ 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
     }
   ]
 }

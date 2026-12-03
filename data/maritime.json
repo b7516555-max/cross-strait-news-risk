@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T09:00:43Z",
+  "updated_at": "2026-12-03T09:05:50Z",
   "data": [
     {
       "id": "evt_ffab5d13addc6d4a",
@@ -27,13 +27,13 @@
       "corrections": []
     },
     {
-      "id": "evt_d656d6c705a25213",
+      "id": "evt_110f793ceedd1759",
       "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
       "category": "海域安全",
       "subcategory": "",
       "event_date": null,
       "published_at": "2026-11-09T00:00:00Z",
-      "summary": "menu-none 常用關鍵字搜尋 出海申請 線上申辦 艦艇 人才招募 海巡機關 home-nav-none title-none 分署簡介 重大政策 海巡法規 海巡統計 海洋活…",
+      "summary": "今(9)日東北季風增強，海象惡劣，中國海警船再度以編隊方式侵擾金門限制水域，第十二巡防區機先偵獲，立即調派巡防艇前推部署，強勢對應，並將中國海警船全數驅離。 14時50分，中國海…",
       "sources": [
         {
           "name": "海洋委員會海巡署",
@@ -46,32 +46,8 @@
       "attribution_status": "來源有明確記載",
       "judicial_status": "未提供",
       "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:56:48Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_d656d6c705a25213",
-      "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
-      "category": "海域安全",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": null,
-      "summary": "menu-none 常用關鍵字搜尋 出海申請 線上申辦 艦艇 人才招募 海巡機關 home-nav-none title-none 分署簡介 重大政策 海巡法規 海巡統計 海洋活…",
-      "sources": [
-        {
-          "name": "海洋委員會海巡署",
-          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
-          "published_at": null
-        }
-      ],
-      "evidence_level": "A",
-      "verification_status": "官方公開資料",
-      "attribution_status": "來源有明確記載",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T09:06:06Z",
       "corrections": []
     },
     {
