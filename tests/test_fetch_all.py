@@ -5,6 +5,8 @@ import re
 import shutil
 import tempfile
 import unittest
+import urllib.error
+from unittest import mock
 import xml.etree.ElementTree as ET
 
 
@@ -75,6 +77,81 @@ class FetchPipelineTests(unittest.TestCase):
             self.assertIn("CollectionPage", types)
             self.assertIn("FAQPage", types)
             self.assertEqual(types.count("Dataset"), 2)
+            ET.parse(root / "sitemap.xml")
+
+    def test_event_model_deduplicates_cross_media_and_keeps_distinct_dates(self):
+        rows = [
+            {"title": "中國海警侵擾金門海域 海巡署表示已派艇應處", "summary": "海巡署公開說明，事件發生於民國115年11月20日。", "url": "https://cga.gov.tw/a", "source": "海巡署", "published_at": "2026-11-21T00:00:00Z", "fetched_at": "2026-12-03T00:00:00Z"},
+            {"title": "中國海警侵擾金門海域，海巡署說明派艇應處", "summary": "相關公開資訊。", "url": "https://cna.com.tw/b", "source": "中央社", "published_at": "2026-11-22T00:00:00Z", "fetched_at": "2026-12-03T00:00:00Z"}
+        ]
+        events = fetch_all.build_unified_events(rows)
+        maritime = [x for x in events if x["category"] == "海域安全"]
+        self.assertEqual(len(maritime), 1)
+        self.assertEqual(len(maritime[0]["sources"]), 2)
+        self.assertEqual(maritime[0]["event_date"], "2026-11-20T00:00:00Z")
+        self.assertEqual(maritime[0]["published_at"], "2026-11-21T00:00:00Z")
+        self.assertEqual(maritime[0]["evidence_level"], "A")
+        self.assertEqual(maritime[0]["attribution_status"], "來源有明確記載")
+
+    def test_event_schema_rejects_invalid_evidence_and_sources(self):
+        valid = {"id":"evt_test","title":"公開事件","category":"國安案件","sources":[{"name":"來源","url":"https://example.org/a"}],"evidence_level":"C","verification_status":"待查證","attribution_status":"未確認","judicial_status":"偵查中"}
+        fetch_all.validate_data_rows("events.json", [valid])
+        valid["evidence_level"] = "高風險"
+        with self.assertRaises(ValueError):
+            fetch_all.validate_data_rows("events.json", [valid])
+
+    def test_archive_expired_news_is_grouped_and_url_deduplicated(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory); (root / "data").mkdir()
+            fetch_all.ROOT = root
+            old_date = (fetch_all.now() - fetch_all.MAX_AGE - fetch_all.dt.timedelta(days=2)).isoformat()
+            old = [{"title":"舊報導","url":"https://example.org/story","published_at":old_date}]
+            fetch_all.archive_expired_news(old)
+            year, month = fetch_all.parse_date(old_date).strftime("%Y/%m").split("/")
+            archived = json.loads((root / "data/archive" / year / month / "news.json").read_text())
+            self.assertEqual(len(archived["data"]), 1)
+            self.assertEqual(json.loads((root / "data/archive/index.json").read_text())["months"], [year + "/" + month])
+
+    def test_source_failure_categories_and_official_page_parser(self):
+        self.assertEqual(fetch_all.source_failure_status(ET.ParseError("bad xml")), "parse_failed")
+        self.assertEqual(fetch_all.source_failure_status(urllib.error.HTTPError("https://x", 404, "not found", {}, None)), "service_stopped")
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory); (root / "config").mkdir()
+            (root / "config/official_records.json").write_text(json.dumps({"records":[{"source":"司法來源","category":"national_security","url":"https://judicial.gov.tw/case"}]}), encoding="utf-8")
+            fetch_all.ROOT = root; fetch_all.SOURCE_HEALTH.clear()
+            page = '<html><head><title>115年度國訴字第1號案件判決</title><meta property="og:description" content="法院公開判決摘要。"><meta property="article:published_time" content="2026-11-26T00:00:00Z"></head></html>'
+            with mock.patch.object(fetch_all, "fetch_url", return_value=page):
+                rows = fetch_all.fetch_official_records()
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["title"], "115年度國訴字第1號案件判決")
+            self.assertEqual(rows[0]["published_at"], "2026-11-26T00:00:00Z")
+            self.assertEqual(fetch_all.SOURCE_HEALTH[0]["status"], "success")
+
+    def test_isolated_main_writes_health_without_clearing_prior_data(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory); (root / "data").mkdir(); (root / "config").mkdir()
+            source_root = SCRIPT.parents[1]
+            for name in ("news.json", "pla_activity.json", "politicians_visit.json", "cyber_cognitive.json", "party_contact.json", "factcheck.json", "politician_ranking.json"):
+                shutil.copy(source_root / "data" / name, root / "data" / name)
+            shutil.copy(source_root / "index.html", root / "index.html")
+            shutil.copy(source_root / "config/official_records.json", root / "config/official_records.json")
+            original_news = json.loads((root / "data/news.json").read_text())
+            fetch_all.ROOT = root
+            fetch_all.SOURCE_HEALTH.clear()
+            fetch_all.SOURCE_HEALTH.append({"source":"test source","url":"https://example.org/feed","checked_at":fetch_all.stamp(fetch_all.now()),"status":"connection_failed","records":0})
+            with mock.patch.object(fetch_all, "fetch_all", return_value=([], 0)), \
+                 mock.patch.object(fetch_all, "fetch_tfc_factchecks", return_value=([], False)), \
+                 mock.patch.object(fetch_all, "fetch_official_records", return_value=[]), \
+                 mock.patch.object(fetch_all, "page_meta", return_value=("", "")):
+                fetch_all.main()
+            output_news=json.loads((root / "data/news.json").read_text())["data"]
+            old_urls={row["url"] for row in original_news["data"] if fetch_all.parse_date(row.get("published_at")) and fetch_all.parse_date(row["published_at"]) >= fetch_all.now()-fetch_all.MAX_AGE}
+            self.assertTrue(old_urls.issubset({row["url"] for row in output_news}))
+            self.assertGreater(len(output_news), 0)
+            health = json.loads((root / "data/source_health.json").read_text())
+            self.assertEqual(health["summary"]["connection_failed"], 1)
+            self.assertEqual(health["data"][0]["status"], "connection_failed")
+            self.assertTrue((root / "data/events.json").exists())
             ET.parse(root / "sitemap.xml")
 
 

@@ -1,0 +1,44 @@
+name: 跨瀏覽器儀表板驗收
+on:
+  push:
+    branches: [main, 'phase2/**']
+    paths:
+      - 'index.html'
+      - 'app.js'
+      - 'style.css'
+      - 'assets/**'
+      - 'data/**'
+      - 'tests/browser/**'
+      - '.github/workflows/browser-tests.yml'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --prefix tests/browser
+      - run: npx --prefix tests/browser playwright install --with-deps chromium firefox webkit
+      - name: 執行 Chromium、Firefox、WebKit 與四種尺寸測試
+        run: npx --prefix tests/browser playwright test --config tests/browser/playwright.config.js
+        env:
+          CI: 'true'
+      - name: 保存截圖、報告與失敗追蹤
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase2-browser-test-results
+          path: |
+            tests/browser/test-results
+            tests/browser/playwright-report
+            tests/browser/test-results/**/*.zip
+          if-no-files-found: warn
+          retention-days: 30
