@@ -674,6 +674,9 @@ def build_unified_events(rows):
 
 def same_public_event(left,right):
     if left.get("id") and left.get("id")==right.get("id"):return True
+    left_urls={norm_url(x.get("url","")) for x in left.get("sources",[]) if isinstance(x,dict)}
+    right_urls={norm_url(x.get("url","")) for x in right.get("sources",[]) if isinstance(x,dict)}
+    if left_urls.intersection(right_urls):return True
     case_pattern=r"\d{3,4}\s*年度\s*[\w\u3400-\u9fff]*\s*字\s*第?\s*\d+\s*號"
     a=re.search(case_pattern,left.get("title","")+" "+left.get("summary",""));b=re.search(case_pattern,right.get("title","")+" "+right.get("summary",""))
     if a or b:return bool(a and b and re.sub(r"\s+","",a.group())==re.sub(r"\s+","",b.group()))

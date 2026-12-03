@@ -110,6 +110,13 @@ class FetchPipelineTests(unittest.TestCase):
         self.assertEqual(events[0]["judicial_status"], "判決（官方公告載明得上訴；審級依原文）")
         self.assertEqual(events[0]["evidence_level"], "A")
 
+    def test_event_update_on_same_official_url_does_not_duplicate(self):
+        previous = {"id":"evt_old","title":"海巡新聞標題","category":"海域安全","event_date":None,"published_at":None,"summary":"menu-none 常用關鍵字搜尋","sources":[{"name":"海巡署","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
+        refreshed = {"id":"evt_new","title":"海巡新聞標題","category":"海域安全","event_date":"2026-11-09T00:00:00Z","published_at":"2026-11-09T00:00:00Z","summary":"海巡署公開說明事件經過及處置方式。","sources":[{"name":"海巡署","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
+        merged = fetch_all.merge_event_records([previous],[refreshed])
+        self.assertEqual(len(merged),1)
+        self.assertEqual(merged[0]["summary"],refreshed["summary"])
+
     def test_event_schema_rejects_invalid_evidence_and_sources(self):
         valid = {"id":"evt_test","title":"公開事件","category":"國安案件","sources":[{"name":"來源","url":"https://example.org/a"}],"evidence_level":"C","verification_status":"待查證","attribution_status":"未確認","judicial_status":"偵查中"}
         fetch_all.validate_data_rows("events.json", [valid])

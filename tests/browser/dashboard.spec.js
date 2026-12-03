@@ -15,6 +15,17 @@ for (const width of widths) {
     await expect(page.locator('#event-search')).toBeVisible();
     await page.locator('details.trend summary').click();
     await expect(page.locator('#pla-detail')).toBeVisible();
+    await page.locator('#pla-range').selectOption('30');
+    await expect(page.locator('#pla-detail svg')).toBeVisible();
+    await expect(page.locator('#factcheck-list .factcheck-card').first()).toBeVisible();
+    await expect(page.locator('#politician-ranking-list .ranking-card').first()).toBeVisible();
+    const partyBar = page.locator('#party-chart .bar-row').first();
+    await partyBar.click();
+    await expect(partyBar).toHaveAttribute('aria-pressed', 'true');
+    const partyFilter = page.locator('#ranking-party-filters button[data-ranking-party="中國國民黨"]');
+    await partyFilter.click();
+    await expect(page.locator('#politician-ranking-list .ranking-card').first()).toHaveAttribute('data-party', '中國國民黨');
+    await page.locator('#ranking-party-filters button[data-ranking-party="全部"]').click();
     await expect(page.locator('#event-search-status')).not.toHaveText('載入事件資料中', { timeout: 10000 });
     const allResults = await page.locator('#event-search-status').textContent();
     await page.locator('#event-query').fill('__no_such_public_event__');
