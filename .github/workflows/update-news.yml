@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/pla_activity.json data/politicians_visit.json data/cyber_cognitive.json data/party_contact.json index.html sitemap.xml
+          git add data/news.json data/pla_activity.json data/politicians_visit.json data/cyber_cognitive.json data/party_contact.json data/factcheck.json data/politician_ranking.json index.html sitemap.xml
           if git diff --cached --quiet; then
             echo "資料未變更，略過提交。"
           else

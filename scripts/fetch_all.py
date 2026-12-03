@@ -28,7 +28,7 @@ NEWS_FEEDS = [
 GOOGLE_NEWS_QUERIES = [
     ("兩岸新聞搜尋", '赴中 OR 赴陸 OR 旅遊警示 OR 中國海關 OR 手機檢查 OR 統戰 OR 台商 OR 紅色滲透'),
     ("政治人物赴中搜尋", '(立委 OR 議員 OR 縣市長 OR 黨主席 OR 秘書長 OR 訪問團 OR 政黨) (赴中 OR 赴陸 OR 訪問北京 OR 國台辦 OR 海峽論壇 OR 雙城論壇 OR 兩岸交流)'),
-    ("資安與認知作戰搜尋", '認知作戰 OR 網路攻擊 OR 網軍 OR 假訊息 OR 錯假訊息 OR 資安威脅 OR 駭客攻擊 OR 境外勢力操弄 OR 資訊戰 OR AI深偽'),
+    ("資安與認知作戰搜尋", '認知作戰 OR 網路攻擊 OR 網軍 OR 假訊息 OR 錯假訊息 OR 資安威脅 OR 駭客攻擊 OR 境外勢力操弄 OR 資訊戰 OR AI深偽 OR Deepfake OR 深偽 OR AI變造 OR 介選 OR 藍色天空1010'),
     ("國防動態搜尋", 'site:mnd.gov.tw 共機 共艦 臺海周邊海空域動態'),
     ("陸委會新聞稿搜尋", 'site:mac.gov.tw/news.aspx 兩岸 新聞稿'),
     ("國家資通安全研究院搜尋", 'site:nics.nat.gov.tw 資安威脅 網路攻擊'),
@@ -36,6 +36,7 @@ GOOGLE_NEWS_QUERIES = [
     ("國安局公開資訊搜尋", 'site:nsb.gov.tw 資訊戰 境外勢力'),
     ("台灣事實查核中心搜尋", 'site:tfc-taiwan.org.tw 假訊息 查核'),
     ("MyGoPen查核搜尋", 'site:mygopen.com 假訊息 查核'),
+    ("事實查核與選前造謠搜尋", '"藍色天空1010" OR 深偽 OR Deepfake OR AI變造 OR 假訊息 OR 錯假訊息 OR 網軍 OR 介選 OR 認知作戰'),
 ]
 KEYWORDS = {
  "旅遊與出差風險": ["赴中", "赴陸", "旅遊警示", "盤查", "留置", "海關", "邊境", "手機檢查", "失聯", "台胞證", "安全提醒"],
@@ -45,9 +46,24 @@ KEYWORDS = {
 }
 POLITICIAN = ["立委", "議員", "縣市長", "縣長", "市長", "黨主席", "秘書長", "訪問團", "政黨"]
 VISIT = ["赴中", "赴陸", "訪問北京", "國台辦", "海峽論壇", "雙城論壇", "兩岸交流"]
-CYBER = ["認知作戰", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "境外勢力操弄", "資訊戰", "AI深偽"]
+CYBER = ["認知作戰", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "境外勢力操弄", "資訊戰", "AI深偽", "藍色天空1010", "深偽", "Deepfake", "AI變造", "介選"]
 PLA = ["共機", "共艦", "海峽中線", "西南空域", "東部空域", "北部空域", "臺海周邊", "台海周邊", "無人機"]
 AD = re.compile(r"(廣告|業配|贊助|立即購買|限時優惠|延伸閱讀|更多影音|點我看)")
+TFC_BASE = "https://tfc-taiwan.org.tw/"
+TFC_FEEDS = [TFC_BASE + "feed/", TFC_BASE + "feed/?post_type=post"]
+FACTCHECK_TERMS = ("查核", "謠言", "網傳", "網路流傳", "錯誤", "不實", "假訊息", "錯假訊息", "網軍", "介選", "認知作戰", "事實釐清", "藍色天空1010", "deepfake", "深偽", "AI變造")
+# 只收入可明確辨識的政治公眾人物；不以記者、評論員或團體名稱推定人物。
+# public_role 是固定計分資格，不代表接觸行為具安全或法律評價。
+POLITICIAN_DIRECTORY = [
+    ("鄭麗文", "中國國民黨", True), ("朱立倫", "中國國民黨", True), ("傅崐萁", "中國國民黨", True),
+    ("夏立言", "中國國民黨", True), ("連勝文", "中國國民黨", True), ("馬英九", "中國國民黨", True),
+    ("蔣萬安", "中國國民黨", True), ("盧秀燕", "中國國民黨", True), ("侯友宜", "中國國民黨", True),
+    ("柯文哲", "台灣民眾黨", True), ("黃國昌", "台灣民眾黨", True), ("黃珊珊", "台灣民眾黨", True),
+    ("陳昭姿", "台灣民眾黨", True), ("賴清德", "民主進步黨", True), ("鄭文燦", "民主進步黨", True),
+    ("蕭美琴", "民主進步黨", True), ("陳其邁", "民主進步黨", True), ("林佳龍", "民主進步黨", True),
+    ("沈伯洋", "民主進步黨", True), ("陳玉珍", "中國國民黨", True), ("鄭天財", "中國國民黨", True),
+    ("張啟楷", "台灣民眾黨", True), ("黃敏惠", "中國國民黨", True), ("柯志恩", "中國國民黨", True),
+]
 FAQ_ITEMS = [
     (
         "去中國或大陸旅遊、出差安全嗎？目前的旅遊警示燈號是什麼？",
@@ -141,6 +157,128 @@ def parse_feed(body, source, media):
         actual_source=child(n,{"source"}) or source
         rows.append({"title":title,"url":normalized,"published_at":stamp(parse_date(date) or now()),"source":actual_source,"summary":clean_summary(child(n,{"description","summary","content"})),"thumbnail_url":image,"media_type":"video" if video else "news"})
     return rows
+
+class TFCListingParser(HTMLParser):
+    """解析首頁/查核清單中的標題連結；以內部文章連結和查核語彙降低誤收。"""
+    def __init__(self):
+        super().__init__(); self.heading_depth=0; self.anchor=None; self.links=[]
+    def handle_starttag(self, tag, attrs):
+        attrs=dict(attrs); tag=tag.lower()
+        if tag in ("h1","h2","h3","h4"): self.heading_depth+=1
+        if tag=="a" and attrs.get("href"):
+            self.anchor={"url":urllib.parse.urljoin(TFC_BASE,attrs["href"]),"text":[],"heading":self.heading_depth>0}
+    def handle_data(self,data):
+        if self.anchor is not None:self.anchor["text"].append(data)
+    def handle_endtag(self,tag):
+        tag=tag.lower()
+        if tag=="a" and self.anchor is not None:
+            text=re.sub(r"\s+"," "," ".join(self.anchor["text"])).strip()
+            url=self.anchor["url"]
+            path=urllib.parse.urlsplit(url).path.strip("/")
+            reserved={"","feed","category","tag","author","about","contact","donate","page"}
+            if (urllib.parse.urlsplit(url).hostname or "").endswith("tfc-taiwan.org.tw") and len(path.split("/"))>=1 and path.split("/")[0] not in reserved and len(text)>=8 and (self.anchor["heading"] or any(k.lower() in text.lower() for k in FACTCHECK_TERMS)):
+                self.links.append({"title":text,"url":url})
+            self.anchor=None
+        if tag in ("h1","h2","h3","h4"): self.heading_depth=max(0,self.heading_depth-1)
+
+class TFCArticleParser(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.meta={}; self.title=""; self.in_title=False; self.in_heading=False; self.in_p=False; self.buf=[]; self.paragraphs=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs); tag=tag.lower()
+        if tag=="meta":
+            key=(a.get("property") or a.get("name") or "").lower()
+            if key in ("og:title","og:description","description","article:published_time","og:image"):
+                self.meta.setdefault(key,a.get("content",""))
+        if tag=="title":self.in_title=True
+        if tag in ("h1","h2"):self.in_heading=True
+        if tag=="p":self.in_p=True;self.buf=[]
+    def handle_data(self,data):
+        if self.in_title:self.title+=data
+        if self.in_heading:self.title+=data
+        if self.in_p:self.buf.append(data)
+    def handle_endtag(self,tag):
+        tag=tag.lower()
+        if tag=="title":self.in_title=False
+        if tag in ("h1","h2"):self.in_heading=False
+        if tag=="p" and self.in_p:
+            text=re.sub(r"\s+"," "," ".join(self.buf)).strip()
+            if text:self.paragraphs.append(text)
+            self.in_p=False
+
+def fetch_url(url, timeout=12):
+    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
+    with urllib.request.urlopen(req,timeout=timeout) as response:
+        return response.read(1_500_000).decode("utf-8","replace")
+
+def extract_claim(text,title):
+    plain=re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",text or ""))).strip()
+    patterns=(r"(?:網傳說法|網傳|網路流傳|社群流傳|謠言|傳言|網路謠傳)[：:，, ]*([^。！？\n]{8,120})",r"(?:聲稱|宣稱)[：:，, ]*([^。！？\n]{8,100})")
+    for pattern in patterns:
+        match=re.search(pattern,plain)
+        if match:return match.group(1).strip("「」『』\"' ")[:120]
+    return ""
+
+def verdict_from_text(text):
+    text=text or ""
+    # 先依判定標籤上下文擷取，避免「查核中心」被誤認為「查核中」。
+    match=re.search(r"(?:查核結果|查核判定|判定|結果)[：:為是\s]{0,4}(部分錯誤|事實釐清|證據不足|查核中|錯誤|正確|部分屬實|真實)",text)
+    if match:return match.group(1)
+    for verdict in ("部分錯誤","事實釐清","證據不足","查核中","錯誤","正確"):
+        if re.search(r"(?<!中心)"+re.escape(verdict)+r"(?:。|，|；|\s|$)",text):return verdict
+    return "查核中"
+
+def make_factcheck(item, article_html=""):
+    parser=TFCArticleParser()
+    if article_html:parser.feed(article_html)
+    combined=" ".join([item.get("title",""),item.get("summary",""),parser.meta.get("og:description",""),*parser.paragraphs])
+    title=(parser.meta.get("og:title") or parser.title or item.get("title") or "").strip()
+    title=re.sub(r"\s*[|｜-]\s*台灣事實查核中心.*$","",title).strip()
+    explanation=parser.meta.get("og:description") or parser.meta.get("description") or " ".join(parser.paragraphs[:5]) or item.get("summary","")
+    explanation=html.unescape(re.sub(r"<[^>]+>"," ",explanation)); explanation=re.sub(r"\s+"," ",explanation).strip()
+    explanation=AD.sub("",explanation)
+    explanation=explanation[:160].rstrip("，、；： 。")
+    if not explanation:explanation="請開啟原始查核報告閱讀完整查核依據與結論。"
+    explanation += "。來源：台灣事實查核中心"
+    published=parser.meta.get("article:published_time") or item.get("published_at") or stamp(now())
+    try:published=stamp(parse_date(published) or now())
+    except Exception:published=stamp(now())
+    return {"title":title,"verdict":verdict_from_text(combined),"claim":extract_claim(combined,title),"explanation":explanation,"source":"台灣事實查核中心","published_at":published,"url":norm_url(item.get("url", "")),"thumbnail_url":parser.meta.get("og:image") or item.get("thumbnail_url") or PLACEHOLDER}
+
+def fetch_tfc_factchecks(fetcher=None):
+    """RSS 優先；Feed 不可用時解析官網列表頁。失敗回傳 successful=False 供舊資料保護。"""
+    get=fetcher or fetch_url
+    feed_rows=[]
+    for feed_url in TFC_FEEDS:
+        try:
+            body=get(feed_url)
+            feed_rows=parse_feed(body,"台灣事實查核中心","news")
+            feed_rows=[row for row in feed_rows if "tfc-taiwan.org.tw" in urllib.parse.urlsplit(row.get("url","" )).hostname.lower()]
+            if feed_rows:break
+        except Exception as exc:
+            print("TFC feed unavailable; trying next source:",type(exc).__name__)
+    if feed_rows:
+        results=[]
+        for row in feed_rows[:12]:
+            try:results.append(make_factcheck(row,get(row["url"])))
+            except Exception:results.append(make_factcheck(row))
+        return merge_factchecks([],results,True),True
+    try:
+        listing=get(TFC_BASE)
+        parser=TFCListingParser();parser.feed(listing)
+        candidates=[];seen=set()
+        for link in parser.links:
+            url=norm_url(link["url"])
+            if url and url not in seen:
+                seen.add(url);candidates.append({"title":link["title"],"url":url,"source":"台灣事實查核中心","published_at":stamp(now()),"summary":"","thumbnail_url":""})
+        results=[]
+        for item in candidates[:12]:
+            try:results.append(make_factcheck(item,get(item["url"])))
+            except Exception:continue
+        if results:return merge_factchecks([],results,True),True
+    except Exception as exc:
+        print("TFC list unavailable; preserving existing records:",type(exc).__name__,str(exc)[:160])
+    return [],False
 
 def fetch_all():
     records=[]; successful=0
@@ -279,6 +417,62 @@ def recent_public_items(rows,days=7):
     recent=[row for row in rows if (parse_date(row.get("published_at")) or parse_date(row.get("fetched_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc))>=cutoff]
     recent.sort(key=lambda row:parse_date(row.get("published_at")) or parse_date(row.get("fetched_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
     return unique_public_items(recent)
+def merge_factchecks(old,new,successful):
+    """保留近 30 日資料；Feed/HTML 同時失敗或回傳空集合時絕不清空既有查核紀錄。"""
+    by={norm_url(x.get("url","")):x for x in old if norm_url(x.get("url",""))}
+    if successful and new:
+        for item in new:
+            url=norm_url(item.get("url",""))
+            if not url:continue
+            item["url"]=url
+            previous=by.get(url,{})
+            for key in ("claim","explanation","thumbnail_url"):
+                if not item.get(key) and previous.get(key):item[key]=previous[key]
+            by[url]=item
+    cutoff=now()-MAX_AGE;rows=[]
+    for item in by.values():
+        date=parse_date(item.get("published_at")) or parse_date(item.get("fetched_at"))
+        if date and date>=cutoff:
+            item.setdefault("thumbnail_url",PLACEHOLDER);rows.append(item)
+    rows.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    unique=[]
+    for item in rows:
+        if any(title_similarity(item.get("title"),prior.get("title"))>=0.82 for prior in unique):continue
+        unique.append(item)
+    return unique[:MAX_ITEMS]
+def build_politician_ranking(visits):
+    """每人每篇相似事件只計一次；關注指數公式為次數(每則10分，上限50)+官方會見20+公職/政黨高層30。"""
+    cutoff=now()-MAX_AGE
+    recent=[]
+    for row in visits:
+        date=parse_date(row.get("published_at")) or parse_date(row.get("fetched_at"))
+        if date and date>=cutoff:recent.append(row)
+    recent.sort(key=lambda row:parse_date(row.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    # URL 去重先按全域來源做；標題相似度則按人物分組執行，避免同一篇同時提及多位人物時漏計。
+    by_url={}
+    for row in recent:
+        url=norm_url(row.get("url",""))
+        if url and url not in by_url:by_url[url]=row
+    recent=list(by_url.values())
+    output=[]
+    official_terms=("國台辦","官方會見","正式會見","會見","接見")
+    for name,party,public_role in POLITICIAN_DIRECTORY:
+        matched=[]
+        for row in recent:
+            text=(row.get("title","")+" "+row.get("summary", ""))
+            if name in text and not any(title_similarity(row.get("title"),prior.get("title"))>=0.82 for prior in matched):matched.append(row)
+        if not matched:continue
+        official=any(any(term in (row.get("title","")+" "+row.get("summary","")) for term in official_terms) for row in matched)
+        count_points=min(50,len(matched)*10);meeting_points=20 if official else 0;role_points=30 if public_role else 0
+        score=min(100,count_points+meeting_points+role_points)
+        level="高" if score>=70 else ("中" if score>=40 else "低")
+        contacts=[]
+        for row in matched[:3]:
+            contacts.append({"title":row.get("title",""),"date":row.get("published_at",""),"itinerary_tag":row.get("itinerary_tag",visit_label(row.get("title","")+" "+row.get("summary",""))),"source":row.get("source",""),"url":row.get("url","")})
+        output.append({"name":name,"party":party,"photo_url":"","contact_count":len(matched),"recent_contacts":contacts,"risk_index":score,"risk_level":level,"index_basis":[f"接觸次數：{len(matched)} 則 × 10 分（上限 50，得 {count_points} 分）",f"國台辦／官方層級會見：{'是，+20 分' if official else '否，+0 分'}",f"具公職或政黨高層身分：{'是，+30 分' if public_role else '否，+0 分'}"]})
+    output.sort(key=lambda item:(-item["contact_count"],-item["risk_index"],item["name"]))
+    for index,item in enumerate(output[:10],1):item["rank"]=index
+    return output[:10]
 def replace_marker(source,name,value):
     pattern=r"<!-- "+re.escape(name)+r"_START -->.*?<!-- "+re.escape(name)+r"_END -->"
     replacement="<!-- "+name+"_START -->"+value+"<!-- "+name+"_END -->"
@@ -297,6 +491,30 @@ def card(x):
     preview=f'<button class="video-preview" type="button" data-video="{video_id.group(1)}" aria-label="播放影音預覽">▶</button>' if video_id else ""
     summary="" if summary_redundant(x.get("summary"),x.get("title"),x.get("source")) else f'<p class="summary">{esc(x.get("summary"))}</p>'
     return f'<article class="card" data-category="{esc(x.get("category"))}" data-search="{esc(x.get("title","")+" "+x.get("source", ""))}"><div class="badges"><span class="media-tag">{"影音" if video else "新聞"}</span><span class="tag category-tag">{esc(x.get("category"))}</span>{extra}</div><div class="imagebox"><img src="{esc(image)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';">{preview}</div><div class="body"><h3 class="title"><a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{esc(x.get("title"))}</a></h3>{summary}<div class="foot"><span>{esc(x.get("source"))}</span><time datetime="{esc(x.get("published_at"))}">{when}</time></div><a class="read" href="{esc(link)}" target="_blank" rel="noopener noreferrer">閱讀原始報導 ↗</a></div></article>'
+def verdict_class(verdict):
+    if verdict in ("錯誤","不實"):return "verdict-red"
+    if verdict in ("部分錯誤","證據不足","查核中"):return "verdict-amber"
+    return "verdict-teal"
+def factcheck_card_markup(item):
+    date=parse_date(item.get("published_at")) or now();when=date.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")
+    image=item.get("thumbnail_url") or PLACEHOLDER
+    explanation=re.sub(r"。?來源：台灣事實查核中心$", "", item.get("explanation") or "")
+    return f'<article class="factcheck-card"><div class="factcheck-card-head"><span class="verdict {verdict_class(item.get("verdict","查核中"))}">{esc(item.get("verdict") or "查核中")}</span><time datetime="{esc(item.get("published_at"))}">{when}</time></div><h3>{esc(item.get("title"))}</h3><div class="factcheck-content"><h4>網傳說法</h4><p>{esc(item.get("claim") or "原文未能擷取獨立的網傳說法摘要，請查看完整查核報告。")}</p><h4>查核中心說明</h4><p>{esc(explanation or "請至原始查核報告閱讀說明。")}</p></div><div class="factcheck-footer"><span>{esc(item.get("source") or "台灣事實查核中心")}</span><a class="read" href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">查看查核中心全文 ↗</a></div></article>'
+def party_emblem_markup(party,large=False):
+    color={"中國國民黨":"#2456a6","台灣民眾黨":"#1b91bd","民主進步黨":"#25834c","無黨籍／地方團體／未能判定":"#687784"}.get(party,"#687784")
+    shape={"中國國民黨":"<circle cx='12' cy='12' r='8' fill='none' stroke='white' stroke-width='2'/><circle cx='12' cy='12' r='2.5' fill='white'/>","台灣民眾黨":"<path d='M12 4 20 19H4z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/><circle cx='12' cy='14' r='2' fill='white'/>","民主進步黨":"<path d='M6 18c0-8 4-12 12-12-1 8-5 12-12 12Z' fill='none' stroke='white' stroke-width='2'/><path d='M6 18 15 9' stroke='white' stroke-width='2'/>","無黨籍／地方團體／未能判定":"<path d='M12 3 21 12 12 21 3 12z' fill='none' stroke='white' stroke-width='2'/><circle cx='12' cy='12' r='2' fill='white'/>"}
+    size=42 if large else 22
+    return f'<svg class="party-emblem" width="{size}" height="{size}" viewBox="0 0 24 24" role="img" aria-label="{esc(party)}識別圖案"><circle cx="12" cy="12" r="11" fill="{color}"/>{shape.get(party,"<circle cx=\'12\' cy=\'12\' r=\'7\' fill=\'none\' stroke=\'white\' stroke-width=\'2\'/>")}</svg>'
+def politician_card_markup(item):
+    contacts=[]
+    for contact in item.get("recent_contacts",[])[:3]:
+        date=parse_date(contact.get("date")) or now();day=date.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d")
+        contacts.append(f'<li><time datetime="{esc(contact.get("date"))}">{day}</time><span>{esc(contact.get("itinerary_tag"))}</span><a href="{esc(contact.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(contact.get("title"))} · {esc(contact.get("source"))} ↗</a></li>')
+    photo=item.get("photo_url") or ""
+    avatar=f'<img class="politician-photo" src="{esc(photo)}" alt="{esc(item.get("name"))}" loading="lazy" onerror="this.remove();this.parentNode.classList.add(\'avatar-fallback\');">' if photo else f'<span class="politician-avatar-fallback" aria-label="{esc(item.get("name"))} 頭像">{esc((item.get("name") or "？")[:1])}</span>'
+    score=max(0,min(100,int(item.get("risk_index",0))))
+    basis="".join(f'<li>{esc(line)}</li>' for line in item.get("index_basis",[]))
+    return f'<article class="ranking-card" data-party="{esc(item.get("party"))}"><div class="ranking-identity"><span class="rank-number">#{int(item.get("rank",0)):02d}</span><div class="politician-avatar">{avatar}</div><div class="ranking-person"><h3>{esc(item.get("name"))}</h3><span class="party-name">{party_emblem_markup(item.get("party"))}{esc(item.get("party"))}</span></div></div><div class="ranking-metrics"><div class="contact-number"><strong>{int(item.get("contact_count",0))}</strong><span>近 30 日接觸報導</span></div><div class="index-meter"><div class="index-meter-head"><strong>公開接觸關注指數</strong><span class="risk-level risk-{esc(item.get("risk_level","低"))}">{esc(item.get("risk_level","低"))} · {score}/100</span></div><div class="index-track" role="meter" aria-label="公開接觸關注指數" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{score}"><span style="width:{score}%"></span></div><details><summary>查看計分明細</summary><ul class="index-basis">{basis}</ul></details></div></div><div class="ranking-recent"><h4>近期公開接觸</h4><ul>{''.join(contacts) if contacts else '<li>近 30 日無事件。</li>'}</ul></div></article>'
 def section_markup(title,rows,section_id):
     limit=30 if section_id=="news-list" else 15
     more='<div class="more-wrap"><button id="load-more" class="small-button" type="button" hidden></button></div>' if section_id=="news-list" else ""
@@ -348,10 +566,14 @@ def pla_trend_markup(rows):
         label=(str(amount)+" 架次") if amount is not None else "架次未提供"
         reports.append(f'<p><time datetime="{esc(row.get("published_at"))}">{date.astimezone(tz).strftime("%Y/%m/%d")}</time>｜{label}｜{esc(row.get("title"))} <a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">原始公告</a></p>')
     return "".join(svg)+("".join(reports) if reports else '<p class="muted">目前沒有近 7 日可列出的報導；尚無資料不代表沒有相關活動。</p>')
-def render_site(news,pla,visits,cyber,updated):
+def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     p=ROOT/"index.html";s=p.read_text(encoding="utf-8")
     sections=section_markup("最新彙整",news,"news-list")+section_markup("共機擾台動態專區",pla,"pla-news")+section_markup("台灣政治人物赴中訊息專區",visits,"visit-news")+section_markup("網路攻擊與認知作戰專區",cyber,"cyber-news")
     s=re.sub(r"<!-- GENERATED_SECTIONS_START -->.*?<!-- GENERATED_SECTIONS_END -->", "<!-- GENERATED_SECTIONS_START -->\n"+sections+"\n<!-- GENERATED_SECTIONS_END -->",s,flags=re.S)
+    factcheck_html="".join(factcheck_card_markup(item) for item in factchecks[:12]) or '<p class="empty">目前沒有可顯示的查核報告；資料來源暫停時，系統會保留最近成功收錄內容。</p>'
+    s=replace_marker(s,"FACTCHECK",factcheck_html)
+    ranking_html="".join(politician_card_markup(item) for item in ranking) or '<p class="empty">近 30 日尚無符合條件的公開接觸報導。</p>'
+    s=replace_marker(s,"POLITICIAN_RANKING",ranking_html)
     faq_markup="".join(f'<details><summary>{esc(question)}</summary><p>{esc(answer)}</p></details>' for question,answer in FAQ_ITEMS)
     s=re.sub(r"<!-- GENERATED_FAQ_START -->.*?<!-- GENERATED_FAQ_END -->", "<!-- GENERATED_FAQ_START -->"+faq_markup+"<!-- GENERATED_FAQ_END -->",s,count=1,flags=re.S)
     latest=pla[0] if pla else {}; nums=latest.get("indicators",{})
@@ -402,7 +624,11 @@ def main():
     names=("news.json","pla_activity.json","politicians_visit.json","cyber_cognitive.json")
     combined=merge_records(load_json(names[0]),new,successful)
     pla,visits,cyber=make_special(combined)
+    factcheck_new,factcheck_success=fetch_tfc_factchecks()
+    factchecks=merge_factchecks(load_json("factcheck.json"),factcheck_new,factcheck_success)
+    ranking=build_politician_ranking(visits)
     write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
-    render_site(combined,pla,visits,cyber,updated);update_sitemap(updated)
-    print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber))
+    write_data("factcheck.json",factchecks,updated);write_data("politician_ranking.json",ranking,updated)
+    render_site(combined,pla,visits,cyber,factchecks,ranking,updated);update_sitemap(updated)
+    print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking))
 if __name__=="__main__":main()

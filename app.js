@@ -426,6 +426,105 @@
       if (!unique.length) timeline.appendChild(el("p", "empty", "近期公開報導尚未更新；這不代表沒有相關事件。"));
     }
   }
+  function renderFactChecks(payload) {
+    var host = document.getElementById("factcheck-list");
+    if (!host || !payload || !Array.isArray(payload.data)) return;
+    host.textContent = "";
+    payload.data.slice(0, 12).forEach(function (item) {
+      var article = el("article", "factcheck-card");
+      var head = el("div", "factcheck-card-head");
+      var verdict = String(item.verdict || "查核中");
+      var verdictClass = verdict === "錯誤" || verdict === "不實" ? "verdict-red" : (verdict === "部分錯誤" || verdict === "證據不足" || verdict === "查核中" ? "verdict-amber" : "verdict-teal");
+      head.appendChild(el("span", "verdict " + verdictClass, verdict));
+      var time = el("time", "", fmt(item.published_at));
+      time.dateTime = item.published_at || "";
+      head.appendChild(time);
+      article.appendChild(head);
+      article.appendChild(el("h3", "", item.title || "查核報告"));
+      var content = el("div", "factcheck-content");
+      content.appendChild(el("h4", "", "網傳說法"));
+      content.appendChild(el("p", "", item.claim || "原文未能擷取獨立的網傳說法摘要，請查看完整查核報告。"));
+      content.appendChild(el("h4", "", "查核中心說明"));
+      var explanation = String(item.explanation || "請至原始查核報告閱讀說明。").replace(/。?來源：台灣事實查核中心$/, "");
+      content.appendChild(el("p", "", explanation));
+      article.appendChild(content);
+      var footer = el("div", "factcheck-footer");
+      footer.appendChild(el("span", "", item.source || "台灣事實查核中心"));
+      var link = safeUrl(item.url);
+      if (link) {
+        var read = el("a", "read", "查看查核中心全文 ↗");
+        read.href = link; read.target = "_blank"; read.rel = "noopener noreferrer";
+        footer.appendChild(read);
+      }
+      article.appendChild(footer);
+      host.appendChild(article);
+    });
+    if (!payload.data.length) host.appendChild(el("p", "empty", "目前沒有可顯示的查核報告；資料來源暫停時，頁面保留最近成功收錄內容。"));
+  }
+  function partyIcon(party) {
+    var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    var colors = { "中國國民黨": "#2456a6", "台灣民眾黨": "#1b91bd", "民主進步黨": "#25834c", "無黨籍／地方團體／未能判定": "#687784" };
+    var color = colors[party] || colors["無黨籍／地方團體／未能判定"];
+    svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("class", "party-emblem"); svg.setAttribute("aria-hidden", "true");
+    var circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    circle.setAttribute("cx", "12"); circle.setAttribute("cy", "12"); circle.setAttribute("r", "11"); circle.setAttribute("fill", color); svg.appendChild(circle);
+    var mark;
+    if (party === "中國國民黨") {
+      mark = document.createElementNS("http://www.w3.org/2000/svg", "circle"); mark.setAttribute("cx", "12"); mark.setAttribute("cy", "12"); mark.setAttribute("r", "6"); mark.setAttribute("fill", "none"); mark.setAttribute("stroke", "#fff"); mark.setAttribute("stroke-width", "2");
+    } else if (party === "台灣民眾黨") {
+      mark = document.createElementNS("http://www.w3.org/2000/svg", "path"); mark.setAttribute("d", "M12 5 19 19H5z"); mark.setAttribute("fill", "none"); mark.setAttribute("stroke", "#fff"); mark.setAttribute("stroke-width", "2"); mark.setAttribute("stroke-linejoin", "round");
+    } else if (party === "民主進步黨") {
+      mark = document.createElementNS("http://www.w3.org/2000/svg", "path"); mark.setAttribute("d", "M6 18c0-8 4-12 12-12-1 8-5 12-12 12Z"); mark.setAttribute("fill", "none"); mark.setAttribute("stroke", "#fff"); mark.setAttribute("stroke-width", "2");
+    } else {
+      mark = document.createElementNS("http://www.w3.org/2000/svg", "path"); mark.setAttribute("d", "M12 4 20 12 12 20 4 12z"); mark.setAttribute("fill", "none"); mark.setAttribute("stroke", "#fff"); mark.setAttribute("stroke-width", "2");
+    }
+    svg.appendChild(mark); return svg;
+  }
+  function renderRanking(payload, filter) {
+    var host = document.getElementById("politician-ranking-list");
+    if (!host || !payload || !Array.isArray(payload.data)) return;
+    var rows = payload.data.filter(function (item) { return !filter || filter === "全部" || item.party === filter; });
+    host.textContent = "";
+    rows.forEach(function (item) {
+      var cardNode = el("article", "ranking-card");
+      cardNode.dataset.party = item.party || "";
+      var identity = el("div", "ranking-identity");
+      identity.appendChild(el("span", "rank-number", "#" + String(item.rank || "").padStart(2, "0")));
+      var avatar = el("div", "politician-avatar");
+      var photo = safeUrl(item.photo_url);
+      if (photo) {
+        var image = el("img", "politician-photo"); image.src = photo; image.alt = item.name || "人物肖像"; image.loading = "lazy";
+        image.onerror = function () { avatar.textContent = ""; avatar.classList.add("avatar-fallback"); avatar.appendChild(el("span", "politician-avatar-fallback", (item.name || "？").slice(0, 1))); };
+        avatar.appendChild(image);
+      } else {
+        avatar.classList.add("avatar-fallback"); avatar.appendChild(el("span", "politician-avatar-fallback", (item.name || "？").slice(0, 1)));
+      }
+      identity.appendChild(avatar);
+      var person = el("div", "ranking-person"); person.appendChild(el("h3", "", item.name || "未能判定"));
+      var party = el("span", "party-name"); party.appendChild(partyIcon(item.party || "")); party.appendChild(document.createTextNode(item.party || "無黨籍／地方團體／未能判定"));
+      person.appendChild(party); identity.appendChild(person); cardNode.appendChild(identity);
+
+      var metrics = el("div", "ranking-metrics");
+      var count = el("div", "contact-number"); count.appendChild(el("strong", "", String(Number(item.contact_count) || 0))); count.appendChild(el("span", "", "近 30 日接觸報導")); metrics.appendChild(count);
+      var meter = el("div", "index-meter"); var meterHead = el("div", "index-meter-head"); meterHead.appendChild(el("strong", "", "公開接觸關注指數"));
+      var score = Math.max(0, Math.min(100, Number(item.risk_index) || 0)); var level = item.risk_level || "低";
+      meterHead.appendChild(el("span", "risk-level risk-" + level, level + " · " + score + "/100")); meter.appendChild(meterHead);
+      var track = el("div", "index-track"); track.setAttribute("role", "meter"); track.setAttribute("aria-label", "公開接觸關注指數"); track.setAttribute("aria-valuemin", "0"); track.setAttribute("aria-valuemax", "100"); track.setAttribute("aria-valuenow", String(score));
+      var fill = el("span"); fill.style.width = score + "%"; track.appendChild(fill); meter.appendChild(track);
+      var details = el("details"); details.appendChild(el("summary", "", "查看計分明細")); var basis = el("ul", "index-basis");
+      (item.index_basis || []).forEach(function (line) { basis.appendChild(el("li", "", line)); }); details.appendChild(basis); meter.appendChild(details); metrics.appendChild(meter); cardNode.appendChild(metrics);
+
+      var recent = el("div", "ranking-recent"); recent.appendChild(el("h4", "", "近期公開接觸")); var list = el("ul");
+      (item.recent_contacts || []).slice(0, 3).forEach(function (contact) {
+        var row = el("li"); row.appendChild(el("time", "", fmt(contact.date, true))); row.appendChild(el("span", "", contact.itinerary_tag || "公開接觸"));
+        var url = safeUrl(contact.url); if (url) { var anchor = el("a", "", (contact.title || "原始報導") + " · " + (contact.source || "來源") + " ↗"); anchor.href = url; anchor.target = "_blank"; anchor.rel = "noopener noreferrer"; row.appendChild(anchor); }
+        list.appendChild(row);
+      });
+      if (!(item.recent_contacts || []).length) list.appendChild(el("li", "", "近 30 日無事件。"));
+      recent.appendChild(list); cardNode.appendChild(recent); host.appendChild(cardNode);
+    });
+    if (!rows.length) host.appendChild(el("p", "empty", "目前沒有符合此政黨篩選條件的人物。"));
+  }
   function getJson(path) {
     return fetch(path, { cache: "no-store" }).then(function (response) {
       if (!response.ok) throw new Error("HTTP " + response.status);
@@ -490,7 +589,16 @@
     if (resetParty) resetParty.addEventListener("click", function () { renderBars(""); });
     var loadMore = document.getElementById("load-more");
     if (loadMore) loadMore.addEventListener("click", function () { visibleLimit += pageSize; renderNews(); });
-    Promise.all([getJson("data/news.json"), getJson("data/pla_activity.json"), getJson("data/politicians_visit.json"), getJson("data/cyber_cognitive.json"), getJson("data/party_contact.json")]).then(function (result) {
+    var rankingPayload = null;
+    var rankingFilters = document.getElementById("ranking-party-filters");
+    if (rankingFilters) rankingFilters.addEventListener("click", function (event) {
+      var button = event.target.closest("button[data-ranking-party]");
+      if (!button || !rankingPayload) return;
+      Array.prototype.forEach.call(rankingFilters.querySelectorAll("button[data-ranking-party]"), function (node) { node.classList.toggle("is-active", node === button); node.setAttribute("aria-pressed", node === button ? "true" : "false"); });
+      renderRanking(rankingPayload, button.dataset.rankingParty);
+    });
+    function optional(path) { return getJson(path).catch(function () { return null; }); }
+    Promise.all([getJson("data/news.json"), getJson("data/pla_activity.json"), getJson("data/politicians_visit.json"), getJson("data/cyber_cognitive.json"), getJson("data/party_contact.json"), optional("data/factcheck.json"), optional("data/politician_ranking.json")]).then(function (result) {
       allNews = uniqueItems(result[0].data || []);
       renderNews();
       showPla(result[1]);
@@ -501,6 +609,8 @@
       renderBars("");
       renderHeroStats(allNews, result[1], partyData);
       renderWeekly(allNews);
+      if (result[5]) renderFactChecks(result[5]);
+      if (result[6]) { rankingPayload = result[6]; renderRanking(rankingPayload, "全部"); }
       var updated = result[0].updated_at;
       var freshness = document.getElementById("freshness");
       if (updated && freshness) freshness.textContent = "資料更新：" + fmt(updated);
