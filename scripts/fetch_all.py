@@ -64,6 +64,7 @@ POLITICIAN_DIRECTORY = [
     ("蕭美琴", "民主進步黨", True), ("陳其邁", "民主進步黨", True), ("林佳龍", "民主進步黨", True),
     ("沈伯洋", "民主進步黨", True), ("陳玉珍", "中國國民黨", True), ("鄭天財", "中國國民黨", True),
     ("張啟楷", "台灣民眾黨", True), ("黃敏惠", "中國國民黨", True), ("柯志恩", "中國國民黨", True),
+    ("張榮恭", "中國國民黨", True), ("李乾龍", "中國國民黨", True), ("蔡壁如", "台灣民眾黨", True),
 ]
 FAQ_ITEMS = [
     (
@@ -220,13 +221,15 @@ def extract_claim(text,title):
         if match:return match.group(1).strip("「」『』\"' ")[:120]
     return ""
 
-def verdict_from_text(text):
+def verdict_from_text(text,title=""):
     text=text or ""
     # 先依判定標籤上下文擷取，避免「查核中心」被誤認為「查核中」。
     match=re.search(r"(?:查核結果|查核判定|判定|結果)[：:為是\s]{0,4}(部分錯誤|事實釐清|證據不足|查核中|錯誤|正確|部分屬實|真實)",text)
     if match:return match.group(1)
     for verdict in ("部分錯誤","事實釐清","證據不足","查核中","錯誤","正確"):
         if re.search(r"(?<!中心)"+re.escape(verdict)+r"(?:。|，|；|\s|$)",text):return verdict
+    if re.search(r"澄清|闢謠",title):return "事實釐清"
+    if re.search(r"查核|假訊息|錯假訊息|謠言|深偽|deepfake|ai變造|藍色天空1010",title+" "+text,re.I):return "查核報導"
     return "查核中"
 
 def make_factcheck(item, article_html=""):
@@ -244,7 +247,29 @@ def make_factcheck(item, article_html=""):
     published=parser.meta.get("article:published_time") or item.get("published_at") or stamp(now())
     try:published=stamp(parse_date(published) or now())
     except Exception:published=stamp(now())
-    return {"title":title,"verdict":verdict_from_text(combined),"claim":extract_claim(combined,title),"explanation":explanation,"source":"台灣事實查核中心","published_at":published,"url":norm_url(item.get("url", "")),"thumbnail_url":parser.meta.get("og:image") or item.get("thumbnail_url") or PLACEHOLDER}
+    return {"title":title,"verdict":verdict_from_text(combined,title),"claim":extract_claim(combined,title),"explanation":explanation,"source":"台灣事實查核中心","published_at":published,"url":norm_url(item.get("url", "")),"thumbnail_url":parser.meta.get("og:image") or item.get("thumbnail_url") or PLACEHOLDER}
+
+def fallback_factchecks(combined,cyber):
+    """直連查核來源無資料時，從已收錄新聞中整理查核／澄清報導，不臆測判定。"""
+    terms=("查核","假訊息","錯假訊息","謠言","深偽","deepfake","藍色天空1010","澄清","闢謠")
+    known_sources=("台灣事實查核中心","tfc-taiwan.org.tw","mygopen","mygopen.com")
+    by_url={}
+    for row in list(combined or [])+list(cyber or []):
+        url=norm_url(row.get("url",""))
+        if not url:continue
+        text=" ".join(str(row.get(key) or "") for key in ("title","summary"))
+        source=str(row.get("source") or "來源未提供")
+        host=(urllib.parse.urlsplit(url).hostname or "").lower()
+        if not (any(token in source.lower() for token in known_sources) or any(token in host for token in ("tfc-taiwan.org.tw","mygopen.com")) or any(term.lower() in text.lower() for term in terms)):
+            continue
+        title=str(row.get("title") or "公開查核與澄清報導")
+        summary=clean_summary(row.get("summary") or title)
+        explanation=(summary or title).rstrip("，、；： 。")[:180]
+        explanation += "。來源："+source
+        published=row.get("published_at") or row.get("fetched_at") or stamp(now())
+        by_url[url]={"title":title,"verdict":verdict_from_text(text,title),"claim":extract_claim(text,title) or (summary[:120] if summary else "請查看原始報導確認網傳說法與查核脈絡。"),"explanation":explanation,"source":source,"published_at":published,"fetched_at":row.get("fetched_at") or stamp(now()),"url":url,"thumbnail_url":row.get("thumbnail_url") or PLACEHOLDER}
+    rows=sorted(by_url.values(),key=lambda row:parse_date(row.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    return merge_factchecks([],rows,True)
 
 def fetch_tfc_factchecks(fetcher=None):
     """RSS 優先；Feed 不可用時解析官網列表頁。失敗回傳 successful=False 供舊資料保護。"""
@@ -315,17 +340,18 @@ def party_label(text):
         if name in text:return label
     return "#無黨籍/其他"
 def visit_label(text):
-    for key,label in (("海峽論壇","#論壇交流"),("雙城論壇","#論壇交流"),("論壇","#論壇交流"),("會見","#官方會見"),("國台辦","#官方會見"),("參訪","#地方參訪"),("地方","#地方參訪")):
+    for key,label in (("海峽論壇","#論壇交流"),("雙城論壇","#論壇交流"),("論壇","#論壇交流"),("會見","#官方會見"),("會面","#官方會見"),("會晤","#官方會見"),("拜會","#官方會見"),("接見","#官方會見"),("國台辦","#官方會見"),("參訪","#地方參訪"),("地方","#地方參訪")):
         if key in text:return label
     return "#交流行程"
 def make_special(records):
     pla=[]; politicians=[]; cyber=[]
     party_words={
-        "中國國民黨":["國民黨","藍營","朱立倫","傅崐萁","夏立言","連勝文","馬英九","蔣萬安","盧秀燕","侯友宜"],
-        "台灣民眾黨":["民眾黨","白營","柯文哲","黃國昌","黃珊珊","陳昭姿"],
-        "民主進步黨":["民進黨","綠營","賴清德","鄭文燦","海基會","陸委會"],
+        "中國國民黨":["國民黨","藍營","朱立倫","傅崐萁","夏立言","連勝文","馬英九","蔣萬安","盧秀燕","侯友宜","張榮恭","李乾龍","陳玉珍","鄭天財","黃敏惠","柯志恩"],
+        "台灣民眾黨":["民眾黨","白營","柯文哲","黃國昌","黃珊珊","陳昭姿","張啟楷","蔡壁如"],
+        "民主進步黨":["民進黨","綠營","賴清德","鄭文燦","蕭美琴","陳其邁","林佳龍","沈伯洋","海基會","陸委會"],
     }
-    substantive=["赴中參訪","赴陸參訪","參訪","交流團","論壇","正式會見","赴中交流","赴陸交流","訪問北京","海峽論壇","雙城論壇"]
+    travel_context=tuple(VISIT+["北京","廈門","上海","雙城","會見","會面","會晤","拜會","接見"])
+    substantive=["赴中參訪","赴陸參訪","參訪","交流團","交流","論壇","正式會見","會見","會面","會晤","拜會","接見","赴中交流","赴陸交流","訪問北京","海峽論壇","雙城論壇","北京","廈門","上海"]
     for x in records:
         text=x.get("title","")+" "+x.get("summary",""); cat=x.get("category","")
         if any(k in text for k in PLA):
@@ -337,8 +363,13 @@ def make_special(records):
             response=[s for s in ("任務機","艦及岸置飛彈系統嚴密監控與應處","廣播驅離","防空飛彈追監","嚴密監控與應處") if s in text]
             x["indicators"]=nums;x["activity_areas"]=tags;x["response_summary"]="、".join(response) or "原始報導未提供明確應處文字"
             pla.append(x)
-        if any(w in text for w in POLITICIAN) and any(w in text for w in VISIT):
+        named_people=[(name,party,public_role) for name,party,public_role in POLITICIAN_DIRECTORY if name in text]
+        has_person_or_role=bool(named_people) or any(w in text for w in POLITICIAN)
+        has_contact_context=any(w in text for w in travel_context)
+        if has_person_or_role and has_contact_context:
             tags=[party for party,words in party_words.items() if any(w in text for w in words)]
+            for _name,party,_public_role in named_people:
+                if party not in tags:tags.append(party)
             # 民進黨相關新聞僅在內容描述實際交流、論壇、參訪或正式會見時納入。
             if "民主進步黨" in tags and not any(w in text for w in substantive): tags.remove("民主進步黨")
             if not tags and any(w in text for w in ("無黨籍","里長","村里長","宗教交流","宮廟","同鄉會","縣市議員")):
@@ -511,8 +542,8 @@ def verdict_class(verdict):
 def factcheck_card_markup(item):
     date=parse_date(item.get("published_at")) or now();when=date.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")
     image=item.get("thumbnail_url") or PLACEHOLDER
-    explanation=re.sub(r"。?來源：台灣事實查核中心$", "", item.get("explanation") or "")
-    return f'<article class="factcheck-card"><div class="factcheck-card-head"><span class="verdict {verdict_class(item.get("verdict","查核中"))}">{esc(item.get("verdict") or "查核中")}</span><time datetime="{esc(item.get("published_at"))}">{when}</time></div><h3>{esc(item.get("title"))}</h3><div class="factcheck-content"><h4>網傳說法</h4><p>{esc(item.get("claim") or "原文未能擷取獨立的網傳說法摘要，請查看完整查核報告。")}</p><h4>查核中心說明</h4><p>{esc(explanation or "請至原始查核報告閱讀說明。")}</p></div><div class="factcheck-footer"><span>{esc(item.get("source") or "台灣事實查核中心")}</span><a class="read" href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">查看查核中心全文 ↗</a></div></article>'
+    explanation=re.sub(r"。?來源：[^。]+$", "", item.get("explanation") or "")
+    return f'<article class="factcheck-card"><div class="factcheck-card-head"><span class="verdict {verdict_class(item.get("verdict","查核中"))}">{esc(item.get("verdict") or "查核中")}</span><time datetime="{esc(item.get("published_at"))}">{when}</time></div><h3>{esc(item.get("title"))}</h3><div class="factcheck-content"><h4>網傳說法</h4><p>{esc(item.get("claim") or "原文未能擷取獨立的網傳說法摘要，請查看原始報導。")}</p><h4>查核／報導說明</h4><p>{esc(explanation or "請至原始報導閱讀說明。")}</p></div><div class="factcheck-footer"><span>{esc(item.get("source") or "公開媒體")}</span><a class="read" href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">查看原始報導 ↗</a></div></article>'
 def party_emblem_markup(party,large=False):
     color={"中國國民黨":"#2456a6","台灣民眾黨":"#1b91bd","民主進步黨":"#25834c","無黨籍／地方團體／未能判定":"#687784"}.get(party,"#687784")
     shape={"中國國民黨":"<circle cx='12' cy='12' r='8' fill='none' stroke='white' stroke-width='2'/><circle cx='12' cy='12' r='2.5' fill='white'/>","台灣民眾黨":"<path d='M12 4 20 19H4z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/><circle cx='12' cy='14' r='2' fill='white'/>","民主進步黨":"<path d='M6 18c0-8 4-12 12-12-1 8-5 12-12 12Z' fill='none' stroke='white' stroke-width='2'/><path d='M6 18 15 9' stroke='white' stroke-width='2'/>","無黨籍／地方團體／未能判定":"<path d='M12 3 21 12 12 21 3 12z' fill='none' stroke='white' stroke-width='2'/><circle cx='12' cy='12' r='2' fill='white'/>"}
@@ -638,6 +669,11 @@ def main():
     combined=merge_records(load_json(names[0]),new,successful)
     pla,visits,cyber=make_special(combined)
     factcheck_new,factcheck_success=fetch_tfc_factchecks()
+    if not factcheck_success or not factcheck_new:
+        backup=fallback_factchecks(combined,cyber)
+        if backup:
+            factcheck_new=backup
+            factcheck_success=True
     factchecks=merge_factchecks(load_json("factcheck.json"),factcheck_new,factcheck_success)
     ranking=build_politician_ranking(visits)
     write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
