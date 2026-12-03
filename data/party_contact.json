@@ -1,16 +1,19 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T08:34:14Z",
+  "updated_at": "2026-12-03T08:42:55Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 36,
+      "count": 30,
       "events": [
         {
           "date": "2026-12-03T07:19:35Z",
           "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
           "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
           "itinerary_tag": "#交流行程",
+          "contact_types": [
+            "一般公開交流"
+          ],
           "source": "中國評論新聞",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk"
         },
@@ -19,22 +22,21 @@
           "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
           "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
           "itinerary_tag": "#官方會見",
+          "contact_types": [
+            "一般公開交流",
+            "涉及公開確認統戰職能組織"
+          ],
           "source": "自由時報",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
-        },
-        {
-          "date": "2026-12-03T06:18:19Z",
-          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
-          "summary": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ 自由時報",
-          "itinerary_tag": "#官方會見",
-          "source": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U"
         },
         {
           "date": "2026-12-03T06:05:13Z",
           "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
           "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
           "itinerary_tag": "#論壇交流",
+          "contact_types": [
+            "一般公開交流"
+          ],
           "source": "自由時報",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784"
         },
@@ -43,20 +45,38 @@
           "title": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 - Yahoo新聞",
           "summary": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 Yahoo新聞",
           "itinerary_tag": "#交流行程",
+          "contact_types": [
+            "一般公開交流"
+          ],
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOXzJ3UVRZODVDaWFpWm1LaUJ6ZXdRQXFwMHViM3JXTmN0ZWNmeDNROE8zMFlSRDlBSFQ3ejY1UXQtNFZOaDN2elNDV0hVV25lbkFBWnlQa2s2QXRJVzJXM0tVY3V1dDQwVjJhM3YyS3FQYjFQMlRqYlpWWHJHZm9hcGNfY0U3SW0xX0dnQjFlVjl1eVNTX2NPQjVCWmdNWnpibXFyZ3Njb21iQThQRUVTRUFaeGE0RUxCdjI1eWRFNHhVVlVPbXdNVEkyLUFXclY2eGpwSExlN2h3Z2tEV19vWE1OWXA0MEFKYmxwRHNDSGk4LWpUcWctRGFsTGlKcFp1RHZESnZ3em5oMks0VmdZV1JUdnl3R0ZWcGx3dm80V3RHa2h4ZEU5ekl0T3BYVEp5bzEyV1FjaHpfVFh6T2RxTXhEdVdQNUppY0h0dTdYNkh0dm9udlViR0ZfTHRqRFo2ZExnb2E1WDhaYjdFdmJmbElBdnRxcHFTTXJ4X3JWNEJhWXk5dU5MVXVkTzFJdE8wdGZldWEycDUtYWxBMEVfLXc5Zjk4cGJFV1pnQU84bTdhcmlhTGpaOG81aDRRUmh1SnByVC11SlJPZw"
+        },
+        {
+          "date": "2026-12-03T04:03:00Z",
+          "title": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 - 鏡週刊Mirror Media",
+          "summary": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 鏡週刊Mirror Media",
+          "itinerary_tag": "#交流行程",
+          "contact_types": [
+            "一般公開交流"
+          ],
+          "source": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yT2ZMc1JXN1lXNHFLN3VQaXJnVEpjbVBUd2EwNGQ4eVFxUDRfRG15NG4xOU1ablJBcDNVTDFXZVFRb01pUk1YVEdSTVdTSDJfb3VWcFBNTHdSRjhf"
         }
       ]
     },
     {
       "party": "民主進步黨",
-      "count": 7,
+      "count": 6,
       "events": [
         {
           "date": "2026-12-03T06:18:19Z",
           "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
           "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
           "itinerary_tag": "#官方會見",
+          "contact_types": [
+            "一般公開交流",
+            "涉及公開確認統戰職能組織"
+          ],
           "source": "自由時報",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
         },
@@ -65,6 +85,9 @@
           "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
           "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
           "itinerary_tag": "#論壇交流",
+          "contact_types": [
+            "一般公開交流"
+          ],
           "source": "自由時報",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784"
         },
@@ -73,6 +96,10 @@
           "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
           "summary": "（中央社記者葉素萍台北3日電）民進黨中國部今天說，九合一選舉落幕，金門縣長當選人陳玉珍赴北京會見中國國台辦主任宋濤，台北市長蔣萬安也向陸委會送件申辦雙城論壇，國民黨選後爭先恐後向…",
           "itinerary_tag": "#論壇交流",
+          "contact_types": [
+            "一般公開交流",
+            "涉及公開確認統戰職能組織"
+          ],
           "source": "中央社",
           "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx"
         },
@@ -81,6 +108,10 @@
           "title": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 - Yahoo新聞",
           "summary": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 Yahoo新聞",
           "itinerary_tag": "#官方會見",
+          "contact_types": [
+            "一般公開交流",
+            "涉及公開確認統戰職能組織"
+          ],
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNUnE5TG1Rb2tSZjlrSHhadjhXdlUxWmxwYXgyaGxkTVVtYXo4SGRBeXZoOXNoTWk5VC1GQW5zX1FSMnFvQjgyNlFYS2pHRGo1ay1ZdF9fTWUyS1ZOajlteGVIUUVpaDVDa3BGdkRxNm8xSHZOTDRrSHQxYUhUNzVaakY4N3R3MUtsZnFTUUFuaXhRM21yamw1VW01cDFaM2JNRzhZNnpYVmpyNXdEcVFQQWdFLUt3bnItSEc1TE9nS3FzX2Eyc1NHLVBDVWgtcHZ5ZUdzMXJCd0N1SDVLNFZzRkp5c1B3dlpNRXlXZXpKOW1hS2FYek1pOFRnUVBmZ2tYeWpCRFJENHVranZKRzh5YklsZno1S1BVTjFjSVMzdjdkYnU3WEFON3VVdEhlNlN0Sk5qZ3pFdmJQOURfbXpscHN1TEVzSWFfMGxNa1ZyRXhMTk9oYVJGSDFOM1BYdkVCRDhweWVBMkNfVVBWRHdCZ1lJYnZpSXhmMkVCU2o4YUZPMm8"
         },
@@ -89,6 +120,9 @@
           "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
           "summary": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 Yahoo新聞",
           "itinerary_tag": "#官方會見",
+          "contact_types": [
+            "一般公開交流"
+          ],
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPN3drdjJpQ1RVSm9KbmhFVEh5V01rT2F1ZUVBbExzUnVvTFQzZy11cHlOS0V6blgybU9semN0WVhGRm54MXE1d1NETFJKdVVJenk1VTlQb0w4MHpuWDRhRTFsaTFPcFRWWkZtVFdUWF9tRDRIN1VKVjE5ckI5ODY0X0pMUFpOTUhJSjZVRmJEV1lqdXhhWDBBeGVKbG90Q29OQ2dLSEFuRkVWVTJRRElSNTA2RUJwLTZwYV8tdVdqT1FjUTZjbmhsTnJZS0JZdzdIMDdnaXBGV3pqRkFwWUxqSFZnRmNEa3JHUWhaNnIyV0l0WjF5ZC1CLW9CcF8xMjc0VnAwQzBnZi1jUW1FTzh1cFk0R3I5dEUzc28tZnozLW4xamF1WWhYWHlNSU4xekNKdWlVMkJlRm9fSE5PaGtyVUVRc3NqOUhpMmMtZ1FSTGcxMHlaTUJBd3FTejlMY0xJS1BRcHRRbzE4dnBrQjlyMGJ4OTI1WnJmd3FZV1o2dG04T3gxbWFBSjdQZDdwYWRHSXd5c1JMQ2d3SzAwMlh2cWdhZ0VJSGx0VVpnVnZkNDYwTEdMbGNEZWtuTUhPcW1lbXRKYUNyQUstakhVNzlPd2lCYlY"
         }
@@ -103,6 +137,11 @@
           "title": "涉收中共資助選里長招攬選民赴陸招待 台灣人民共產黨主席三次更裁遭羈押 - Yahoo新聞",
           "summary": "涉收中共資助選里長招攬選民赴陸招待 台灣人民共產黨主席三次更裁遭羈押 Yahoo新聞",
           "itinerary_tag": "#交流行程",
+          "contact_types": [
+            "一般公開交流",
+            "政治性交流",
+            "涉及司法程序；不代表有罪"
+          ],
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOd0lHc29oZVBMZVFfcS0yeEdaUFRlT09qdm5sRDZBNVZLUXlhTFloRGQwa0hjOEt1bHRFYUpNZkpMT1daYVA3UGU2dGE0WHJxR09CU0VUaFQxanplYW9HeloxX01Jb1FieTFqWWZNaGN2SHZ3T1J6RXZsWlVocTV5czkydVg0ZlNrS09ZUFBDRnNiZFlyZVhSVFdiQ1k2OE1KUGFsVVFiNExsbEVNazZ1ZzAtc000WTc3SGs3ZEVWS1ZyQzBEUG5kX19vOGdLQktkdm85UjJDTkJkV0pWN3dEcEpiazVpeXhHeFpZc19ma3B4ZlpDbkNucFlZY0UwM01TZDJLUjBiRTcyUTY3WWNWWTE2ZTM0ajJJRVlDVS1rX0t6VnhOamQxYjQtb0k5WkFOeUNpejF2dk9TUW51V1NMc3V1VHBTQUh2czl6TjlyM0N4TnRfcDFZR25kazJEbkZkM1BkLUp4OG4zanhkd0xlQV9XU0RuUF9INVNlYmFOMnhEY3lwcXFlRXFIX0wyOTdpM2V0Z0hFejd5c3JZMzVQZjdTZXNKZ0lfSlFaOGdNUTNGUmtkN2l1aURxY1NuNU0xcGVVdmdQVkxETHo2LVNSUkhUVDRvU3FkMDNvNksyUGg"
         }
