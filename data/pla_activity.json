@@ -1,14 +1,34 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T08:56:18Z",
+  "updated_at": "2026-12-03T14:03:08Z",
   "data": [
+    {
+      "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662328",
+      "published_at": "2026-12-03T12:38:14Z",
+      "source": "自由時報",
+      "summary": "針對明年度國防部預算，立法院國防外交委員會已於昨日、今日兩天初審完畢。民進黨立委林楚茵批評，國民黨立委針對無人載具預算，買多嫌多，買少又嫌少；潛艦國造，從原型艦到後續艦還都要刪.…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "台灣政黨與紅色滲透",
+      "fetched_at": "2026-12-03T14:03:08Z",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
       "url": "https://news.pts.org.tw/article/838431",
       "published_at": "2026-12-03T07:00:40Z",
       "source": "公視新聞網",
       "summary": "立法院外交及國防委員會上午繼續審查116年國防總預算，今（3）日聚焦空軍預算，對於我方向美採購4架MQ-9B無人機，空軍表示，已接收2架次，進度超前；至於國民黨立委馬文君批評陸軍…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303694/conversions/DBRs7CCLTVjrVU6ILOGqEU1Wvi099zFR6AY0eQ2H-og_jpg.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
@@ -20,7 +40,8 @@
       "activity_areas": [
         "無人機"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-03T14:03:09Z"
     },
     {
       "title": "7艘共艦6架次共機擾台 國軍嚴密監控",

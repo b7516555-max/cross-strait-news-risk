@@ -1,0 +1,54 @@
+{
+  "status": "success",
+  "updated_at": "2026-12-03T14:03:08Z",
+  "data": [
+    {
+      "id": "evt_ffab5d13addc6d4a",
+      "title": "中國海警侵擾台灣東部海域 美國務院批蓄意脅迫、破壞穩定",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-01T20:38:38Z",
+      "summary": "（中央社記者侯姿瑩華盛頓1日專電）中國海警對台灰色地帶侵擾不斷，美國國務院今天回覆中央社記者提問表示，持續關切中國海警在台灣以東區域的活動，北京行動是蓄意脅迫並破壞穩定，也損及區…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020010.aspx",
+          "published_at": "2026-12-01T20:38:38Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-02T02:16:37Z",
+      "last_updated_at": "2026-12-03T08:43:09Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_110f793ceedd1759",
+      "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-11-09T00:00:00Z",
+      "summary": "今(9)日東北季風增強，海象惡劣，中國海警船再度以編隊方式侵擾金門限制水域，第十二巡防區機先偵獲，立即調派巡防艇前推部署，強勢對應，並將中國海警船全數驅離。 14時50分，中國海…",
+      "sources": [
+        {
+          "name": "海洋委員會海巡署",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
+          "published_at": "2026-11-09T00:00:00Z"
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方公開資料",
+      "attribution_status": "來源有明確記載",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T08:43:07Z",
+      "last_updated_at": "2026-12-03T14:03:25Z",
+      "corrections": []
+    }
+  ]
+}

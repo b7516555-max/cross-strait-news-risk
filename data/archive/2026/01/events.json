@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "month": "2026/01",
+  "data": [
+    {
+      "id": "evt_918c600c2c8de1b4",
+      "title": "海洋委員會海巡署偵防分署全球資訊網-海巡新聞-我國司法公正裁判體現法治價值 海巡署堅定執法守護海纜安全",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-01-09T00:00:00Z",
+      "summary": "海巡署今（8）日表示，有關去（114）年10月7日中國籍「閩O漁60138」號漁船毀壞臺馬第二海纜（TDM2）一案 ，海巡署於去年10月7日22時許接獲中華電信報案稱臺馬第二海纜…",
+      "sources": [
+        {
+          "name": "海洋委員會海巡署",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=10619&mp=9998&xItem=166730",
+          "published_at": "2026-01-09T00:00:00Z"
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方公開資料",
+      "attribution_status": "來源有明確記載",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T14:03:25Z",
+      "last_updated_at": "2026-12-03T14:03:25Z",
+      "corrections": []
+    }
+  ]
+}

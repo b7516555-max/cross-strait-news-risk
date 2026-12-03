@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "description": "公開官方案件／海域事件頁面索引。每輪由爬蟲重新讀取頁面文字與更新時間，來源失敗時沿用先前成功資料。",
+  "records": [
+    {"id":"judicial-2026-natl-115-1","source":"司法院／臺灣高等法院臺南分院","category":"national_security","url":"https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html","enabled":true},
+    {"id":"cga-2026-kinmen-latest","source":"海洋委員會海巡署","category":"maritime","url":"https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469","enabled":true},
+    {"id":"cga-2026-cable-judgment","source":"海洋委員會海巡署","category":"maritime","url":"https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=10619&mp=9998&xItem=166730","enabled":true}
+  ]
+}

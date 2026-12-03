@@ -6,11 +6,13 @@ import concurrent.futures
 import difflib
 import email.utils
 import html
+import hashlib
 import json
 import os
 import re
 import tempfile
 import urllib.parse
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -101,6 +103,15 @@ def parse_date(s):
             d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
             return d.replace(tzinfo=dt.timezone.utc) if d.tzinfo is None else d.astimezone(dt.timezone.utc)
         except Exception: return None
+def extract_event_date(text):
+    """只抽取明載完整年份的日期，不把報導日推定為事件日。"""
+    value=str(text or "")
+    match=re.search(r"(?:事件發生(?:於)?|發生(?:於)?|案發(?:於)?|事發(?:於)?|於)\s*(?:民國\s*)?(\d{3,4})[年/.-](\d{1,2})[月/.-](\d{1,2})日?",value)
+    if not match:return None
+    year,month,day=map(int,match.groups())
+    if year<1911:year+=1911
+    try:return dt.datetime(year,month,day,tzinfo=dt.timezone.utc).isoformat().replace("+00:00","Z")
+    except ValueError:return None
 def local(tag): return tag.split("}")[-1].lower()
 def node_text(n): return re.sub(r"\s+", " ", "".join(n.itertext())).strip() if n is not None else ""
 def child(n, wanted):
@@ -119,21 +130,30 @@ def clean_summary(s):
     return (s[:89].rstrip("，、；： 。") + "…") if len(s) > 90 else s
 
 class MetaParser(HTMLParser):
-    def __init__(self): super().__init__(); self.image=""; self.description=""; self.p=False; self.buf=[]; self.ps=[]
+    def __init__(self): super().__init__(); self.image=""; self.description=""; self.p=False; self.buf=[]; self.ps=[]; self.title=""; self.in_title=False; self.published_at=""
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag.lower()=="meta":
             k=(a.get("property") or a.get("name") or "").lower()
             if k=="og:image": self.image=a.get("content","")
-            if k in ("og:description","description") and not self.description: self.description=a.get("content","")
+            if k=="dc.description" or (k in ("og:description","description") and not self.description): self.description=a.get("content","")
+            if k=="dc.date" or (k in ("article:published_time","datepublished","date") and not self.published_at):self.published_at=a.get("content","")
+        if tag.lower()=="title":self.in_title=True
         if tag.lower()=="p": self.p=True; self.buf=[]
     def handle_data(self,d):
+        if self.in_title:self.title+=d
         if self.p:self.buf.append(d)
     def handle_endtag(self,t):
+        if t.lower()=="title":self.in_title=False
         if t.lower()=="p" and self.p:
             text=" ".join(self.buf).strip()
             if text:self.ps.append(text)
             self.p=False
+
+def source_failure_status(exc):
+    if isinstance(exc,(ET.ParseError,ValueError)):return "parse_failed"
+    if isinstance(exc,urllib.error.HTTPError) and exc.code in (404,410):return "service_stopped"
+    return "connection_failed"
 def page_meta(url):
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
     with urllib.request.urlopen(req,timeout=8) as r:
@@ -216,6 +236,40 @@ def fetch_url(url, timeout=8):
     with urllib.request.urlopen(req,timeout=timeout) as response:
         return response.read(1_500_000).decode("utf-8","replace")
 
+def fetch_official_records():
+    """定期重新讀取明確列入來源設定的司法／海巡公開頁面。"""
+    path=ROOT/"config"/"official_records.json"
+    try:config=json.loads(path.read_text(encoding="utf-8"));records=config.get("records",[])
+    except Exception as exc:
+        SOURCE_HEALTH.append({"source":"官方案件來源設定","url":"","checked_at":stamp(now()),"status":"parse_failed","error":type(exc).__name__});return []
+    output=[]
+    for item in records:
+        if not item.get("enabled",True):continue
+        url=norm_url(item.get("url",""));name=item.get("source","官方來源")
+        try:
+            body=fetch_url(url,timeout=8);parser=MetaParser();parser.feed(body)
+            title=html.unescape(parser.title).strip()
+            if not title:raise ValueError("官方頁面沒有標題")
+            # 官方案件頁面的前段可能先出現導覽或摘要標題；保留完整內文供事件分類，
+            # 並優先用正文摘要，避免只把標題當成案件說明。
+            page_text=" ".join(parser.ps)
+            # 海巡署部分頁面以 Dublin Core meta 提供正文，未使用一般 <p> 段落。
+            description=clean_summary(parser.description)
+            summary=description if len(parser.description)>150 else clean_summary(page_text or parser.description)
+            if not summary:summary=clean_summary("官方公開頁面已更新，請開啟原始資料查閱完整內容與程序狀態。")
+            publication=parse_date(parser.published_at)
+            if not publication:
+                date_match=re.search(r"(?:更新|發布|刊登)日期?\s*[:：]?\s*(\d{4})[/.年-](\d{1,2})[/.月-](\d{1,2})",page_text)
+                if date_match:
+                    try:publication=dt.datetime(*map(int,date_match.groups()),tzinfo=dt.timezone.utc)
+                    except ValueError:publication=None
+            output.append({"title":title,"summary":summary,"url":url,"source":name,"published_at":stamp(publication) if publication else None,"event_date":extract_event_date(page_text),"fetched_at":stamp(now()),"thumbnail_url":parser.image or PLACEHOLDER,"official_record":True,"record_type":item.get("category")})
+            SOURCE_HEALTH.append({"source":name,"url":url,"checked_at":stamp(now()),"status":"success","records":1})
+        except Exception as exc:
+            SOURCE_HEALTH.append({"source":name,"url":url,"checked_at":stamp(now()),"status":source_failure_status(exc),"error":type(exc).__name__})
+            print("Official record unavailable; existing records remain:",name,type(exc).__name__)
+    return output
+
 def extract_claim(text,title):
     plain=re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",text or ""))).strip()
     patterns=(r"(?:網傳說法|網傳|網路流傳|社群流傳|謠言|傳言|網路謠傳)[：:，, ]*([^。！？\n]{8,120})",r"(?:聲稱|宣稱)[：:，, ]*([^。！？\n]{8,100})")
@@ -283,10 +337,10 @@ def fetch_tfc_factchecks(fetcher=None):
             body=get(feed_url)
             feed_rows=parse_feed(body,"台灣事實查核中心","news")
             feed_rows=[row for row in feed_rows if "tfc-taiwan.org.tw" in urllib.parse.urlsplit(row.get("url","" )).hostname.lower()]
-            SOURCE_HEALTH.append({"source":"台灣事實查核中心 RSS","url":feed_url,"checked_at":stamp(now()),"status":"success" if feed_rows else "empty","records":len(feed_rows)})
+            SOURCE_HEALTH.append({"source":"台灣事實查核中心 RSS","url":feed_url,"checked_at":stamp(now()),"status":"success" if feed_rows else "no_new_items","records":len(feed_rows)})
             if feed_rows:break
         except Exception as exc:
-            SOURCE_HEALTH.append({"source":"台灣事實查核中心 RSS","url":feed_url,"checked_at":stamp(now()),"status":"error","error":type(exc).__name__})
+            SOURCE_HEALTH.append({"source":"台灣事實查核中心 RSS","url":feed_url,"checked_at":stamp(now()),"status":source_failure_status(exc),"error":type(exc).__name__})
             print("TFC feed unavailable; trying next source:",type(exc).__name__)
     if feed_rows:
         def article_from_feed(row):
@@ -308,10 +362,10 @@ def fetch_tfc_factchecks(fetcher=None):
             except Exception:return None
         with concurrent.futures.ThreadPoolExecutor(max_workers=min(4,max(1,len(candidates[:12])))) as pool:
             results=[item for item in pool.map(article_from_list,candidates[:12]) if item]
-        SOURCE_HEALTH.append({"source":"台灣事實查核中心官網列表","url":TFC_BASE,"checked_at":stamp(now()),"status":"success" if results else "empty","records":len(results)})
+        SOURCE_HEALTH.append({"source":"台灣事實查核中心官網列表","url":TFC_BASE,"checked_at":stamp(now()),"status":"success" if results else "no_new_items","records":len(results)})
         if results:return merge_factchecks([],results,True),True
     except Exception as exc:
-        SOURCE_HEALTH.append({"source":"台灣事實查核中心官網列表","url":TFC_BASE,"checked_at":stamp(now()),"status":"error","error":type(exc).__name__})
+        SOURCE_HEALTH.append({"source":"台灣事實查核中心官網列表","url":TFC_BASE,"checked_at":stamp(now()),"status":source_failure_status(exc),"error":type(exc).__name__})
         print("TFC list unavailable; preserving existing records:",type(exc).__name__,str(exc)[:160])
     return [],False
 
@@ -329,8 +383,14 @@ def fetch_all():
             try:
                 req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
                 with urllib.request.urlopen(req,timeout=SOURCE_TIMEOUTS.get(source,8)) as response:
-                    rows=parse_feed(response.read(),source,kind)
+                    body=response.read()
+                    rows=parse_feed(body,source,kind)
                     return source,url,rows,True,None
+            except ET.ParseError as exc:
+                return source,url,[],False,"parse_failed"
+            except urllib.error.HTTPError as exc:
+                if exc.code in (404,410): return source,url,[],False,"service_stopped"
+                last_error=exc
             except Exception as exc:
                 last_error=exc
                 if attempt<2:
@@ -343,7 +403,8 @@ def fetch_all():
         for _source,url,rows,ok,error in pool.map(fetch_source,sources):
             records.extend(rows)
             successful+=int(ok)
-            SOURCE_HEALTH.append({"source":_source,"url":url,"checked_at":stamp(now()),"status":("success" if rows else "empty") if ok else "error","records":len(rows),**({"error":error} if error else {})})
+            status=("success" if rows else "no_new_items") if ok else (error if error in ("parse_failed","service_stopped") else "connection_failed")
+            SOURCE_HEALTH.append({"source":_source,"url":url,"checked_at":stamp(now()),"status":status,"records":len(rows),**({"error":error} if error else {})})
     return records,successful
 
 def classify(text):
@@ -400,6 +461,37 @@ def archive_expired_news(rows):
             if url:by[url]=item
         archived=sorted(by.values(),key=lambda item:parse_date(item.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
         atomic_json(path,{"status":"success","month":month,"data":archived})
+    update_archive_index()
+
+def update_archive_index():
+    """分開列出新聞與事件封存月份，前端只請求實際存在的檔案。"""
+    archive_root=ROOT/"data"/"archive"
+    news_months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/news.json")})
+    event_months=sorted({f"{p.parent.parent.name}/{p.parent.name}" for p in archive_root.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/events.json")})
+    months=sorted(set(news_months+event_months))
+    atomic_json(archive_root/"index.json",{"status":"success","updated_at":stamp(now()),"months":months,"news_months":news_months,"event_months":event_months})
+
+def archive_expired_events(rows):
+    """將統一事件超過首頁保留期的部分封存，供歷史搜尋使用。"""
+    cutoff=now()-MAX_AGE;grouped={}
+    for row in rows or []:
+        if not isinstance(row,dict) or "menu-none" in str(row.get("summary","")) or "常用關鍵字搜尋" in str(row.get("summary","")):continue
+        published=parse_date(row.get("event_date")) or parse_date(row.get("published_at"))
+        if not published or published>=cutoff:continue
+        grouped.setdefault(published.strftime("%Y/%m"),[]).append(row)
+    for month,items in grouped.items():
+        year,mon=month.split("/");path=ROOT/"data"/"archive"/year/mon/"events.json"
+        try:existing=json.loads(path.read_text(encoding="utf-8")).get("data",[])
+        except Exception:existing=[]
+        merged=[]
+        for item in existing+items:
+            prior=next((x for x in merged if same_public_event(x,item)),None)
+            if prior:
+                prior.update(item)
+            else:merged.append(dict(item))
+        merged.sort(key=lambda item:parse_date(item.get("event_date") or item.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+        atomic_json(path,{"status":"success","month":month,"data":merged})
+    update_archive_index()
 def party_label(text):
     for name,label in (("國民黨","#國民黨"),("中國國民黨","#國民黨"),("民眾黨","#民眾黨"),("台灣民眾黨","#民眾黨"),("民進黨","#民進黨"),("民主進步黨","#民進黨")):
         if name in text:return label
@@ -408,6 +500,18 @@ def visit_label(text):
     for key,label in (("海峽論壇","#論壇交流"),("雙城論壇","#論壇交流"),("論壇","#論壇交流"),("會見","#官方會見"),("會面","#官方會見"),("會晤","#官方會見"),("拜會","#官方會見"),("接見","#官方會見"),("國台辦","#官方會見"),("參訪","#地方參訪"),("地方","#地方參訪")):
         if key in text:return label
     return "#交流行程"
+def visit_contact_types(text):
+    """只依報導明載內容加標籤；標籤不是滲透或忠誠度結論。"""
+    labels=["一般公開交流"]
+    if any(term in text for term in ("政黨交流","政黨訪問","黨主席","立委團","議員團","政治人物","政黨代表")):
+        labels.append("政治性交流")
+    if any(term in text for term in ("國台辦","中共中央統戰部","統戰部","海峽兩岸關係協會")):
+        labels.append("涉及公開確認統戰職能組織")
+    if any(term in text for term in ("陸委會提醒","陸委會警示","國安局指出","主管機關表示疑慮","主管機關示警")):
+        labels.append("主管機關公開指出疑慮")
+    if any(term in text for term in ("起訴","偵辦","偵查","羈押","交保","判決","不起訴","無罪")):
+        labels.append("涉及司法程序；不代表有罪")
+    return labels
 def make_special(records):
     pla=[]; politicians=[]; cyber=[]
     party_words={
@@ -440,7 +544,7 @@ def make_special(records):
             if not tags and any(w in text for w in ("無黨籍","里長","村里長","宗教交流","宮廟","同鄉會","縣市議員")):
                 tags=["無黨籍／地方團體／未能判定"]
             if tags:
-                x["party_tags"]=tags;x["party_tag"]="#"+tags[0];x["itinerary_tag"]=visit_label(text);politicians.append(x)
+                x["party_tags"]=tags;x["party_tag"]="#"+tags[0];x["itinerary_tag"]=visit_label(text);x["contact_types"]=visit_contact_types(text);politicians.append(x)
         if any(w in text for w in CYBER):
             cyber_type="網路資安攻擊" if any(w in text for w in ("駭客","網路攻擊","DDoS","資安威脅","入侵")) else "認知作戰與錯假訊息"
             x["risk_type"]=cyber_type;cyber.append(x)
@@ -452,7 +556,15 @@ def party_counts(visits):
     for party in labels:
         matching=[x for x in visits if party in x.get("party_tags",[])]
         matching.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
-        events=[{"date":x.get("published_at"),"title":x.get("title"),"summary":x.get("summary"),"itinerary_tag":x.get("itinerary_tag"),"source":x.get("source"),"url":x.get("url")} for x in matching[:5]]
+        deduped=[];seen_urls=set()
+        for item in matching:
+            url=norm_url(item.get("url",""))
+            if url and url in seen_urls:continue
+            if any(title_similarity(item.get("title"),prior.get("title"))>=0.76 for prior in deduped):continue
+            if url:seen_urls.add(url)
+            deduped.append(item)
+        matching=deduped
+        events=[{"date":x.get("published_at"),"title":x.get("title"),"summary":x.get("summary"),"itinerary_tag":x.get("itinerary_tag"),"contact_types":x.get("contact_types") or visit_contact_types(x.get("title","")+" "+x.get("summary","")),"source":x.get("source"),"url":x.get("url")} for x in matching[:5]]
         result.append({"party":party,"count":len(matching),"events":events})
     return sorted(result,key=lambda item:(-item["count"],item["party"]))
 
@@ -497,6 +609,7 @@ def write_data(name,rows,updated):
     if not isinstance(rows,list):raise ValueError("Expected a list for "+name)
     valid=[row for row in (rows or []) if isinstance(row,dict)]
     if rows and len(valid)!=len(rows):raise ValueError("Invalid row schema for "+name)
+    validate_data_rows(name,valid)
     if p.exists():
         try:
             previous_payload=json.loads(p.read_text(encoding="utf-8"))
@@ -511,6 +624,123 @@ def write_data(name,rows,updated):
             print("Existing data file is invalid; retaining it:",name,type(exc).__name__)
             return
     atomic_json(p,{"status":"success","updated_at":updated,"data":valid})
+
+def validate_data_rows(name, rows):
+    """依資料集欄位驗證；空陣列由 write_data 的舊資料保護處理。"""
+    required={
+        "news.json":("title","url","published_at","category"),
+        "pla_activity.json":("title","url","published_at","indicators"),
+        "politicians_visit.json":("title","url","published_at","party_tags"),
+        "cyber_cognitive.json":("title","url","published_at","risk_type"),
+        "factcheck.json":("title","url","published_at","verdict","source"),
+        "politician_ranking.json":("name","party","contact_count","risk_index"),
+        "national_security.json":("id","title","category","sources","evidence_level","verification_status","judicial_status"),
+        "maritime.json":("id","title","category","sources","evidence_level","verification_status","attribution_status"),
+        "events.json":("id","title","category","sources","evidence_level","verification_status","attribution_status"),
+    }.get(name)
+    if not required:return
+    for index,row in enumerate(rows):
+        missing=[key for key in required if key not in row]
+        if missing:raise ValueError(f"{name}[{index}] missing fields: {', '.join(missing)}")
+        if "sources" in required and not isinstance(row.get("sources"),list):raise ValueError(f"{name}[{index}].sources must be an array")
+        if name in ("events.json","national_security.json","maritime.json"):
+            if row.get("category") not in ("軍事動態","國安案件","海域安全","資安事件","經濟措施","兩岸交流","事實查核"):raise ValueError(f"{name}[{index}].category is invalid")
+            if row.get("evidence_level") not in ("A","B","C","D"):raise ValueError(f"{name}[{index}].evidence_level is invalid")
+            for source in row["sources"]:
+                if not isinstance(source,dict) or not source.get("name") or not norm_url(source.get("url","")):raise ValueError(f"{name}[{index}] has an invalid source")
+
+def build_unified_events(rows):
+    """將已收錄公開報導轉為事件資料；按標題相似度合併來源，不推定未證實歸因。"""
+    national_terms=("共諜","國安法","反滲透法","國家安全法","間諜","涉犯國安","國安案件")
+    case_terms=("偵辦","偵查","調查","起訴","判決","求刑","交保","羈押","搜索","審理","定讞","不起訴","無罪")
+    maritime_terms=("海警","海巡","海底電纜","海纜","海域侵擾","海上民兵","金門海域","馬祖海域","漁船越界")
+    groups=[]
+    for row in rows:
+        title=str(row.get("title") or "");summary=str(row.get("summary") or "");text=title+" "+summary
+        category=""
+        if row.get("record_type")=="national_security" or (any(term in text for term in national_terms) and any(term in text for term in case_terms)):category="國安案件"
+        elif any(term in text for term in maritime_terms):category="海域安全"
+        else:
+            category=next((key for key,terms in (("軍事動態",PLA),("資安事件",CYBER),("事實查核",FACTCHECK_TERMS),("兩岸交流",VISIT),("經濟措施",("制裁","經濟措施","貿易限制","惠台政策"))) if any(t.lower() in text.lower() for t in terms)),"")
+        if not category:continue
+        url=norm_url(row.get("url") or "")
+        if not url:continue
+        host=(urllib.parse.urlsplit(url).hostname or "").lower()
+        official=any(domain in host for domain in ("judicial.gov.tw","mjib.gov.tw","cga.gov.tw","mnd.gov.tw","nsb.gov.tw","moj.gov.tw","prosecutors.gov.tw"))
+        evidence="A" if official else ("B" if row.get("independent_sources",0)>=2 else "C")
+        verification="官方公開資料" if official else "單一公開來源，待交叉查證"
+        attribution="未確認" if category=="海域安全" and not official else ("來源有明確記載" if official else "未確認")
+        judicial="未提供";low=text.lower()
+        if category=="國安案件":
+            if row.get("official_record") and "國訴" in text and "宣示判決" in text:judicial="判決（官方公告載明得上訴；審級依原文）"
+            elif "不起訴" in text:judicial="不起訴"
+            elif "無罪" in text:judicial="無罪"
+            elif "判決確定" in text or "定讞" in text:judicial="判決確定"
+            elif "最高法院" in text and "撤銷" in text:judicial="最高法院撤銷發回更審"
+            elif "最高法院" in text and "判決" in text:judicial="第三審判決"
+            elif ("高等法院" in text or "高等法院" in text) and "判決" in text:judicial="第二審判決"
+            elif ("地方法院" in text or "地院" in text) and "判決" in text:judicial="第一審判決"
+            elif "二審" in text or "高等法院" in text:judicial="第二審程序"
+            elif "判決" in text:judicial="審判程序（裁判層級未明）"
+            elif "起訴" in text or "求刑" in text:judicial="已起訴（仍待法院審理／裁判）"
+            elif "交保" in text or "羈押" in text:judicial="偵查或審判程序中（交保／羈押非有罪判決）"
+            elif "偵辦" in text or "偵查" in text or "搜索" in text:judicial="偵查中"
+        date=row.get("event_date") or extract_event_date(text)
+        if date and not parse_date(date):date=None
+        date_key=(parse_date(date) or parse_date(row.get("published_at")) or now()).strftime("%Y-%m-%d")
+        event={"id":"evt_"+hashlib.sha256((category+"|"+title_key(title)+"|"+date_key).encode("utf-8")).hexdigest()[:16],"title":title,"category":category,"subcategory":row.get("risk_type") or row.get("itinerary_tag") or "","event_date":date,"published_at":row.get("published_at"),"summary":clean_summary(summary) or title,"sources":[{"name":row.get("source") or "來源未提供","url":url,"published_at":row.get("published_at")}],"evidence_level":evidence,"verification_status":verification,"attribution_status":attribution,"judicial_status":judicial,"related_event_ids":[],"first_seen_at":row.get("fetched_at") or stamp(now()),"last_updated_at":stamp(now()),"corrections":[]}
+        prior=next((e for e in groups if same_public_event(e,event)),None)
+        if prior:
+            if url not in [s["url"] for s in prior["sources"]]:prior["sources"].append(event["sources"][0])
+            if evidence=="A":prior["evidence_level"]="A";prior["verification_status"]="官方公開資料"
+            if event["judicial_status"]!="未提供":prior["judicial_status"]=event["judicial_status"]
+            prior["last_updated_at"]=stamp(now())
+        else:groups.append(event)
+    groups.sort(key=lambda e:parse_date(e.get("event_date") or e.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    return groups[:MAX_ITEMS]
+
+def same_public_event(left,right):
+    if left.get("id") and left.get("id")==right.get("id"):return True
+    left_urls={norm_url(x.get("url","")) for x in left.get("sources",[]) if isinstance(x,dict)}
+    right_urls={norm_url(x.get("url","")) for x in right.get("sources",[]) if isinstance(x,dict)}
+    if left_urls.intersection(right_urls):return True
+    case_pattern=r"\d{3,4}\s*年度\s*[\w\u3400-\u9fff]*\s*字\s*第?\s*\d+\s*號"
+    a=re.search(case_pattern,left.get("title","")+" "+left.get("summary",""));b=re.search(case_pattern,right.get("title","")+" "+right.get("summary",""))
+    if a or b:return bool(a and b and re.sub(r"\s+","",a.group())==re.sub(r"\s+","",b.group()))
+    if left.get("category")!=right.get("category") or title_similarity(left.get("title"),right.get("title"))<0.84:return False
+    a_date=parse_date(left.get("published_at"));b_date=parse_date(right.get("published_at"))
+    return bool(a_date and b_date and abs((a_date-b_date).total_seconds())<=5*86400)
+
+def merge_event_records(old,new):
+    """依事件識別及標題相似度跨媒體合併，保留首次收錄與更正紀錄。"""
+    merged=[]
+    for item in old or []:
+        if not isinstance(item,dict) or "menu-none" in str(item.get("summary","")) or "常用關鍵字搜尋" in str(item.get("summary","")):continue
+        prior=next((x for x in merged if same_public_event(x,item)),None)
+        if not prior:
+            merged.append(dict(item));continue
+        prior_sources=prior.get("sources",[]);urls={norm_url(x.get("url","")) for x in prior_sources if isinstance(x,dict)}
+        for source in item.get("sources",[]):
+            url=norm_url(source.get("url","")) if isinstance(source,dict) else ""
+            if url and url not in urls:prior_sources.append(source);urls.add(url)
+        old_time=parse_date(prior.get("last_updated_at"));item_time=parse_date(item.get("last_updated_at"))
+        if item_time and (not old_time or item_time>old_time):
+            prior.update({k:v for k,v in item.items() if k not in ("sources","first_seen_at","corrections")})
+        prior["sources"]=prior_sources
+        prior["first_seen_at"]=min(filter(None,[prior.get("first_seen_at"),item.get("first_seen_at")]),key=lambda x:parse_date(x) or dt.datetime.max.replace(tzinfo=dt.timezone.utc),default=None)
+    for item in new or []:
+        prior=next((x for x in merged if same_public_event(x,item)),None)
+        if not prior:
+            merged.append(item);continue
+        prior_sources=prior.get("sources",[]);urls={x.get("url") for x in prior_sources}
+        for source in item.get("sources",[]):
+            if source.get("url") not in urls:prior_sources.append(source);urls.add(source.get("url"))
+        prior.update({k:v for k,v in item.items() if k not in ("sources","first_seen_at","corrections") and v not in (None,"")})
+        prior["sources"]=prior_sources;prior.setdefault("first_seen_at",item.get("first_seen_at"));prior.setdefault("corrections",[])
+    cutoff=now()-MAX_AGE
+    merged=[x for x in merged if (parse_date(x.get("published_at")) or parse_date(x.get("first_seen_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc))>=cutoff]
+    merged.sort(key=lambda x:parse_date(x.get("event_date") or x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    return merged[:MAX_ITEMS]
 def esc(s):return html.escape(str(s or ""),quote=True)
 def title_key(value):
     value=html.unescape(str(value or "")).lower()
@@ -742,7 +972,8 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     else:s=re.sub(r'<script id="generated-jsonld" type="application/ld\+json">.*?</script>',ld,s,count=1,flags=re.S)
     p.write_text(s,encoding="utf-8")
 def update_sitemap(updated):
-    (ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'+BASE+'</loc><lastmod>'+updated+'</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url></urlset>\n',encoding="utf-8")
+    extra=BASE+"transparency.html"
+    (ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'+BASE+'</loc><lastmod>'+updated+'</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url><url><loc>'+extra+'</loc><lastmod>'+updated+'</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url></urlset>\n',encoding="utf-8")
 
 def main():
     new,successful=fetch_all();updated=stamp(now())
@@ -764,8 +995,16 @@ def main():
     ranking=build_politician_ranking(visits)
     write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
     write_data("factcheck.json",factchecks,updated);write_data("politician_ranking.json",ranking,updated)
-    source_status={"status":"success","updated_at":updated,"summary":{"checked":len(SOURCE_HEALTH),"success":sum(1 for row in SOURCE_HEALTH if row.get("status")=="success"),"empty":sum(1 for row in SOURCE_HEALTH if row.get("status")=="empty"),"error":sum(1 for row in SOURCE_HEALTH if row.get("status")=="error")},"data":SOURCE_HEALTH}
+    official=fetch_official_records()
+    previous_events=load_json("events.json");fresh_events=build_unified_events(combined+official)
+    archive_expired_events(previous_events+fresh_events)
+    unified=merge_event_records(previous_events,fresh_events)
+    national=merge_event_records(load_json("national_security.json"),[row for row in unified if row["category"]=="國安案件"])
+    maritime=merge_event_records(load_json("maritime.json"),[row for row in unified if row["category"]=="海域安全"])
+    write_data("events.json",unified,updated);write_data("national_security.json",national,updated);write_data("maritime.json",maritime,updated)
+    counts={status:sum(1 for row in SOURCE_HEALTH if row.get("status")==status) for status in ("success","no_new_items","connection_failed","parse_failed","service_stopped")}
+    source_status={"status":"success" if counts["success"] else ("not_yet_fetched" if not SOURCE_HEALTH else "partial_failure"),"updated_at":updated,"summary":{"checked":len(SOURCE_HEALTH),**counts,"error":counts["connection_failed"]+counts["parse_failed"]+counts["service_stopped"]},"data":SOURCE_HEALTH}
     atomic_json(ROOT/"data"/"source_health.json",source_status)
     render_site(combined,pla,visits,cyber,factchecks,ranking,updated);update_sitemap(updated)
-    print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking))
+    print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking),"national security:",len(national),"maritime:",len(maritime),"events:",len(unified))
 if __name__=="__main__":main()

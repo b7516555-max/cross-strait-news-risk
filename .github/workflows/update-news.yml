@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main, 'phase2/**']
+    paths:
+      - 'scripts/fetch_all.py'
+      - 'config/**'
+      - '.github/workflows/update-news.yml'
 
 concurrency:
   group: public-news-update-${{ github.ref }}
@@ -20,7 +26,7 @@ jobs:
       - name: 取得專案
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - name: 設定 Python
         uses: actions/setup-python@v5
         with:
@@ -33,11 +39,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # 納入新增的來源健康狀態與依年月封存資料，避免產生後遺漏提交。
           git add data/ index.html sitemap.xml
           if git diff --cached --quiet; then
             echo "資料未變更，略過提交。"
           else
             git commit -m "chore: refresh public news and SEO prerender"
-            git push origin HEAD:main
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
