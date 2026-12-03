@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T09:10:25Z",
+  "updated_at": "2026-12-03T14:03:08Z",
   "data": [
     {
       "id": "evt_bc3c700a106aae71",
@@ -23,7 +23,7 @@
       "judicial_status": "判決（官方公告載明得上訴；審級依原文）",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
+      "last_updated_at": "2026-12-03T14:03:25Z",
       "corrections": []
     }
   ]
