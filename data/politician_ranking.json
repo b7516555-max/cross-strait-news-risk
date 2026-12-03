@@ -1,5 +1,119 @@
 {
   "status": "success",
-  "updated_at": "",
-  "data": []
+  "updated_at": "2026-12-03T06:38:33Z",
+  "data": [
+    {
+      "name": "陳玉珍",
+      "party": "中國國民黨",
+      "photo_url": "",
+      "contact_count": 28,
+      "recent_contacts": [
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "date": "2026-12-03T06:18:19Z",
+          "itinerary_tag": "#官方會見",
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
+        },
+        {
+          "title": "陳玉珍選後急赴中見宋濤 梁文傑驚訝：提醒未來交流時要顧中華民國利益 - Yahoo新聞",
+          "date": "2026-12-03T05:01:42Z",
+          "itinerary_tag": "#交流行程",
+          "source": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOXzJ3UVRZODVDaWFpWm1LaUJ6ZXdRQXFwMHViM3JXTmN0ZWNmeDNROE8zMFlSRDlBSFQ3ejY1UXQtNFZOaDN2elNDV0hVV25lbkFBWnlQa2s2QXRJVzJXM0tVY3V1dDQwVjJhM3YyS3FQYjFQMlRqYlpWWHJHZm9hcGNfY0U3SW0xX0dnQjFlVjl1eVNTX2NPQjVCWmdNWnpibXFyZ3Njb21iQThQRUVTRUFaeGE0RUxCdjI1eWRFNHhVVlVPbXdNVEkyLUFXclY2eGpwSExlN2h3Z2tEV19vWE1OWXA0MEFKYmxwRHNDSGk4LWpUcWctRGFsTGlKcFp1RHZESnZ3em5oMks0VmdZV1JUdnl3R0ZWcGx3dm80V3RHa2h4ZEU5ekl0T3BYVEp5bzEyV1FjaHpfVFh6T2RxTXhEdVdQNUppY0h0dTdYNkh0dm9udlViR0ZfTHRqRFo2ZExnb2E1WDhaYjdFdmJmbElBdnRxcHFTTXJ4X3JWNEJhWXk5dU5MVXVkTzFJdE8wdGZldWEycDUtYWxBMEVfLXc5Zjk4cGJFV1pnQU84bTdhcmlhTGpaOG81aDRRUmh1SnByVC11SlJPZw"
+        },
+        {
+          "title": "陳玉珍赴中見宋濤 梁文傑喊：立場要站穩 - 鏡週刊Mirror Media",
+          "date": "2026-12-03T04:03:00Z",
+          "itinerary_tag": "#交流行程",
+          "source": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yT2ZMc1JXN1lXNHFLN3VQaXJnVEpjbVBUd2EwNGQ4eVFxUDRfRG15NG4xOU1ablJBcDNVTDFXZVFRb01pUk1YVEdSTVdTSDJfb3VWcFBNTHdSRjhf"
+        }
+      ],
+      "risk_index": 100,
+      "risk_level": "高",
+      "index_basis": [
+        "接觸次數：28 則 × 10 分（上限 50，得 50 分）",
+        "國台辦／官方層級會見：是，+20 分",
+        "具公職或政黨高層身分：是，+30 分"
+      ],
+      "rank": 1
+    },
+    {
+      "name": "蔣萬安",
+      "party": "中國國民黨",
+      "photo_url": "",
+      "contact_count": 2,
+      "recent_contacts": [
+        {
+          "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
+          "date": "2026-12-03T06:05:13Z",
+          "itinerary_tag": "#論壇交流",
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784"
+        },
+        {
+          "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
+          "date": "2026-12-03T02:20:54Z",
+          "itinerary_tag": "#論壇交流",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx"
+        }
+      ],
+      "risk_index": 70,
+      "risk_level": "高",
+      "index_basis": [
+        "接觸次數：2 則 × 10 分（上限 50，得 20 分）",
+        "國台辦／官方層級會見：是，+20 分",
+        "具公職或政黨高層身分：是，+30 分"
+      ],
+      "rank": 2
+    },
+    {
+      "name": "張榮恭",
+      "party": "中國國民黨",
+      "photo_url": "",
+      "contact_count": 1,
+      "recent_contacts": [
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "date": "2026-12-01T09:22:16Z",
+          "itinerary_tag": "#官方會見",
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx"
+        }
+      ],
+      "risk_index": 60,
+      "risk_level": "中",
+      "index_basis": [
+        "接觸次數：1 則 × 10 分（上限 50，得 10 分）",
+        "國台辦／官方層級會見：是，+20 分",
+        "具公職或政黨高層身分：是，+30 分"
+      ],
+      "rank": 3
+    },
+    {
+      "name": "鄭麗文",
+      "party": "中國國民黨",
+      "photo_url": "",
+      "contact_count": 1,
+      "recent_contacts": [
+        {
+          "title": "趙少康喊鄭麗文檢討路線！周軒揭陳玉珍選後赴中：國民黨已積重難返 | 自由電子報 - LINE TODAY",
+          "date": "2026-12-03T02:56:44Z",
+          "itinerary_tag": "#交流行程",
+          "source": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOaER1N1BkRlBwa3JBVmhBUmdSeV9nRFlJOTdBalZ3SzNTSVJFUTBsdEo2SEROQTFNMGw4RHRBOGR6WmxNSWRxYzhJOUdkMWhBam5YZ2xB"
+        }
+      ],
+      "risk_index": 40,
+      "risk_level": "中",
+      "index_basis": [
+        "接觸次數：1 則 × 10 分（上限 50，得 10 分）",
+        "國台辦／官方層級會見：否，+0 分",
+        "具公職或政黨高層身分：是，+30 分"
+      ],
+      "rank": 4
+    }
+  ]
 }
