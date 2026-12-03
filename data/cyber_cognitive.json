@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T08:52:39Z",
+  "updated_at": "2026-12-03T08:56:34Z",
   "data": [
     {
       "title": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 - 太報 TaiSounds",
@@ -12,7 +12,8 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "地方選舉落幕 內政部：移送312賄選案、227賭盤案、9案境外勢力介選",
@@ -20,11 +21,12 @@
       "published_at": "2026-12-03T08:41:33Z",
       "source": "自由時報",
       "summary": "內政部今（3日）部務會報，安排警政署及民政司報告本次地方民選公職人員選舉境外勢力介選、賄選查察情形，與選政精進方向。本次選舉期間，全國警察機關共移送賄選案件312件、1712人.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662025_2_1.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "資安威脅堪比二戰前夕 英國監管首長籲提防金融癱瘓 - 商傳媒",
@@ -37,7 +39,7 @@
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:42:55Z",
       "risk_type": "網路資安攻擊",
-      "last_enriched_at": "2026-12-03T08:52:39Z"
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 - Yahoo新聞",
@@ -49,7 +51,8 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "認知作戰與錯假訊息"
+      "risk_type": "認知作戰與錯假訊息",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "可疑廣告是誰買的？Google官方教6招防詐 政治廣告專區也能查",
@@ -88,7 +91,7 @@
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
       "risk_type": "網路資安攻擊",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "記者編輯部| 【梅花專論】九合一選舉後應嚴查境外勢力介選及選務行政公正性 - 梅花新聞網",
@@ -101,7 +104,7 @@
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
       "risk_type": "認知作戰與錯假訊息",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 - iThome",

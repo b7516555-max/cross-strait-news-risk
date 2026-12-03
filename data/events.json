@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T08:52:39Z",
+  "updated_at": "2026-12-03T08:56:34Z",
   "data": [
     {
       "id": "evt_4e6562d3e2f7fee4",
@@ -23,7 +23,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:39Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -47,7 +47,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:39Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -71,7 +71,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -92,6 +92,11 @@
           "name": "DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjdsOTd5Sk9oZFh0bFVZR3RCNmRXQUlwYkJOT2JEdTlUT2VIYUVNV2xpcUdJbXBFZ1paamI3aTQ0MTgxQmoxcHlUeGNaTm9GSzBNYjBCZHdmVjNHLWRKTWJKaTRSTzhKZEJrLWk2VmdsOGpOMTM3aWdHUW1OSXVlM050ZG16MjVkQXdfYzFLaG52RzVOYXFEbA",
           "published_at": "2026-12-03T08:27:00Z"
+        },
+        {
+          "name": "DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT1VScU45YkNiUVJOSUdmWW5qb1NQUlBWXzczMldvVDMxT3NOR2FMYkRIa0RxNmFlOGNZeHE0OV8wc296b29vcWdFa1JKNkNxbkE1dVl1UkFRdGtVNUZxVWphSE5oYkUtSFBz",
+          "published_at": "2026-12-03T08:27:00Z"
         }
       ],
       "evidence_level": "C",
@@ -100,7 +105,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -124,7 +129,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:39Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -148,7 +153,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -172,7 +177,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -196,7 +201,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -220,7 +225,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -244,7 +249,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -268,7 +273,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -292,7 +297,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -316,7 +321,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -340,7 +345,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -364,7 +369,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -388,7 +393,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -412,7 +417,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -436,7 +441,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -460,7 +465,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -489,7 +494,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -513,7 +518,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -537,7 +542,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -561,7 +566,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -585,7 +590,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -609,7 +614,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -633,7 +638,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -657,7 +662,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -681,7 +686,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -705,7 +710,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -729,7 +734,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -753,7 +758,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -777,7 +782,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -801,7 +806,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -825,7 +830,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -849,7 +854,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -873,7 +878,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -897,7 +902,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -921,7 +926,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -945,7 +950,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -969,7 +974,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -998,7 +1003,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1022,7 +1027,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1046,7 +1051,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1070,7 +1075,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1094,7 +1099,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1118,7 +1123,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1142,7 +1147,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1166,7 +1171,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1190,7 +1195,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1214,7 +1219,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1243,7 +1248,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1267,7 +1272,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1291,7 +1296,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1315,7 +1320,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1339,7 +1344,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1363,7 +1368,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1387,7 +1392,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1411,7 +1416,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1435,7 +1440,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1459,7 +1464,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1483,7 +1488,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1507,7 +1512,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1531,7 +1536,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1555,7 +1560,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1579,7 +1584,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1603,7 +1608,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1627,7 +1632,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1651,7 +1656,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1680,7 +1685,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1714,7 +1719,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1738,7 +1743,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1762,7 +1767,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1791,7 +1796,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1815,7 +1820,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1839,7 +1844,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1863,7 +1868,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1887,7 +1892,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1916,7 +1921,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1940,7 +1945,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1964,7 +1969,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -1988,7 +1993,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2012,7 +2017,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2036,7 +2041,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2060,7 +2065,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2084,7 +2089,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2108,7 +2113,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2132,7 +2137,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2156,7 +2161,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2180,7 +2185,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2204,7 +2209,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2228,7 +2233,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2252,7 +2257,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2276,7 +2281,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2300,7 +2305,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2324,7 +2329,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2348,7 +2353,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2372,7 +2377,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2396,7 +2401,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2420,7 +2425,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2444,7 +2449,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2468,7 +2473,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2492,7 +2497,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2516,7 +2521,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2540,7 +2545,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2564,7 +2569,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2588,7 +2593,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {
@@ -2876,7 +2881,31 @@
       "judicial_status": "判決（官方公告載明得上訴；審級依原文）",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-03T08:52:50Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_110f793ceedd1759",
+      "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-11-09T00:00:00Z",
+      "summary": "今(9)日東北季風增強，海象惡劣，中國海警船再度以編隊方式侵擾金門限制水域，第十二巡防區機先偵獲，立即調派巡防艇前推部署，強勢對應，並將中國海警船全數驅離。 14時50分，中國海…",
+      "sources": [
+        {
+          "name": "海洋委員會海巡署",
+          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
+          "published_at": "2026-11-09T00:00:00Z"
+        }
+      ],
+      "evidence_level": "A",
+      "verification_status": "官方公開資料",
+      "attribution_status": "來源有明確記載",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T08:56:48Z",
+      "last_updated_at": "2026-12-03T08:56:49Z",
       "corrections": []
     },
     {

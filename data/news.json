@@ -1,17 +1,29 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T08:52:39Z",
+  "updated_at": "2026-12-03T08:56:34Z",
   "data": [
+    {
+      "title": "外資買超363億前10大揭曉！友達買1.96萬張僅排第2 第1竟是「它」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5662082",
+      "published_at": "2026-12-03T08:49:44Z",
+      "source": "自由時報",
+      "summary": "〔財經頻道／綜合報導〕台股週四（3日）在台光電、台達電等熱門電子股領逾1600家上市櫃同樂下，指數終場漲791點，收42043點，外資由賣轉買，買超363.21億元，而擁有逾39…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-03T08:56:34Z"
+    },
     {
       "title": "留學生變失聯移工「工頭」！越男落網打給女友淚崩：回去馬上結婚",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5662040",
       "published_at": "2026-12-03T08:48:55Z",
       "source": "自由時報",
       "summary": "從留學生變失聯移工「工頭」，一個下意識關車窗的動作，讓越南籍高姓男子4年半的滯台生活畫下句點。高男因經濟壓力輟學後非法打工，近期落網時竟淚崩打電話給女友，哭喊：「回去越南，我們.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662040_2_1.jpg",
       "media_type": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "否認亂爆民進黨介選！侯漢廷拉2名嘴背書 想傳陳智菡作證「柯文哲被抹紅」 - 太報 TaiSounds",
@@ -23,6 +35,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -31,10 +44,11 @@
       "published_at": "2026-12-03T08:41:33Z",
       "source": "自由時報",
       "summary": "內政部今（3日）部務會報，安排警政署及民政司報告本次地方民選公職人員選舉境外勢力介選、賄選查察情形，與選政精進方向。本次選舉期間，全國警察機關共移送賄選案件312件、1712人.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662025_2_1.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -43,10 +57,11 @@
       "published_at": "2026-12-03T08:40:32Z",
       "source": "自由時報",
       "summary": "立法院司法法制委員會今（3日）審查「犯罪被害人保護協會」與「台灣更生保護會」116年度預算。國民黨立委翁曉玲說，更保會期末淨值近16.9億元，2027年度仍編列2.55億元政府.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpQfKErM.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "關注核電公投 李四川質疑：卓榮泰要的最高共識是什麼？",
@@ -54,10 +69,11 @@
       "published_at": "2026-12-03T08:40:24Z",
       "source": "自由時報",
       "summary": "國民黨籍新北市準市長李四川今（3）日謝票行程中受訪，被問及行政院長卓榮泰針對廢除非核家園公投主張有待更高的社會共識，李四川說，共識本身除公投以外，法治應該是最高共識，他也不曉得.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661993_1_1.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "資安威脅堪比二戰前夕 英國監管首長籲提防金融癱瘓 - 商傳媒",
@@ -69,7 +85,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:42:55Z",
-      "last_enriched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "risk_type": "網路資安攻擊"
     },
     {
@@ -81,8 +97,7 @@
       "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/phpqUaOue.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:42:55Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "fetched_at": "2026-12-03T08:42:55Z"
     },
     {
       "title": "外資買超363億也救不了！鎖定「這檔」金融股 狂砍4.91萬張霸榜",
@@ -93,8 +108,7 @@
       "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/phpSL8smZ.jpg",
       "media_type": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:42:55Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "fetched_at": "2026-12-03T08:42:55Z"
     },
     {
       "title": "李四川談小內閣：還沒問張溫德意見 藍白合作人才不設限",
@@ -150,7 +164,19 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:52:39Z"
+      "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z"
+    },
+    {
+      "title": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT1VScU45YkNiUVJOSUdmWW5qb1NQUlBWXzczMldvVDMxT3NOR2FMYkRIa0RxNmFlOGNZeHE0OV8wc296b29vcWdFa1JKNkNxbkE1dVl1UkFRdGtVNUZxVWphSE5oYkUtSFBz",
+      "published_at": "2026-12-03T08:27:00Z",
+      "source": "DIGITIMES",
+      "summary": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 DIGITIMES",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-03T08:56:34Z"
     },
     {
       "title": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 - Yahoo新聞",
@@ -162,6 +188,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:52:39Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -244,7 +271,7 @@
       "media_type": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "last_enriched_at": "2026-12-03T08:56:35Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -256,7 +283,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "risk_type": "網路資安攻擊"
     },
     {
@@ -269,7 +296,7 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "risk_type": "認知作戰與錯假訊息"
     },
     {
@@ -282,7 +309,7 @@
       "media_type": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z",
+      "last_enriched_at": "2026-12-03T08:56:35Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -301,8 +328,7 @@
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1200x932_wmky_434664772311_202611280270000000.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "fetched_at": "2026-12-03T08:34:14Z"
     },
     {
       "title": "東京車站命案掀抗議 日議員率眾赴中使館 - 力報",
@@ -313,8 +339,7 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:40Z"
+      "fetched_at": "2026-12-03T08:34:14Z"
     },
     {
       "title": "民進黨備戰正副議長選舉 徐國勇林錫耀掌督導小組",
@@ -325,8 +350,7 @@
       "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1200x900_wmky_525135734093_202509080040000000.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:41Z"
+      "fetched_at": "2026-12-03T08:34:14Z"
     },
     {
       "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊 - iThome",
@@ -338,7 +362,6 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "last_enriched_at": "2026-12-03T08:52:41Z",
       "risk_type": "網路資安攻擊"
     },
     {
@@ -2496,30 +2519,6 @@
       "media_type": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-02T07:03:57Z"
-    },
-    {
-      "title": "2027資安威脅預測 - iThome",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemFmRXlTVEFLaHZhS0hNTjB1bEhGak5MM2tHaUsxVkVyRjEwVl81My1MMS1wb3hhdmRTZzEtNXJIaklOdmNXYlRpSm1mWVkwNHRkN0pkNHdxQlhfUllaS1pvYmlvWWNNUVZFdkd6UTdyWktZdWtRaGdXcUxHbGJfNXhWdGRYTkE1b2NLNFBGVm1OM0U",
-      "published_at": "2026-12-02T00:31:18Z",
-      "source": "iThome",
-      "summary": "2027資安威脅預測 iThome",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標 - iThome",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUQWtTaGowbExXZVBNMXdHVlU0WHQxZGFQSU1FWXA0aHoteTJ3c3JuVmVYVDFBeUx2QmkyUENpYmt0Z2FZaWNjVWZSZEJ6UQ",
-      "published_at": "2026-12-02T00:31:10Z",
-      "source": "iThome",
-      "summary": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標 iThome",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
     }
   ]
 }
