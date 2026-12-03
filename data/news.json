@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T15:29:28Z",
+  "updated_at": "2026-12-03T15:37:18Z",
   "data": [
     {
       "title": "涉收賄、赴中旅遊縱放違建 北市建管處前工程員收押禁見",
@@ -17,8 +17,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T15:24:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:32Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 - 聚財網",
@@ -36,7 +35,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:10:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:42Z"
+      "last_enriched_at": "2026-12-03T15:37:18Z"
     },
     {
       "title": "沈伯洋朝聖北市高價遮陽傘 「燦笑照」配文讓網友暴動",
@@ -159,7 +158,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:59:11Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:42Z"
+      "last_enriched_at": "2026-12-03T15:37:18Z"
     },
     {
       "title": "何欣純普發現金發多少？台中市議會藍綠黨團：不另提案",
@@ -546,7 +545,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:42Z"
+      "last_enriched_at": "2026-12-03T15:37:18Z"
     },
     {
       "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
@@ -629,7 +628,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:52Z"
+      "last_enriched_at": "2026-12-03T15:37:18Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -1073,7 +1072,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:52Z"
+      "last_enriched_at": "2026-12-03T15:37:18Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -1152,7 +1151,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:29:52Z"
+      "last_enriched_at": "2026-12-03T15:37:18Z"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -1355,11 +1354,12 @@
       "published_at": "2026-12-03T06:29:50Z",
       "source": "中央社",
       "summary": "（中央社記者黎婧、許維庭台北3日電）立法院修憲委員會今天召開公聽會，討論立委席次、行政與立法互動模式等。有學者認為，應修法明定立委提案若涉及增加政府支出，未經行政院同意不得進入二…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1199x900_wmky_0_C20261203000073.jpg",
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
       "title": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 - TradingView",
@@ -1372,7 +1372,8 @@
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
       "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
       "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - 商傳媒",
@@ -1385,7 +1386,8 @@
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
       "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
+      "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
       "title": "黃智賢開轟國民黨！怒批藍白合「割肉餵鷹」 警告恐遭民眾黨反噬",
@@ -1451,6 +1453,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T08:34:14Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:37:19Z",
       "party_tags": [
         "中國國民黨"
       ],
@@ -1558,7 +1561,8 @@
       "media_type": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
       "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo股市",
@@ -1575,7 +1579,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:59:11Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
       "title": "秦慧珠兌現承諾發雞排 「中華民國派」支持者激動落淚相擁",
