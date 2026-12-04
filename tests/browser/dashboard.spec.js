@@ -55,7 +55,7 @@ for (const width of widths) {
       expect(exported.intent.filename).toBe('cross-strait-events.csv');
       expect(exported.intent.href).toMatch(/^blob:/);
       expect(exported.type).toContain('text/csv');
-      expect(exported.text).toContain('id,title,category');
+      expect(exported.text).toContain('"id","title","category"');
     } else {
       const [download] = await Promise.all([page.waitForEvent('download'), page.locator('#export-events').click()]);
       expect(download.suggestedFilename()).toBe('cross-strait-events.csv');
