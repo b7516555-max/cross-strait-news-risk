@@ -40,11 +40,12 @@ for (const width of widths) {
       await page.evaluate(() => {
         const originalCreate = URL.createObjectURL.bind(URL);
         URL.createObjectURL = blob => { window.__csvExportBlob = blob; return originalCreate(blob); };
-        const originalClick = HTMLAnchorElement.prototype.click;
-        HTMLAnchorElement.prototype.click = function () {
-          if (this.download) { window.__csvDownloadIntent = { filename: this.download, href: this.href }; return; }
-          return originalClick.call(this);
-        };
+        document.addEventListener('click', event => {
+          const link = event.target.closest('a[download]');
+          if (!link) return;
+          window.__csvDownloadIntent = { filename: link.download, href: link.href };
+          event.preventDefault();
+        }, true);
       });
       await page.locator('#export-events').click();
       const exported = await page.evaluate(async () => ({
