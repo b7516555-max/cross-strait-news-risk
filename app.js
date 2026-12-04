@@ -441,9 +441,15 @@
     }
   }
   function isRelevantFactCheck(item) {
-    var text = [item.title, item.claim, item.explanation, item.source, item.url].join(" ").toLowerCase();
-    var scope = ["中國","中共","中華人民共和國","兩岸","台海","國台辦","統戰","境外勢力","國安","國家安全","國防","共機","共艦","間諜","滲透","對台","反滲透","選舉","投票","選務","作票","介選","深偽","deepfake","認知作戰","網軍","藍色天空1010","資安攻擊","假訊息操弄"];
-    return scope.some(function (term) { return text.indexOf(term.toLowerCase()) >= 0; });
+    var title = String(item.title || "").toLowerCase();
+    var text = [item.title, item.claim, item.explanation].join(" ").toLowerCase();
+    if (["podcast", "活動報名", "講座活動", "徵才", "招募會員", "募款"].some(function (term) { return title.indexOf(term) >= 0; })) return false;
+    var securityTerms = ["中國海關", "中國", "中共", "兩岸", "台海", "國台辦", "統戰", "境外勢力", "國安", "國家安全", "國防", "共機", "共艦", "間諜", "滲透", "對台", "反滲透"];
+    var electionTerms = ["選舉", "投票", "選務", "作票", "介選"];
+    var misinformationTerms = ["假訊息", "錯假訊息", "謠言", "網傳", "網路流傳", "不實", "造假", "查核", "澄清", "闢謠"];
+    var cyberTerms = ["深偽", "deepfake", "認知作戰", "網軍", "駭客攻擊", "網路攻擊", "資安威脅", "個資外洩", "ai變造", "藍色天空1010"];
+    var has = function (terms) { return terms.some(function (term) { return text.indexOf(term.toLowerCase()) >= 0; }); };
+    return has(securityTerms) || (has(electionTerms) && has(misinformationTerms)) || has(cyberTerms);
   }
   function renderFactChecks(payload) {
     var host = document.getElementById("factcheck-list");
