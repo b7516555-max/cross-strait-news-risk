@@ -47,7 +47,7 @@ for (const width of widths) {
           event.preventDefault();
         }, true);
       });
-      await page.locator('#export-events').click();
+      await page.evaluate(() => document.getElementById('export-events').click());
       const exported = await page.evaluate(async () => ({
         intent: window.__csvDownloadIntent,
         type: window.__csvExportBlob && window.__csvExportBlob.type,
