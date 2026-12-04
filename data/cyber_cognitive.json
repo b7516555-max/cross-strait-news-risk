@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T02:56:47Z",
+  "updated_at": "2026-12-04T06:11:43Z",
   "data": [
+    {
+      "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNWGZpTGltb1ZYWW5OTGhrUzcxc1JxUmw2eWtUTEZiZS1IY0N0X2d0RmdfeThkN1FXUHNrWEVERmNnWldMdk5KczZjQklzS0xQLTRaOG9rbEprQnJRSEpsb3h2NWlKOWZHc28ybXd6eXFWaml4OXVDck1vdjZZaWhvR2dJWGVIcjVOaGtGZUZNWFVIZm5FakRfemNQamhBUzlieGVkZVBQNC1mRVBpNGVaTnhBLWo5ZjJTMjlMc2RjalNQZDNuZ2xsOFJITGY3MWI3VWRsMmFUTVR1RlM2TnVNYzVvSFNYTjN5ZHBxaXZGZlBBWDZvcnBjbEpvTmVua3V6R2lsWFZSb3dKZXJxa3Y4MUk2eGhWdWNYZnR0ZlN6WHNtUUlaRXh5ZVE5Z1EzWHZSWjJsWFpVX0NWZjQ1QWhMdXZ6Tkw0TjZZQjdQVXE5Q2RfczA0a0lhN2FRbk9RTldSYmNldS1QWTZOaVc3bEZLdkF2TGQweHhpckJMd3V1Wm03U3huVDhOOGZuVXNJQQ",
+      "published_at": "2026-12-04T04:22:54Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-misinformation",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "待查證資安報導"
+    },
     {
       "title": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 - 太報 TaiSounds",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peVVzZFJ3dC1ZcFRKekx6SExvNi1sRGxWcEh0MnR6b0JScG0zTGFfUU5DM3ltdXBoTk8zTGJJSlVQeDFNUWl4Y0FRWjh3SmRNb09ZWUhnb1hZd3FI",

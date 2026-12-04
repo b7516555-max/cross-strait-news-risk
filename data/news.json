@@ -1,7 +1,102 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T02:56:47Z",
+  "updated_at": "2026-12-04T06:11:43Z",
   "data": [
+    {
+      "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662905",
+      "published_at": "2026-12-04T05:32:40Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "立法院外交及國防委員會完成116年度國防部主管預算首輪初審。民進黨發言人李坤城今（4日）表示，國民黨立委馬文君一人提出266案，擬刪凍逾500億元，不僅對潛艦國造、無人機研發等.…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNWGZpTGltb1ZYWW5OTGhrUzcxc1JxUmw2eWtUTEZiZS1IY0N0X2d0RmdfeThkN1FXUHNrWEVERmNnWldMdk5KczZjQklzS0xQLTRaOG9rbEprQnJRSEpsb3h2NWlKOWZHc28ybXd6eXFWaml4OXVDck1vdjZZaWhvR2dJWGVIcjVOaGtGZUZNWFVIZm5FakRfemNQamhBUzlieGVkZVBQNC1mRVBpNGVaTnhBLWo5ZjJTMjlMc2RjalNQZDNuZ2xsOFJITGY3MWI3VWRsMmFUTVR1RlM2TnVNYzVvSFNYTjN5ZHBxaXZGZlBBWDZvcnBjbEpvTmVua3V6R2lsWFZSb3dKZXJxa3Y4MUk2eGhWdWNYZnR0ZlN6WHNtUUlaRXh5ZVE5Z1EzWHZSWjJsWFpVX0NWZjQ1QWhMdXZ6Tkw0TjZZQjdQVXE5Q2RfczA0a0lhN2FRbk9RTldSYmNldS1QWTZOaVc3bEZLdkF2TGQweHhpckJMd3V1Wm03U3huVDhOOGZuVXNJQQ",
+      "published_at": "2026-12-04T04:22:54Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-misinformation",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "待查證資安報導"
+    },
+    {
+      "title": "鄭麗文赴中申請480萬遭韓國瑜擱置范雲籲：應主動撤案| 上報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jb0otRHNWYUtWVXVTMjNidTlxY0lZYlNLX1B6dFZhX3R3ZGJiYWRtcWUxSkZBYXFPb0FsZmQzWG1UeTFmLTJIb1RweEN3ZDVPMEowNHF3",
+      "published_at": "2026-12-04T03:30:58Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "鄭麗文赴中申請480萬遭韓國瑜擱置范雲籲：應主動撤案| 上報 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "自由開講》張榮恭赴京會宋濤 給中共統戰布局機會 - 自由評論網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YNFlVNmJ1ak5SaWlmWFlxUWtFVXp5REZBVnkteE1hd0REOE1FUHM4aXl0aFlhelRRZmg0V3VxOGV5NVFZVXBkNHMtZjBXbEtBUVNxMXY0b0JMSW1WNW9UWV9n0gFnQVVfeXFMTVpRM2lfMlFQcy1ybVQ5b19xUXREOTZpc21ta2lRSEoxd0YzaENySEo1ZGY3ZUxLRm5BakUxdjJmNkpqdU1BRnd4N3k2LXJxcE1kTmdHSkoxajVBUFl5TU5tUlVETmxScw",
+      "published_at": "2026-12-04T03:30:00Z",
+      "source": "自由評論網",
+      "source_url": "https://talk.ltn.com.tw",
+      "summary": "自由開講》張榮恭赴京會宋濤 給中共統戰布局機會 自由評論網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
+      "url": "https://www.cna.com.tw/news/aipl/202612040052.aspx",
+      "published_at": "2026-12-04T02:42:43Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者陳俊華台北4日電）民進黨立委關切，立法院初審116年度國防部預算，國民黨立委馬文君一人提266案，刪減50.2億元、凍結458.6億元，恐影響國軍建軍備戰。行政院長卓…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "黃國昌轟國防預算「審了個寂寞」！沈伯洋：老師、你的分母和分子都錯",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662627",
@@ -21,6 +116,35 @@
       "last_enriched_at": "2026-12-04T02:56:47Z"
     },
     {
+      "title": "中共19機艦船台海周邊活動 國軍嚴密監控應處",
+      "url": "https://www.cna.com.tw/news/aipl/202612040040.aspx",
+      "published_at": "2026-12-04T01:57:17Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者吳書緯台北4日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機11架次，其中10架次逾越中線進入北部、西南及東部空域，另有7艘共艦及1艘公務船，總計中共19機艦…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T06:11:43Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": 11,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "東部空域",
+        "台海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KV0pZWm9WWGNBT2c4ZkNuV3MtblpkNm1VRS1jb3I1VWJyNzc2UTdoa0tFWk1UaGlBY0hvaGVmVjZGYVgwUTBKYjRRQnozQ0FuVkE",
       "published_at": "2026-12-04T01:47:55Z",
@@ -36,7 +160,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T02:45:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:47Z",
+      "last_enriched_at": "2026-12-04T06:11:43Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -79,8 +203,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T02:45:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 - 聚財網",
@@ -95,9 +218,9 @@
       "source_type": "news_search",
       "is_primary_source": false,
       "source_category": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:10:36Z",
-      "classification_status": "依事件與公開來源規則分類",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
       "last_enriched_at": "2026-12-04T02:56:49Z"
     },
     {
@@ -148,10 +271,10 @@
       "summary": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 經濟日報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
       "last_enriched_at": "2026-12-03T14:10:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 - 經濟日報",
@@ -161,9 +284,9 @@
       "summary": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 經濟日報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:10:36Z",
-      "classification_status": "依事件與公開來源規則分類",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
       "last_enriched_at": "2026-12-03T14:59:19Z"
     },
     {
@@ -187,10 +310,10 @@
       "summary": "台商印度布局正在轉型 (圖) Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
       "last_enriched_at": "2026-12-03T14:10:38Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台商印度布局 搶攻當地市場 (圖) - Yahoo新聞",
@@ -200,10 +323,10 @@
       "summary": "台商印度布局 搶攻當地市場 (圖) Yahoo新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
       "last_enriched_at": "2026-12-03T14:10:38Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA",
@@ -218,9 +341,9 @@
       "source_type": "news_search",
       "is_primary_source": false,
       "source_category": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:59:11Z",
-      "classification_status": "依事件與公開來源規則分類",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
       "last_enriched_at": "2026-12-04T02:56:49Z"
     },
     {
@@ -389,7 +512,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:43Z"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
@@ -613,7 +736,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:43Z"
     },
     {
       "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
@@ -650,7 +773,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:43Z"
     },
     {
       "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
@@ -695,7 +818,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T02:56:47Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "不敢去泰國！中國發布旅遊警示 陸客赴泰人數大減16.5% 韓客也嚇跑 - TVBS新聞",
@@ -713,7 +837,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -1157,7 +1281,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -1236,7 +1360,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -1297,9 +1421,9 @@
       "summary": "發展綠能等產業的森崴能源公司，再爆出勞資風波。森崴及其子公司富崴能源的多名前員工，今（3）日在勞團陪同下，到勞動部前抗議，不滿公司自10月陸續資遣員工後，至今都沒有領到資遣費，桃…",
       "thumbnail_url": "https://news-data.pts.org.tw/media/303693/conversions/aPZEueZYm7dVE61OjOO38L9JJJfmhd4JskAd7ywD-og_jpg.jpg",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
@@ -1352,7 +1476,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T02:56:49Z"
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙",
@@ -1664,7 +1788,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:59:11Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "秦慧珠兌現承諾發雞排 「中華民國派」支持者激動落淚相擁",
@@ -1707,7 +1832,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "台灣宮廟喊統戰口號 陸委會：若違法必查辦 - 新唐人亞太電視台",
@@ -1724,7 +1850,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:11:44Z"
     },
     {
       "title": "八炯揭雲林宮廟參統戰課喊「祖國統一」 陸委會：違法必辦 - TVBS新聞",
@@ -1777,9 +1904,9 @@
       "summary": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機 富聯網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類",
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
       "last_enriched_at": "2026-12-04T02:45:58Z"
     },
     {
@@ -2437,9 +2564,9 @@
       "source_type": "news_search",
       "is_primary_source": false,
       "source_category": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 - 網路資訊雜誌",
@@ -2538,9 +2665,9 @@
       "summary": "第一屆卓越傑出台商獎表揚九企業- 產業特刊- 工商時報 中時新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "第一屆卓越傑出台商獎表揚九企業- 日報 - 工商時報",
@@ -2550,9 +2677,9 @@
       "summary": "第一屆卓越傑出台商獎表揚九企業- 日報 工商時報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "美國千萬補助流向台灣 涉及認知作戰介選 - Yahoo新聞",
@@ -2575,9 +2702,9 @@
       "summary": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 經濟日報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "category": "經商與就業實況",
+      "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
       "title": "政院：依法落實廢除非核家園公投內容 外界勿片面解讀",
@@ -2818,82 +2945,6 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "昔放棄台籍赴中發展！台大女星返台參選 竟遭中國尪「懷疑外遇」封鎖 - 娛樂星聞",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hcDIxc2trWW90UjVhTTdfcXRiekpSWkNJVjhpc01iYVR6RnRQbEplcjMzMVYyZVZlbkx4WnFGVFZEUktKb1VfMk5R0gFfQVVfeXFMTTFNN2I2U2p5M25BMlJzZS1jelgzRFdVT0lOZUdRdVRJR1diaTVLMnRtOU9aZkdqRk0yd3hJSmVtYXlISldrVEtYTFl4dHhUcFd0QnhRNVl4MEp4LUxCRzQ",
-      "published_at": "2026-12-02T11:29:46Z",
-      "source": "娛樂星聞",
-      "summary": "昔放棄台籍赴中發展！台大女星返台參選 竟遭中國尪「懷疑外遇」封鎖 娛樂星聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "雲林宮廟爆上統戰課「掛五星旗、高喊祖國萬歲」 陸委會：依法查辦 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jUGRVc1BOeElEblAyS1MzLVZZZWRpTTZtYi1XYS0tenZPSzJyT1dhTmd4M1BlRzdGNV9aTTVuVUR4cURsem1vVdIBTEFVX3lxTE84ZVdkOHduNDU1cVYyZk5Vb1RmUUoyNXMtQXpfVGlXMElvUW1yYThhdUNMQjlTVS0xUnZBSWFYOVRuUk9Hc2hVSllZbHE",
-      "published_at": "2026-12-02T11:24:00Z",
-      "source": "三立新聞",
-      "summary": "雲林宮廟爆上統戰課「掛五星旗、高喊祖國萬歲」 陸委會：依法查辦 三立新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "鴻海集團遭駭客攻擊勒索？公司回應了 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHNzFhTFpWcl9PaFVzSUZZMlFSeGVsNE8zRk1adHY1TThPQ1kxbzAtZ0lsRzAxbGJrTWoya3MyTGpsUHVmcm5BZXRjVkE",
-      "published_at": "2026-12-02T11:20:14Z",
-      "source": "聚財網",
-      "summary": "鴻海集團遭駭客攻擊勒索？公司回應了 聚財網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "證實部分系統遭駭客攻擊！鴻海：系統服務正常 對財務無影響 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOMkxWVVZBX0psazY0YkFSa3FtcHFtS3FtUFBkZWZDbFRwOHBqZmlzN3Q0dGNLc1dzOENhVEowZ2NIaDNzMGprd1BVMFg5V0lNMEE3TEhkNWxOVGZOMzA1LTVxWjc1bFdmMGVJa1c3bm5JVC1ROWlQR09jRF95Q0hJejFqZkk2NmdUMHN6bnJwSkVnUjBDVW9uM3RNV2JuVU9LM0V2VE16dEJ4OThETzI5TUxzQm85a01iZGdUWm5vR2owY2wySi1YRDc1alNvcllKYTBqcTdKbzhEeWhRQ2JsZGI4NS1oRTNlcVl2WGIzOFBfWUdGUVJjVnVtTERYSm4tSVBQcXVDMGpmSko4c3V6OVFDdGNUUWdLZHAyR2pZQnZhMVRlcG1kWVU0N2xmdHNIQ09DWkFuV3BUSDdHVzJsUGpzd0JYRXVjbGlLRFVmV3ZrdDgwT2NMNEZjeUhHWGItZHE0ZHNacnFXNmJBX2FHNEZ1c1RwckIzVllwbHJieEY5R2M",
-      "published_at": "2026-12-02T11:16:20Z",
-      "source": "Yahoo新聞",
-      "summary": "證實部分系統遭駭客攻擊！鴻海：系統服務正常 對財務無影響 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "鴻海遭駭客攻擊勒索近5億！ 公司今晚急發重訊回應處置方式 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ES0lLdy1GdFI0aHBidnNSWFRheXI0THUwN0N6bFNJSldLRW1mQzNDVDljVC1DYV94aUxybmlBUHJ5bkJwdlVTU2tvTnZfUVVrZEYtTHY0TnRtZjRkTE1EZE9teF9ZRHFjRnlrbGEzNA",
-      "published_at": "2026-12-02T11:16:00Z",
-      "source": "知新聞",
-      "summary": "鴻海遭駭客攻擊勒索近5億！ 公司今晚急發重訊回應處置方式 知新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "鴻海集團遭駭客攻擊勒索？公司回應了 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZHY2WXpIOWd3SzlDTEpqVDRDaEdqUTl5WThOVWFHY3JkcEgzVEFzWEo1ZnVPNTdNb0VjbmtaVXBkUlFHOWNWQUNyTmJ1YVVwRDVnSVNOd0ZLd9IBX0FVX3lxTE5JdHhremVPSmFxYnVEQXpWVmpyOTJ6WXR1cFA2a1FxVWRxMmthWEpVcXFPMjZZU1NrNVVlWlg1bldlNlE4cVdYeXF3Y3lkdHNrYUUyTWpzQWR4Y3VxdU0w",
-      "published_at": "2026-12-02T11:14:03Z",
-      "source": "經濟日報",
-      "summary": "鴻海集團遭駭客攻擊勒索？公司回應了 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     }
   ]
