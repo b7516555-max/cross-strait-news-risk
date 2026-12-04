@@ -57,3 +57,11 @@
 可攜式 bundle 建立於 `/tmp/phase5-rc-offline.bundle`，包含本機 refs；需在系統清理 `/tmp` 前移至持久儲存位置。Bundle 驗證與 SHA-256 以最終交付訊息的實際執行結果為準。
 
 離線成果文件提交後的最新本機 HEAD 請以 `git rev-parse HEAD` 讀取；最新候選程式提交為 `2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7`。
+
+## 2026-12-05 遠端候選 CI 後續
+
+- GitHub Connector 讀取 PR #6：head `d00f327c1855d048dd5fca52adfa12ce4631bd07`、base `6138f4f1234a0585ade2dc4040021c68b66c9f2f`，Draft 且未合併。
+- Run `47391044570`：Python 49/49；Playwright 45 passed、14 failed、16 skipped；artifact `15871855571`。失敗原因與修復細節記於第五階段報告。
+- 本機修復 commit `528cf06133fd788a7d47333cab17eae12dd4d68b` 修正延遲搜尋測試啟動、localStorage key 及離線即時 JSON 快取繞過。一般 push 仍因 GitHub DNS 解析失敗，故未出現在遠端 RC。
+- Run `47391044666` Lighthouse 工作成功，artifact `15870571583`（SHA-256 `24fae540e7167eae861550327028b3da8e8fc544808a9214d57e6690e9994d51`）；Connector 雖提供臨時檔案參照，工作環境無法取回 ZIP 內容，逐頁分數保持未知。
+- 268 筆來源原文語意檢查、axe/鍵盤人工檢查、實體裝置及軍事排程持續更新仍未完成。PR 維持 Draft，無合併、部署或版本標籤。
