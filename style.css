@@ -353,7 +353,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .event-item { padding: 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 .event-item h4 { margin: 4px 0; font-size: 15px; }
 .event-meta { color: var(--muted); font-size: 12px; }
-.event-item a { font-size: 13px; font-weight: 700; }
+.event-item a { display: inline-flex; min-height: 24px; align-items: center; font-size: 13px; font-weight: 700; }
 
 .checklist-tools { display: flex; align-items: center; gap: 14px; }
 .checklist-progress { display: grid; gap: 5px; min-width: 150px; color: var(--muted); font-size: 11px; font-weight: 700; }
@@ -364,7 +364,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .check-group legend { padding: 0 6px; color: var(--brand-deep); font-size: 13px; font-weight: 800; }
 :root[data-theme="dark"] .check-group legend { color: var(--brand); }
 .check-group label { display: flex; align-items: flex-start; gap: 9px; margin: 8px 0; color: var(--ink); font-size: 13px; line-height: 1.55; }
-.check-group input { flex: 0 0 auto; margin-top: 4px; accent-color: var(--brand); }
+.check-group input { width: 24px; height: 24px; flex: 0 0 24px; margin: 0; accent-color: var(--brand); }
 .check-group label:has(input:checked) { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
 
 .toolbar { display: grid; grid-template-columns: 1fr minmax(230px, 300px); gap: 18px; align-items: end; margin: 26px 0 14px; }
@@ -530,7 +530,7 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .index-meter-head strong { color: var(--ink); }
 .risk-level { flex: 0 0 auto; font-weight: 850; }
 .risk-高 { color: #b91c1c; }
-.risk-中 { color: #b7791f; }
+.risk-中 { color: #7c4a00; }
 .risk-低 { color: #0f766e; }
 :root[data-theme="dark"] .risk-高 { color: #fca5a5; }
 :root[data-theme="dark"] .risk-中 { color: #fcd34d; }
@@ -552,7 +552,7 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .ranking-recent li time { white-space: nowrap; }
 .ranking-recent li > span { color: var(--brand-deep); white-space: nowrap; }
 :root[data-theme="dark"] .ranking-recent li > span { color: #83d5de; }
-.ranking-recent li a { overflow: hidden; color: var(--ink); text-overflow: ellipsis; white-space: nowrap; }
+.ranking-recent li a { display: inline-flex; min-height: 24px; align-items: center; overflow: hidden; color: var(--ink); text-overflow: ellipsis; white-space: nowrap; }
 
 @media (max-width: 760px) {
   .factcheck-grid, .ranking-grid { grid-template-columns: 1fr; }
