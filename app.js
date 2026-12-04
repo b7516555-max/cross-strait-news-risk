@@ -714,7 +714,7 @@
   function csvCell(value){var text=String(value==null?"":value);if(/^[\u0000-\u0020]*[=+\-@]/.test(text))text="\'"+text;return '"'+text.replace(/"/g,'""')+'"';}
   function exportEventsCsv(){var rows=renderEventExplorer();var columns=["id","title","category","subcategory","event_date","published_at","summary","evidence_level","verification_status","attribution_status","judicial_status","sources"];
     var csv=[columns.map(csvCell).join(",")].concat(rows.map(function(row){return columns.map(function(key){var value=key==="sources"?(row.sources||[]).map(function(s){return s.name+" <"+s.url+">";}).join(" | "):row[key];return csvCell(value);}).join(",");}));
-    var blob=new Blob(["\ufeff"+csv.join("\r\n")],{type:"text/csv;charset=utf-8"});var url=URL.createObjectURL(blob);var a=el("a");a.href=url;a.download="cross-strait-events.csv";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+    var blob=new Blob(["\ufeff"+csv.join("\r\n")],{type:"text/csv;charset=utf-8"});var url=URL.createObjectURL(blob);var a=el("a");a.href=url;a.download="cross-strait-events.csv";document.body.appendChild(a);a.click();a.remove();window.setTimeout(function(){URL.revokeObjectURL(url);},1000);
   }
   function refreshAllData(isManual) {
     if (refreshInFlight) return Promise.resolve(false);
