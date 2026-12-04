@@ -3,6 +3,8 @@ name: Lighthouse 手機與桌面檢測
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: ['phase5/**']
   workflow_dispatch:
   schedule:
     - cron: '15 3 * * 1'
