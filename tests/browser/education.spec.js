@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 for (const width of [390,768,1024,1440]) {
   test('education flows at '+width+'px', async ({page}) => {
-    const errors=[],bad=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()===404)bad.push(r.url());});
+    const errors=[],bad=[],externalQr=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()===404)bad.push(r.url());});page.on('request',r=>{if(/api\.qrserver\.com/i.test(r.url()))externalQr.push(r.url());});
     await page.setViewportSize({width,height:900});
     await page.goto('/resilience.html');
     await expect(page.getByRole('heading',{name:'全民安全與應變指南'})).toBeVisible();
@@ -25,7 +25,10 @@ for (const width of [390,768,1024,1440]) {
     await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content','article');
     await expect(page.locator('[data-share-page]')).toBeVisible();
     await expect(page.locator('[data-copy-page]')).toBeVisible();
-    await expect(page.locator('.event-share a[href*="api.qrserver.com"]')).toBeVisible();
+    await page.locator('[data-show-qr]').click();
+    await expect(page.locator('#event-qr')).toBeVisible();
+    await expect.poll(()=>page.locator('#event-qr').evaluate(el=>el.childElementCount)).toBeGreaterThan(0);
+    expect(externalQr).toEqual([]);
     expect(errors).toEqual([]);expect(bad).toEqual([]);
   });
 }
