@@ -65,3 +65,10 @@
 - 本機修復 commit `528cf06133fd788a7d47333cab17eae12dd4d68b` 修正延遲搜尋測試啟動、localStorage key 及離線即時 JSON 快取繞過。一般 push 仍因 GitHub DNS 解析失敗，故未出現在遠端 RC。
 - Run `47391044666` Lighthouse 工作成功，artifact `15870571583`（SHA-256 `24fae540e7167eae861550327028b3da8e8fc544808a9214d57e6690e9994d51`）；Connector 雖提供臨時檔案參照，工作環境無法取回 ZIP 內容，逐頁分數保持未知。
 - 268 筆來源原文語意檢查、axe/鍵盤人工檢查、實體裝置及軍事排程持續更新仍未完成。PR 維持 Draft，無合併、部署或版本標籤。
+
+## 第三輪本機修復及回歸狀態（2026-12-05）
+
+- 新修復提交 `ce4c726ec2529d910ee8bed552cf29738f3aca5d`；本機 50/50 Python 通過，JS 語法、workflow YAML 與 diff 格式檢查通過。Browser/PWA 沒有本機執行結果。
+- 修復封存搜尋載入狀態、失敗重試、CSV 完整資料保護；加入真實操作流程測試。PWA 測試採正式儲存 key，移除會掩蓋 Service Worker cache 設定的測試端 `no-store`，涵蓋離線標示、最後已知軍事日期與網路恢復更新；原 16 個 Firefox/WebKit skips 已移除，等待遠端三引擎驗收。
+- Lighthouse 工作流程已加入 Job Summary 逐頁類別分數及 FCP/LCP/TBT/CLS；本機只驗證 YAML 與摘要程式可解析合成報告，未產生實際 Lighthouse 數據。
+- 目前 GitHub PR head 仍為 `d00f327c1855d048dd5fca52adfa12ce4631bd07`；本機 `git fetch origin --prune` 因 `Could not resolve host: github.com` 失敗。修復未推送，無新 Actions run。PR #6 維持 Draft。

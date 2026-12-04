@@ -27,3 +27,7 @@
 ## 遠端驗收補記（2026-12-05）
 
 候選 SHA `d00f327c1855d048dd5fca52adfa12ce4631bd07` 的跨瀏覽器 run `47391044570` 中，Playwright 45 passed、14 failed、16 skipped。失敗與延遲載入觸發、測試 localStorage key 及離線 HTTP cache 行為相關；修復提交 `528cf06133fd788a7d47333cab17eae12dd4d68b` 僅存在本機，未推送、未重跑。因此 axe 與互動式無障礙仍 `NOT_TESTED`。Lighthouse run `47391044666` 雖成功上傳 Artifact `15870571583`，目前未能解析報告，無法引用其 Accessibility 分數。
+
+## 第三輪補記（2026-12-05）
+
+本機候選 `ce4c726ec2529d910ee8bed552cf29738f3aca5d` 移除 PWA 測試僅跑 Chromium 的檔案層級 skip，因 8 個測項驗證的 Service Worker、Cache API、localStorage 與離線功能並非瀏覽器專屬；待 Chromium、Firefox、WebKit runner 實測。加入離線首頁最後有效日期與「可能過期」警示檢查。axe、鍵盤、焦點、深色對比、窄版／放大及實體輔助科技檢查仍未執行。

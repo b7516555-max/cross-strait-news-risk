@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "b7516555-max/cross-strait-news-risk",
-  "candidate_branch": "phase5/release-candidate (remote tested); local follow-up branch phase5/rc-offline-validation",
-  "candidate_commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
-  "checked_at": "2026-12-05T02:21:21+08:00",
+  "candidate_branch": "phase5/rc-offline-validation (local follow-up; not pushed)",
+  "candidate_commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
+  "checked_at": "2026-12-05T02:39:45+08:00",
   "release_authorized": false,
   "gates": [
     {
@@ -20,11 +20,11 @@
       "gate_id": "REMOTE-SYNC",
       "name": "GitHub 最新 main 與 RC 同步",
       "status": "PASS",
-      "evidence": "GitHub Connector 讀取 PR #6：head d00f327c1855d048dd5fca52adfa12ce4631bd07；base/main 6138f4f1234a0585ade2dc4040021c68b66c9f2f；mergeable=true，PR open、draft=true、merged=false。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
+      "evidence": "GitHub Connector confirmed PR #6 remote head d00f327c1855d048dd5fca52adfa12ce4631bd07, base/main 6138f4f1234a0585ade2dc4040021c68b66c9f2f; PR open, draft=true, mergeable=true, merged=false. Local fetch failed DNS, so no local ref update was performed.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
       "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
       "blocking": true,
-      "remaining_work": "若遠端 refs 更新，再重新比對；本輪無需重複同步。"
+      "remaining_work": "After network returns, fetch and verify refs before ordinary push."
     },
     {
       "gate_id": "DATA-STRUCTURE",
@@ -40,11 +40,11 @@
       "gate_id": "DATA-SEMANTIC-SAMPLE",
       "name": "固定種子原文語意抽樣",
       "status": "NOT_TESTED",
-      "evidence": "固定種子候選 268 筆仍未逐筆完成原文語意比對；結構檢查、HTTP 狀態或標題字詞不作為語意通過證據。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "The fixed 268-record source-review set remains unreviewed against original articles. No schema/status/keyword check is counted as semantic verification.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "逐筆查看合法可讀原文；核對標題、摘要、日期、數字、分類、歸因、司法狀態與更正，無法驗證者維持 NOT_TESTED。"
+      "remaining_work": "Review original source for title, summary, date, numbers, category, attribution, judicial status, evidence and corrections; inaccessible sources remain NOT_TESTED."
     },
     {
       "gate_id": "DATA-INVARIANTS",
@@ -60,11 +60,11 @@
       "gate_id": "MILITARY-LATEST-SOURCE",
       "name": "最新國防部公告與持續更新",
       "status": "NOT_TESTED",
-      "evidence": "公開國防部 115/12/04 公告（觀測期間 2026-12-03 06:00 至 2026-12-04 06:00）記載共機11架次、越線/相關空域10架次、共艦7艘、公務船1艘；本機 military_daily 2026-12-04 列值相符。此核對不證明排程持續更新或公告更正同步。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "The 2026-12-04 MND 88395 official announcement was previously checked and matches the local row (aircraft 11, crossing/airspace 10, ships 7, official vessels 1). This does not verify subsequent notices, scheduled updates, correction sync or last-valid-data behavior.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "另以可重現流程驗證排程/更新工作、來源失敗保留最後有效資料及最新更正同步。"
+      "remaining_work": "Run the scheduled update and failure/correction scenarios against current official MND data."
     },
     {
       "gate_id": "MILITARY-LOGIC",
@@ -80,11 +80,11 @@
       "gate_id": "PYTHON-REGRESSION",
       "name": "Python 回歸測試",
       "status": "PASS",
-      "evidence": "GitHub Actions run 47391044570、job 145244202029：python -m unittest discover -s tests -v，49 tests，OK；候選 SHA d00f327。Browser artifact 15871855571。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "Local python3 -m unittest discover -s tests -v: 50/50 pass on code tree ce4c726ec2529d910ee8bed552cf29738f3aca5d. GitHub run 47391044570 on remote candidate d00f327c1855d048dd5fca52adfa12ce4631bd07: 49/49 pass. No browser tests were run locally.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": false,
-      "remaining_work": "保留這次 run 與 SHA 的測試結果；任何修復提交須重跑。"
+      "remaining_work": "Run full Python and browser workflow on the pushed candidate."
     },
     {
       "gate_id": "JS-STATIC",
@@ -100,41 +100,41 @@
       "gate_id": "PWA-BROWSER",
       "name": "Playwright PWA 離線專項",
       "status": "FAIL",
-      "evidence": "Run 47391044570 / artifact 15871855571 實際執行 PWA 測試。Checklist 測試讀取錯誤 localStorage key（預期值為 cross-strait-preparedness-v1）；離線軍事資料測試預期 HTTP 503、實得 200，表示瀏覽器 HTTP cache 可能回送舊資料。修復已在本機提交 528cf06133fd788a7d47333cab17eae12dd4d68b，未推送、未經 CI。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "Run 47391044570 / artifact 15871855571 on remote d00f327c1855d048dd5fca52adfa12ce4631bd07: PWA checklist test looked up the wrong key; offline military fetch returned 200. Local changes in ce4c726ec2529d910ee8bed552cf29738f3aca5d use the production key, remove test-side cache:no-store masking, assert stale-page warning and refresh, and run these checks in all three engines; not yet executed by browser runner.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "將修復提交安全推至既有 RC 後，重新執行 PWA 離線測試並確認新快取與離線 503 行為。"
+      "remaining_work": "Push candidate and verify actual SW behavior and user-visible stale/offline states in Chromium, Firefox, WebKit."
     },
     {
       "gate_id": "PLAYWRIGHT-FULL",
       "name": "全站既有 Playwright 回歸",
       "status": "FAIL",
-      "evidence": "Run 47391044570：45 passed、14 failed、16 skipped。12 個 dashboard 失敗均因 lazy archive 尚未被啟動時測試仍期待「目前顯示」；另 2 個為 PWA checklist storage key 不符及離線軍事資料 HTTP cache 回 200。Chromium/Firefox/WebKit 與四種 viewport workflow step 已執行。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "Run 47391044570 on d00f327c1855d048dd5fca52adfa12ce4631bd07: 45 passed, 14 failed, 16 skipped. The 12 dashboard failures were the same lazy archive status expectation across Chromium/Firefox/WebKit × 390/768/1024/1440px. Two PWA failures were wrong localStorage test key and offline request 200. Local ce4c726ec2529d910ee8bed552cf29738f3aca5d adds archive state/retry and stronger user-flow assertions; browser rerun pending.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "本機 follow-up 528cf06133fd788a7d47333cab17eae12dd4d68b 修正懶載入測試觸發及兩個 PWA 問題；推送並在 Ubuntu runner 重跑全部瀏覽器測試。"
+      "remaining_work": "Push candidate and require all applicable browser tests to pass. Former 16 PWA skips are removed in local candidate; see third-round report for all 8 skipped scenarios × Firefox/WebKit."
     },
     {
       "gate_id": "LIGHTHOUSE",
       "name": "多頁手機桌面 Lighthouse 指標與效能目標",
       "status": "NOT_TESTED",
-      "evidence": "Lighthouse run 47391044666、job 145244216707 成功完成 8 頁×手機/桌面測量並上傳 HTML/JSON；artifact 15870571583（lighthouse-phase5-results，SHA-256 24fae540e7167eae861550327028b3da8e8fc544808a9214d57e6690e9994d51）。Connector 下載回傳臨時檔案參照，但此執行環境無法取回 ZIP 位元組，故逐頁分數、LCP/TBT/CLS及前後差異無法讀取。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "Run 47391044666 completed the 8-page mobile/desktop measurement and uploaded artifact 15870571583 (SHA-256 24fae540e7167eae861550327028b3da8e8fc544808a9214d57e6690e9994d51). Artifact contents were not available for scoring. Local ce4c726ec2529d910ee8bed552cf29738f3aca5d adds GitHub Job Summary table for categories, FCP/LCP/TBT/CLS; has not run remotely.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "取得並解析 artifact 15870571583 的逐頁 JSON；與基準及目標比較，主要頁需多次測試並記錄中位數。"
+      "remaining_work": "Push the workflow change, read per-page summary and compare baseline and targets; repeat key pages and report medians."
     },
     {
       "gate_id": "ACCESSIBILITY",
       "name": "互動式無障礙及輔助科技檢查",
       "status": "NOT_TESTED",
-      "evidence": "本輪未取得 axe 報告，亦未執行鍵盤、焦點、對比、縮放、螢幕閱讀器檢查。Lighthouse artifact 尚不可讀，不能引用其中 Accessibility 分數。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "No axe, keyboard, focus, dark-mode contrast, 320px/200% zoom or physical assistive-technology checks were run for this follow-up.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "對候選修復版執行 axe 及人工鍵盤/焦點/縮放檢查，並記錄未使用實體輔助科技的限制。"
+      "remaining_work": "Execute automated and manual browser accessibility acceptance on the tested candidate."
     },
     {
       "gate_id": "SECURITY-STATIC",
@@ -160,21 +160,22 @@
       "gate_id": "GITHUB-CI",
       "name": "候選提交 GitHub Actions",
       "status": "FAIL",
-      "evidence": "候選 d00f327 的跨瀏覽器 workflow 47391044570 failure（Playwright 45/14/16；Python 49/49）。Lighthouse workflow 47391044666 success，Artifact 15870571583，但僅 workflow 成功不足以通過效能門檻。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "Remote candidate d00f327c1855d048dd5fca52adfa12ce4631bd07 CI is not green: browser run 47391044570 failed. Lighthouse 47391044666 succeeded but no score evidence was available. Fix candidate ce4c726ec2529d910ee8bed552cf29738f3aca5d remains local; git fetch/push fails with Could not resolve host: github.com.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "修復尚在本機 commit 528cf06133fd788a7d47333cab17eae12dd4d68b；一般 Git push 因 github.com DNS 解析失敗，需恢復傳輸後 push RC 並重跑。"
+      "remaining_work": "Restore Git transport, fetch, push normally to the existing RC branch and wait for all candidate runs."
     },
     {
       "gate_id": "PR-DEPLOY-RELEASE",
       "name": "PR、正式站部署與 v2.0.0 發布",
       "status": "NOT_TESTED",
-      "evidence": "PR #6 目前 open、draft=true、mergeable=true、merged=false；沒有合併、部署或建立 v2.0.0。",
-      "checked_at": "2026-12-05T02:21:21+08:00",
-      "commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07",
+      "evidence": "PR #6 remains open, Draft, mergeable=true, merged=false, remote head d00f327c1855d048dd5fca52adfa12ce4631bd07. The local code and report follow-ups are not in the PR.",
+      "checked_at": "2026-12-05T02:39:45+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "阻斷門檻全通過後才提出 Ready、合併、部署與版本標籤。"
+      "remaining_work": "Keep Draft; do not merge, deploy or tag until every blocking release gate passes."
     }
-  ]
+  ],
+  "remote_tested_commit_sha": "d00f327c1855d048dd5fca52adfa12ce4631bd07"
 }
