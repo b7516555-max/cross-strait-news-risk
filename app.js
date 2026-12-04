@@ -440,11 +440,17 @@
       if (!unique.length) timeline.appendChild(el("p", "empty", "近期公開報導尚未更新；這不代表沒有相關事件。"));
     }
   }
+  function isRelevantFactCheck(item) {
+    var text = [item.title, item.claim, item.explanation, item.source, item.url].join(" ").toLowerCase();
+    var scope = ["中國","中共","中華人民共和國","兩岸","台海","國台辦","統戰","境外勢力","國安","國家安全","國防","共機","共艦","間諜","滲透","對台","反滲透","選舉","投票","選務","作票","介選","深偽","deepfake","認知作戰","網軍","藍色天空1010","資安攻擊","假訊息操弄"];
+    return scope.some(function (term) { return text.indexOf(term.toLowerCase()) >= 0; });
+  }
   function renderFactChecks(payload) {
     var host = document.getElementById("factcheck-list");
     if (!host || !payload || !Array.isArray(payload.data)) return;
     host.textContent = "";
-    payload.data.slice(0, 12).forEach(function (item) {
+    var relevant = payload.data.filter(isRelevantFactCheck);
+    relevant.slice(0, 12).forEach(function (item) {
       var article = el("article", "factcheck-card");
       var head = el("div", "factcheck-card-head");
       var verdict = String(item.verdict || "查核中");
@@ -473,7 +479,7 @@
       article.appendChild(footer);
       host.appendChild(article);
     });
-    if (!payload.data.length) host.appendChild(el("p", "empty", "目前沒有可顯示的查核報告；資料來源暫停時，頁面保留最近成功收錄內容。"));
+    if (!relevant.length) host.appendChild(el("p", "empty", "目前沒有符合本站兩岸、國安、選舉資訊或資安主題的查核報告；一般健康、生活與機構消息不列入本專區。"));
   }
   function partyIcon(party) {
     var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
