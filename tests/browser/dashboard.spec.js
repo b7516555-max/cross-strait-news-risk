@@ -23,7 +23,7 @@ for (const width of widths) {
     await expect(page.locator('#politician-ranking-list .ranking-card').first()).toBeVisible();
     const partyBar = page.locator('#party-chart .bar-row').first();
     await partyBar.click();
-    await expect(partyBar).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('#party-chart .bar-row[aria-pressed="true"]')).toHaveCount(1);
     const partyFilter = page.locator('#ranking-party-filters button[data-ranking-party="中國國民黨"]');
     await partyFilter.click();
     await expect(page.locator('#politician-ranking-list .ranking-card').first()).toHaveAttribute('data-party', '中國國民黨');
