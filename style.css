@@ -594,3 +594,61 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .site-header nav a:hover { background:var(--brand-soft); }
 @media (max-width:700px) { .observatory-grid { grid-template-columns:minmax(0,1fr); } .observatory { padding-top:24px; } .observatory-card { padding:17px; } .site-header nav { flex-wrap:nowrap; overflow-x:auto; padding-bottom:5px; } .site-header nav a { white-space:nowrap; flex:0 0 auto; } }
 @media print { .site-header { position:static; } .site-header nav,.source-links { display:none; } .observatory-card { break-inside:avoid; box-shadow:none; } }
+
+
+/* v2.0 Beta 2: public resilience education */
+.education-page { padding-top:28px; padding-bottom:44px; }
+.edu-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:22px 0; }
+.edu-grid .observatory-card { min-width:0; }
+.education-sources { margin-top:22px; padding:20px; }
+.education-sources p { margin:8px 0; }
+.education-links { display:flex; flex-wrap:wrap; gap:10px; margin:22px 0; }
+.education-links a, .primary-link { display:inline-block; border:1px solid var(--line); border-radius:12px; background:var(--surface); padding:10px 14px; margin:4px; font-weight:700; text-decoration:none; }
+.notice-panel, .privacy-note, .travel-warning, .offline-status { border:1px solid var(--line); border-radius:16px; background:var(--surface); padding:16px 18px; margin:18px 0; }
+.privacy-note { border-inline-start:4px solid var(--brand); }
+.travel-warning { background:var(--callout-bg); color:var(--callout-ink); border-color:var(--callout-border); border-inline-start:5px solid var(--callout-accent); }
+.travel-warning h2 { margin-top:0; }
+.offline-status { padding:7px 12px; display:inline-block; font-size:.88rem; color:var(--muted); }
+.offline-status.is-offline,.offline-banner { background:#fff2cf; color:#513b08; border:1px solid #d4ad4f; border-radius:10px; padding:10px 14px; }
+.offline-banner { position:sticky; top:0; z-index:1000; margin:0; border-radius:0; text-align:center; }
+.checklist-toolbar,.button-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.checklist-toolbar { justify-content:space-between; padding:12px 0; }
+.checklist-toolbar button,.quiz-controls button,#make-search-links,#quiz-area button { min-height:44px; padding:9px 14px; border-radius:10px; border:1px solid var(--line); background:var(--brand-deep); color:#fff; cursor:pointer; }
+.checklist-categories { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.checklist-group { padding:16px; }
+.check-item { display:flex; gap:10px; align-items:flex-start; padding:10px 4px; border-top:1px solid var(--line); cursor:pointer; }
+.check-item input { width:20px; height:20px; flex:0 0 auto; accent-color:var(--brand); margin:3px 0 0; }
+.category-progress { color:var(--muted); font-size:.9rem; }
+.quiz-controls { display:flex; gap:16px; align-items:end; flex-wrap:wrap; padding:16px; margin:18px 0; }
+.quiz-controls label { display:grid; gap:5px; }
+.quiz-controls select,#verify-query { min-height:44px; border:1px solid var(--line); border-radius:9px; background:var(--surface); color:var(--ink); padding:9px; }
+.quiz-choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:18px 0; }
+.quiz-choice { background:var(--surface)!important; color:var(--ink)!important; text-align:left; min-height:54px!important; }
+.quiz-feedback { font-weight:800; padding:10px 12px; border-radius:10px; }
+.is-correct { background:#d9f3e8; color:#155b3d; }
+.is-wrong { background:#fff0d7; color:#684207; }
+#quiz-review { margin-top:18px; }
+#quiz-review[hidden] { display:none; }
+#verify-query { display:block; width:100%; margin:8px 0 14px; resize:vertical; }
+#verify-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.verify-steps li { margin:12px 0; padding-left:4px; }
+.primary-link { background:var(--brand-deep); color:#fff!important; }
+:root[data-theme="dark"] .is-correct { background:#143c30; color:#b9f2d9; }
+:root[data-theme="dark"] .is-wrong { background:#433316; color:#ffe3a2; }
+:root[data-theme="dark"] .offline-banner,:root[data-theme="dark"] .offline-status.is-offline { background:#423916; color:#fff0b0; border-color:#82712e; }
+@media(max-width:720px) {
+ .edu-grid,.checklist-categories,.quiz-choices { grid-template-columns:minmax(0,1fr); }
+ .education-page { padding-top:18px; }
+ .checklist-toolbar { align-items:flex-start; flex-direction:column; }
+ .quiz-controls { align-items:stretch; }
+ .quiz-controls label,.quiz-controls select { width:100%; }
+}
+@media print {
+ header,footer,.offline-status,.button-row,.education-links,.quiz-controls { display:none!important; }
+ body { background:#fff; color:#111; }
+ .checklist-group { break-inside:avoid; }
+}
+
+.event-share { margin-top:18px; padding:16px; }
+.event-share button,.event-share a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; margin:4px; padding:9px 13px; border:1px solid var(--line); border-radius:10px; background:var(--surface); color:var(--brand); font:inherit; font-weight:700; text-decoration:none; cursor:pointer; }
+@media print { .event-share { display:none!important; } }

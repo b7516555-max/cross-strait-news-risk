@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "description": "30 題來源查核與安全知識題庫；不評量政治立場、認同或忠誠度。",
+  "questions": [
+    {
+      "id": "lit-01",
+      "category": "來源辨識",
+      "difficulty": "初階",
+      "question": "截圖新聞的第一步？",
+      "choices": [
+        "找到原始發布者與完整原文",
+        "看分享數",
+        "看字體",
+        "看留言"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「找到原始發布者與完整原文」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-02",
+      "category": "來源辨識",
+      "difficulty": "中階",
+      "question": "聳動標題沒有原始文件時？",
+      "choices": [
+        "直接轉傳",
+        "只看留言數",
+        "把標題當證據",
+        "尋找文件或獨立可靠來源交叉查證"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「尋找文件或獨立可靠來源交叉查證」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-03",
+      "category": "來源辨識",
+      "difficulty": "進階",
+      "question": "如何核對政府公告截圖？",
+      "choices": [
+        "問陌生群組",
+        "看轉發數",
+        "至主管機關官方網站或帳號查找",
+        "只看機關標誌"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「至主管機關官方網站或帳號查找」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-04",
+      "category": "來源辨識",
+      "difficulty": "初階",
+      "question": "多家報導代表多方佐證嗎？",
+      "choices": [
+        "看媒體立場",
+        "確認各自引用的原始來源是否獨立",
+        "篇數越多越真",
+        "選最早一篇"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「確認各自引用的原始來源是否獨立」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-05",
+      "category": "來源辨識",
+      "difficulty": "中階",
+      "question": "分享時如何方便他人查證？",
+      "choices": [
+        "附原始連結、日期及來源",
+        "只附裁切圖",
+        "刪掉不確定內容",
+        "改成肯定句"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「附原始連結、日期及來源」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-06",
+      "category": "影像查核",
+      "difficulty": "進階",
+      "question": "逼真影片能否證明事件真實？",
+      "choices": [
+        "畫質好就真",
+        "觀看高就真",
+        "有人物就真",
+        "不能，仍須核對來源、時間與其他證據"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「不能，仍須核對來源、時間與其他證據」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-07",
+      "category": "影像查核",
+      "difficulty": "初階",
+      "question": "影片可能剪輯時應如何查？",
+      "choices": [
+        "依配文判定",
+        "先轉傳",
+        "尋找較長原始版本並比對上下文",
+        "只放大截圖"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「尋找較長原始版本並比對上下文」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-08",
+      "category": "影像查核",
+      "difficulty": "中階",
+      "question": "AI 偵測器判定深偽代表？",
+      "choices": [
+        "確定作者身分",
+        "輔助線索，仍需其他查證",
+        "已證明是假",
+        "已證明是真"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「輔助線索，仍需其他查證」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-09",
+      "category": "影像查核",
+      "difficulty": "進階",
+      "question": "舊影片被配上新事件時？",
+      "choices": [
+        "反搜影格並核對最早發布時間地點",
+        "檢查音量",
+        "看字幕語言",
+        "看帳號名字"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「反搜影格並核對最早發布時間地點」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-10",
+      "category": "影像查核",
+      "difficulty": "初階",
+      "question": "仿冒聲音要求匯款時？",
+      "choices": [
+        "聽起來像就照辦",
+        "先給小額資料",
+        "轉傳投票",
+        "用已知聯絡方式回撥核實"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「用已知聯絡方式回撥核實」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-11",
+      "category": "假冒公告",
+      "difficulty": "中階",
+      "question": "陌生連結要求登入帳密？",
+      "choices": [
+        "傳驗證碼",
+        "回覆身分證",
+        "不要點，改由官方網站自行進入",
+        "登入測試"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「不要點，改由官方網站自行進入」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-12",
+      "category": "假冒公告",
+      "difficulty": "進階",
+      "question": "核對政府警報應查看？",
+      "choices": [
+        "留言情緒",
+        "主管機關公告與發布時間",
+        "圖片美觀",
+        "帳號顯示名稱"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「主管機關公告與發布時間」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-13",
+      "category": "假冒公告",
+      "difficulty": "初階",
+      "question": "要求安裝不明政府 App？",
+      "choices": [
+        "到主管機關確認指定下載來源",
+        "開啟所有權限",
+        "轉傳安裝檔",
+        "輸入銀行帳號"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「到主管機關確認指定下載來源」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-14",
+      "category": "假冒公告",
+      "difficulty": "中階",
+      "question": "識別仿冒政府網站的方式？",
+      "choices": [
+        "看配色",
+        "網址含 gov 字樣即可",
+        "看廣告排名",
+        "核對完整網域並從可信入口進入"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「核對完整網域並從可信入口進入」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-15",
+      "category": "假冒公告",
+      "difficulty": "進階",
+      "question": "未證實緊急訊息正在群組流傳？",
+      "choices": [
+        "刪日期後傳",
+        "改寫成肯定句",
+        "暫停轉傳並查詢官方來源",
+        "立即轉傳"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「暫停轉傳並查詢官方來源」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-16",
+      "category": "釣魚與帳密",
+      "difficulty": "初階",
+      "question": "陌生人索取簡訊驗證碼？",
+      "choices": [
+        "公開詢問",
+        "不提供，驗證碼不可交給他人",
+        "提供後改密碼",
+        "只給前幾碼"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「不提供，驗證碼不可交給他人」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-17",
+      "category": "釣魚與帳密",
+      "difficulty": "中階",
+      "question": "降低密碼重複使用風險？",
+      "choices": [
+        "不同服務用不同密碼並啟用多因素驗證",
+        "全部同一組",
+        "公開記事本",
+        "點通知連結修改"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「不同服務用不同密碼並啟用多因素驗證」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-18",
+      "category": "釣魚與帳密",
+      "difficulty": "進階",
+      "question": "收到銀行登入通知？",
+      "choices": [
+        "點縮網址",
+        "回覆密碼",
+        "下載附件",
+        "使用官方 App 或自行輸入已知網址"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「使用官方 App 或自行輸入已知網址」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-19",
+      "category": "釣魚與帳密",
+      "difficulty": "初階",
+      "question": "HTTPS 鎖頭能證明官方身分嗎？",
+      "choices": [
+        "有鎖頭就安全",
+        "所有 HTTPS 不可信",
+        "不能，仍需核對網域及網站身分",
+        "可以，鎖頭等於官方"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「不能，仍需核對網域及網站身分」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-20",
+      "category": "釣魚與帳密",
+      "difficulty": "中階",
+      "question": "陌生訊息要求更新付款資料？",
+      "choices": [
+        "安裝附件",
+        "不要輸入資料，透過官方方式聯絡",
+        "點連結輸入",
+        "提供身分證號"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「不要輸入資料，透過官方方式聯絡」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-21",
+      "category": "數據與時間",
+      "difficulty": "進階",
+      "question": "統計圖沒寫期間能直接比較嗎？",
+      "choices": [
+        "不宜，先確認期間、定義及口徑",
+        "可以看圖形",
+        "只比顏色",
+        "取最大值"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「不宜，先確認期間、定義及口徑」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-22",
+      "category": "數據與時間",
+      "difficulty": "初階",
+      "question": "事件日與發布日不同時？",
+      "choices": [
+        "只保留發布日",
+        "假設相同",
+        "用轉傳日",
+        "分別記錄並查明原始事件時間"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「分別記錄並查明原始事件時間」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-23",
+      "category": "數據與時間",
+      "difficulty": "中階",
+      "question": "統計時間序列有缺漏？",
+      "choices": [
+        "複製前一天",
+        "標成實測平均",
+        "標示缺漏，不將未知當成零",
+        "補零不註記"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「標示缺漏，不將未知當成零」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-24",
+      "category": "數據與時間",
+      "difficulty": "進階",
+      "question": "軍事架次可直接換算戰爭機率嗎？",
+      "choices": [
+        "看標題推算",
+        "不可以，架次是活動計數而非機率",
+        "完全相同",
+        "連三天就可以"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「不可以，架次是活動計數而非機率」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-25",
+      "category": "數據與時間",
+      "difficulty": "初階",
+      "question": "累計數字還要核對什麼？",
+      "choices": [
+        "統計起訖、單位、來源與修訂",
+        "圖卡解析度",
+        "作者頭像",
+        "留言情緒"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「統計起訖、單位、來源與修訂」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-26",
+      "category": "證據與程序",
+      "difficulty": "中階",
+      "question": "案件起訴能否稱已定罪？",
+      "choices": [
+        "起訴即定讞",
+        "羈押即有罪",
+        "標題寫了就算",
+        "不能，起訴不等於有罪"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「不能，起訴不等於有罪」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "司法院",
+      "source_url": "https://www.judicial.gov.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-27",
+      "category": "證據與程序",
+      "difficulty": "進階",
+      "question": "摘要官方調查結果應如何寫？",
+      "choices": [
+        "改成平台判定",
+        "只留結論",
+        "標明機關、日期並連結原始文件",
+        "省略來源"
+      ],
+      "correct_answer": 2,
+      "explanation": "較合適的做法是「標明機關、日期並連結原始文件」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "司法院",
+      "source_url": "https://www.judicial.gov.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-28",
+      "category": "證據與程序",
+      "difficulty": "初階",
+      "question": "錯誤訊息足以證明境外操弄嗎？",
+      "choices": [
+        "轉發多就足夠",
+        "不足，另需協同行為或來源證據",
+        "內容錯就足夠",
+        "涉及政治就足夠"
+      ],
+      "correct_answer": 1,
+      "explanation": "較合適的做法是「不足，另需協同行為或來源證據」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "司法院",
+      "source_url": "https://www.judicial.gov.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-29",
+      "category": "證據與程序",
+      "difficulty": "中階",
+      "question": "查證仍缺關鍵資料時？",
+      "choices": [
+        "標示尚無足夠資料判斷",
+        "猜最可能版本",
+        "使用肯定語氣",
+        "刪去不支持資訊"
+      ],
+      "correct_answer": 0,
+      "explanation": "較合適的做法是「標示尚無足夠資料判斷」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "司法院",
+      "source_url": "https://www.judicial.gov.tw/",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "lit-30",
+      "category": "證據與程序",
+      "difficulty": "進階",
+      "question": "多人轉貼同一未具名說法是獨立佐證嗎？",
+      "choices": [
+        "帳號數等於證據數",
+        "不同時間就獨立",
+        "有截圖就算",
+        "不是，可能都依賴同一來源"
+      ],
+      "correct_answer": 3,
+      "explanation": "較合適的做法是「不是，可能都依賴同一來源」。查證時應回到原始來源、核對時間與上下文，並區分可確認事實和推測；資料不足時保留不確定性。",
+      "source_name": "司法院",
+      "source_url": "https://www.judicial.gov.tw/",
+      "last_reviewed_at": "2026-12-04"
+    }
+  ]
+}

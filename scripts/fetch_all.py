@@ -415,7 +415,10 @@ def query_accepts(row, metadata):
         return topic and event
     if category=="factcheck":
         if is_factcheck_listing(row):return False
-        return (host.endswith("tfc-taiwan.org.tw") or host.endswith("mygopen.com")) or any(x in text for x in ("查核結果","查證結果","事實查核","查核中心","事實釐清","逐一查證"))
+        indicators=("查核結果","查證結果","事實查核","查核中心","事實釐清","逐一查證","查核報告","查證後")
+        specific=any(x in text for x in indicators)
+        official_factcheck=host.endswith(("tfc-taiwan.org.tw","mygopen.com")) and len(str(row.get("summary") or ""))>100
+        return specific or official_factcheck
     if category=="cyber":
         if (host.endswith("tfc-taiwan.org.tw") or host.endswith("mygopen.com")) and not is_factcheck_listing(row):return True
         topic=any(x in text for x in ("網路攻擊","駭客攻擊","遭駭","資安漏洞","個資外洩","資料外洩","勒索軟體","釣魚郵件","ddos攻擊"))
@@ -433,8 +436,10 @@ def is_factcheck_listing(row):
     title=str(row.get("title") or "")
     url=str(row.get("source_url") or row.get("url") or "")
     path=urllib.parse.urlsplit(url).path.lower()
+    promo=("podcast","節目預告","活動報名","徵才","招募","募款","課程招生")
     return ("彙整頁面" in title or re.search(r"第\s*\d+\s*頁.*(?:總計|共\s*\d+\s*頁)",title) is not None or
-            re.search(r"/(?:category|tag|author|page)/",path) is not None)
+            any(x in title.lower() for x in promo) or re.search(r"/(?:category|tag|author|page)/",path) is not None or
+            (("tfc-taiwan.org.tw" in url.lower()) and re.search(r"/topics/(?:politics|society|health|technology)/?$",path) is not None))
 
 def fetch_all():
     records=[]; successful=0
@@ -503,7 +508,9 @@ def classify(text):
     if factcheck_topic and factcheck_evidence:return "網路資安與事實查核"
     travel=has(("赴中","赴陸","中國海關","海關盤查","旅遊警示","安全提醒","手機檢查","留置","失聯","台胞證")) and has(("提醒","警示","風險","盤查","留置","檢查","提醒","遭遇","安全","出差","旅行","旅遊"))
     if travel:return "旅遊與出差風險"
-    if has(("台商","撤資","台幹","供應鏈移轉","中國經濟","稅務稽查","欠薪")):return "經商與就業實況"
+    business_topic=has(("台商","撤資","台幹","供應鏈移轉","中國經濟","稅務稽查","欠薪"))
+    china_context=has(("中國","中共","大陸","兩岸","赴中","赴陸","中國市場","中國供應鏈","ecfa"))
+    if business_topic and china_context:return "經商與就業實況"
     if has(("共機","共艦","國防部","軍演","臺海周邊","台海周邊","西南空域","海峽中線")):return "統戰與政策動態"
     if has(("國台辦","惠台","反間諜法","懲獨","統戰","兩岸政策","交流團","灰色地帶")):return "統戰與政策動態"
     return ""
@@ -764,6 +771,7 @@ def build_unified_events(rows):
     groups=[]
     for row in rows:
         title=str(row.get("title") or "");summary=str(row.get("summary") or "");text=title+" "+summary
+        if is_factcheck_listing(row):continue
         category=""
         source_host=(urllib.parse.urlsplit(row.get("source_url") or row.get("url") or "").hostname or "").lower()
         factcheck_host=source_host.endswith(("tfc-taiwan.org.tw","mygopen.com"))
@@ -1079,6 +1087,8 @@ def pla_history_markup():
     coverage=payload.get("coverage",{});pct=coverage.get("coverage_percent",0)
     return f'<h3>國防部官方報告月統計</h3><p>實際資料 {len(valid)} 個月；2022年至今完整月份涵蓋 {esc(pct)}%（缺漏月不補零）。月表共艦、公務／海警船欄是每日平均整數，與架次及期間累計採不同口徑。</p>{chart}{aggregate}<p><a href="data/pla_history.json">下載完整月資料與涵蓋率 JSON ↗</a> · <a href="https://www.mnd.gov.tw/newupload/ndr/114/114ndr.pdf#page=35" target="_blank" rel="noopener noreferrer">國防部114年國防報告書 ↗</a></p>'
 def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
+    # 首頁、摘要與 SEO 預渲染排除未通過專題範圍的舊報導；原始 news.json 仍保留供追溯。
+    news=[row for row in news if row.get("category")!="待分類公開報導"]
     p=ROOT/"index.html";s=p.read_text(encoding="utf-8")
     sections=section_markup("最新彙整",news,"news-list")+section_markup("共機擾台動態專區",pla,"pla-news")+section_markup("台灣政治人物赴中訊息專區",visits,"visit-news")+section_markup("數位安全與資訊查核（僅列具公開來源佐證資料）",cyber,"cyber-news")
     s=re.sub(r"<!-- GENERATED_SECTIONS_START -->.*?<!-- GENERATED_SECTIONS_END -->", "<!-- GENERATED_SECTIONS_START -->\n"+sections+"\n<!-- GENERATED_SECTIONS_END -->",s,flags=re.S)
@@ -1130,7 +1140,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     else:s=re.sub(r'<script id="generated-jsonld" type="application/ld\+json">.*?</script>',ld,s,count=1,flags=re.S)
     p.write_text(s,encoding="utf-8")
 def update_sitemap(updated):
-    pages=["","transparency.html","economy.html","legal-warfare.html","cybersecurity.html","exchanges.html","international.html","knowledge.html","reports.html"]
+    pages=["","transparency.html","economy.html","legal-warfare.html","cybersecurity.html","exchanges.html","international.html","knowledge.html","reports.html","resilience.html","preparedness.html","literacy.html","verify.html","travel-safety.html","topics.html"]
     pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/"events").glob("*/index.html")]
     pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/"reports").glob("*/*.html")]
     urls=[]
@@ -1164,6 +1174,9 @@ def main():
     # 將舊版誤列的資安事件從事件統計移出，另存更正紀錄並保留永久頁。
     retained_events=[]
     for row in previous_events:
+        # 清除早期寬鬆分類造成的 TFC 列表頁與非兩岸經濟新聞；原始報導仍保留於新聞資料及封存。
+        if is_factcheck_listing(row):continue
+        if row.get("category")=="經濟措施" and classify(str(row.get("title") or "")+" "+str(row.get("summary") or ""))!="經商與就業實況":continue
         if row.get("category")!="資安事件":retained_events.append(row);continue
         source_text=" ".join(str(source.get("name") or "")+" "+str(source.get("url") or "") for source in row.get("sources",[]) if isinstance(source,dict)).lower()
         title_and_summary=str(row.get("title") or "")+" "+str(row.get("summary") or "")

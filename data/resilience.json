@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "disclaimer": "本站為非政府公共資訊平台，不是官方緊急警報發布平台。緊急時以主管機關即時公告及指示為準。",
+  "sources": [
+    {
+      "name": "臺灣全民安全指引",
+      "publisher": "國防部全民防衛動員署",
+      "url": "https://prepare.mnd.gov.tw/",
+      "last_checked_at": "2026-12-04"
+    },
+    {
+      "name": "緊急避難包",
+      "publisher": "臺灣全民安全指引",
+      "url": "https://prepare.mnd.gov.tw/emergency-supplies/go-bag",
+      "last_checked_at": "2026-12-04"
+    },
+    {
+      "name": "緊急避難包準備清單",
+      "publisher": "內政部消防署",
+      "url": "https://www.nfa.gov.tw/cht/index.php?article_id=18936&code=list&flag=detail&ids=1468",
+      "last_checked_at": "2026-12-04"
+    },
+    {
+      "name": "全民安全指引導讀",
+      "publisher": "我的E政府",
+      "url": "https://www.gov.tw/News_Content_26_843106",
+      "last_checked_at": "2026-12-04"
+    },
+    {
+      "name": "全民防災 e 點通",
+      "publisher": "內政部消防署",
+      "url": "https://bear.emic.gov.tw/",
+      "last_checked_at": "2026-12-04"
+    },
+    {
+      "name": "資安署公開資訊",
+      "publisher": "數位發展部資通安全署",
+      "url": "https://moda.gov.tw/ACS/",
+      "last_checked_at": "2026-12-04"
+    }
+  ],
+  "guides": [
+    {
+      "id": "guide-1",
+      "title": "家庭物資與聯絡計畫",
+      "category": "家庭緊急準備",
+      "body": "依家庭人數與生活情況準備飲水、常溫食品、必要藥品、照明、電力備援及重要文件副本。官方全民安全指引建議日常居家儲備至少 7 天；避難包以個人需求及可負重能力調整。定期檢查效期。",
+      "source": "臺灣全民安全指引",
+      "source_url": "https://prepare.mnd.gov.tw/"
+    },
+    {
+      "id": "guide-2",
+      "title": "緊急避難",
+      "category": "緊急避難",
+      "body": "平時先熟悉住家與常用地點的官方避難資訊。緊急時依政府正式警報及主管機關即時公告行動，不依未具來源的社群截圖改變行動。",
+      "source": "內政部消防署防災資訊",
+      "source_url": "https://bear.emic.gov.tw/"
+    },
+    {
+      "id": "guide-3",
+      "title": "照護需求及寵物",
+      "category": "緊急避難",
+      "body": "將長者、幼兒、身心障礙者、慢性病者與寵物納入家庭聯絡及避難計畫；事先確認輔具、必要藥品、照護用品與可信任支援者。醫療處置遵照專業訓練。",
+      "source": "內政部消防署緊急避難包清單",
+      "source_url": "https://www.nfa.gov.tw/cht/index.php?article_id=18936&code=list&flag=detail&ids=1468"
+    },
+    {
+      "id": "guide-4",
+      "title": "通訊中斷備援",
+      "category": "通訊與資訊安全",
+      "body": "與家人約定集合地點、外縣市聯絡人及報平安方式，重要電話與地址離線保存。不要將驗證碼或帳密交給自稱客服者。",
+      "source": "臺灣全民安全指引",
+      "source_url": "https://prepare.mnd.gov.tw/"
+    },
+    {
+      "id": "guide-5",
+      "title": "辨識假冒政府公告",
+      "category": "通訊與資訊安全",
+      "body": "到主管機關官方網站核對公告、日期與網址。遇到要求立即付款、提供驗證碼或安裝不明程式的訊息，先停止操作並用已知官方管道查證。",
+      "source": "數位發展部資通安全署",
+      "source_url": "https://moda.gov.tw/ACS/"
+    },
+    {
+      "id": "guide-6",
+      "title": "基礎急救教育",
+      "category": "基礎急救與安全教育",
+      "body": "急救操作、藥品使用及傷患處置應依合格專業訓練與主管機關教材。本平台不提供自行診斷或替代急救訓練的操作程序。",
+      "source": "內政部消防署",
+      "source_url": "https://www.nfa.gov.tw/"
+    }
+  ],
+  "checklist": [
+    {
+      "category": "家庭聯絡計畫",
+      "items": [
+        "和家人約定集合地點與外縣市聯絡人",
+        "將重要電話離線保存並讓家庭成員知道位置",
+        "約定通訊中斷時的報平安方式"
+      ]
+    },
+    {
+      "category": "飲水及生活物資",
+      "items": [
+        "依官方指引與家庭情況準備飲水和常溫食品",
+        "標記食品、藥品及電池效期並定期檢查",
+        "備妥衛生與個人照護用品"
+      ]
+    },
+    {
+      "category": "緊急照明",
+      "items": [
+        "備妥手電筒或頭燈與可用電池",
+        "確認照明設備正常並放在容易拿取處"
+      ]
+    },
+    {
+      "category": "電力及通訊備援",
+      "items": [
+        "準備行動電源及充電線並定期充電",
+        "保存紙本或離線的緊急聯絡資訊"
+      ]
+    },
+    {
+      "category": "重要文件",
+      "items": [
+        "將必要證件及保險資料備份並妥善保管",
+        "準備重要文件的加密離線備份"
+      ]
+    },
+    {
+      "category": "必要藥品",
+      "items": [
+        "依醫療專業建議備妥個人必要藥品",
+        "讓可信任照護者知道必要照護安排"
+      ]
+    },
+    {
+      "category": "防災及避難資訊",
+      "items": [
+        "查閱住家與常用地點官方避難資訊",
+        "知道如何接收政府警報並確認公告管道"
+      ]
+    },
+    {
+      "category": "數位安全",
+      "items": [
+        "重要帳號啟用多因素驗證並保存復原方式",
+        "重要裝置與資料定期更新及備份"
+      ]
+    },
+    {
+      "category": "家庭照護需求",
+      "items": [
+        "將長者、幼兒、身心障礙者與寵物需求納入計畫",
+        "確認輔具、照護用品及協助者聯絡安排"
+      ]
+    }
+  ]
+}
