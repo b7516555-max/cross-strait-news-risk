@@ -56,6 +56,14 @@ class FetchPipelineTests(unittest.TestCase):
         self.assertFalse(fetch_all.is_relevant_factcheck(item))
         self.assertEqual(fetch_all.merge_factchecks([], [item], True), [])
 
+    def test_promotional_factcheck_posts_are_excluded(self):
+        item = {"title": "《新聞真假掰》首場Live Podcast登場 為AI時代寫下事實查核備忘錄",
+                "claim": "一般活動介紹", "explanation": "專家共議AI查核",
+                "source": "台灣事實查核中心",
+                "url": "https://tfc-taiwan.org.tw/live-podcast-ai-deepfake-fact-checking/"}
+        self.assertFalse(fetch_all.is_relevant_factcheck(item))
+        self.assertEqual(fetch_all.merge_factchecks([], [item], True), [])
+
     def test_ranking_supports_fewer_than_ten_people(self):
         row = {"title": "陳玉珍赴中會見宋濤並進行兩岸交流", "summary": "代表團赴北京拜會", "url": "https://example.org/visit", "published_at": fetch_all.stamp(fetch_all.now()), "source": "測試媒體"}
         _pla, visits, _cyber = fetch_all.make_special([row])

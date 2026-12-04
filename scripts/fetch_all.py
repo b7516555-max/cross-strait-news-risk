@@ -900,10 +900,17 @@ def recent_public_items(rows,days=7):
     recent.sort(key=lambda row:parse_date(row.get("published_at")) or parse_date(row.get("fetched_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
     return unique_public_items(recent)
 def is_relevant_factcheck(item):
-    """僅保留與台海、國安、兩岸、台灣選舉資訊操弄或資安相關的查核內容。"""
-    text=" ".join(str(item.get(key) or "") for key in ("title","claim","explanation","summary","url","source")).lower()
-    scope=("中國","中共","中華人民共和國","兩岸","台海","國台辦","統戰","境外勢力","國安","國家安全","國防","共機","共艦","間諜","滲透","對台","反滲透","選舉","投票","選務","作票","介選","深偽","deepfake","認知作戰","網軍","藍色天空1010","資安攻擊","假訊息操弄")
-    return any(term.lower() in text for term in scope)
+    """僅保留與兩岸、國安、台灣選舉錯假訊息或資安事件直接相關的查核內容。"""
+    title=str(item.get("title") or "").lower()
+    text=" ".join(str(item.get(key) or "") for key in ("title","claim","explanation","summary")).lower()
+    if any(term in title for term in ("podcast","活動報名","講座活動","徵才","招募會員","募款")):
+        return False
+    security_terms=("中國海關","中國","中共","兩岸","台海","國台辦","統戰","境外勢力","國安","國家安全","國防","共機","共艦","間諜","滲透","對台","反滲透")
+    election_terms=("選舉","投票","選務","作票","介選")
+    misinformation_terms=("假訊息","錯假訊息","謠言","網傳","網路流傳","不實","造假","查核","澄清","闢謠")
+    cyber_terms=("深偽","deepfake","認知作戰","網軍","駭客攻擊","網路攻擊","資安威脅","個資外洩","ai變造","藍色天空1010")
+    has=lambda terms:any(term.lower() in text for term in terms)
+    return has(security_terms) or (has(election_terms) and has(misinformation_terms)) or has(cyber_terms)
 
 def merge_factchecks(old,new,successful):
     """保留近 30 日資料；Feed/HTML 同時失敗或回傳空集合時絕不清空既有查核紀錄。"""
