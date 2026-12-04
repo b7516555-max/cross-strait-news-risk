@@ -1,7 +1,7 @@
 name: 跨瀏覽器儀表板驗收
 on:
   push:
-    branches: [main, 'phase2/**', 'phase3/**']
+    branches: [main, 'phase2/**', 'phase3/**', 'phase4/**']
     paths:
       - 'index.html'
       - 'economy.html'
@@ -10,6 +10,18 @@ on:
       - 'exchanges.html'
       - 'international.html'
       - 'knowledge.html'
+      - 'resilience.html'
+      - 'preparedness.html'
+      - 'literacy.html'
+      - 'verify.html'
+      - 'travel-safety.html'
+      - 'topics.html'
+      - 'education.js'
+      - 'literacy.js'
+      - 'service-worker.js'
+      - 'manifest.webmanifest'
+      - 'tests/test_phase4.py'
+      - 'tests/browser/education.spec.js'
       - 'reports.html'
       - 'events/**'
       - 'reports/**'
@@ -29,6 +41,9 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+concurrency:
+  group: browser-tests-${{ github.event.pull_request.head.ref || github.ref_name }}
+  cancel-in-progress: true
 permissions:
   contents: read
   actions: read
@@ -46,6 +61,8 @@ jobs:
           python-version: '3.12'
       - name: 執行資料管線單元測試
         run: python -m unittest discover -s tests -v
+      - name: 產生事件詳情與知識頁供實機測試
+        run: python scripts/build_observatory.py
       - run: npm install --prefix tests/browser
       - run: npx --prefix tests/browser playwright install --with-deps chromium firefox webkit
       - name: 執行 Chromium、Firefox、WebKit 與四種尺寸測試
@@ -56,7 +73,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: phase3-browser-test-results
+          name: phase4-browser-test-results
           path: |
             tests/browser/test-results
             tests/browser/playwright-report

@@ -34,7 +34,18 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 
 首頁新聞區每次預設顯示 18 則，可逐批載入更多；同週摘要及時間線會以標題相似度合併同事件報導。`index.html` 的 `GENERATED_SECTIONS`、`WEEKLY_*`、`TIMELINE`、`PLA_*`、`PARTY_*`、`FRESHNESS` 標記是排程預渲染界線，請保留標記並在此檔與 Python 生成腳本同步調整。
 
-第三階段目前在 `phase3/full-observatory` 開發分支；新增專區與摘要由 `scripts/build_observatory.py` 靜態產生。`scripts/backfill_military.py` 只寫 `data/pla_history.json`，不覆寫每日軍事動態；來源稽核由 `.github/workflows/source-audit.yml` 每週及手動執行。正式站仍以 main 部署，第三階段須待 PR、Ubuntu 瀏覽器測試及資料檢查完成後才合併。
+第三階段觀測專區與摘要由 `scripts/build_observatory.py` 靜態產生；教育頁以版本控制中的靜態 HTML 與 JSON 提供。`scripts/backfill_military.py` 只寫 `data/pla_history.json`，不覆寫每日軍事動態；來源稽核由 `.github/workflows/source-audit.yml` 每週及手動執行。正式站仍以 main 部署，第三階段須待 PR、Ubuntu 瀏覽器測試及資料檢查完成後才合併。
+
+## 全民安全教育與社會韌性（v2.0 Beta 2）
+
+- `resilience.html`、`data/resilience.json`：引用國防部全民防衛動員署、內政部消防署、我的E政府與資通安全署公開資料；檢查日期記錄於資料檔。
+- `preparedness.html`：家庭清單只存於瀏覽器 localStorage，可列印及匯出文字；不傳送姓名、地址或健康資料。
+- `literacy.html`、`data/literacy_questions.json`：30 題附解析及來源，不測量政治立場或忠誠度。
+- `verify.html`：輸入留在本頁記憶體；使用者點擊後才開啟外部搜尋，不自動上傳或判定真假。
+- `travel-safety.html`：官方旅遊警示快照附查核日期並連回陸委會；現況以主管機關即時公告為準。
+- `topics.html`、`knowledge.html`：安全知識及既有官方案件、海域、軍事與政策資料入口。
+- `manifest.webmanifest`、`service-worker.js`：教育資料可離線使用；動態觀測不快取，離線時顯示過期提醒。
+- 永久事件頁提供分享、複製、列印及 QR 服務入口；QR 服務只在使用者點擊後取得公開事件網址。
 
 ## 資料來源與解讀
 

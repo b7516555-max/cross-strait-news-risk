@@ -1,7 +1,111 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T02:56:47Z",
+  "updated_at": "2026-12-04T06:11:43Z",
   "data": [
+    {
+      "id": "evt_14348bc8185219c7",
+      "case_id": null,
+      "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-04T05:32:40Z",
+      "summary": "立法院外交及國防委員會完成116年度國防部主管預算首輪初審。民進黨發言人李坤城今（4日）表示，國民黨立委馬文君一人提出266案，擬刪凍逾500億元，不僅對潛艦國造、無人機研發等.…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662905",
+          "published_at": "2026-12-04T05:32:40Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-04T06:11:43Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_949682aaf079880a",
+      "case_id": null,
+      "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - Yahoo新聞",
+      "category": "事實查核",
+      "subcategory": "待查證資安報導",
+      "event_date": null,
+      "published_at": "2026-12-04T04:22:54Z",
+      "summary": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNWGZpTGltb1ZYWW5OTGhrUzcxc1JxUmw2eWtUTEZiZS1IY0N0X2d0RmdfeThkN1FXUHNrWEVERmNnWldMdk5KczZjQklzS0xQLTRaOG9rbEprQnJRSEpsb3h2NWlKOWZHc28ybXd6eXFWaml4OXVDck1vdjZZaWhvR2dJWGVIcjVOaGtGZUZNWFVIZm5FakRfemNQamhBUzlieGVkZVBQNC1mRVBpNGVaTnhBLWo5ZjJTMjlMc2RjalNQZDNuZ2xsOFJITGY3MWI3VWRsMmFUTVR1RlM2TnVNYzVvSFNYTjN5ZHBxaXZGZlBBWDZvcnBjbEpvTmVua3V6R2lsWFZSb3dKZXJxa3Y4MUk2eGhWdWNYZnR0ZlN6WHNtUUlaRXh5ZVE5Z1EzWHZSWjJsWFpVX0NWZjQ1QWhMdXZ6Tkw0TjZZQjdQVXE5Q2RfczA0a0lhN2FRbk9RTldSYmNldS1QWTZOaVc3bEZLdkF2TGQweHhpckJMd3V1Wm03U3huVDhOOGZuVXNJQQ",
+          "published_at": "2026-12-04T04:22:54Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-04T06:11:43Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_e23a3b602a846d27",
+      "case_id": null,
+      "title": "鄭麗文赴中申請480萬遭韓國瑜擱置范雲籲：應主動撤案| 上報 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-04T03:30:58Z",
+      "summary": "鄭麗文赴中申請480萬遭韓國瑜擱置范雲籲：應主動撤案| 上報 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jb0otRHNWYUtWVXVTMjNidTlxY0lZYlNLX1B6dFZhX3R3ZGJiYWRtcWUxSkZBYXFPb0FsZmQzWG1UeTFmLTJIb1RweEN3ZDVPMEowNHF3",
+          "published_at": "2026-12-04T03:30:58Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-04T06:11:43Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_be58903eebd24014",
+      "case_id": null,
+      "title": "中共19機艦船台海周邊活動 國軍嚴密監控應處",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-04T01:57:17Z",
+      "summary": "（中央社記者吳書緯台北4日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機11架次，其中10架次逾越中線進入北部、西南及東部空域，另有7艘共艦及1艘公務船，總計中共19機艦…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612040040.aspx",
+          "published_at": "2026-12-04T01:57:17Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-04T06:11:43Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
+      "corrections": []
+    },
     {
       "id": "evt_b12edf48ef02a0b8",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -28,35 +132,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_18ef5ef5b433e0de",
-      "case_id": null,
-      "title": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 - 聚財網",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T14:05:16Z",
-      "summary": "台灣印度直航台商布局轉型 從iPhone代工走向半導體供應鏈 聚財網",
-      "sources": [
-        {
-          "name": "聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wdEh3M2g4ME1SVkdLNU5ucUpUcVdGcTNDblg2eG0tRzBtVXFGUHc1YkdvZUVvcUZkcXVManVsRS1Td2FrZXBCdVV3Z2k",
-          "published_at": "2026-12-03T14:05:16Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:10:36Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
     },
     {
       "id": "evt_7c2f8310d4f06ffe",
@@ -80,115 +158,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
       "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_7f14904f92183eb0",
-      "case_id": null,
-      "title": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 - 經濟日報",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T13:45:40Z",
-      "summary": "台商印度布局轉型 從iPhone代工走向半導體供應鏈 經濟日報",
-      "sources": [
-        {
-          "name": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUI2Sk04Ylc1TGQ3TmhsRHRnR1NZQ0dBUXhGTmVuU0hiSzF3VjZ4ZGVzOWpwQklsM0t4M0MycmZ0dFEtckg1UG9TV2ozVFQ5anZPLXd2NHJpN2hqZVlyVWs0YkxYNzcwU2tfWWhIT0Q3VTVlTUtDNWNiZVhQd0xGadIBX0FVX3lxTFBCX2ZxS1V5RndYZS1uU0VHSkhPSlNfdnJqX0pCcGdjVV9iLUp2aWQ1UWtUS0tlUi1KSUM2b0dpZ00tVjJLZkxqZ0hDLUtCTHVZdGRDeWJldkc3M2dhREt3",
-          "published_at": "2026-12-03T13:45:40Z"
-        },
-        {
-          "name": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ETDhBWWhOeVA4WVNJYm01QVlMMVZNaHhFalduaHBRTldQR2FvbHBSVHh3VnpaX3UzWTl5XzVVeFlDSENtb0diNTZBTVhNbTNzZVVWQUE5dzFaUGszanQtRmlfMHJicHZRSjhMRktQUTdTOHU5eWxn0gFfQVVfeXFMUEJfZnFLVXlGd1hlLW5TRUdKSE9KU192cmpfSkJwZ2NVX2ItSnZpZDVRa1RLS2VSLUpJQzZvR2lnTS1WMktmTGpnSEMtS0JMdVl0ZEN5YmV2RzczZ2FES3c",
-          "published_at": "2026-12-03T13:45:40Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_1b702465a900ff41",
-      "case_id": null,
-      "title": "台商印度布局正在轉型 (圖) - Yahoo新聞",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T13:40:16Z",
-      "summary": "台商印度布局正在轉型 (圖) Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ2d2M3JhUGR3bWkzMG5JMWdpeUdnUE9hcW1VQXF0amNldVBRU1d1Tzc3V0NZbWdKTENGY2k1MlpCWVg0d0psMUxQRUZSMTdWbnZ4dHV1dDE5ZTV2OUF3Y3Bkd1hWUElkajY5b1d4TTFIWEc4bTFET1p3TWZrcENmMnhiSVdveXhpYUhNTF9WM2M1Yjl2T0FZVHBja01DbmdScEVvYW40bl9qQ2lrWFRwOE5hRDdudUk2c09KRzlWM0lkaExSdndzRFlxSE5CUWIwWGdvWGlqOEI",
-          "published_at": "2026-12-03T13:40:16Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_82509a58ac001e48",
-      "case_id": null,
-      "title": "台商印度布局 搶攻當地市場 (圖) - Yahoo新聞",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T13:39:13Z",
-      "summary": "台商印度布局 搶攻當地市場 (圖) Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV1paaW42NGxnVE85YVlOYnJyM2NYeTRBYV8zZXBsb2JlUXdTUDNSdXJtUmpWcS13em9fYU1wZm1sRE53b09kUkVuX1JCQWViY1JyZHZ6ZjU1SHlfY0NBNzFhYlBNZEdZeDVGZ0kyaElFWkJPYy01aG1XOTQ3emtWam9yeFc1ZERpZ2U1di00dkprSFFmMFdFT1RHeUpSTllBTzhPZWF4V05SSE9zN1ZwdEVIZU5YeHBfR1U2WTJ0X3d5X0g4VURiMXBxX1pSLVA1TnhTT3hhbVFwcVkwVnJrUnoyVi1GMTRUbDdTUzY1QTEzZw",
-          "published_at": "2026-12-03T13:39:13Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_be260a1fc7971419",
-      "case_id": null,
-      "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T13:36:00Z",
-      "summary": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 中央社 CNA",
-      "sources": [
-        {
-          "name": "中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc",
-          "published_at": "2026-12-03T13:36:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
       "corrections": []
     },
     {
@@ -236,7 +205,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -261,35 +230,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_2e8b6087151dc17b",
-      "case_id": null,
-      "title": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "事實查核／資訊查證",
-      "event_date": null,
-      "published_at": "2026-12-03T10:15:44Z",
-      "summary": "〈政治與政策 〉彙整頁面 - 第 92 頁，總計 92 頁 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNemc2aTJOajVNSktyNU9fR3dLdElTQU9mWXJIYnYyNG5ZVE8tbWk1aUttejNqSE9Va19OOUNNUGVodTZmcWk3TXFwY2tCa0ZRYWxfcVFaUE1Ea29JZTZvTFY5Zm42WDlkU1JOYnpja2ZxMnR2V2hPUE9LSlhhM0MtTjNhWQ",
-          "published_at": "2026-12-03T10:15:44Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-03T15:11:31Z",
-      "corrections": []
     },
     {
       "id": "evt_b418a52bf3422fd1",
@@ -312,35 +255,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_a653fa6f24ba56ca",
-      "case_id": null,
-      "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "事實查核／資訊查證",
-      "event_date": null,
-      "published_at": "2026-12-03T10:12:33Z",
-      "summary": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdG93bjVhMEFIc0pvZXQzR0RXLWRlUnJRZVRhZHdfSmE3aF9lV2YzMkJjakRoSlhlX2EyZmlrNl9fcC1vUUlTQmlpTzRrel9pbV9DTXBNMl9QbDdtS1ZKc3RnM1pYWE5XcVFva2k2b3o4Q3IteVI1azhHNVBsX1JhVlBR",
-          "published_at": "2026-12-03T10:12:33Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-03T15:11:31Z",
-      "corrections": []
     },
     {
       "id": "evt_1ca48414a26cd71c",
@@ -365,7 +282,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -391,7 +308,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T02:56:47Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -417,7 +334,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -528,7 +445,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -557,32 +474,6 @@
       "corrections": []
     },
     {
-      "id": "evt_7ffed9c19af5e6f9",
-      "case_id": null,
-      "title": "森崴能源遭資遣員工控欠薪 勞動部安排調解會議",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T07:01:04Z",
-      "summary": "發展綠能等產業的森崴能源公司，再爆出勞資風波。森崴及其子公司富崴能源的多名前員工，今（3）日在勞團陪同下，到勞動部前抗議，不滿公司自10月陸續資遣員工後，至今都沒有領到資遣費，桃…",
-      "sources": [
-        {
-          "name": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838432",
-          "published_at": "2026-12-03T07:01:04Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
-    },
-    {
       "id": "evt_4c0438210f175bcc",
       "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
       "category": "軍事動態",
@@ -603,7 +494,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -630,7 +521,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -659,7 +550,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -709,32 +600,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_ea89219a1c2dbc1c",
-      "case_id": null,
-      "title": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機 - 富聯網",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T05:40:00Z",
-      "summary": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機 富聯網",
-      "sources": [
-        {
-          "name": "富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYllKWVFOQ1BxM2tncXdQVU1DbFFqSjdTUUVzUW1JcllDUTkyNVJfNVM0cXlMdlNIV2lKSGdyV0stSWZUdDE5elZPYzlOLWRkV3NCMmEwUXl5bnMyWHpSZjAyaXV3YU5EWHJWWVB2eU9taVVraTZHQnAtZXY1c2JiTzVpVkF0eWhr",
-          "published_at": "2026-12-03T05:40:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
       "corrections": []
     },
     {
@@ -811,7 +676,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -843,7 +708,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -867,7 +732,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -892,7 +757,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -917,7 +782,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -942,7 +807,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -967,7 +832,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1069,35 +934,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_50e312d6b2b77ac3",
-      "case_id": null,
-      "title": "休士頓台商會將舉辦高科技金融考察團歡迎晚宴 - 大紀元",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T23:10:00Z",
-      "summary": "休士頓台商會將舉辦高科技金融考察團歡迎晚宴 大紀元",
-      "sources": [
-        {
-          "name": "大紀元",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0VXhjcW96Q3ZnMW5CX3lEYW4wNVQwNUIzdnNPeWVQb2Zmakltc3FZdjFLYk1mNnh2VW5tWkxUWW9sckVJWmxXTDBFbnFQeUZaUnZFTEJPVDQ5blVVMnlGT9IBZkFVX3lxTE5yMEpzODlnemRmSkRfdGFBRFBxUnRMLVRZSWQ2MDZwWmgwb0JMZEhZQjViZ1lmbGhJNTNmbTRyNGpxbXZTTGlObjZhSEJCbjkwbnk5azROcm5HemJwTllNVFJISURDUQ",
-          "published_at": "2026-12-02T23:10:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
     },
     {
       "id": "evt_bea1fac6acf3b338",
@@ -1122,7 +961,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -1148,7 +987,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -1173,63 +1012,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
       "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_a37a7cf2a02b7717",
-      "case_id": null,
-      "title": "第一屆卓越傑出台商獎表揚九企業- 產業特刊- 工商時報 - 中時新聞網",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T20:10:00Z",
-      "summary": "第一屆卓越傑出台商獎表揚九企業- 產業特刊- 工商時報 中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTHQtMEl5LUFZYVJhaXhzMFJtS0FOTy1nTFA4S1pabm1IT0laU3R6NmEyOFVnTVN1SkFuZGRSU1NmWWNQVGRfUy02TUViVHBJSGtFTlVuX1lJWHhZc2Iwbl8yYk84VFhOQ0FR",
-          "published_at": "2026-12-02T20:10:00Z"
-        },
-        {
-          "name": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rcU5KcE4yZFBkaXJKZzc3VnpmNGhZOWM3bGZXZ0tYUFl6elhacDYyMHRYZ0Zpc1ZtdVFwcHZTbDIwcFczaF9qbDc2MGpvMlVIYnJscGFjVWNyUi1QYjBF",
-          "published_at": "2026-12-02T19:00:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_35f0b37766141172",
-      "case_id": null,
-      "title": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 - 經濟日報",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T16:54:43Z",
-      "summary": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 經濟日報",
-      "sources": [
-        {
-          "name": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NDNaTE5xTWJXT0dxWEtsNzROQXY3NTN0eDFlSzkxeXRmZkI1TVhzQ3dCYnEwejhTdy1MZ0FhZGNqWHVPX2lRemhlT1U3Y2FwNWxoNlRiLXNxZ9IBX0FVX3lxTE5LaVhiSXctNDlaUXptSHU1bkVkTkxYM0VTQmlTT0c5S0xJRHhad3BZVURmU3cxYS14M0E1M0dDTHB1Mk10MnlBLTdmZk9wRDBfYzVOTUNuZEtZcUhMenJJ",
-          "published_at": "2026-12-02T16:54:43Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
       "corrections": []
     },
     {
@@ -1260,7 +1042,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -1383,32 +1165,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T15:56:21Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_4c1f3245ca687e9a",
-      "case_id": null,
-      "title": "長榮開航德里直航 台商盼拓展班加羅爾航線 - Rti 中央廣播電臺",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T09:35:35Z",
-      "summary": "長榮開航德里直航 台商盼拓展班加羅爾航線 Rti 中央廣播電臺",
-      "sources": [
-        {
-          "name": "Rti 中央廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fOGVnSWJIemlGajl3dkxPUTBOVHVFaEhBYTdoMVhvUVd5Y3JRV0lkUTNCR29CMXRSNUtPWFFWWjZJYWd3NzY1X05mSVI0dEw0Qmt4eFE0RFQ",
-          "published_at": "2026-12-02T09:35:35Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:11:31Z",
       "corrections": []
     },
     {
@@ -2009,7 +1765,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -2041,7 +1797,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -2074,7 +1830,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     },
     {
@@ -2106,7 +1862,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-04T02:56:59Z",
+      "last_updated_at": "2026-12-04T06:11:58Z",
       "corrections": []
     }
   ]

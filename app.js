@@ -243,7 +243,7 @@
     var grid = section && section.querySelector(".grid");
     if (!grid) return;
     var matched = allNews.filter(function (item) {
-      return (selected === "全部" || item.category === selected) && (item.title + " " + item.source).toLocaleLowerCase().indexOf(query) >= 0;
+      return item.category !== "待分類公開報導" && (selected === "全部" || item.category === selected) && (item.title + " " + item.source).toLocaleLowerCase().indexOf(query) >= 0;
     });
     var unique = uniqueItems(matched);
     var playing = {};
