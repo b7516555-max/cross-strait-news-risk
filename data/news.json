@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T06:11:43Z",
+  "updated_at": "2026-12-04T06:26:59Z",
   "data": [
     {
       "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
@@ -9,7 +9,7 @@
       "source": "自由時報",
       "source_url": "",
       "summary": "立法院外交及國防委員會完成116年度國防部主管預算首輪初審。民進黨發言人李坤城今（4日）表示，國民黨立委馬文君一人提出266案，擬刪凍逾500億元，不僅對潛艦國造、無人機研發等.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/04/5662905_1_1.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -26,7 +26,8 @@
       "activity_areas": [
         "無人機"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - Yahoo新聞",
@@ -44,6 +45,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:27:02Z",
       "risk_type": "待查證資安報導"
     },
     {
@@ -61,7 +63,8 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T06:11:43Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "自由開講》張榮恭赴京會宋濤 給中共統戰布局機會 - 自由評論網",
@@ -78,7 +81,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
@@ -87,7 +91,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者陳俊華台北4日電）民進黨立委關切，立法院初審116年度國防部預算，國民黨立委馬文君一人提266案，刪減50.2億元、凍結458.6億元，恐影響國軍建軍備戰。行政院長卓…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261204/1715x1286_202161783669.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -95,7 +99,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "黃國昌轟國防預算「審了個寂寞」！沈伯洋：老師、你的分母和分子都錯",
@@ -122,7 +127,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者吳書緯台北4日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機11架次，其中10架次逾越中線進入北部、西南及東部空域，另有7艘共艦及1艘公務船，總計中共19機艦…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -131,6 +136,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:27:02Z",
       "indicators": {
         "aircraft": 11,
         "median_line_or_adiz": null,
@@ -160,7 +166,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T02:45:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:43Z",
+      "last_enriched_at": "2026-12-04T06:27:02Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -512,7 +518,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:43Z"
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
@@ -736,7 +742,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:43Z"
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
@@ -773,7 +779,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:43Z"
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
@@ -819,7 +825,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T02:56:47Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "不敢去泰國！中國發布旅遊警示 陸客赴泰人數大減16.5% 韓客也嚇跑 - TVBS新聞",
@@ -837,7 +843,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -1280,8 +1286,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -1359,8 +1364,7 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -1475,8 +1479,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙",
@@ -1788,8 +1791,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:59:11Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "秦慧珠兌現承諾發雞排 「中華民國派」支持者激動落淚相擁",
@@ -1850,8 +1852,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:11:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "八炯揭雲林宮廟參統戰課喊「祖國統一」 陸委會：違法必辦 - TVBS新聞",
