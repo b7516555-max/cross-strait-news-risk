@@ -36,8 +36,30 @@ for (const width of widths) {
     await expect(page.locator('#event-search-status')).toHaveText(allResults);
     const sourceHrefs = await page.locator('#event-search-results a[href]').evaluateAll(nodes => nodes.map(node => node.href));
     expect(sourceHrefs.every(href => /^https?:\/\//.test(href))).toBe(true);
-    const [download] = await Promise.all([page.waitForEvent('download'), page.locator('#export-events').click()]);
-    expect(download.suggestedFilename()).toBe('cross-strait-events.csv');
+    if (testInfo.project.name === 'webkit') {
+      await page.evaluate(() => {
+        const originalCreate = URL.createObjectURL.bind(URL);
+        URL.createObjectURL = blob => { window.__csvExportBlob = blob; return originalCreate(blob); };
+        const originalClick = HTMLAnchorElement.prototype.click;
+        HTMLAnchorElement.prototype.click = function () {
+          if (this.download) { window.__csvDownloadIntent = { filename: this.download, href: this.href }; return; }
+          return originalClick.call(this);
+        };
+      });
+      await page.locator('#export-events').click();
+      const exported = await page.evaluate(async () => ({
+        intent: window.__csvDownloadIntent,
+        type: window.__csvExportBlob && window.__csvExportBlob.type,
+        text: window.__csvExportBlob && await window.__csvExportBlob.text()
+      }));
+      expect(exported.intent.filename).toBe('cross-strait-events.csv');
+      expect(exported.intent.href).toMatch(/^blob:/);
+      expect(exported.type).toContain('text/csv');
+      expect(exported.text).toContain('id,title,category');
+    } else {
+      const [download] = await Promise.all([page.waitForEvent('download'), page.locator('#export-events').click()]);
+      expect(download.suggestedFilename()).toBe('cross-strait-events.csv');
+    }
     const before = await page.locator('html').getAttribute('data-theme');
     await page.locator('#theme').click();
     expect(await page.locator('html').getAttribute('data-theme')).not.toBe(before);
