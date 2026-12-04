@@ -3,7 +3,7 @@
   "repository": "b7516555-max/cross-strait-news-risk",
   "candidate_branch": "phase5/rc-offline-validation (local follow-up; not pushed)",
   "candidate_commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
-  "checked_at": "2026-12-05T02:39:45+08:00",
+  "checked_at": "2026-12-05T02:42:57+08:00",
   "release_authorized": false,
   "gates": [
     {
@@ -58,13 +58,23 @@
     },
     {
       "gate_id": "MILITARY-LATEST-SOURCE",
-      "name": "最新國防部公告與持續更新",
-      "status": "NOT_TESTED",
-      "evidence": "The 2026-12-04 MND 88395 official announcement was previously checked and matches the local row (aircraft 11, crossing/airspace 10, ships 7, official vessels 1). This does not verify subsequent notices, scheduled updates, correction sync or last-valid-data behavior.",
-      "checked_at": "2026-12-05T02:39:45+08:00",
+      "name": "最新國防部每日公告與資料列比對",
+      "status": "PASS",
+      "evidence": "2026-12-05 以國防部即時軍事動態列表確認當時最新項目為 115.12.04；官方原文 https://www.mnd.gov.tw/news/plaact/88395 的觀測期間為 2026-12-03 06:00 至 2026-12-04 06:00，載明共機11、越線/相關空域10、共艦7、公務船1；候選資料列一致。列表尚無115.12.05項目。此 gate 僅確認最新可見原文及資料列，不代表排程更新。",
+      "checked_at": "2026-12-05T02:42:57+08:00",
       "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
       "blocking": true,
-      "remaining_work": "Run the scheduled update and failure/correction scenarios against current official MND data."
+      "remaining_work": "排程及抓取／更正同步另由 MILITARY-AUTO-UPDATE gate 驗收。"
+    },
+    {
+      "gate_id": "MILITARY-AUTO-UPDATE",
+      "name": "軍事每日資料排程、自動更新與失敗保護",
+      "status": "NOT_TESTED",
+      "evidence": "本機 50 項單元測試包含公告解析、同觀測期間合併、官方更正紀錄與失敗保留等邏輯；本輪未實際觸發排程或連線更新工作，也未驗證遠端 workflow、抓取失敗後保留資料及公告更正自動同步。",
+      "checked_at": "2026-12-05T02:42:57+08:00",
+      "commit_sha": "ce4c726ec2529d910ee8bed552cf29738f3aca5d",
+      "blocking": true,
+      "remaining_work": "網路恢復後執行實際更新工作，核對新公告、重複期間、官方更正、來源失敗保護及資料延遲提示。"
     },
     {
       "gate_id": "MILITARY-LOGIC",
