@@ -1,7 +1,170 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T06:56:37Z",
+  "updated_at": "2026-12-04T15:39:36Z",
   "data": [
+    {
+      "title": "赴中失聯及遭留置累計485人 王美惠要求陸委會強化風險預警、確保港澳辦事處服務不中斷 - 台灣新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RSHJZVEZVMGtZSEQ0VVFlZHZoT2o0MWI2NVVpVkI4Vy1KYXFiWndrQ1lBMURRdHo1bEtwLXNKZER1dks1X1Z3",
+      "published_at": "2026-12-04T12:14:57Z",
+      "source": "台灣新聞雲",
+      "source_url": "https://886.news",
+      "summary": "赴中失聯及遭留置累計485人 王美惠要求陸委會強化風險預警、確保港澳辦事處服務不中斷 台灣新聞雲",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "郭姓台商傳滯陸 兩岸協處窗口能否落實｢台商權益保障｣受關注 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNVjBXdVNaQ1RnRWNTUkROQlBOX0VIcWlxeHVmVWZzWGF4M29tSkd4UGNNcmRGOThEZ3NRbU9JQUlNSkIxc0NYbkd5QUhjV2RmcTJVdnVrYmlrWmxVSlNuMmtoVUYwOXB3RUNPenllWklGY0J5Y3lCam9xWHptRVd0a3B3VF93bldvNFRUZjhMX3l6OGxDekV5NGV3LUNGcTkzWUlWNXZSVVRCVXZrb2tzemZRQVllSW5vRGU0ek5MUXZPcjcwU3UtUFNFbUhGa0xsZkxUYWE4LUxlUjVVcUZkYkZEaHg3Y3NqbTkwb2dKNVRHSzN1QzlIRjlsRTMzUE5LVDVEZUFlU2xvSnl5QV8tcng1MGJmTHZlZTlXVlcxZkM2cmJ6THdCa0U0RGJncHZnUjNtaUljT1VSVlpGT0tySzhrMWxPeEFPUGNrQUtEYzNUTE5UNlRjZzV6dHJzS1p4QkxaV1FmNEdXUk1qZXZ3Z3lDdzZySmZmbkwxREI5U0pSaE1BeHVlQ3FyaTBMUWs",
+      "published_at": "2026-12-04T12:13:49Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "郭姓台商傳滯陸 兩岸協處窗口能否落實｢台商權益保障｣受關注 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "15架次共機越中線配合共艦擾台 國軍嚴密掌握應處",
+      "url": "https://www.cna.com.tw/news/aipl/202612040245.aspx",
+      "published_at": "2026-12-04T10:21:42Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者吳書緯台北4日電）國防部表示，自今天下午2時17分起，陸續偵獲中共各型軍機19架次出海，其中15架次逾越中線，配合共艦，假所謂「聯合戰備警巡」，騷擾台灣周邊空、海域…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "共機",
+        "共艦"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "近期社群出現大量「選後送筆電」的詐騙文章 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlV4RHdPNy1rRDdDTzEyeHJ6dEpsVjVhNGZTZE5nc0ZQZndIMExfNVpqbktuNkVkd2tzNHBIR2dCTVV4d2FzYmhrVTF4UUdfWVR0bUZXVEZwNVZlZWlid1ZOS3FxYWpXN1gybEhTaG9XMGZmWHJZbkpJNVVoMXc3QVNB",
+      "published_at": "2026-12-04T10:18:41Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "近期社群出現大量「選後送筆電」的詐騙文章 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-03T15:02:38Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGVhUDlFaFkzckhaNmF5ZUE4dzZvZDVRZHBOSlcyQm5ycldVVExJU3pEOUZoa2FvRTE0N0FPM2NBMHI1ZVloRmJBUkd6YlFQeWltR3JwVHQ2ZlA5OGt6eVROWmUyenBud0hZc2RFaHpzdTFZQ2EzVlQzdHRhLUNwNlI5bXJ2MTVsZ0pxZGhHdVlmYnd0WDY4",
+      "published_at": "2026-12-04T09:02:52Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "網傳「嘴喊江啓臣、卻記給何欣純」影片是選務瑕疵，經現場民眾指正隨即修正，並未影響選舉結果 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGF4VVpUUjQ5TklEbUlLRDNSNXgwcnBSTUJZakZvWFFoWVc5aUJDNnVIR09Od0JvUXhXbmExbEJya0lnbnlDV2tSSm1xVnhhUFltRTc0V29WTFk4amFpd20zY0M1d2tOcWExakVJbjFucFotOUJfbk5LVm9mbVBLM1FlTVE4N2xNRUE",
+      "published_at": "2026-12-04T09:02:52Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "網傳「嘴喊江啓臣、卻記給何欣純」影片是選務瑕疵，經現場民眾指正隨即修正，並未影響選舉結果 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "網傳「台北第775投票所沈伯洋計票條少算一張」，核對選票和中選會的報告單，票數沒有落差，且當天現場民眾監票也無質疑 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdtSGZDXzZZbm9lenl6OU1SN09iQVB1c2Z1TG81WVQ3eTQ3TXZDSlptQVlDY2FOZVNnMDRoblhaNlU3Tk42RmhOSmc4eVg2QkR5VjZoWE4zVGUySUFjZEVzVjI2b2V1Zi1rdzhDQ2pydzVxYUhtUFJJWG5SZWx5VjY0bHZ4TEd1ZVhqQVhWQVJJRWl2Mkw1NENTWGJXbjFGMWw2cG9n",
+      "published_at": "2026-12-04T08:27:38Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "網傳「台北第775投票所沈伯洋計票條少算一張」，核對選票和中選會的報告單，票數沒有落差，且當天現場民眾監票也無質疑 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdy1mT2dsRU9rNHpkNUFoSGFuOFJvVWdranJhd0hDb2RqMEU4MVQ3UHh5UWxsaFBMR1JrSFJUUVV0RTdlU1U0Mm5vVjhWbGd5ZlgwU3ZBTEhZVDFsbGVoekhrTVdWd0I4LWI3WnRUSnd4TkZkWHY4RHV4bkI3cHBGQW5ON2NQbTRJVk1DQg",
+      "published_at": "2026-12-04T07:44:08Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票 台灣事實查核中心",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "陳玉珍選後急赴中.蔣萬安喊九二共識？范世平揭親中內幕：防洋流發揮｜#台灣最前線｜民視讚夯.com - 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16cE9MTUVUNERoa2drUUUwVjhpOGZ5OWFaV0xJTElvMl9rdEFLLVJtcTlTd1dZLUNyM1hpRkgweTN4blVrUHowMnUzTDNVM1VVY0t6MG0tb3lGTXpUR2djNVRBOFBlQ3M",
+      "published_at": "2026-12-04T06:01:00Z",
+      "source": "民視新聞網",
+      "source_url": "https://www.ftvnews.com.tw",
+      "summary": "陳玉珍選後急赴中.蔣萬安喊九二共識？范世平揭親中內幕：防洋流發揮｜#台灣最前線｜民視讚夯.com 民視新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
       "url": "https://www.cna.com.tw/news/aipl/202612040124.aspx",
@@ -9,7 +172,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者葉素萍台北4日電）立法院外交及國防委員會完成明年度國防部主管預算首輪初審，民進黨發言人李坤城今天說，國民黨立委馬文君不僅對潛艦國造、無人機研發等國防自主計畫提出刪凍案…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -26,7 +189,8 @@
       "activity_areas": [
         "無人機"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-04T15:39:38Z"
     },
     {
       "title": "中共中央經濟會議召開前 官媒連日發文解釋經濟困境",
@@ -35,7 +199,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者張淑伶北京4日電）年度中共中央經濟工作會議召開在即，繼浙江官方微信「浙江宣傳」先前連續發文反駁唱衰經濟後，中國官媒新華社近日發布「當前中國經濟問答」系列，為經濟數據不…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-mainland-rss",
       "source_type": "rss",
@@ -43,7 +207,8 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T06:56:37Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T15:39:38Z"
     },
     {
       "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
@@ -92,12 +257,12 @@
       "risk_type": "待查證資安報導"
     },
     {
-      "title": "鄭麗文赴中申請480萬遭韓國瑜擱置范雲籲：應主動撤案| 上報 - LINE TODAY",
+      "title": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jb0otRHNWYUtWVXVTMjNidTlxY0lZYlNLX1B6dFZhX3R3ZGJiYWRtcWUxSkZBYXFPb0FsZmQzWG1UeTFmLTJIb1RweEN3ZDVPMEowNHF3",
-      "published_at": "2026-12-04T03:30:58Z",
+      "published_at": "2026-12-04T03:56:18Z",
       "source": "LINE TODAY",
       "source_url": "https://today.line.me",
-      "summary": "鄭麗文赴中申請480萬遭韓國瑜擱置范雲籲：應主動撤案| 上報 LINE TODAY",
+      "summary": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 LINE TODAY",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -107,7 +272,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z"
+      "last_enriched_at": "2026-12-04T15:39:38Z"
     },
     {
       "title": "自由開講》張榮恭赴京會宋濤 給中共統戰布局機會 - 自由評論網",
@@ -125,7 +290,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z"
+      "last_enriched_at": "2026-12-04T15:39:38Z"
     },
     {
       "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
@@ -192,6 +357,24 @@
       "response_summary": "原始報導未提供明確應處文字"
     },
     {
+      "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - 緯來新聞網",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb29udHhKTXhKZnhXei1kN2xFYmlORlVXS3JLMV8tajRfdTBGUXVRVGRqNTNNMGhiLWd3cy1KY3ZFa2RKWmpmZVpKV0J5VnlHRkptMlRPRDdyZTdQa0pRQzVWdHAtZy1PRFFSTkd2NEtWSDNkNVhFNGFZazlWcDVidVhxVV94QQ",
+      "published_at": "2026-12-04T01:56:00Z",
+      "source": "緯來新聞網",
+      "source_url": "https://news.videoland.com.tw",
+      "summary": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 緯來新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-misinformation",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "待查證資安報導"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KV0pZWm9WWGNBT2c4ZkNuV3MtblpkNm1VRS1jb3I1VWJyNzc2UTdoa0tFWk1UaGlBY0hvaGVmVjZGYVgwUTBKYjRRQnozQ0FuVkE",
       "published_at": "2026-12-04T01:47:55Z",
@@ -207,7 +390,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T02:45:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z",
+      "last_enriched_at": "2026-12-04T15:39:38Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -276,12 +459,12 @@
       "published_at": "2026-12-03T14:04:57Z",
       "source": "自由時報",
       "summary": "台北市長蔣萬安連任後第5天，信義區造價逾740萬元的天價「秀珍菇」遮陽傘進場施工，引發熱議。民進黨籍立委沈伯洋今（3）日晚間也到現場朝聖並發文，酸度爆表，再度引發網友熱烈討論。.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662387_1_1.jpg",
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:10:36Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
-      "last_enriched_at": "2026-12-03T14:59:19Z"
+      "last_enriched_at": "2026-12-04T15:39:38Z"
     },
     {
       "title": "以「時機尚不成熟」為由 金管會赴中金檢再落空 - Rti 中央廣播電臺",
@@ -293,7 +476,7 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:36Z",
+      "last_enriched_at": "2026-12-04T15:39:38Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
@@ -306,7 +489,7 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:36Z",
+      "last_enriched_at": "2026-12-04T15:39:38Z",
       "risk_type": "認知作戰與錯假訊息",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
@@ -320,7 +503,7 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:36Z",
+      "last_enriched_at": "2026-12-04T15:39:38Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
@@ -334,7 +517,7 @@
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:10:36Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
-      "last_enriched_at": "2026-12-03T14:59:19Z"
+      "last_enriched_at": "2026-12-04T15:39:38Z"
     },
     {
       "title": "鄭麗文面臨逼宮、黨內決裂？ 蕭旭岑曝「這決定」她承擔很大壓力",
@@ -359,7 +542,7 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "last_enriched_at": "2026-12-04T15:39:38Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
@@ -372,7 +555,7 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "last_enriched_at": "2026-12-03T14:10:38Z",
+      "last_enriched_at": "2026-12-04T15:39:38Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
@@ -558,8 +741,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
@@ -782,8 +964,7 @@
       "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
@@ -803,24 +984,6 @@
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-03T15:06:57Z",
       "risk_type": "事實查核／資訊查證"
-    },
-    {
-      "title": "近期社群出現大量「選後送筆電」的詐騙文章 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlV4RHdPNy1rRDdDTzEyeHJ6dEpsVjVhNGZTZE5nc0ZQZndIMExfNVpqbktuNkVkd2tzNHBIR2dCTVV4d2FzYmhrVTF4UUdfWVR0bUZXVEZwNVZlZWlid1ZOS3FxYWpXN1gybEhTaG9XMGZmWHJZbkpJNVVoMXc3QVNB",
-      "published_at": "2026-12-03T10:11:40Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "近期社群出現大量「選後送筆電」的詐騙文章 台灣事實查核中心",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
@@ -865,8 +1028,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T02:56:47Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "不敢去泰國！中國發布旅遊警示 陸客赴泰人數大減16.5% 韓客也嚇跑 - TVBS新聞",
@@ -883,8 +1045,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:38Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -1327,8 +1488,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:38Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -1406,8 +1566,7 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:38Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -1522,8 +1681,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:38Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙",
@@ -1644,6 +1802,23 @@
       "risk_type": "認知作戰與錯假訊息",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
       "last_enriched_at": "2026-12-03T15:37:19Z"
+    },
+    {
+      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 | 今周刊 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQTF0dTNuWURVeG8xN0lqVWI0SVJfSWF3SlJVMnUtS1hTTzNSUFowQWJENkcxNHlCb0NDWWtORkNZT2JmRnV0blJhUjNzaVFsZllXQ0VIX25OWTlTZXlMLUNFRVRZNU50TjVDN2F3Q3BzZTBwUnVGajQxY1ZDb0NTQ0VhS3g",
+      "published_at": "2026-12-03T06:26:01Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 | 今周刊 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T15:39:36Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "黃智賢開轟國民黨！怒批藍白合「割肉餵鷹」 警告恐遭民眾黨反噬",
@@ -2835,137 +3010,6 @@
       "fetched_at": "2026-12-03T06:38:33Z",
       "risk_type": "認知作戰與錯假訊息",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "八炯爆廟參加統戰課程 董座喊冤「白狼邀喝茶」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbERNZmE3VE5CWHJXdmY2bkc4bHBnRV95Ty1ocXRYdXI1c2FTRmNjdHJUT0JYUFp5M3dSTlFPNHUwTi1XTkxEbVN4NWJSSzhoNDVubGtld1hkS3IwQW5Cb3RLZ1JzQUtwZ1c0NW5CcW5XbGhUQTJ0UnVDWElRb1NPOXFhb19DZVRweUFDdWpiMHFPa2FIME9qMUswaWJWVThyNmtPcUU1Ni1vSnVCck02eklfUHRTRzRNV1lkVnFkNlQ5NXN6YUxkWDJJRFZRU0o1bHdJbXhsWk5uWWdpMTBBcWt6bkIxRFFJQUsybVFMQ285U0hmcTluQ3RzT09Jdlp1WEZycGdxVzVWSUp2alBYazhvdkVERHU2N3ZEdVFTTHFGdEJMX3BKTUtrazlVNjJjRnMyTUlwNVBsZw",
-      "published_at": "2026-12-02T13:14:00Z",
-      "source": "Yahoo新聞",
-      "summary": "八炯爆廟參加統戰課程 董座喊冤「白狼邀喝茶」 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯爆廟參加統戰課程 董座喊冤「白狼邀喝茶」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iVjJrbUlkM1N4WWFCSEJaSmttU3FoRm5MM0RlUTV6Q1JvX21IWjNvLXFIS3hnX1FBa1JsT2RhZEVSYldOTWJ0OdIBTEFVX3lxTE1DdXZFRmRmdXNwZEY5M3RvQWU0Tk1PQlFGazlRaXhHdFFfWjFqemZDNzZaYzZhMUxMQ3IxZktsMVF0ZFc2SDlscExLUEI",
-      "published_at": "2026-12-02T13:09:00Z",
-      "source": "三立新聞",
-      "summary": "八炯爆廟參加統戰課程 董座喊冤「白狼邀喝茶」 三立新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 - 東森新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlNWtod3Q5YzV4dlFHU2YwM2JlWFc4OTQwMURvVXVuWXBEQ3lSUUFIUDk1bGtkSUhLMnQ1T2RNSG95cVFLTDZYVGY1Ujg4TWFpeEJDZTN5WQ",
-      "published_at": "2026-12-02T13:05:00Z",
-      "source": "東森新聞",
-      "summary": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 東森新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "沈榮欽國際視野》選後2天急赴京：國民黨一行在圖什麼？ - 自由評論網",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ySmZOc0hyaFhiVWhGSUpjNEJaaFNQNjNVMy1od1FkMVpuSHd0bEtiQmNNQkF3QzJNcGVWX092b2duanhrbE83UW5udE9nUmIwdkhmSjBGZDZTZjVJc19hZjNPMGllQzDSAWdBVV95cUxNMkpmTnNIcmhYYlVoRklKYzRCWmhTUDYzVTMtaHdRZDFabkh3dGxLYkJjTUJBd0MyTXBlVl9Pdm9nbmp4a2xPN1FubnRPZ1JiMHZIZkowRmQ2U2Y1SXNfYWYzTzBpZUMw",
-      "published_at": "2026-12-02T13:00:00Z",
-      "source": "自由評論網",
-      "summary": "沈榮欽國際視野》選後2天急赴京：國民黨一行在圖什麼？ 自由評論網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T08:42:55Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "台當局長期污名化統戰 國台辦：統戰本質是大團結 - www.hkcna.hk",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZmlfMkdfUl93aG52RjdPVXV1UUNNNFlPdEZidGVLdFJJalhiSWZWeG1leG1CaGFHbnJpU2F3a2syZWZvWi02RU5rMW00QkxjOEcwSG42Y2dvSzVzaVZ5UVdXVjV4U1F6aGwyb3Nibw",
-      "published_at": "2026-12-02T12:46:00Z",
-      "source": "www.hkcna.hk",
-      "source_url": "https://www.hkcna.hk",
-      "summary": "台當局長期污名化統戰 國台辦：統戰本質是大團結 www.hkcna.hk",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "選後中國新增釋迦輸入名單 40家台東業者入列",
-      "url": "https://news.pts.org.tw/article/838358",
-      "published_at": "2026-12-02T12:45:16Z",
-      "source": "公視新聞網",
-      "summary": "中國海關總署公布最新一批台灣釋迦果園，以及包裝廠註冊名單，新增40家業者，全數都在台東，包括39家生產型果園，以及1家包裝加工業者。農業部表示，中國過去對我國農產品進口時停時開…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "鄭麗文為選戰鞠躬道歉 盧秀燕籲國民黨大力改革",
-      "url": "https://news.pts.org.tw/article/838363",
-      "published_at": "2026-12-02T12:37:57Z",
-      "source": "公視新聞網",
-      "summary": "九合一大選落幕，不過6個縣市由藍轉綠，藍營執政縣市版圖縮減為11席，黨內陷入焦慮。國民黨主席鄭麗文今（2）日在中常會為敗選鞠躬道歉，也表示將展開全台請益與通盤檢討。台中市長盧秀燕…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "九合一後8席立委需補選 藍擬推「五虎將」搶攻",
-      "url": "https://news.pts.org.tw/article/838362",
-      "published_at": "2026-12-02T12:37:21Z",
-      "source": "公視新聞網",
-      "summary": "縣市長選舉結果出爐，也牽動國會版圖，包括台中、雲林、嘉義、金門等，共有8個縣市需要進行立委補選，其中7席是綠營立委轉任地方首長。民進黨將舉行中執會討論籌備事宜；國民黨方面，則有中…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃",
-      "url": "https://www.cna.com.tw/news/acn/202612020315.aspx",
-      "published_at": "2026-12-02T12:34:47Z",
-      "source": "中央社",
-      "summary": "（中央社台北2日電）中國大陸國台辦說金廈大橋及廈門翔安機場將便利廈門、金門兩地民眾交通。陸委會今天表示，兩岸公共工程建設涉及國家安全與政府公權力行使，非中方可片面決定；為確保國家…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "宮廟參加統戰課？ 陸委會要查了 | 鏡週刊 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNDBKQnJjaHlOUjB0N0F2emRCNzFaNmpYdnlXVkdkdTJPQ1p6ZjJrdkp5SnBmTFZzenAzblJqYkNNQlpLZ3FBWVktLVVkckNmNjQybFJ3",
-      "published_at": "2026-12-02T11:55:07Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "宮廟參加統戰課？ 陸委會要查了 | 鏡週刊 LINE TODAY",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T15:24:20Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
