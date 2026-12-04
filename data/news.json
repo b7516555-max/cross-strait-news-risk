@@ -1,7 +1,50 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T06:26:59Z",
+  "updated_at": "2026-12-04T06:56:37Z",
   "data": [
+    {
+      "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
+      "url": "https://www.cna.com.tw/news/aipl/202612040124.aspx",
+      "published_at": "2026-12-04T06:00:21Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者葉素萍台北4日電）立法院外交及國防委員會完成明年度國防部主管預算首輪初審，民進黨發言人李坤城今天說，國民黨立委馬文君不僅對潛艦國造、無人機研發等國防自主計畫提出刪凍案…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T06:56:37Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "中共中央經濟會議召開前 官媒連日發文解釋經濟困境",
+      "url": "https://www.cna.com.tw/news/acn/202612040114.aspx",
+      "published_at": "2026-12-04T05:42:00Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者張淑伶北京4日電）年度中共中央經濟工作會議召開在即，繼浙江官方微信「浙江宣傳」先前連續發文反駁唱衰經濟後，中國官媒新華社近日發布「當前中國經濟問答」系列，為經濟數據不…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-04T06:56:37Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662905",
@@ -45,7 +88,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z",
+      "last_enriched_at": "2026-12-04T06:56:37Z",
       "risk_type": "待查證資安報導"
     },
     {
@@ -64,7 +107,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "自由開講》張榮恭赴京會宋濤 給中共統戰布局機會 - 自由評論網",
@@ -82,7 +125,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
@@ -99,8 +142,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "黃國昌轟國防預算「審了個寂寞」！沈伯洋：老師、你的分母和分子都錯",
@@ -136,7 +178,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z",
       "indicators": {
         "aircraft": 11,
         "median_line_or_adiz": null,
@@ -166,7 +207,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T02:45:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z",
+      "last_enriched_at": "2026-12-04T06:56:37Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -518,7 +559,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
@@ -742,7 +783,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "〈科技資安 〉彙整頁面 - 第 22 頁，總計 22 頁 - 台灣事實查核中心",
@@ -779,7 +820,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "主播王顯瑜捲私密影像風波 突發聲重提8年前無償翻譯「假訊息戰」：現在看更精準 - 鏡週刊Mirror Media",
@@ -825,7 +866,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T02:56:47Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "不敢去泰國！中國發布旅遊警示 陸客赴泰人數大減16.5% 韓客也嚇跑 - TVBS新聞",
@@ -843,7 +884,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T14:03:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:38Z"
     },
     {
       "title": "【王顯瑜捲私密影像風波再發聲！翻8年前假訊息戰影片 吐意味深長心聲】 王顯瑜再發文 （#嘴邊肉） - Facebook",
@@ -1286,7 +1327,8 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:56:38Z"
     },
     {
       "title": "Perplexity遭AI駭客攻擊！13分鐘狂試4.8萬次「沒被攻破」 - TEEPR 亮新聞",
@@ -1364,7 +1406,8 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:56:38Z"
     },
     {
       "title": "游盈隆指沒有完美選舉 黃國昌：把票驗清楚才是真民主",
@@ -1479,7 +1522,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T06:56:38Z"
     },
     {
       "title": "選後中國增40家台東釋迦輸入名單 梁文傑：時機點巧妙",
@@ -2922,31 +2966,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T15:24:20Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標| 魏鑫陽 | 財經 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zOUs4T0N4a1FoMDZXM1JBd25ocFotNkRHSk1RcndhR3htQmxEU2NIV2ZmSVNNaWVnRkYzRFNrNEdFUVlCSVo5V2p6LUJzUQ",
-      "published_at": "2026-12-02T11:43:00Z",
-      "source": "風傳媒",
-      "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標| 魏鑫陽 | 財經 風傳媒",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T08:52:39Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "疑收紅錢！新竹里長候選人帶里民赴中 遭裁定羈押禁見 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNb1QzSms1eW0zeXZENEg2b1hPNkZPemxNaExtRnNKalVhbmg0QWswUFp4UnVueEdvV0NBb3phXzYtUXl3MjBVZjlUSzdYd3ZZZWd1VmxkcnZOUGNwdkdqYnhuSklZMTE5LS1JeVVGRHFma3RkYVhUaVRCS2ZGNU1qMVdnSmFHZmtOMWtkbm9oUTYtRHpHWnVYR0N2LVVNRlk0X0IwX0hZWk51eUtDU0xDN2lidWJrV0ZGek9LQ1pvUDdyMVJ0a1Vlc1RGQVZrZ215STVWblFQYnYxWWJuTUNGUUtoYm5BaFFmZGZUdVN6ckR0YXFBTVpLbmFsVERXZE1scHVicmdBWXhXd0JHZXZYZUc2NlRoU29HcGFfQ3l3TjJJY0V0a0xtTjBQSUZRd0wwRTZmMFQ1VHV2ZXdWNVpHMjNjSkdyOFNLV1N5S3pWcU9RejRRUkdyQ2pwT0ZrZHFMUEVENGptMHZOZw",
-      "published_at": "2026-12-02T11:31:03Z",
-      "source": "Yahoo新聞",
-      "summary": "疑收紅錢！新竹里長候選人帶里民赴中 遭裁定羈押禁見 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     }
   ]
 }

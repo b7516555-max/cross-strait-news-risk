@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T06:26:59Z",
+  "updated_at": "2026-12-04T06:56:37Z",
   "data": [
+    {
+      "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
+      "url": "https://www.cna.com.tw/news/aipl/202612040124.aspx",
+      "published_at": "2026-12-04T06:00:21Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者葉素萍台北4日電）立法院外交及國防委員會完成明年度國防部主管預算首輪初審，民進黨發言人李坤城今天說，國民黨立委馬文君不僅對潛艦國造、無人機研發等國防自主計畫提出刪凍案…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T06:56:37Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662905",
@@ -84,7 +110,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-04T06:27:02Z"
+      "last_enriched_at": "2026-12-04T06:56:37Z"
     },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
