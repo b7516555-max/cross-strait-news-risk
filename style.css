@@ -98,9 +98,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 18px;
+  gap: 12px;
   min-height: 76px;
 }
+.topin > * { min-width: 0; }
 .brand {
   display: inline-flex;
   align-items: center;
@@ -116,7 +117,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .brand-copy strong { font-size: inherit; }
 .brand-copy small { color: var(--muted); font-size: 10px; font-weight: 600; }
 .brand-mark { display: block; flex: 0 0 44px; width: 44px; height: 44px; object-fit: contain; }
-.top-nav { display: flex; justify-content: center; align-items: center; gap: 4px; min-width: 0; }
+.top-nav { display: flex; justify-content: flex-end; align-items: center; gap: 3px; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.top-nav a { flex: 0 0 auto; }
 .top-nav a {
   padding: 8px 10px;
   border-radius: 9px;
@@ -420,8 +422,8 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
   .topin { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; }
   .brand { font-size: 13px; }
   .brand-mark { width: 40px; height: 40px; flex-basis: 40px; }
-  .top-nav { gap: 0; }
-  .top-nav a { padding-inline: 7px; font-size: 11px; }
+  .top-nav { gap: 0; justify-content: flex-end; }
+  .top-nav a { flex: 0 0 auto; padding-inline: 7px; font-size: 11px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .toolbar { grid-template-columns: 1fr; }
 }
