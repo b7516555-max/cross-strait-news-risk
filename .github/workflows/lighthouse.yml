@@ -63,6 +63,50 @@ jobs:
                 --output-path="lighthouse-results/${name}-${mode}.report"
             done
           done
+      - name: 將逐頁 Lighthouse 指標寫入 Job Summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          from pathlib import Path
+
+          files = sorted(glob.glob('lighthouse-results/*.report.report.json'))
+          summary = ['## Lighthouse 逐頁結果', '', '實驗室測量結果；不代表真實使用者 Core Web Vitals。', '']
+          if not files:
+              summary.append('本次沒有可解析的 Lighthouse JSON 報告。')
+          else:
+              summary.append('| 頁面 | 裝置 | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS |')
+              summary.append('|---|---|---:|---:|---:|---:|---:|---:|---:|---:|')
+              for filename in files:
+                  with open(filename, encoding='utf-8') as report_file:
+                      report = json.load(report_file)
+                  name = Path(filename).name.replace('.report.report.json', '')
+                  page, _, mode = name.rpartition('-')
+                  categories = report.get('categories', {})
+                  audits = report.get('audits', {})
+                  def score(key):
+                      value = categories.get(key, {}).get('score')
+                      return 'N/A' if value is None else str(round(value * 100))
+                  def metric(key):
+                      audit = audits.get(key, {})
+                      display = audit.get('displayValue')
+                      if display:
+                          return str(display).replace('|', '\\|')
+                      value = audit.get('numericValue')
+                      if value is None:
+                          return 'N/A'
+                      unit = audit.get('numericUnit')
+                      return f'{value:.3f} {unit}' if unit == 'unitless' else f'{value:.0f} {unit or ""}'.strip()
+                  summary.append('| ' + ' | '.join([
+                      page, mode, score('performance'), score('accessibility'),
+                      score('best-practices'), score('seo'), metric('first-contentful-paint'),
+                      metric('largest-contentful-paint'), metric('total-blocking-time'),
+                      metric('cumulative-layout-shift')
+                  ]) + ' |')
+              summary.extend(['', '目標：Performance ≥90、Accessibility/Best Practices/SEO ≥95、LCP ≤2.5s、TBT ≤200ms、CLS ≤0.1。'])
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as output:
+              output.write('\n'.join(summary) + '\n')
+          PY
       - name: 保存 Lighthouse HTML 與 JSON 報告
         if: always()
         uses: actions/upload-artifact@v4

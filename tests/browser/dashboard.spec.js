@@ -4,11 +4,14 @@ for (const width of widths) {
   test(`${width}px layout and dashboard interactions`, async ({ page }, testInfo) => {
     const errors = [];
     const badResponses = [];
+    const archiveRequests = [];
     page.on('pageerror', error => errors.push(error.message));
     page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
     page.on('response', response => { if (response.status() === 404) badResponses.push(response.url()); });
+    page.on('request', request => { if (request.url().includes('/data/archive/index.json')) archiveRequests.push(request.url()); });
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
+    expect(archiveRequests).toHaveLength(0);
     await expect(page.getByRole('heading', { name: '最新安全情勢' })).toBeVisible();
     await expect(page.locator('#security-metrics')).toBeVisible();
     await expect(page.locator('#national-security')).toBeVisible();
@@ -24,17 +27,37 @@ for (const width of widths) {
     const partyBar = page.locator('#party-chart .bar-row').first();
     await partyBar.click();
     await expect(page.locator('#party-chart .bar-row[aria-pressed="true"]')).toHaveCount(1);
+    const selectedParty = await partyBar.locator('.bar-name').textContent();
+    await expect(page.locator('#party-events-title')).toContainText(selectedParty);
+    await expect(page.locator('#party-events .event-item').first()).toBeVisible();
     const partyFilter = page.locator('#ranking-party-filters button[data-ranking-party="中國國民黨"]');
     await partyFilter.click();
     await expect(page.locator('#politician-ranking-list .ranking-card').first()).toHaveAttribute('data-party', '中國國民黨');
     await page.locator('#ranking-party-filters button[data-ranking-party="全部"]').click();
     await page.locator('#event-query').focus();
-    await expect(page.locator('#event-search-status')).toContainText('目前顯示', { timeout: 10000 });
+    await expect(page.locator('#event-search-status')).toHaveAttribute('data-archive-state', 'loaded', { timeout: 15000 });
+    expect(archiveRequests).toHaveLength(1);
     const allResults = await page.locator('#event-search-status').textContent();
     await page.locator('#event-query').fill('__no_such_public_event__');
     await expect(page.locator('#event-search-results .empty')).toBeVisible();
     await page.locator('#event-query').fill('');
     await expect(page.locator('#event-search-status')).toHaveText(allResults);
+    const firstDate = await page.locator('#event-search-results .event-card .event-meta').evaluateAll(nodes => {
+      for (const node of nodes) {
+        const match = node.textContent.match(/事件日期：(\d{4})\/(\d{2})\/(\d{2})/);
+        if (match) return `${match[1]}-${match[2]}-${match[3]}`;
+      }
+      return null;
+    });
+    expect(firstDate).toBeTruthy();
+    await page.locator('#event-from').fill(firstDate);
+    await page.locator('#event-to').fill(firstDate);
+    await expect(page.locator('#event-search-results .event-card').first()).toBeVisible();
+    await page.locator('#event-from').fill('');
+    await page.locator('#event-to').fill('');
+    const exactTitle = await page.locator('#event-search-results .event-card h3').first().evaluate(node => node.firstChild.textContent.trim());
+    await page.locator('#event-query').fill(exactTitle);
+    await expect(page.locator('#event-search-results .event-card').first()).toContainText(exactTitle);
     const sourceHrefs = await page.locator('#event-search-results a[href]').evaluateAll(nodes => nodes.map(node => node.href));
     expect(sourceHrefs.every(href => /^https?:\/\//.test(href))).toBe(true);
     if (testInfo.project.name === 'webkit') {
@@ -58,9 +81,14 @@ for (const width of widths) {
       expect(exported.intent.href).toMatch(/^blob:/);
       expect(exported.type).toContain('text/csv');
       expect(exported.text).toContain('"id","title","category"');
+      expect(exported.text).toContain(exactTitle);
     } else {
       const [download] = await Promise.all([page.waitForEvent('download'), page.locator('#export-events').click()]);
       expect(download.suggestedFilename()).toBe('cross-strait-events.csv');
+      const stream = await download.createReadStream();
+      let csv = '';
+      for await (const chunk of stream) csv += chunk.toString('utf8');
+      expect(csv).toContain(exactTitle);
     }
     const before = await page.locator('html').getAttribute('data-theme');
     await page.locator('#theme').click();
@@ -73,6 +101,20 @@ for (const width of widths) {
     expect(errors).toEqual([]);
   });
 }
+
+test('event search deep link loads archives and offers retry after a source failure', async ({ page }) => {
+  let archiveAttempts = 0;
+  await page.route('**/data/archive/index.json', route => {
+    archiveAttempts += 1;
+    return archiveAttempts === 1 ? route.abort() : route.continue();
+  });
+  await page.goto('/#event-search');
+  await expect(page.locator('#event-search-status')).toHaveAttribute('data-archive-state', 'error', { timeout: 15000 });
+  await expect(page.locator('#event-search-status')).toContainText('歷史封存暫時無法載入');
+  await page.getByRole('button', { name: '重試載入歷史資料' }).click();
+  await expect(page.locator('#event-search-status')).toHaveAttribute('data-archive-state', 'loaded', { timeout: 15000 });
+  expect(archiveAttempts).toBe(2);
+});
 
 for (const [path, heading] of [
   ['/economy.html', '經濟安全與經濟措施觀測'],

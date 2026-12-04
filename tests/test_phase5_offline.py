@@ -22,9 +22,23 @@ class Phase5OfflineAcceptanceTests(unittest.TestCase):
         self.assertIn('getJson("data/archive/index.json")', app)
         self.assertIn("function activateEventSearch()", app)
         self.assertIn("loadEventArchive();", app)
+        self.assertIn('loadingStatus.dataset.archiveState = "loading"', app)
+        self.assertIn('status.dataset.archiveState = "error"', app)
+        self.assertIn("重試載入歷史資料", app)
+        self.assertIn("if(eventArchiveLoaded)exportEventsCsv()", app)
         refresh = app[app.index("function refreshAllData("):app.index("if (document.readyState")]
         self.assertNotIn('optional("data/archive/index.json")', refresh)
         self.assertIn("Promise.resolve(null)", refresh)
+
+    def test_pwa_uses_existing_preparedness_store_and_tests_worker_cache_policy(self):
+        education = (ROOT / "education.js").read_text(encoding="utf-8")
+        pwa = (ROOT / "tests" / "browser" / "pwa.spec.js").read_text(encoding="utf-8")
+        worker = (ROOT / "service-worker.js").read_text(encoding="utf-8")
+        self.assertIn('var STORE="cross-strait-preparedness-v1"', education)
+        self.assertIn("localStorage.getItem('cross-strait-preparedness-v1')", pwa)
+        self.assertNotIn("localStorage.getItem('cross-strait-pretrip-checklist-v1')", pwa)
+        self.assertNotIn("cache: 'no-store'", pwa)
+        self.assertIn('fetch(new Request(e.request,{cache:"no-store"}))', worker)
 
     def test_party_aggregates_match_source_records(self):
         self.assertEqual(fetch_all.party_counts(records("politicians_visit.json")), records("party_contact.json"))

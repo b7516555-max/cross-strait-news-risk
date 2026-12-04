@@ -1,7 +1,5 @@
 const { test, expect } = require('@playwright/test');
 
-test.skip(({ browserName }) => browserName !== 'chromium', 'PWA automation targets Chromium; iOS Safari and Android Chrome physical checks are listed in docs/PWA_DEVICE_ACCEPTANCE.md.');
-
 test('Service Worker controls the site and caches the offline shell', async ({ page }) => {
   await page.goto('/resilience.html');
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
@@ -53,14 +51,41 @@ test('Offline travel warning is dated and live military data is not shown as cur
   await context.setOffline(true);
   await page.reload();
   await expect(page.locator('.offline-banner')).toBeVisible();
+  await expect(page.locator('.offline-banner')).toContainText('動態觀測資料與官方警示可能過期');
   await expect(page.locator('.travel-warning')).toBeVisible();
   const response = await page.evaluate(async () => {
-    const res = await fetch('./data/military_daily.json', { cache: 'no-store' });
+    const res = await fetch('./data/military_daily.json');
     return { status: res.status, state: res.headers.get('X-Data-State'), body: await res.json() };
   });
   expect(response.status).toBe(503);
   expect(response.state).toBe('offline');
   expect(response.body.message).toContain('未知資料不等於零');
+});
+
+test('Offline dashboard shows its dated snapshot with an expiry warning', async ({ page, context }) => {
+  await page.goto('/resilience.html');
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+  await page.goto('/');
+  await expect(page.locator('#pla-stats')).toContainText('2026-12-04');
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.locator('.offline-banner')).toContainText('動態觀測資料與官方警示可能過期');
+  await expect(page.locator('#pla-stats')).toContainText('統計期間（台灣時間）');
+  await expect(page.locator('#pla-stats')).toContainText('2026-12-04');
+  const offline = await page.evaluate(async () => {
+    const res = await fetch('./data/military_daily.json');
+    return { status: res.status, state: res.headers.get('X-Data-State'), body: await res.json() };
+  });
+  expect(offline.status).toBe(503);
+  expect(offline.state).toBe('offline');
+  expect(offline.body.message).toContain('未知資料不等於零');
+  await context.setOffline(false);
+  const responseWait = page.waitForResponse(response => /\/data\/military_daily\.json(?:\?|$)/.test(response.url()) && response.status() === 200);
+  await page.locator('#refresh-now').click();
+  const response = await responseWait;
+  const payload = await response.json();
+  await expect(page.locator('#pla-stats')).toContainText(payload.data[0].observation_date);
+  expect(Array.isArray(payload.data)).toBe(true);
 });
 
 test('Network restoration makes the live military feed available again', async ({ page, context }) => {
@@ -69,7 +94,7 @@ test('Network restoration makes the live military feed available again', async (
   await expect(page.locator('.offline-status')).toContainText('目前離線');
   await context.setOffline(false);
   const response = await page.evaluate(async () => {
-    const res = await fetch('./data/military_daily.json', { cache: 'no-store' });
+    const res = await fetch('./data/military_daily.json');
     return { status: res.status, payload: await res.json() };
   });
   expect(response.status).toBe(200);

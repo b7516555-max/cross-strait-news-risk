@@ -630,7 +630,7 @@
         eventObserver.observe(eventSection);
       }else if(location.hash==="#event-search")activateEventSearch();
     }
-    var exportButton=document.getElementById("export-events");if(exportButton)exportButton.addEventListener("click",function(){activateEventSearch();loadEventArchive().then(exportEventsCsv);});
+    var exportButton=document.getElementById("export-events");if(exportButton)exportButton.addEventListener("click",function(){activateEventSearch();loadEventArchive().then(function(){if(eventArchiveLoaded)exportEventsCsv();});});
     var resetParty = document.getElementById("party-reset");
     if (resetParty) resetParty.addEventListener("click", function () { partyContactFilter = ""; renderBars(partyContactFilter); });
     var loadMore = document.getElementById("load-more");
@@ -754,6 +754,8 @@
   function loadEventArchive() {
     if (eventArchiveLoaded) return Promise.resolve(eventRows);
     if (eventArchivePromise) return eventArchivePromise;
+    var loadingStatus = document.getElementById("event-search-status");
+    if (loadingStatus) { loadingStatus.dataset.archiveState = "loading"; loadingStatus.textContent = "正在載入歷史封存資料…"; }
     eventArchivePromise = getJson("data/archive/index.json").then(function (index) {
       var newsMonths = Array.isArray(index.news_months) ? index.news_months : (index.months || []);
       var eventMonths = Array.isArray(index.event_months) ? index.event_months : [];
@@ -776,13 +778,22 @@
         eventRows = mergeArchivedEvents(eventPayload && eventPayload.data || eventRows, eventArchiveRows);
         populateEventFilters();
         renderEventExplorer();
+        var loadedStatus = document.getElementById("event-search-status");
+        if (loadedStatus) loadedStatus.dataset.archiveState = "loaded";
         renderUnifiedTimeline();
         return eventRows;
       });
     }).catch(function () {
       eventArchivePromise = null;
       var status = document.getElementById("event-search-status");
-      if (status) status.textContent = "歷史封存暫時無法載入；目前顯示已取得的事件資料。";
+      if (status) {
+        status.dataset.archiveState = "error";
+        status.textContent = "歷史封存暫時無法載入；目前顯示已取得的事件資料。 ";
+        var retry = el("button", "small-button", "重試載入歷史資料");
+        retry.type = "button";
+        retry.addEventListener("click", function () { loadEventArchive(); });
+        status.appendChild(retry);
+      }
       return eventRows;
     });
     return eventArchivePromise;
