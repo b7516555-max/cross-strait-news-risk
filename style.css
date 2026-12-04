@@ -529,7 +529,7 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .index-meter-head { display: flex; justify-content: space-between; gap: 5px; align-items: center; }
 .index-meter-head strong { color: var(--ink); }
 .risk-level { flex: 0 0 auto; font-weight: 850; }
-.risk-高 { color: #dc2626; }
+.risk-高 { color: #b91c1c; }
 .risk-中 { color: #b7791f; }
 .risk-低 { color: #0f766e; }
 :root[data-theme="dark"] .risk-高 { color: #fca5a5; }
@@ -538,6 +538,14 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .index-track { height: 7px; overflow: hidden; margin: 7px 0; border-radius: 999px; background: var(--line); }
 .index-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #2b8c83, #e7a33e, #cf4949); }
 .index-meter details { margin-top: 5px; }
+
+/* 延後計算首屏以外的長篇資料區塊；保留 HTML 預渲染文字供搜尋與輔助科技讀取。 */
+@supports (content-visibility: auto) {
+  main#top > section:not(.hero) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+}
 .index-basis { margin: 5px 0 0; padding-left: 17px; color: var(--muted); font-size: 10px; line-height: 1.55; }
 .ranking-recent ul { display: grid; gap: 6px; margin: 6px 0 0; padding: 0; list-style: none; }
 .ranking-recent li { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 6px; align-items: baseline; color: var(--muted); font-size: 10px; }
