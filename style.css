@@ -541,7 +541,7 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 
 /* 延後計算首屏以外的長篇資料區塊；保留 HTML 預渲染文字供搜尋與輔助科技讀取。 */
 @supports (content-visibility: auto) {
-  main#top > section:not(.hero) {
+  main#top > section:not(.hero):not(.dashboard) {
     content-visibility: auto;
     contain-intrinsic-size: auto 900px;
   }
