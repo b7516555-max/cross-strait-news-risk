@@ -1,7 +1,77 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T15:39:36Z",
+  "updated_at": "2026-12-04T22:44:08Z",
   "data": [
+    {
+      "title": "偽造美國學歷 醫師國考證書遭撤銷",
+      "url": "https://news.ltn.com.tw/news/life/paper/1781073",
+      "published_at": "2026-12-04T21:30:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "〔記者林曉雲、洪瑞琴／綜合報導〕台南永康某診所的吳姓醫師遭檢舉持不實美國學歷報考醫師國考。考選部昨日公布查證結果，吳所附學歷文件與駐外館處原核驗文件不符，美國加州大學河濱分校（U…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "risk_type": "待查證資安報導"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3azQxTFdkdVBvRlBHWGVNcHc0Si15Z01WcUNSRjdCZnBGZEZScGJBQ1UwRFVVRF9RejBLT1BkVzNFZmNndmw0SHJKSDFlbUFlT19VVEJwamFjWWVNUWRGQ2kyM0tEd09RM0pyRGU2OEg",
+      "published_at": "2026-12-04T17:25:31Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90b2lTZ0hydjU5UGxEclh5RWpKZkltQVRTeGo2UlZKMVVxOHVRcXA5YUY2MXQyUUM5M1hUT1Rva3pka2ZmbW1JdjZkR2tFX3p3MnNIRVhiN3RIMTh6RTgwd2FvVURsNnpxcm1lZXFOUWI",
+      "published_at": "2026-12-04T14:55:43Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "赴中失聯及遭留置累計485人 王美惠要求陸委會強化風險預警、確保港澳辦事處服務不中斷 - 台灣新聞雲",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RSHJZVEZVMGtZSEQ0VVFlZHZoT2o0MWI2NVVpVkI4Vy1KYXFiWndrQ1lBMURRdHo1bEtwLXNKZER1dks1X1Z3",
@@ -17,7 +87,8 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:08Z"
     },
     {
       "title": "郭姓台商傳滯陸 兩岸協處窗口能否落實｢台商權益保障｣受關注 - Yahoo新聞",
@@ -34,7 +105,34 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:08Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EY1pZeXhQOUs4MWdUbUJkTDNjZVlGSWR3eVFFMk5DTWdoLUo3MzJNNlJreVJxaEs1Nml0VUNfVVN5aVRUMWhIREkyZWFzaEZXTTFjM2hEV21ZNGJ6N0NnTmY4ZUhwSkxCVjZCTGUxZnY",
+      "published_at": "2026-12-04T10:32:22Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "15架次共機越中線配合共艦擾台 國軍嚴密掌握應處",
@@ -43,7 +141,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者吳書緯台北4日電）國防部表示，自今天下午2時17分起，陸續偵獲中共各型軍機19架次出海，其中15架次逾越中線，配合共艦，假所謂「聯合戰備警巡」，騷擾台灣周邊空、海域…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -52,6 +150,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -78,7 +177,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "高雄有選務人員開公投票時便宜行事，直接將記票用紙放在桌上劃記，但並未影響市長、市議員等開票項目 - 台灣事實查核中心",
@@ -95,7 +195,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "網傳「嘴喊江啓臣、卻記給何欣純」影片是選務瑕疵，經現場民眾指正隨即修正，並未影響選舉結果 - 台灣事實查核中心",
@@ -112,7 +213,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "網傳「台北第775投票所沈伯洋計票條少算一張」，核對選票和中選會的報告單，票數沒有落差，且當天現場民眾監票也無質疑 - 台灣事實查核中心",
@@ -129,7 +231,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票 - 台灣事實查核中心",
@@ -146,7 +249,8 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "陳玉珍選後急赴中.蔣萬安喊九二共識？范世平揭親中內幕：防洋流發揮｜#台灣最前線｜民視讚夯.com - 民視新聞網",
@@ -163,7 +267,8 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
@@ -207,8 +312,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T06:56:37Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T15:39:38Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算",
@@ -238,6 +342,32 @@
       "last_enriched_at": "2026-12-04T06:27:02Z"
     },
     {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03VjhvWDZjM1dVbXFWRmtfX3FSUjFhSXItOTRRZjFyMDktaVBIZVZTNWJtOTMyQnhxb1oxYXkzMjJhNmNUVFRnSEVCNGFTckJhcXN0NTBBVHdmOGlaLXV4UG1OOFd0TVdpN2x3ZWtRYjM",
+      "published_at": "2026-12-04T05:24:42Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
       "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNWGZpTGltb1ZYWW5OTGhrUzcxc1JxUmw2eWtUTEZiZS1IY0N0X2d0RmdfeThkN1FXUHNrWEVERmNnWldMdk5KczZjQklzS0xQLTRaOG9rbEprQnJRSEpsb3h2NWlKOWZHc28ybXd6eXFWaml4OXVDck1vdjZZaWhvR2dJWGVIcjVOaGtGZUZNWFVIZm5FakRfemNQamhBUzlieGVkZVBQNC1mRVBpNGVaTnhBLWo5ZjJTMjlMc2RjalNQZDNuZ2xsOFJITGY3MWI3VWRsMmFUTVR1RlM2TnVNYzVvSFNYTjN5ZHBxaXZGZlBBWDZvcnBjbEpvTmVua3V6R2lsWFZSb3dKZXJxa3Y4MUk2eGhWdWNYZnR0ZlN6WHNtUUlaRXh5ZVE5Z1EzWHZSWjJsWFpVX0NWZjQ1QWhMdXZ6Tkw0TjZZQjdQVXE5Q2RfczA0a0lhN2FRbk9RTldSYmNldS1QWTZOaVc3bEZLdkF2TGQweHhpckJMd3V1Wm03U3huVDhOOGZuVXNJQQ",
       "published_at": "2026-12-04T04:22:54Z",
@@ -259,7 +389,7 @@
     {
       "title": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jb0otRHNWYUtWVXVTMjNidTlxY0lZYlNLX1B6dFZhX3R3ZGJiYWRtcWUxSkZBYXFPb0FsZmQzWG1UeTFmLTJIb1RweEN3ZDVPMEowNHF3",
-      "published_at": "2026-12-04T03:56:18Z",
+      "published_at": "2026-12-04T04:16:04Z",
       "source": "LINE TODAY",
       "source_url": "https://today.line.me",
       "summary": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 LINE TODAY",
@@ -272,7 +402,33 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T15:39:38Z"
+      "last_enriched_at": "2026-12-04T22:44:09Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVZnJTay1hSzYtb0xRNmE3dGw1aExob216MGxYWG4tTGZDRUtsbm9GVDZnR1prSkNSNl9OSkVla3JBSzljQTFyQVdZRVlLcHlSRGtLcGM3TzAta1BOcFlva1hlZTVfYVlqS1d5a2VXMG0",
+      "published_at": "2026-12-04T03:53:59Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "自由開講》張榮恭赴京會宋濤 給中共統戰布局機會 - 自由評論網",
@@ -290,7 +446,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T15:39:38Z"
+      "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
       "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
@@ -372,6 +528,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-04T22:44:09Z",
       "risk_type": "待查證資安報導"
     },
     {
@@ -1776,6 +1933,23 @@
       "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
+      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 | 今周刊 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjgzRmdqZi1WNUptTnRKS3ZVS2tCNWcwcHFfZFdGdHJONjg1MWxlX2NKUVFJQjJJZ1R6TDBJaWdURm1HeHE4NmQ2Qk5yVTFiLWNLSnVLUXhXX2R6cDl5dFhGaVh3VGZkcmRHemtuc0JtRWR6VkxtVWszY3pKZUkwRlZ3VQ",
+      "published_at": "2026-12-03T06:27:39Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 | 今周刊 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "幣安駭客攻擊中遭凍結的 USD1 已退回交易所 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WeUVOX1VHaHAzX3NkS3pkb2pmemhyYnV2VWVYV3d3U253aGIwdFJ5WDRtc0RhSmM0TWF5SmhXVWpXQVJ6YjZ5bEFjaklGZFdleE5YcFR4dEt2RXEtX3pmbkJXczQydXgzQWU5VmhWcw",
       "published_at": "2026-12-03T06:27:08Z",
@@ -2650,6 +2824,32 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKcWx4Y3VqYmdHNVdFM0MybzQ3ck1PSk9QdFRzUHBEd2g3Mng0QjRFZkVWTmFVSFg4UXNFaTNtU0ZYSkc2RFNJNWNnMWVqc0JWUEE",
+      "published_at": "2026-12-03T01:24:46Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T22:44:08Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
       "title": "赴中國大陸資訊登錄 從裁罰轉為輔導 安全管理與市場需求應並存！ - UDN",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EeWhlcHlHV0hvZGhHS09PRTU2dDZEdHpRUFBndFJaYXh4eDNJc2lKa1NDRU1BTkg5ZWdIVFY1cG9lLVhHaVc0VGgzeFNmbi1IMkY4T29DeTYzRVFa",
       "published_at": "2026-12-03T01:01:15Z",
@@ -2899,116 +3099,6 @@
       "media_type": "news",
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "美國千萬補助流向台灣 涉及認知作戰介選 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVkx0aHhoZWV1ZjFKZ2dIN0JtUXhIOUtiRUQ4YzFJYXpFaHgwTG5xdXkyXy1FeTM2cDdmaERkVWxTMjNFTW5KNGRUTW12MHQ3NFh0Z0dJVzMtMG9vaEpaaHF6bE1PZXZHMUNmdG4xRnNmMFBRSll1b1p4dE52bElUc1FrVExEZHRkcWZXNUVVYmhJZkpVT2luY0FRNktFUFBXcXFQdktDNVdiWllVT0hoakNJWnRMR1UzRUQ5QnM0WEhHZU5TZVhpd2N4X2JIUUF3UnNqRWlibHMwMzlTbzFBN24yakRIWHRpYllKY1AtcXM4RUJmLWlHY05iQUZPQXJ3eWd0ZXhiWkxxelBKX240LWpSS2xtZFV6WWlkdXpUams2aHNfVTFYUHZ6Q2k",
-      "published_at": "2026-12-02T18:53:45Z",
-      "source": "Yahoo新聞",
-      "summary": "美國千萬補助流向台灣 涉及認知作戰介選 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NDNaTE5xTWJXT0dxWEtsNzROQXY3NTN0eDFlSzkxeXRmZkI1TVhzQ3dCYnEwejhTdy1MZ0FhZGNqWHVPX2lRemhlT1U3Y2FwNWxoNlRiLXNxZ9IBX0FVX3lxTE5LaVhiSXctNDlaUXptSHU1bkVkTkxYM0VTQmlTT0c5S0xJRHhad3BZVURmU3cxYS14M0E1M0dDTHB1Mk10MnlBLTdmZk9wRDBfYzVOTUNuZEtZcUhMenJJ",
-      "published_at": "2026-12-02T16:54:43Z",
-      "source": "經濟日報",
-      "summary": "金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "政院：依法落實廢除非核家園公投內容 外界勿片面解讀",
-      "url": "https://www.cna.com.tw/news/aipl/202612020341.aspx",
-      "published_at": "2026-12-02T15:00:52Z",
-      "source": "中央社",
-      "summary": "（中央社記者賴于榛台北2日電）國民黨今天批評行政院長卓榮泰藐視廢除非核家園公投結果，行政院晚間表示，卓榮泰是說明公投通過後，政府會依法落實，也將審慎規劃未來能源政策，同時也堅持核…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVg2UUx6UXRRbmJ6LXFnN05XRHN3eFV4Sy1Ua2tUQkdrTHJvRHNjbUJoRmFaRHJaelVtUU5HbENmaXdSemRXQ2g2VnRvNVFMM1d5UEJ6MGxZZWduN0ZUMzYwejkyeHFmQ1BiS21QanBZTXMyc2FPNlh3NU5ocG5WbnZOZ1FHYXZOTU1qbXBNX0stb0FicVZOU25FTFUwVjF1Y0FV",
-      "published_at": "2026-12-02T14:06:27Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 台灣事實查核中心",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQlJXbm15VnVXNFpPNW9TaVpYTWRLeG1lS29BTG9xMGQxNVQ0SUNXVjkxdERFX3k4SnhoYjI1M3N1aGM2bXl6ZXRiU255RFk",
-      "published_at": "2026-12-02T14:05:04Z",
-      "source": "鉅亨網",
-      "summary": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 鉅亨網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "台灣地方選舉甫落幕 中共拋農產輸中統戰 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNc2pLOGFlbWgtRkt6eW5Wa09LNEFSQVlYVWxuN3ZGQTBEcFdya0licFoyTk9Cc3prRmNFaHVZS3JGa0V0SC1iUHg1YUhlQUZaM0hTSlJhTUJIeXdCakJwbTVUdlhwTmRWQmd6UU5BSUpLdW1tRHVZTkhubmRZbHFyNlpJdzJzRm0zYjY0ZGRhdXNYaTFMcjJ4NUZyMUlKN0FqV0pEUGpmMHBwREd1LWkyOW4wX3A4anMzbEctMHJ0bnhLM0liZmFnOG45QW13UUFYaEd1a05HLXhwYmxFaDlyaUQ5SFJ0Q1BpRXR4RUc2QXY3VExQT0p6d0t6eGdtdEl4emV2STBLbE1YdUNxMjh4X2xkcDJzV1pNX0VPNmhscXlnVExNMkZvZXFzQ0s5b3A1S2RlUzJPMlM3VlRTRWxncmln",
-      "published_at": "2026-12-02T13:44:22Z",
-      "source": "新唐人亞太電視台",
-      "source_url": "https://www.ntdtv.com.tw",
-      "summary": "台灣地方選舉甫落幕 中共拋農產輸中統戰 新唐人亞太電視台",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:42:55Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQdlZyVFBxVVYtWDBGUnh2dm9OV0FyN1FsY2NPaUVwdmozRWNoNjZSTjNqM083bFVFSm81NlZxNTUyN1otRm52LURhZDRNNVo4X2trRmFCSDZ5RW5rYmtBeG1ESnpxMTROSlpzcXUwZkE5bnFaYWVBWm13TldSUGNXeU1ra3diNnJFaVVVWFptUzc5aGdISXpLd1NlaERGTEZGMWlWd25ObVppTWpsMzVad2hsTVpuN3drRmZ1WEx1bzRXMnN5dG9lWnU1WElweGdjbHRTZlNuOVVEeldac0JwNkdnVEVYaFJjQldRcjdmV2lHV0hDRm1UREhzQjEtcEx6b1pYM0VvaWlGY05wNEpXbzBpMHE1QjN4TTRnNE9XaHJJT0k1TXFwWjRCNlBhMmxsNkdMN3lQRHZmcHE2VENMS3FpZ3kwNW9Mbk9uaG1yUzZvWU84Ylk0UzR5V2JKM3BiNGZ4VU9jZUpQZ3BpUWpCU1JMdXY5U3BSSjdtd3VlcGYteWxnWkwyZU5NREJrNF9qd0R5S0FFN0k4dWpPc0hWajBzZw",
-      "published_at": "2026-12-02T13:43:41Z",
-      "source": "Yahoo新聞",
-      "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iRTZzNU9LOFg2YUhYUDVuR3I4UFZ2UFJCSklFNzNwUV83STdpQzVxVWkzZ0VhN1lNXy10WUk5TGszZ05qMWRKUTFEYVltWl9XNWI2MkRBZjE0TkZySzRRSVpIbnZCcXpmZEHSAW9BVV95cUxNVHVlQnBoN2hlNlFDRThFQXlGUG1JSWRUUlZtVl85UzBRZkhHc0podjBkV1p0NUQ0MVFwZXZoY0syeGJ3U2x2aWpudEsxd25UMXJsWFlnZ2NKNUhHTUVOa1hzLWxBV1hDY1Q4WF84aUk",
-      "published_at": "2026-12-02T13:15:04Z",
-      "source": "自由時報",
-      "summary": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     }
   ]

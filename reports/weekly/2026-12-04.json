@@ -4,15 +4,17 @@
     "end": "2026-12-04"
   },
   "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
-  "event_count": 78,
+  "event_count": 79,
   "category_counts": {
-    "經濟措施": 6,
+    "事實查核": 12,
     "軍事動態": 10,
-    "事實查核": 11,
+    "經濟措施": 6,
     "兩岸交流": 50,
     "海域安全": 1
   },
   "event_ids": [
+    "evt_3c7dcdc092e1c9d2",
+    "evt_b12edf48ef02a0b8",
     "evt_8341832a5d53f889",
     "evt_f2b8bce43342b964",
     "evt_c74f3beaa7d204b3",
@@ -27,7 +29,6 @@
     "evt_949682aaf079880a",
     "evt_0dc3e9d701f0dbd9",
     "evt_be58903eebd24014",
-    "evt_b12edf48ef02a0b8",
     "evt_7c2f8310d4f06ffe",
     "evt_fa1b2efa8a7c2091",
     "evt_33fe157ccbd6beaf",
