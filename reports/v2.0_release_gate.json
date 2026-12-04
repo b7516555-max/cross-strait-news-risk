@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "repository": "b7516555-max/cross-strait-news-risk",
+  "candidate_branch": "phase5/rc-offline-validation",
+  "candidate_commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+  "checked_at": "2026-12-05T01:34:41+08:00",
+  "release_authorized": false,
+  "gates": [
+    {
+      "gate_id": "GIT-KNOWN-MAIN-MERGE",
+      "name": "本機已知 main 快照保留歷史合併",
+      "status": "PASS",
+      "evidence": "Merge commit e2507b602e78094c8aa18f9cae7432cc0722e95b，parents 為已知 RC cdf44c33 與 main 6138f4f。僅驗證本機快照。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "網路恢復後 fetch origin，確認最新 main/RC 並安全整合。"
+    },
+    {
+      "gate_id": "REMOTE-SYNC",
+      "name": "GitHub 最新 main 與 RC 同步",
+      "status": "NOT_TESTED",
+      "evidence": "git fetch origin --prune 失敗：Could not resolve host: github.com。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "恢復 DNS/網路後 fetch，重新比對並整合遠端新提交。"
+    },
+    {
+      "gate_id": "DATA-STRUCTURE",
+      "name": "資料結構與欄位稽核",
+      "status": "PASS",
+      "evidence": "python3 scripts/audit_data_quality.py --check：23 datasets，646 records，無結構排除或重複鍵。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "結構檢查不等同來源語意核對。"
+    },
+    {
+      "gate_id": "DATA-SEMANTIC-SAMPLE",
+      "name": "固定種子原文語意抽樣",
+      "status": "NOT_TESTED",
+      "evidence": "固定種子候選 268 筆；本輪離線，title/summary/date/numeric/attribution/judicial 均未核對，通過 0。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "取得公開原始來源並按 reports/data_quality_review.json 逐筆完成查核。"
+    },
+    {
+      "gate_id": "DATA-INVARIANTS",
+      "name": "資料統計、永久網址與防倒退檢查",
+      "status": "PASS",
+      "evidence": "82 event IDs unique; 190 event pages retained; sitemap 211 URLs covers event pages; party aggregate matches; 2 military periods distinct and crossing <= aircraft。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "遠端同步後對新資料重跑檢查。"
+    },
+    {
+      "gate_id": "MILITARY-LATEST-SOURCE",
+      "name": "最新國防部公告與持續更新",
+      "status": "NOT_TESTED",
+      "evidence": "離線僅驗證已存在資料與解析邏輯；沒有重新讀取最新公告或實際觸發更新流程。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "網路恢復後核對最新國防部原文、更正狀態並確認排程更新及失敗保護。"
+    },
+    {
+      "gate_id": "MILITARY-LOGIC",
+      "name": "每日軍事資料解析與界線回歸",
+      "status": "PASS",
+      "evidence": "既有單元測試及離線資料不變量檢查涵蓋正反語序、未知值、去重、分欄與界線。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "使用最新來源與候選 Actions 再驗證。"
+    },
+    {
+      "gate_id": "PYTHON-REGRESSION",
+      "name": "Python 回歸測試",
+      "status": "PASS",
+      "evidence": "python3 -m unittest discover -s tests -v：49/49 passed，包含既有 44 項及新增 5 項。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "候選遠端同步後重新執行。"
+    },
+    {
+      "gate_id": "JS-STATIC",
+      "name": "JavaScript 語法與差異格式檢查",
+      "status": "PASS",
+      "evidence": "node --check app.js、service-worker.js、tests/browser/pwa.spec.js 與 git diff --check 通過。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "瀏覽器執行期測試另列。"
+    },
+    {
+      "gate_id": "PWA-BROWSER",
+      "name": "Playwright PWA 離線專項",
+      "status": "NOT_TESTED",
+      "evidence": "測試程式已建立；Chromium MachPort Permission denied (1100)/SIGTRAP，本機 HTTP bind PermissionError，npm 離線依賴缺少 playwright-core 1.57.0。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "於可啟動瀏覽器與本機伺服器的環境執行 tests/browser/pwa.spec.js。"
+    },
+    {
+      "gate_id": "PLAYWRIGHT-FULL",
+      "name": "全站既有 Playwright 回歸",
+      "status": "NOT_TESTED",
+      "evidence": "歷史版本 run 47370605035 的 51/51 不屬本候選提交；本輪瀏覽器未能啟動。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "在可用瀏覽器環境對最終候選重跑完整 51 項及新增 PWA 測試。"
+    },
+    {
+      "gate_id": "LIGHTHOUSE",
+      "name": "多頁手機桌面 Lighthouse 指標與效能目標",
+      "status": "NOT_TESTED",
+      "evidence": "已知最新 run 47372084874 / Artifact 15858144761 的逐頁報告本輪未取得；本機未執行多次測試，無改善後數值。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "取得 artifact；主要頁面手機/桌面重複測試並記錄中位數與各指標。"
+    },
+    {
+      "gate_id": "ACCESSIBILITY",
+      "name": "互動式無障礙及輔助科技檢查",
+      "status": "NOT_TESTED",
+      "evidence": "靜態 HTML 標記檢查完成；axe、鍵盤、焦點、縮放、對比、Accessibility Tree 與實體輔助科技未執行。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "在瀏覽器完成 axe 與人工鍵盤、縮放、對比及讀屏檢查。"
+    },
+    {
+      "gate_id": "SECURITY-STATIC",
+      "name": "離線靜態安全檢查",
+      "status": "PASS",
+      "evidence": "本機靜態掃描未發現列明的私鑰/token 樣式、未信任 HTML 注入點、外部 script 或 CSV 公式防護缺漏；詳見 security_accessibility_review.md。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": false,
+      "remaining_work": "遠端 Actions 權限、Secrets、Rulesets 與執行期安全需連線檢查。"
+    },
+    {
+      "gate_id": "PWA-DEVICE",
+      "name": "iOS／Android 實體裝置驗收",
+      "status": "NOT_TESTED",
+      "evidence": "已建立雙平台裝置檢查清單；本輪未使用實體裝置。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "依 docs/PWA_DEVICE_ACCEPTANCE.md 完成 iOS Safari 與 Android Chrome 實測。"
+    },
+    {
+      "gate_id": "GITHUB-CI",
+      "name": "候選提交 GitHub Actions",
+      "status": "NOT_TESTED",
+      "evidence": "離線候選未 Push，無候選 commit 的遠端 CI run。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "確認遠端 main 後推送既有 RC 流程並等待候選 Actions 完成。"
+    },
+    {
+      "gate_id": "PR-DEPLOY-RELEASE",
+      "name": "PR、正式站部署與 v2.0.0 發布",
+      "status": "NOT_TESTED",
+      "evidence": "PR #6 的 Draft 狀態未能透過 GitHub 本輪查詢；本地未 push、merge、deploy 或建立 tag。",
+      "checked_at": "2026-12-05T01:34:41+08:00",
+      "commit_sha": "2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7",
+      "blocking": true,
+      "remaining_work": "所有阻斷門檻 PASS 後才更新 PR、審查、合併、部署與建立版本。"
+    }
+  ]
+}

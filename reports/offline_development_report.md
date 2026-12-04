@@ -1,0 +1,59 @@
+# Phase 5 RC 離線開發紀錄
+
+更新日期：2026-12-05（台灣時間）
+
+## Git 工作環境與範圍
+
+- Repository：`b7516555-max/cross-strait-news-risk`；工作副本：`/tmp/cross-strait-news-risk-rc`。
+- 原始 RC：`cdf44c33fef6596df12317baf521d9dc84cf018c`；本機已知 main：`6138f4f1234a0585ade2dc4040021c68b66c9f2f`。
+- 備份分支 `backup/phase5-rc-before-offline-work` 指向同步前 RC。開發分支 `phase5/rc-offline-validation`。
+- 離線保留歷史合併：`e2507b602e78094c8aa18f9cae7432cc0722e95b`。效能與測試提交：`2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7`。
+- `git fetch origin --prune` 實際失敗：`fatal: unable to access 'https://github.com/b7516555-max/cross-strait-news-risk.git/': Could not resolve host: github.com`。因此此合併只涵蓋本機已知 main 快照，不宣稱已同步遠端最新 main，也沒有 Push 或修改 PR。
+- 原始專案未修改；沒有直接修改 main、force push、部署或建立 tag。
+
+## 合併與正式資料保護
+
+- 合併前已檢查 RC 與 main 的差異；main 快照含 2026-12-04 的正式資料更新及產生頁面。
+- 衝突不是全體採 ours/theirs：程式／模板保留 RC 邏輯；正式 JSON 採 main 快照；`index.html`、`sitemap.xml`、事件頁與觀測頁透過 RC 生成程式重建。
+- 重建後 200 則新聞、82 筆事件、2 筆每日軍事紀錄、190 個事件頁均在工作樹；sitemap 共 211 個 URL 並涵蓋事件頁。所有比對均是本機快照檢查。
+- 快照新聞更新時間 `2026-12-04T15:39:36Z`；來源資料檔 hash、筆數及抽樣候選已記錄於 `reports/data_quality_review.json`。
+
+## 程式修改
+
+- 首頁初次更新不再載入 archive index 與所有歷史月份；改為靠近／聚焦歷史搜尋或匯出時才載入，並合併共用請求。
+- 歷史事件去重改用事件 ID 與安全化來源 URL 索引；新聞卡片、主題清單及事件卡片改以 `DocumentFragment` 批次插入。
+- app.js 版本參數更新；Service Worker cache 名稱更新，啟用新版本時清除舊版站點快取。
+- 新增 PWA Playwright 專項程式及 5 項本機離線資料／渲染回歸測試。
+
+## 本機驗收結果
+
+| 項目 | 實際結果 |
+|---|---|
+| Python 測試 | `python3 -m unittest discover -s tests -v`：49/49 通過（既有 44 + 新增 5） |
+| 資料結構 | `python3 scripts/audit_data_quality.py --check`：23 個 dataset、646 筆結構紀錄通過；不含原文語意判斷 |
+| JavaScript 語法 | `node --check app.js`、`service-worker.js`、`tests/browser/pwa.spec.js` 通過 |
+| 差異格式 | `git diff --check` 通過（新增報告後再次檢查） |
+| 本機資料一致性 | 82 個目前事件 ID 唯一；190 個永久事件頁均在 sitemap；政黨彙總相符；兩個軍事觀測期間不重複且越線值不超共機值 |
+| 靜態安全／標記 | 掃描結果及限制見 `reports/security_accessibility_review.md`；沒有發現掃描範圍內問題 |
+| Lighthouse | 未取得逐頁 Artifact 報告，沒有本輪分數或前後改善數字 |
+| Playwright/PWA | 測試程式已新增，但瀏覽器與 server 未能啟動，狀態 NOT_TESTED |
+| 原文語意抽樣 | 固定種子 268 筆，來源未連線，全部 NOT_TESTED，通過 0 |
+| 最新國防部資料 | 未重新連線核對最新公告；僅驗證本機資料和既有解析測試 |
+
+測試限制的實際錯誤：本機 HTTP server bind `PermissionError: [Errno 1] Operation not permitted`；Chromium MachPort rendezvous `Permission denied (1100)` 後 SIGTRAP；`npm ci --offline --ignore-scripts` 因 `ENOTCACHED` 缺少 `playwright-core@1.57.0`。Python 測試有一筆預期 404 測例輸出 `ResourceWarning`，49 項仍全部通過。
+
+## 尚需網路或裝置
+
+1. DNS 恢復後 fetch 最新 origin/main 與 origin/RC，檢查 main 自動資料更新，安全合併到候選並重生預渲染頁。
+2. 下載並分析 Lighthouse run `47372084874`／Artifact `15858144761`，對手機與桌面主要頁面多次測量中位數；本輪尚無效能量化驗收。
+3. 對固定樣本 268 筆取得公開原文並逐欄查核；逐筆保留 NOT_TESTED／通過／問題及更正紀錄。
+4. 查核最新國防部公告、修正與自動更新流程。
+5. 在可用瀏覽器環境執行既有 51 項 Playwright 與新增 PWA 測試；執行 axe、鍵盤、窄版／放大及 Accessibility Tree 檢查。
+6. 依 `docs/PWA_DEVICE_ACCEPTANCE.md` 執行 iOS Safari、Android Chrome 實體驗收。
+7. 遠端 Actions 驗證及 PR #6 狀態確認。所有阻斷門檻通過前，不合併、不部署、不建立 v2.0.0。
+
+## 備份
+
+可攜式 bundle 建立於 `/tmp/phase5-rc-offline.bundle`，包含本機 refs；需在系統清理 `/tmp` 前移至持久儲存位置。Bundle 驗證與 SHA-256 以最終交付訊息的實際執行結果為準。
+
+離線成果文件提交後的最新本機 HEAD 請以 `git rev-parse HEAD` 讀取；最新候選程式提交為 `2aa67ffd7ee1cd828bd5ab54d6bd7da20c66f8b7`。
