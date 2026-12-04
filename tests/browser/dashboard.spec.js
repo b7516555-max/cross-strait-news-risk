@@ -28,7 +28,8 @@ for (const width of widths) {
     await partyFilter.click();
     await expect(page.locator('#politician-ranking-list .ranking-card').first()).toHaveAttribute('data-party', '中國國民黨');
     await page.locator('#ranking-party-filters button[data-ranking-party="全部"]').click();
-    await expect(page.locator('#event-search-status')).not.toHaveText('載入事件資料中', { timeout: 10000 });
+    await page.locator('#event-query').focus();
+    await expect(page.locator('#event-search-status')).toContainText('目前顯示', { timeout: 10000 });
     const allResults = await page.locator('#event-search-status').textContent();
     await page.locator('#event-query').fill('__no_such_public_event__');
     await expect(page.locator('#event-search-results .empty')).toBeVisible();

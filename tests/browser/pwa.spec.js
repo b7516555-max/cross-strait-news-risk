@@ -8,13 +8,13 @@ test('Service Worker controls the site and caches the offline shell', async ({ p
   const state = await page.evaluate(async () => {
     const registration = await navigator.serviceWorker.getRegistration('./');
     const names = await caches.keys();
-    const cache = await caches.open('tw-resilience-v2.0-rc1');
+    const cache = await caches.open('tw-resilience-v2.0-rc2');
     const urls = (await cache.keys()).map(request => new URL(request.url).pathname);
     return { scope: registration && registration.scope, active: !!(registration && registration.active), names, urls };
   });
   expect(state.scope).toContain(new URL('.', page.url()).pathname);
   expect(state.active).toBe(true);
-  expect(state.names).toContain('tw-resilience-v2.0-rc1');
+  expect(state.names).toContain('tw-resilience-v2.0-rc2');
   for (const suffix of ['/preparedness.html', '/literacy.html', '/data/resilience.json', '/data/literacy_questions.json', '/assets/pwa-icon-192.png']) {
     expect(state.urls.some(url => url.endsWith(suffix))).toBe(true);
   }
@@ -25,8 +25,8 @@ test('Family checklist remains usable and stored while offline', async ({ page, 
   await page.goto('/preparedness.html');
   await expect(page.locator('.check-item')).toHaveCount(20);
   await page.locator('.check-item input').first().check();
-  const saved = await page.evaluate(() => localStorage.getItem('cross-strait-pretrip-checklist-v1'));
-  expect(saved).toContain('true');
+  const saved = await page.evaluate(() => localStorage.getItem('cross-strait-preparedness-v1'));
+  expect(Object.values(JSON.parse(saved)).some(Boolean)).toBe(true);
   await context.setOffline(true);
   await page.goto('/preparedness.html');
   await expect(page.locator('.offline-banner')).toBeVisible();
@@ -55,7 +55,7 @@ test('Offline travel warning is dated and live military data is not shown as cur
   await expect(page.locator('.offline-banner')).toBeVisible();
   await expect(page.locator('.travel-warning')).toBeVisible();
   const response = await page.evaluate(async () => {
-    const res = await fetch('./data/military_daily.json');
+    const res = await fetch('./data/military_daily.json', { cache: 'no-store' });
     return { status: res.status, state: res.headers.get('X-Data-State'), body: await res.json() };
   });
   expect(response.status).toBe(503);
@@ -69,7 +69,7 @@ test('Network restoration makes the live military feed available again', async (
   await expect(page.locator('.offline-status')).toContainText('目前離線');
   await context.setOffline(false);
   const response = await page.evaluate(async () => {
-    const res = await fetch('./data/military_daily.json');
+    const res = await fetch('./data/military_daily.json', { cache: 'no-store' });
     return { status: res.status, payload: await res.json() };
   });
   expect(response.status).toBe(200);
@@ -99,7 +99,7 @@ test('New Service Worker activation clears obsolete cache versions', async ({ pa
     return !!(registration && registration.active && registration.active.scriptURL.includes('phase5-update-check=1'));
   }), { timeout: 15000 }).toBe(true);
   await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-obsolete-phase5-test'))).toBe(false);
-  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc1'))).toBe(true);
+  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc2'))).toBe(true);
 });
 
 test('Education pages fit a 320px viewport', async ({ page }) => {
