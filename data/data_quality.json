@@ -1,0 +1,353 @@
+{
+  "status": "success",
+  "checked_at": "2026-12-04T07:37:42Z",
+  "summary": {
+    "datasets": 23,
+    "valid_records": 637,
+    "manual_review_items": 0
+  },
+  "data": [
+    {
+      "dataset": "cyber_cognitive.json",
+      "valid_records": 118,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-12-01",
+        "2026-12-04"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "cybersecurity.json",
+      "valid_records": 1,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "economy.json",
+      "valid_records": 2,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2023-12-21",
+        "2024-06-15"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "event_classification_review.json",
+      "valid_records": 85,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "events.json",
+      "valid_records": 75,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2021-05-10",
+        "2026-12-04"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "exchange_events.json",
+      "valid_records": 10,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-12-01",
+        "2026-12-03"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "factcheck.json",
+      "valid_records": 5,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-11-28",
+        "2026-12-03"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "information_operations.json",
+      "valid_records": 0,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "international.json",
+      "valid_records": 2,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2025-12-31",
+        "2025-12-31"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "legal_warfare.json",
+      "valid_records": 2,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "1971-10-25",
+        "1971-10-25"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "literacy_questions.json",
+      "valid_records": 0,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "maritime.json",
+      "valid_records": 2,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-11-09",
+        "2026-12-01"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "military_daily.json",
+      "valid_records": 2,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-12-01",
+        "2026-12-04"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "national_security.json",
+      "valid_records": 4,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2015-11-30",
+        "2026-11-26"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "news.json",
+      "valid_records": 200,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-12-02",
+        "2026-12-04"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "party_contact.json",
+      "valid_records": 4,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "pla_activity.json",
+      "valid_records": 10,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-12-02",
+        "2026-12-04"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "pla_history.json",
+      "valid_records": 24,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2023-09-01",
+        "2025-12-01"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "politician_ranking.json",
+      "valid_records": 4,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "politicians_visit.json",
+      "valid_records": 42,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": [
+        "2026-12-01",
+        "2026-12-03"
+      ],
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "resilience.json",
+      "valid_records": 0,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "source_audit.json",
+      "valid_records": 19,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    },
+    {
+      "dataset": "source_health.json",
+      "valid_records": 26,
+      "excluded_records": 0,
+      "missing_field_count": 0,
+      "duplicate_count": 0,
+      "checked_at": "2026-12-04T07:37:42Z",
+      "coverage_period": null,
+      "limitations": [
+        "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
+      ],
+      "manual_review": []
+    }
+  ],
+  "note": "此報告僅檢查格式、欄位、日期與重複值；不宣稱已人工核對每篇原文。"
+}

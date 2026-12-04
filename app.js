@@ -336,7 +336,7 @@
     target.textContent = "";
     rangeDays=Number(rangeDays)||7;
     var cutoff=Date.now()-rangeDays*86400000, byDay={};
-    (rows||[]).forEach(function(row){var date=new Date(row.published_at);if(isNaN(date.getTime())||date.getTime()<cutoff)return;var key=taipeiDayKey(date);if(!byDay[key])byDay[key]=row;});
+    (rows||[]).forEach(function(row){var key=String(row.observation_date||"");var date=new Date(key+"T12:00:00+08:00");if(!/^\d{4}-\d{2}-\d{2}$/.test(key)||isNaN(date.getTime())||date.getTime()<cutoff)return;if(!byDay[key])byDay[key]=row;});
     var dates=Object.keys(byDay).sort();
     var note=document.getElementById("pla-period-note");if(note)note.textContent="期間內可驗證統計日："+dates.length+" 日；僅加總來源明載的每日架次，不推算戰爭機率。";
     if(!dates.length){target.appendChild(el("p","empty","此期間尚無可驗證的歷史統計資料。"));return;}
@@ -350,7 +350,7 @@
     if(buckets.length>28)buckets=buckets.slice(-28);
     var width=700,step=(width-70)/Math.max(1,buckets.length),svg=svgNode("svg",{viewBox:"0 0 700 230",role:"img","class":"trend-chart","aria-label":"近"+rangeDays+"日公開資料所列共機與共艦架次趨勢"});
     svg.appendChild(svgNode("text",{x:"12",y:"18"},"分組期間內公開數值加總；缺漏日不補值。"));
-    var max=1;buckets.forEach(function(bucket){bucket.air=0;bucket.ships=0;bucket.airSeen=false;bucket.shipSeen=false;bucket.rows.forEach(function(row){var ind=row.indicators||{};if(ind.aircraft!=null&&isFinite(Number(ind.aircraft))){bucket.air+=Number(ind.aircraft);bucket.airSeen=true;}if(ind.ships!=null&&isFinite(Number(ind.ships))){bucket.ships+=Number(ind.ships);bucket.shipSeen=true;}});max=Math.max(max,bucket.air,bucket.ships);});
+    var max=1;buckets.forEach(function(bucket){bucket.air=0;bucket.ships=0;bucket.airSeen=false;bucket.shipSeen=false;bucket.rows.forEach(function(row){if(row.aircraft!=null&&isFinite(Number(row.aircraft))){bucket.air+=Number(row.aircraft);bucket.airSeen=true;}if(row.ships!=null&&isFinite(Number(row.ships))){bucket.ships+=Number(row.ships);bucket.shipSeen=true;}});max=Math.max(max,bucket.air,bucket.ships);});
     buckets.forEach(function(bucket,i){var x=40+i*step,barW=Math.max(4,Math.min(16,step*.32));
       [[bucket.air,bucket.airSeen,0,"trend-bars"],[bucket.ships,bucket.shipSeen,barW+2,"trend-ships"]].forEach(function(v){if(!v[1])return;var h=Math.max(2,v[0]/max*145);svg.appendChild(svgNode("rect",{x:String(x+v[2]),y:String(190-h),width:String(barW),height:String(h),rx:"3","class":v[3]}));});
       var every=buckets.length>14?Math.ceil(buckets.length/10):1;if(i%every===0||i===buckets.length-1)svg.appendChild(svgNode("text",{x:String(x+barW),y:"212","text-anchor":"middle"},bucket.label));
@@ -365,15 +365,15 @@
     if (!box) return;
     if (!latest) { box.innerHTML = '<p class="muted">目前沒有可確認的最新統計；尚無資料不代表零架次。</p>'; }
     else {
-      var indicators = latest.indicators || {};
+      var indicators = latest;
       box.textContent = "";
       var grid = el("div", "stat-grid");
-      [["最新統計日期", fmt(latest.published_at, true)], ["偵獲共機架次", indicators.aircraft == null ? "未提供" : indicators.aircraft], ["逾越中線／進防空識別區", indicators.median_line_or_adiz == null ? "未提供" : indicators.median_line_or_adiz], ["共艦艘次", indicators.ships == null ? "未提供" : indicators.ships]].forEach(function (pair) {
+      [["最新統計日期", latest.observation_date || "資料尚未取得"], ["偵獲共機架次", indicators.aircraft == null ? "資料尚未取得" : indicators.aircraft], ["逾越中線／相關空域架次", indicators.median_line_or_adiz == null ? "資料尚未取得" : indicators.median_line_or_adiz], ["共艦艘次", indicators.ships == null ? "資料尚未取得" : indicators.ships], ["公務船艘次", indicators.official_vessels == null ? "資料尚未取得" : indicators.official_vessels]].forEach(function (pair) {
         var stat = el("div", "stat"); stat.appendChild(el("small", "", pair[0])); stat.appendChild(el("strong", "", String(pair[1]))); grid.appendChild(stat);
       });
       box.appendChild(grid);
-      box.appendChild(el("p", "", "主要活動空域：" + (latest.activity_areas || []).join("、") + "。國軍應對：" + (latest.response_summary || "來源未提供")));
-      var url = safeUrl(latest.url);
+      box.appendChild(el("p", "", "統計期間（台灣時間）：" + fmt(latest.period_start) + " 至 " + fmt(latest.period_end) + "。來源：" + (latest.source_name || "未提供") + "；狀態：" + (latest.verification_status || "未提供") + "。活動空域：" + (latest.activity_areas || []).join("、") + "。國軍應對：" + (latest.response_summary || "來源未提供")));
+      var url = safeUrl(latest.source_url);
       if (url) { var source = el("a", "read", "查看原始公告 ↗"); source.href = url; source.target = "_blank"; source.rel = "noopener noreferrer"; box.appendChild(source); }
     }
     var details = document.getElementById("pla-detail");
@@ -390,7 +390,7 @@
 
     if (plaData) {
       var rows = plaData.data || [];
-      var indicators = rows.length ? (rows[0].indicators || {}) : {};
+      var indicators = rows.length ? rows[0] : {};
       var aircraft = indicators.aircraft == null ? "—" : String(indicators.aircraft);
       var ships = indicators.ships == null ? "—" : String(indicators.ships);
       var plaNode = document.getElementById("hero-pla");
@@ -676,14 +676,14 @@
     var host=document.getElementById("security-metrics");if(!host)return;host.textContent="";
     var recentCut=Date.now()-30*86400000;
     function recentCount(rows){return (rows||[]).filter(function(x){var d=new Date(x.event_date||x.published_at);return !isNaN(d.getTime())&&d.getTime()>=recentCut;}).length;}
-    var latest=(pla&&pla.data&&pla.data[0])||null,ind=latest&&latest.indicators||{};
+    var latest=(pla&&pla.data&&pla.data[0])||null,ind=latest||{};
     var rows=(events&&events.data)||[];var dataChecks=(checks&&checks.data)||[];
     var byCat={};rows.forEach(function(x){byCat[x.category]=(byCat[x.category]||[]).concat(x);});
     var visitEvents=byCat["兩岸交流"];
     var metrics=[
-      ["最新共機架次",latest&&ind.aircraft!=null?String(ind.aircraft):"資料尚未取得","來源發布日期；查看軍事動態","#pla-title"],
-      ["最新共艦艘次",latest&&ind.ships!=null?String(ind.ships):"資料尚未取得","來源發布日期；查看軍事動態","#pla-title"],
-      ["穿越中線／相關空域架次",latest&&ind.median_line_or_adiz!=null?String(ind.median_line_or_adiz):"資料尚未取得","來源發布日期；查看軍事動態","#pla-title"],
+      ["最新共機架次",latest&&ind.aircraft!=null?String(ind.aircraft):"資料尚未取得",latest?"統計日 "+latest.observation_date+"；原始來源可查":"統計期間與來源尚未取得","#pla-title"],
+      ["最新共艦艘次",latest&&ind.ships!=null?String(ind.ships):"資料尚未取得",latest?"統計日 "+latest.observation_date+"；原始來源可查":"統計期間與來源尚未取得","#pla-title"],
+      ["穿越中線／相關空域架次",latest&&ind.median_line_or_adiz!=null?String(ind.median_line_or_adiz):"資料尚未取得",latest?"統計日 "+latest.observation_date+"；原始來源可查":"統計期間與來源尚未取得","#pla-title"],
       ["近 30 日公開國安案件",byCat["國安案件"]?recentCount(byCat["國安案件"]):"資料尚未取得","近 30 日公開事件；司法程序以來源為準","#national-security"],
       ["近 30 日海上安全事件",byCat["海域安全"]?recentCount(byCat["海域安全"]):"資料尚未取得","近 30 日公開事件；未確認者不歸因","#maritime-safety"],
       ["近 30 日事實查核事件",dataChecks.length?recentCount(dataChecks):"資料尚未取得","近 30 日已收錄查核資料","#factcheck-news"],
@@ -727,7 +727,7 @@
       optional("data/cyber_cognitive.json"), optional("data/party_contact.json"), optional("data/factcheck.json"),
       optional("data/politician_ranking.json"), optional("data/source_health.json"), optional("data/events.json"),
       optional("data/national_security.json"), optional("data/maritime.json"), optional("data/archive/index.json"),
-      optional("data/cybersecurity.json"), optional("data/information_operations.json")
+      optional("data/cybersecurity.json"), optional("data/information_operations.json"), optional("data/military_daily.json")
     ]).then(function (result) {
       lastCheckAt = Date.now();
       updateRefreshStatus();
@@ -749,13 +749,11 @@
       lastUpdatedAt = updated;
       allNews = uniqueItems(newsPayload.data || []);
       renderNews();
-      if (result[1]) plaPayload = result[1];
+      if (result[14]) plaPayload = result[14];
       if (result[2]) visitsPayload = result[2];
       if (result[5]) factcheckPayload = result[5];
-      if (plaPayload) {
-        showPla(plaPayload);
-        renderGrid("pla-news", (plaPayload.data || []).map(normalize));
-      }
+      if (plaPayload) showPla(plaPayload);
+      if (result[1]) renderGrid("pla-news", (result[1].data || []).map(normalize));
       if (visitsPayload) renderGrid("visit-news", (visitsPayload.data || []).map(normalize));
       var verifiedCyber=[];
       [result[12],result[13]].forEach(function(payload){(payload&&payload.data||[]).forEach(function(item){var source=(item.sources||[])[0]||{};verifiedCyber.push(Object.assign({},item,{source:item.source||source.name||"公開來源",url:item.url||source.url||"",published_at:item.published_at||item.event_date||""}));});});

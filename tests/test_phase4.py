@@ -32,10 +32,14 @@ class Phase4ContentTests(unittest.TestCase):
     def test_pwa_and_offline_policy(self):
         sw=(ROOT/"service-worker.js").read_text(encoding="utf-8")
         self.assertIn("未知資料不等於零",sw);self.assertIn("var live=",sw)
+        self.assertIn("military_daily",sw)
         self.assertNotIn("data/events.json",sw[sw.index("var CACHE"):sw.index('self.addEventListener("install"')])
     def test_all_pages_and_event_share(self):
         for n in ("resilience.html","preparedness.html","literacy.html","verify.html","travel-safety.html","topics.html"):
             self.assertIn('rel="manifest"',(ROOT/n).read_text(encoding="utf-8"))
         b=(ROOT/"scripts/build_observatory.py").read_text(encoding="utf-8")
-        self.assertIn("data-share-page",b);self.assertIn("data-copy-page",b);self.assertIn("api.qrserver.com",b)
+        self.assertIn("data-share-page",b);self.assertIn("data-copy-page",b)
+        self.assertNotIn("api.qrserver.com",b)
+        self.assertTrue((ROOT/"assets/qrcode.min.js").exists())
+        self.assertTrue((ROOT/"assets/QR_CODE_LICENSE.txt").exists())
 if __name__=="__main__":unittest.main()

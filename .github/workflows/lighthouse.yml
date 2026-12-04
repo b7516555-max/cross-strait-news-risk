@@ -1,0 +1,64 @@
+name: Lighthouse 手機與桌面檢測
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '15 3 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-${{ github.event.pull_request.head.ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 建立靜態預覽伺服器
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 >/tmp/site.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+      - name: 執行八個頁面的手機及桌面 Lighthouse
+        run: |
+          mkdir -p lighthouse-results
+          pages=(
+            "home:/"
+            "military:/index.html#pla-title"
+            "national-security:/index.html#national-security"
+            "resilience:/resilience.html"
+            "literacy:/literacy.html"
+            "preparedness:/preparedness.html"
+            "event:$(find events -mindepth 2 -maxdepth 2 -name index.html | head -n 1 | sed 's#^#/#')"
+            "transparency:/transparency.html"
+          )
+          for entry in "${pages[@]}"; do
+            name="${entry%%:*}"
+            url="${entry#*:}"
+            for mode in mobile desktop; do
+              npx --yes lighthouse "http://127.0.0.1:8000${url}" \
+                --preset="${mode}" --chrome-flags="--headless --no-sandbox" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --output=html,json \
+                --output-path="lighthouse-results/${name}-${mode}.report"
+            done
+          done
+      - name: 保存 Lighthouse HTML 與 JSON 報告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-phase5-results
+          path: lighthouse-results/
+          if-no-files-found: warn
+          retention-days: 30

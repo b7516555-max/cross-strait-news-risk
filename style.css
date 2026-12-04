@@ -651,4 +651,7 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 
 .event-share { margin-top:18px; padding:16px; }
 .event-share button,.event-share a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; margin:4px; padding:9px 13px; border:1px solid var(--line); border-radius:10px; background:var(--surface); color:var(--brand); font:inherit; font-weight:700; text-decoration:none; cursor:pointer; }
+.event-qr { display:inline-grid; place-items:center; margin-top:10px; padding:12px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; }
+.event-qr[hidden] { display:none; }
+.event-qr img,.event-qr canvas { display:block; width:220px; height:220px; max-width:min(220px,65vw); }
 @media print { .event-share { display:none!important; } }
