@@ -40,16 +40,21 @@ class FetchPipelineTests(unittest.TestCase):
             self.assertEqual(path.read_text(encoding="utf-8"), "{broken")
 
     def test_factcheck_google_news_fallback_and_verdict(self):
-        body = """<rss><channel><item><title>台灣事實查核中心：網傳說法查核與澄清</title>
+        body = """<rss><channel><item><title>台灣事實查核中心：中國海關手機檢查網傳說法查核與澄清</title>
         <link>https://tfc-taiwan.org.tw/article/one?utm_source=news</link>
         <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-        <description>台灣事實查核中心說明，網傳內容部分錯誤，並提供查核證據。</description>
+        <description>台灣事實查核中心說明，赴中旅客中國海關手機檢查傳言部分錯誤，並提供查核證據。</description>
         <source>台灣事實查核中心</source></item></channel></rss>"""
         parsed = fetch_all.parse_feed(body, "Google News", "news")
         rows = fetch_all.fallback_factchecks(parsed, [])
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["verdict"], "部分錯誤")
         self.assertIn("台灣事實查核中心", rows[0]["source"])
+
+    def test_unrelated_health_factchecks_are_excluded(self):
+        item = {"title": "網傳葉黃素噴霧可治療白內障", "claim": "健康謠言", "explanation": "醫療查核內容", "source": "台灣事實查核中心", "url": "https://tfc-taiwan.org.tw/health"}
+        self.assertFalse(fetch_all.is_relevant_factcheck(item))
+        self.assertEqual(fetch_all.merge_factchecks([], [item], True), [])
 
     def test_ranking_supports_fewer_than_ten_people(self):
         row = {"title": "陳玉珍赴中會見宋濤並進行兩岸交流", "summary": "代表團赴北京拜會", "url": "https://example.org/visit", "published_at": fetch_all.stamp(fetch_all.now()), "source": "測試媒體"}
