@@ -1,7 +1,37 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T15:56:11Z",
+  "updated_at": "2026-12-04T02:45:58Z",
   "data": [
+    {
+      "id": "evt_b12edf48ef02a0b8",
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-04T01:47:55Z",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "sources": [
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CaFJJcU55WVhvU0g2TjByNnpaREdoY3lLNHRyUzJ6NGd3U0JWX19pcnJfcjdDZk5LbnB1Q3dzN3lCVjB4V1gtTWx2LUJJaGxqOWc",
+          "published_at": "2026-12-02T01:12:25Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KV0pZWm9WWGNBT2c4ZkNuV3MtblpkNm1VRS1jb3I1VWJyNzc2UTdoa0tFWk1UaGlBY0hvaGVmVjZGYVgwUTBKYjRRQnozQ0FuVkE",
+          "published_at": "2026-12-04T01:47:55Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-02T02:16:37Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
+      "corrections": [],
+      "judicial_history": []
+    },
     {
       "id": "evt_18ef5ef5b433e0de",
       "case_id": null,
@@ -25,7 +55,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:10:36Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -80,7 +110,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -106,7 +136,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -132,7 +162,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -158,7 +188,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -206,7 +236,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -231,7 +261,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -282,7 +312,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -335,7 +365,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -361,7 +391,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -472,7 +502,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -523,7 +553,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -547,7 +577,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -574,7 +604,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -603,7 +633,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -678,7 +708,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -755,7 +785,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -787,7 +817,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -811,7 +841,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -836,7 +866,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -861,7 +891,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -886,7 +916,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -911,7 +941,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1013,7 +1043,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1040,7 +1070,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -1066,7 +1096,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -1092,7 +1122,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -1147,7 +1177,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -1173,7 +1203,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -1204,7 +1234,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -1813,30 +1843,6 @@
       "corrections": []
     },
     {
-      "id": "evt_a8028b43d65da8ed",
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T01:12:25Z",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "sources": [
-        {
-          "name": "中華民國國防部- 全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CaFJJcU55WVhvU0g2TjByNnpaREdoY3lLNHRyUzJ6NGd3U0JWX19pcnJfcjdDZk5LbnB1Q3dzN3lCVjB4V1gtTWx2LUJJaGxqOWc",
-          "published_at": "2026-12-02T01:12:25Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T08:56:49Z",
-      "corrections": []
-    },
-    {
       "id": "evt_97cef3ef61ad4bfe",
       "title": "陳玉珍選後急赴中 綠批鑽法律漏洞 - 自由時報",
       "category": "兩岸交流",
@@ -1977,7 +1983,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -2009,7 +2015,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -2042,7 +2048,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     },
     {
@@ -2074,7 +2080,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-03T15:56:21Z",
+      "last_updated_at": "2026-12-04T02:46:12Z",
       "corrections": []
     }
   ]

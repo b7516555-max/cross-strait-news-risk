@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-03T15:56:11Z",
+  "updated_at": "2026-12-04T02:45:58Z",
   "data": [
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KV0pZWm9WWGNBT2c4ZkNuV3MtblpkNm1VRS1jb3I1VWJyNzc2UTdoa0tFWk1UaGlBY0hvaGVmVjZGYVgwUTBKYjRRQnozQ0FuVkE",
+      "published_at": "2026-12-04T01:47:55Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-04T02:45:58Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662328",

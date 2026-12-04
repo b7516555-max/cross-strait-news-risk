@@ -1,0 +1,14 @@
+{
+  "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-04"
+  },
+  "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
+  "event_count": 1,
+  "category_counts": {
+    "軍事動態": 1
+  },
+  "event_ids": [
+    "evt_b12edf48ef02a0b8"
+  ]
+}
