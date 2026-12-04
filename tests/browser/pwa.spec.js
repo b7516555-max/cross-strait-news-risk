@@ -1,0 +1,112 @@
+const { test, expect } = require('@playwright/test');
+
+test.skip(({ browserName }) => browserName !== 'chromium', 'PWA automation targets Chromium; iOS Safari and Android Chrome physical checks are listed in docs/PWA_DEVICE_ACCEPTANCE.md.');
+
+test('Service Worker controls the site and caches the offline shell', async ({ page }) => {
+  await page.goto('/resilience.html');
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+  const state = await page.evaluate(async () => {
+    const registration = await navigator.serviceWorker.getRegistration('./');
+    const names = await caches.keys();
+    const cache = await caches.open('tw-resilience-v2.0-rc1');
+    const urls = (await cache.keys()).map(request => new URL(request.url).pathname);
+    return { scope: registration && registration.scope, active: !!(registration && registration.active), names, urls };
+  });
+  expect(state.scope).toContain(new URL('.', page.url()).pathname);
+  expect(state.active).toBe(true);
+  expect(state.names).toContain('tw-resilience-v2.0-rc1');
+  for (const suffix of ['/preparedness.html', '/literacy.html', '/data/resilience.json', '/data/literacy_questions.json', '/assets/pwa-icon-192.png']) {
+    expect(state.urls.some(url => url.endsWith(suffix))).toBe(true);
+  }
+  await expect(page.locator('link[rel="manifest"]')).toHaveAttribute('href', 'manifest.webmanifest');
+});
+
+test('Family checklist remains usable and stored while offline', async ({ page, context }) => {
+  await page.goto('/preparedness.html');
+  await expect(page.locator('.check-item')).toHaveCount(20);
+  await page.locator('.check-item input').first().check();
+  const saved = await page.evaluate(() => localStorage.getItem('cross-strait-pretrip-checklist-v1'));
+  expect(saved).toContain('true');
+  await context.setOffline(true);
+  await page.goto('/preparedness.html');
+  await expect(page.locator('.offline-banner')).toBeVisible();
+  await expect(page.locator('.check-item input').first()).toBeChecked();
+  await page.locator('.check-item input').nth(1).check();
+  await expect(page.locator('#checklist-progress')).toContainText('已完成 2 / 20');
+});
+
+test('Media literacy questions and feedback work offline', async ({ page, context }) => {
+  await page.goto('/literacy.html');
+  await expect(page.locator('#quiz-start')).toContainText('30');
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByRole('button', { name: /開始隨機 10 題/ }).click();
+  await expect(page.locator('.quiz-choice')).toHaveCount(4);
+  await page.locator('.quiz-choice').first().click();
+  await expect(page.locator('.quiz-feedback')).toBeVisible();
+  await expect(page.locator('#quiz-area a')).toBeVisible();
+});
+
+test('Offline travel warning is dated and live military data is not shown as current', async ({ page, context }) => {
+  await page.goto('/travel-safety.html');
+  await expect(page.locator('.travel-warning')).toContainText('最後查核：2026-12-04');
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.locator('.offline-banner')).toBeVisible();
+  await expect(page.locator('.travel-warning')).toBeVisible();
+  const response = await page.evaluate(async () => {
+    const res = await fetch('./data/military_daily.json');
+    return { status: res.status, state: res.headers.get('X-Data-State'), body: await res.json() };
+  });
+  expect(response.status).toBe(503);
+  expect(response.state).toBe('offline');
+  expect(response.body.message).toContain('未知資料不等於零');
+});
+
+test('Network restoration makes the live military feed available again', async ({ page, context }) => {
+  await page.goto('/resilience.html');
+  await context.setOffline(true);
+  await expect(page.locator('.offline-status')).toContainText('目前離線');
+  await context.setOffline(false);
+  const response = await page.evaluate(async () => {
+    const res = await fetch('./data/military_daily.json');
+    return { status: res.status, payload: await res.json() };
+  });
+  expect(response.status).toBe(200);
+  expect(Array.isArray(response.payload.data)).toBe(true);
+});
+
+test('Event QR is generated locally without a QR service request', async ({ page }) => {
+  const qrRequests = [];
+  page.on('request', request => { if (/api\.qrserver\.com/i.test(request.url())) qrRequests.push(request.url()); });
+  await page.goto('/events/judicial-2026-natl-115-1/');
+  await page.locator('[data-show-qr]').click();
+  await expect.poll(() => page.locator('#event-qr').evaluate(node => node.childElementCount)).toBeGreaterThan(0);
+  expect(qrRequests).toEqual([]);
+});
+
+test('New Service Worker activation clears obsolete cache versions', async ({ page }) => {
+  await page.goto('/resilience.html');
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+  await page.evaluate(async () => {
+    await caches.open('tw-resilience-obsolete-phase5-test');
+    const old = await navigator.serviceWorker.getRegistration('./');
+    if (old) await old.unregister();
+    await navigator.serviceWorker.register('./service-worker.js?phase5-update-check=1', { scope: './' });
+  });
+  await expect.poll(() => page.evaluate(async () => {
+    const registration = await navigator.serviceWorker.getRegistration('./');
+    return !!(registration && registration.active && registration.active.scriptURL.includes('phase5-update-check=1'));
+  }), { timeout: 15000 }).toBe(true);
+  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-obsolete-phase5-test'))).toBe(false);
+  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc1'))).toBe(true);
+});
+
+test('Education pages fit a 320px viewport', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 740 });
+  for (const path of ['/resilience.html', '/preparedness.html', '/literacy.html']) {
+    await page.goto(path);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
+    expect(overflow, `horizontal overflow at ${path}`).toBe(false);
+  }
+});
