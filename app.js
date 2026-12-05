@@ -600,6 +600,24 @@
     });
   }
   function boot() {
+    function updateOfflineNotice() {
+      var notice = document.getElementById("offline-status-banner");
+      if (!navigator.onLine) {
+        if (!notice) {
+          notice = document.createElement("div");
+          notice.id = "offline-status-banner";
+          notice.className = "offline-banner";
+          notice.setAttribute("role", "status");
+          notice.textContent = "目前離線：畫面中的動態觀測資料可能過期，請恢復連線後重新更新；未知資料不等於零。";
+          document.body.insertBefore(notice, document.body.firstChild);
+        }
+      } else if (notice) {
+        notice.remove();
+      }
+    }
+    window.addEventListener("online", updateOfflineNotice);
+    window.addEventListener("offline", updateOfflineNotice);
+    updateOfflineNotice();
     try {
       var savedTheme = localStorage.getItem("news-theme");
       if (savedTheme === "dark" || savedTheme === "light") root.setAttribute("data-theme", savedTheme);

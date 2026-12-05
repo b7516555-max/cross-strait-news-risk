@@ -106,7 +106,7 @@ test('event search deep link loads archives and offers retry after a source fail
   const context = await browser.newContext({ serviceWorkers: 'block' });
   const page = await context.newPage();
   let archiveAttempts = 0;
-  await page.route('**/data/archive/index.json', route => {
+  await page.route(/\/data\/archive\/index\.json(?:\?.*)?$/, route => {
     archiveAttempts += 1;
     return archiveAttempts === 1 ? route.abort() : route.continue();
   });
