@@ -1,19 +1,19 @@
 {
   "status": "success",
-  "checked_at": "2026-12-04T17:12:06Z",
+  "checked_at": "2026-12-05T18:12:19Z",
   "summary": {
     "datasets": 23,
-    "valid_records": 646,
+    "valid_records": 660,
     "manual_review_items": 0
   },
   "data": [
     {
       "dataset": "cyber_cognitive.json",
-      "valid_records": 119,
+      "valid_records": 120,
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-12-01",
         "2026-12-04"
@@ -29,7 +29,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -42,7 +42,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2023-12-21",
         "2024-06-15"
@@ -58,7 +58,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -67,14 +67,14 @@
     },
     {
       "dataset": "events.json",
-      "valid_records": 82,
+      "valid_records": 85,
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2021-05-10",
-        "2026-12-04"
+        "2026-12-05"
       ],
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -87,7 +87,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-12-01",
         "2026-12-03"
@@ -103,7 +103,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-11-28",
         "2026-12-03"
@@ -119,7 +119,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -132,7 +132,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2025-12-31",
         "2025-12-31"
@@ -148,7 +148,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "1971-10-25",
         "1971-10-25"
@@ -164,7 +164,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -177,7 +177,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-11-09",
         "2026-12-01"
@@ -193,7 +193,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-12-01",
         "2026-12-04"
@@ -209,7 +209,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2015-11-30",
         "2026-11-26"
@@ -225,10 +225,10 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-12-02",
-        "2026-12-04"
+        "2026-12-05"
       ],
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -241,7 +241,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -250,14 +250,14 @@
     },
     {
       "dataset": "pla_activity.json",
-      "valid_records": 11,
+      "valid_records": 21,
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-12-02",
-        "2026-12-04"
+        "2026-12-05"
       ],
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -270,7 +270,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2023-09-01",
         "2025-12-01"
@@ -286,7 +286,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -299,7 +299,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": [
         "2026-12-01",
         "2026-12-03"
@@ -315,7 +315,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -328,7 +328,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
@@ -341,7 +341,7 @@
       "excluded_records": 0,
       "missing_field_count": 0,
       "duplicate_count": 0,
-      "checked_at": "2026-12-04T17:12:06Z",
+      "checked_at": "2026-12-05T18:12:19Z",
       "coverage_period": null,
       "limitations": [
         "結構檢查不等於原文語意查核；來源健康度不等於資料正確性。"
