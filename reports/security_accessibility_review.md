@@ -31,3 +31,23 @@
 ## 第三輪補記（2026-12-05）
 
 本機候選 `ce4c726ec2529d910ee8bed552cf29738f3aca5d` 移除 PWA 測試僅跑 Chromium 的檔案層級 skip，因 8 個測項驗證的 Service Worker、Cache API、localStorage 與離線功能並非瀏覽器專屬；待 Chromium、Firefox、WebKit runner 實測。加入離線首頁最後有效日期與「可能過期」警示檢查。axe、鍵盤、焦點、深色對比、窄版／放大及實體輔助科技檢查仍未執行。
+
+## 第四輪遠端結果與本機修正（2026-12-06）
+
+### 遠端 Lighthouse 與瀏覽器結果
+
+候選 `2e9e6e8b19bf79bb6a07dcff764441106406caa3` 的 Lighthouse run `47555338035` / Artifact `15948365085`（SHA-256 `282bb66e1f4caf63ff188b66f5ae111cce099af0fab68f4bc7297fb9bc8c2cda`）中，16份報告的 Lighthouse Accessibility 為100；這只代表 Lighthouse 自動檢查結果，不能代表 WCAG 全面合規。Browser run `47555338036` / Artifact `15947797000` 實際 78通過、3失敗、0略過，且尚未含本節後新增的 axe 測試。
+
+失敗追蹤顯示 Firefox 封存載入 error 提示遭後續結果數文字覆蓋；本機修正為篩選時保留 error 狀態，成功載入時先轉為 loaded 再更新結果數。兩個 WebKit離線資料案例中 `fetch()` 因離線拋出 `TypeError: Load failed`；測試現在捕捉拒絕並另外確認離線／資料過期提示。新修正均未在遠端候選執行，尚不能標為通過。
+
+### 無障礙修正與新增測試
+
+靜態頁及事件頁生成模板新增「跳至主要內容」連結、可聚焦 main 目標及 focus 可見樣式；永久事件頁使用生成器重建，保留原事件 URL。新增 `@axe-core/playwright` 4.14.1 開發依賴（npm audit：0 vulnerabilities）及 Playwright 測試，掃描首頁、軍事／國安／海域／搜尋區、永久事件頁、安全指南、媒體識讀、家庭清單、赴中安全資訊、透明度頁的 WCAG 2.0/2.1/2.2 A/AA 規則，並測淺色／深色模式；另以鍵盤測試 skip link 焦點及 main 焦點轉移。
+
+上述 axe 與鍵盤測試尚未於 Ubuntu runner 執行。色彩對比、200%縮放、實體輔助科技及螢幕閱讀器尚未完成；窄版先前只有教育頁320px Playwright測試，且目前新候選尚未重跑。不可宣稱 WCAG 2.2 AA 全面合規。
+
+### 安全變更範圍
+
+本機第四輪只新增 skip-link 樣式、離線／錯誤狀態更新及測試依賴，未引入前端 CDN 或第三方執行期 script；axe 套件只用於開發測試。新增程式尚需在 push 後重新跑靜態與執行期安全檢查。前述舊版靜態檢查結果只適用其檢查時的提交，不作為本輪候選安全 PASS。
+
+實體裝置：iOS Safari、Android Chrome均未實際操作，清單維持未勾選。尚未完成事項及目前發布阻斷狀態記於 `reports/v2.0_release_gate.json`。

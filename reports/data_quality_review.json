@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "snapshot": {
     "repository": "b7516555-max/cross-strait-news-risk",
-    "commit_sha": "e2507b602e78094c8aa18f9cae7432cc0722e95b",
+    "commit_sha": "2e9e6e8b19bf79bb6a07dcff764441106406caa3",
     "known_main_sha": "0541a3e75233a4930038bc25b473cfb53a1743a2",
     "rc_sha_before_sync": "cdf44c33fef6596df12317baf521d9dc84cf018c",
     "data_updated_at": "2026-12-05T12:42:52Z",
-    "checked_at": "2026-12-06T02:26:52+08:00",
+    "checked_at": "2026-12-06T02:50:48+08:00",
     "dataset_files_sha256": {
       "data/cyber_cognitive.json": "fb41d7fefabb858754fe85564f2b77a0f68e2c0a49b5daca7cb5e14bcec3208f",
       "data/cybersecurity.json": "185f8723d2580e6b6abf8c5920dfde25ec4cb2ac33a10a28d468265dba53d676",
@@ -32,7 +32,7 @@
       "data/source_audit.json": "e6384a03ff3e41cae4210154432ad847524c208c1b3345d4aa12983eab1ff3b7",
       "data/source_health.json": "8be7d03ae48e3e07fcda04994e84beddfd556ee95e8c556f97d1df66ea0d0b48"
     },
-    "reviewed_candidate_sha": "becbad150522fbbb88402a70b6dd47fef309cd6c",
+    "reviewed_candidate_sha": "2e9e6e8b19bf79bb6a07dcff764441106406caa3",
     "latest_military_updated_at": "2026-12-06T02:25:15Z"
   },
   "sampling": {
@@ -42,7 +42,7 @@
     "dataset_summary": [
       {
         "dataset": "cyber_cognitive.json",
-        "record_count": 119,
+        "record_count": 120,
         "sample_count": 30,
         "selection": "fixed_seed_stratified_30"
       },
@@ -66,7 +66,7 @@
       },
       {
         "dataset": "events.json",
-        "record_count": 82,
+        "record_count": 85,
         "sample_count": 30,
         "selection": "fixed_seed_stratified_30"
       },
@@ -114,7 +114,7 @@
       },
       {
         "dataset": "military_daily.json",
-        "record_count": 2,
+        "record_count": 3,
         "sample_count": 2,
         "selection": "all_records"
       },
@@ -138,7 +138,7 @@
       },
       {
         "dataset": "pla_activity.json",
-        "record_count": 11,
+        "record_count": 21,
         "sample_count": 11,
         "selection": "all_records"
       },
@@ -184,11 +184,13 @@
     "datasets": 23,
     "structural_records": 661,
     "sampled_records": 268,
-    "semantic_records_passed": 4,
-    "semantic_records_not_tested": 259,
-    "semantic_records_partially_reviewed": 5,
-    "semantic_source_checks_completed_at": "2026-12-06T02:25:15+08:00",
-    "latest_official_military_observation": "2026-12-05"
+    "semantic_records_passed": 8,
+    "semantic_records_not_tested": 253,
+    "semantic_records_partially_reviewed": 7,
+    "semantic_source_checks_completed_at": "2026-12-06T02:34:00+08:00",
+    "latest_official_military_observation": "2026-12-05",
+    "latest_review_batch_checked_at": "2026-12-06T02:50:48+08:00",
+    "semantic_review_note": "AI-assisted primary-source review; source-body search rendering was used where the primary page content was returned. Partial items remain incomplete."
   },
   "records": [
     {
@@ -735,19 +737,20 @@
       "dataset": "cybersecurity.json",
       "event_id": "moda-government-threat-stats-2025",
       "source_url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/xcIAJQzhitab5T1#page=16",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
-      "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T02:34:00+08:00",
+      "review_status": "PASS",
+      "title_check": "PASS",
+      "summary_check": "PASS",
+      "date_check": "PASS",
+      "numeric_check": "PASS",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "數發部資通安全署114年度統計原文頁面內容可讀。核對標題、年度統計性質、9類威脅分類及前三項36.5%／27.8%／19.8%；原文說明這些是聯防監控情資分類，並非成功入侵案例，亦未作攻擊者歸因。",
+        "來源證據：turn761891304search8；turn362766183search4"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "無須修正",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "economy.json",
@@ -771,19 +774,20 @@
       "dataset": "economy.json",
       "event_id": "economy-cn-ecfa-134-items-2024-06",
       "source_url": "https://www.mac.gov.tw/News_Content.aspx?n=5654361B474B8EFF&s=F8181427EC22B19E&sms=35FA2C4073CF4DFB",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
-      "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T02:34:00+08:00",
+      "review_status": "PASS",
+      "title_check": "PASS",
+      "summary_check": "PASS",
+      "date_check": "PASS",
+      "numeric_check": "PASS",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "陸委會官方原文頁面內容可讀。核對2024-05-30公告、2024-06-15生效、台灣原產134項產品中止ECFA協定稅率；並核對資料摘要把措施事實、中方理由與台方性質判斷分列，未將政治目的寫成本站既定事實。",
+        "來源證據：turn761891304search4"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "無須修正",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "event_classification_review.json",
@@ -2140,73 +2144,77 @@
       "dataset": "international.json",
       "event_id": "international-japan-taiwan-strait-statement-2025",
       "source_url": "https://www.mofa.go.jp/press/release/pressite_000001_01973.html",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
-      "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T02:34:00+08:00",
+      "review_status": "PASS",
+      "title_check": "PASS",
+      "summary_check": "PASS",
+      "date_check": "PASS",
+      "numeric_check": "PASS",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "日本外務省官方聲明原文頁面內容可讀。核對2025-12-31日期、軍演提高台海緊張的表述、日本已向中方表達關切、和平對話立場及聲明歸屬；站內摘要未擴張為其他政府立場。",
+        "來源證據：turn761891304search5"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "無須修正",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "international.json",
       "event_id": "international-uk-taiwan-strait-statement-2025-12",
       "source_url": "https://www.gov.uk/government/news/statement-on-chinas-military-drills-december-2025",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
-      "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T02:34:00+08:00",
+      "review_status": "PASS",
+      "title_check": "PASS",
+      "summary_check": "PASS",
+      "date_check": "PASS",
+      "numeric_check": "PASS",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "英國外交、聯邦及發展部官方聲明原文頁面內容可讀。核對2025-12-30日期、台海演訓及升高緊張的聲明內容、和平解決與英國立場歸因。資料 event_date/published_at 留空，避免錯置事件日；應用頁面發布日期可補充報告但未必要改資料。",
+        "來源證據：turn761891304search6"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "無須修正",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "legal_warfare.json",
       "event_id": "legal-un-ga-2758",
       "source_url": "https://digitallibrary.un.org/record/192054",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T02:34:00+08:00",
+      "review_status": "PARTIALLY_REVIEWED",
+      "title_check": "PARTIAL",
+      "summary_check": "PARTIAL",
       "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "numeric_check": "NOT_APPLICABLE",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "聯合國數位圖書館官方紀錄可讀到文件題名、A/RES/2758(XXVI)文件檔及1971年第26屆大會決議彙編資料；未成功讀取決議原文全文，因此只確認文件索引與日期背景，不對法律效力或台灣地位詮釋判定通過。",
+        "來源證據：turn780754801search2；turn780754801search3"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "維持原資料；未取得可支持完整語意通過的原文細節，待補核。",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "legal_warfare.json",
       "event_id": "legal-mac-2758-statement-2026",
       "source_url": "https://www.mac.gov.tw/News_Content.aspx?n=DED5DAB0D6C7BED6&s=FC56D21B70A99145&sms=8E0A247A631E0960",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T02:34:00+08:00",
+      "review_status": "PARTIALLY_REVIEWED",
+      "title_check": "PARTIAL",
+      "summary_check": "PARTIAL",
       "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "numeric_check": "NOT_APPLICABLE",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "陸委會官方頁面文字可讀，確認這是台灣政府對聯大2758號決議的立場陳述，且資料列明確標為主管機關立場而非決議原文或一致法律結論；網頁索引未提供可核實的確切發布日，保留日期欄位及其他法律論證為待核。",
+        "來源證據：turn780754801search11"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "維持原資料；未取得可支持完整語意通過的原文細節，待補核。",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "maritime.json",
@@ -5020,7 +5028,20 @@
   ],
   "limitations": [
     "結構稽核不是原文語意核對。",
-    "所有外部原文比較均為 NOT_TESTED；沒有將候選樣本標記為通過。",
-    "此資料快照只反映本機已知 main 同步後內容，不代表 GitHub 當下最新資料。"
+    "固定抽樣清單 268 筆：8 PASS、7 PARTIALLY_REVIEWED、253 NOT_TESTED；沒有把部分查核視為通過。",
+    "資料集在固定清單建立後仍更新；此清單保留原抽樣，不替換樣本。後續新增的 2026-12-05 國防部公告另記於 supplemental_checks，不計入 268 筆。",
+    "原文語意核對為 AI 輔助來源比對，非人工專家審核。"
+  ],
+  "supplemental_checks": [
+    {
+      "dataset": "military_daily.json",
+      "event_id": "mil_202612042200",
+      "source_url": "https://www.mnd.gov.tw/news/plaact/88398",
+      "checked_at": "2026-12-06T02:48:00+08:00",
+      "review_status": "PASS",
+      "reviewer_type": "AI-assisted_primary_source_review",
+      "evidence": "國防部官方頁面正文可讀；核對公告日期 115.12.05、觀測期間 2026-12-04 06:00 至 2026-12-05 06:00（台灣時間）、共機23、越線及相關空域18、共艦9、公務船1；候選資料列數值及來源相符。",
+      "limitations": "僅為單筆公告與資料列比對，不代表排程抓取、每日持續更新、更正同步或來源失敗保護通過。"
+    }
   ]
 }

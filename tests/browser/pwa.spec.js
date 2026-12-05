@@ -20,10 +20,21 @@ async function offlineNavigation(page, browserName, expectedPath, navigate, test
 
 async function expectMilitaryDataNotPresentedAsCurrent(page) {
   const result = await page.evaluate(async () => {
-    const response = await fetch('./data/military_daily.json');
-    return { status: response.status, state: response.headers.get('X-Data-State'), body: await response.json() };
+    try {
+      const response = await fetch('./data/military_daily.json');
+      let body = null;
+      try { body = await response.json(); } catch (_) { /* status-only response */ }
+      return { status: response.status, state: response.headers.get('X-Data-State'), body, error: null };
+    } catch (error) {
+      // WebKit rejects fetch() when offline instead of exposing the SW's 503 response.
+      return { status: null, state: null, body: null, error: String(error && error.message || error) };
+    }
   });
-  if (result.status === 503) {
+  if (result.status === null) {
+    expect(result.error).toBeTruthy();
+    await expect(page.locator('#connection-status, #offline-status-banner').first()).toContainText(/目前離線/);
+    await expect(page.locator('#connection-status, #offline-status-banner').first()).toContainText(/可能過期/);
+  } else if (result.status === 503) {
     expect(result.state).toBe('offline');
     expect(result.body.message).toContain('未知資料不等於零');
   } else {
@@ -41,13 +52,13 @@ test('Service Worker controls the site and caches the offline shell', async ({ p
   const state = await page.evaluate(async () => {
     const registration = await navigator.serviceWorker.getRegistration('./');
     const names = await caches.keys();
-    const cache = await caches.open('tw-resilience-v2.0-rc3');
+    const cache = await caches.open('tw-resilience-v2.0-rc4');
     const urls = (await cache.keys()).map(request => new URL(request.url).pathname);
     return { scope: registration && registration.scope, active: !!(registration && registration.active), names, urls };
   });
   expect(state.scope).toContain(new URL('.', page.url()).pathname);
   expect(state.active).toBe(true);
-  expect(state.names).toContain('tw-resilience-v2.0-rc3');
+  expect(state.names).toContain('tw-resilience-v2.0-rc4');
   for (const suffix of ['/preparedness.html', '/literacy.html', '/app.js', '/data/resilience.json', '/data/literacy_questions.json', '/assets/pwa-icon-192.png']) {
     expect(state.urls.some(url => url.endsWith(suffix))).toBe(true);
   }
@@ -157,7 +168,7 @@ test('New Service Worker activation clears obsolete cache versions', async ({ pa
     return !!(registration && registration.active && registration.active.scriptURL.includes('phase5-update-check=1'));
   }), { timeout: 15000 }).toBe(true);
   await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-obsolete-phase5-test'))).toBe(false);
-  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc3'))).toBe(true);
+  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc4'))).toBe(true);
 });
 
 test('Education pages fit a 320px viewport', async ({ page }) => {

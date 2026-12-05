@@ -663,3 +663,5 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .event-qr[hidden] { display:none; }
 .event-qr img,.event-qr canvas { display:block; width:220px; height:220px; max-width:min(220px,65vw); }
 @media print { .event-share { display:none!important; } }
+.skip-link { position:absolute; inset-inline-start:12px; top:8px; z-index:1100; padding:10px 14px; color:#fff; background:#102f49; border-radius:8px; transform:translateY(-160%); }
+.skip-link:focus-visible { transform:translateY(0); }

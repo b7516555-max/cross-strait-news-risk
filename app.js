@@ -737,7 +737,7 @@
     var source=(document.getElementById("event-source")||{}).value||"",verification=(document.getElementById("event-verification")||{}).value||"";
     var filtered=eventRows.filter(function(row){var date=(row.event_date||row.published_at||"").slice(0,10);var sourceNames=(row.sources||[]).map(function(s){return s.name;});var search=[row.title,row.summary,row.category].concat(sourceNames).join(" ").toLocaleLowerCase();return (!q||search.indexOf(q)>=0)&&(!from||date>=from)&&(!to||date<=to)&&(!category||row.category===category)&&(!evidence||row.evidence_level===evidence)&&(!source||sourceNames.indexOf(source)>=0)&&(!verification||row.verification_status===verification);});
     var host=document.getElementById("event-search-results");if(!host)return;renderEventCards("event-search-results",filtered,"找不到符合條件的事件；若資料來源尚未完成更新，請稍後再查。");
-    var status=document.getElementById("event-search-status");if(status)status.textContent="目前顯示 "+filtered.length+" / "+eventRows.length+" 筆可查詢事件（含目前及封存資料）";
+    var status=document.getElementById("event-search-status");if(status&&status.dataset.archiveState!=="error")status.textContent="目前顯示 "+filtered.length+" / "+eventRows.length+" 筆可查詢事件（含目前及封存資料）";
     return filtered;
   }
   function populateEventFilters(){
@@ -795,9 +795,9 @@
         eventArchiveLoaded = true;
         eventRows = mergeArchivedEvents(eventPayload && eventPayload.data || eventRows, eventArchiveRows);
         populateEventFilters();
-        renderEventExplorer();
         var loadedStatus = document.getElementById("event-search-status");
         if (loadedStatus) loadedStatus.dataset.archiveState = "loaded";
+        renderEventExplorer();
         renderUnifiedTimeline();
         return eventRows;
       });

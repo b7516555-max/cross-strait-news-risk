@@ -72,3 +72,13 @@
 - 修復封存搜尋載入狀態、失敗重試、CSV 完整資料保護；加入真實操作流程測試。PWA 測試採正式儲存 key，移除會掩蓋 Service Worker cache 設定的測試端 `no-store`，涵蓋離線標示、最後已知軍事日期與網路恢復更新；原 16 個 Firefox/WebKit skips 已移除，等待遠端三引擎驗收。
 - Lighthouse 工作流程已加入 Job Summary 逐頁類別分數及 FCP/LCP/TBT/CLS；本機只驗證 YAML 與摘要程式可解析合成報告，未產生實際 Lighthouse 數據。
 - 目前 GitHub PR head 仍為 `d00f327c1855d048dd5fca52adfa12ce4631bd07`；本機 `git fetch origin --prune` 因 `Could not resolve host: github.com` 失敗。修復未推送，無新 Actions run。PR #6 維持 Draft。
+
+## 第四輪遠端驗收與本機回歸修正（2026-12-06）
+
+- GitHub Connector 確認 PR #6 的 head 為 `2e9e6e8b19bf79bb6a07dcff764441106406caa3`，base/main 為 `0541a3e75233a4930038bc25b473cfb53a1743a2`；PR仍 open、Draft、mergeable、merged=false。CI 實際測試合併提交 `3a12932864f98d1c337dc76ea82ebc4bbccd90dd`。
+- Python 50/50 通過。Playwright run `47555338036`：78 passed、3 failed、0 skipped；Artifact `15947797000`，SHA-256 `63d72d29d98c0a4d15a7781f6e5f731a5e668407cde9e41f64d921c82d15614a`。Firefox搜尋錯誤訊息競態及兩個WebKit離線fetch rejection失敗已定位；本機已作最小修正，仍待推送與重跑。
+- Lighthouse run `47555338035`：Artifact `15948365085`，SHA-256 `282bb66e1f4caf63ff188b66f5ae111cce099af0fab68f4bc7297fb9bc8c2cda`。八頁、手機／桌面每組各一次；結果、基準比較及超標頁見第五階段報告。多頁Performance、TBT、CLS未達目標，不以 workflow success 代替效能通過。
+- 2026-12-06 查閱國防部 115.12.05 官方公告 https://www.mnd.gov.tw/news/plaact/88398：觀測期間2026-12-04 06:00至12-05 06:00，23架共機、18架逾中線／相關空域、9艘共艦、1艘公務船；與資料列相符。單日來源對照通過；程式化排程及自動更新仍未驗證。
+- 固定原文抽樣清單268筆目前8 PASS、7 PARTIALLY_REVIEWED、253 NOT_TESTED；AI輔助來源比對，非人工專家審查。
+- 本機新增搜尋狀態競態修正、WebKit離線拒絕處理、skip link及axe-core WCAG測試。Python 50/50、三個 JS 檔案語法檢查及 `git diff --check` 通過；axe／Playwright 尚未對這些本機修改執行。
+- iOS Safari與Android Chrome實體驗收未做。PR仍 Draft，未合併、未部署、未建立v2.0.0。
