@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T12:42:52Z",
+  "updated_at": "2026-12-05T20:56:19Z",
   "data": [
     {
       "id": "evt_ffab5d13addc6d4a",
@@ -47,7 +47,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-05T20:56:30Z",
       "corrections": [],
       "judicial_history": []
     }
