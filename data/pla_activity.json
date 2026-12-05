@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T03:51:42Z",
+  "updated_at": "2026-12-05T12:42:52Z",
   "data": [
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
@@ -9,7 +9,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者吳書緯台北5日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機23架次，其中18架次逾越中線進入北部、中部、西南及東部空域，另有9艘共艦及1艘公務船，總計中共3…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -29,7 +29,8 @@
         "東部空域",
         "台海周邊"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -46,6 +47,33 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-05T12:42:53Z"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKYmdEcUtQN1hvVnlLX3M2bWJNLUtEQjdFUEpNUHNkZkFGeFpwQ0JFRVV3NFhiSm5DZHk1eGxxZGRHN0VSXzdRSUNyYzM4djFJNmdCbUZR",
+      "published_at": "2026-12-05T00:00:17Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
       "indicators": {
         "aircraft": null,
@@ -81,7 +109,8 @@
       "activity_areas": [
         "臺海周邊"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -135,7 +164,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -271,7 +300,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -298,7 +327,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "中共19機艦船台海周邊活動 國軍嚴密監控應處",

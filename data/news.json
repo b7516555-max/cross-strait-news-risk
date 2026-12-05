@@ -1,7 +1,41 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T03:51:42Z",
+  "updated_at": "2026-12-05T12:42:52Z",
   "data": [
+    {
+      "title": "國防部：明年教召12/9開放上網查詢 無試行20天規劃",
+      "url": "https://www.cna.com.tw/news/aipl/202612050204.aspx",
+      "published_at": "2026-12-05T11:39:16Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者吳書緯台北5日電）針對明年度後備軍人的教召資訊公布時間，國防部表示，因民國116年教召流路及人數增加，為使資訊周延、正確，目前正進行最終整合確認，預計於12月9日起可…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-05T12:42:52Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JTGt5SkpodzZHTVJSNmgycWRoeDdxdzdUNTVSQVkwOEhxZm9jVDF1dlVJNEoyQjFqMEg0bXFoZGRpc212WlRZTlBnLWFveUp3VXdmaENjSGFsYmlrNFE",
+      "published_at": "2026-12-05T07:30:00Z",
+      "source": "中央社 CNA",
+      "source_url": "https://www.cna.com.tw",
+      "summary": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 中央社 CNA",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-05T12:42:52Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
       "url": "https://www.cna.com.tw/news/aipl/202612050032.aspx",
@@ -9,7 +43,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者吳書緯台北5日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機23架次，其中18架次逾越中線進入北部、中部、西南及東部空域，另有9艘共艦及1艘公務船，總計中共3…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -18,6 +52,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
       "indicators": {
         "aircraft": 23,
         "median_line_or_adiz": null,
@@ -46,6 +81,33 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKYmdEcUtQN1hvVnlLX3M2bWJNLUtEQjdFUEpNUHNkZkFGeFpwQ0JFRVV3NFhiSm5DZHk1eGxxZGRHN0VSXzdRSUNyYzM4djFJNmdCbUZR",
+      "published_at": "2026-12-05T00:00:17Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
       "indicators": {
         "aircraft": null,
@@ -92,6 +154,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -145,7 +208,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -172,7 +235,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "郭姓台商傳滯陸 兩岸協處窗口能否落實｢台商權益保障｣受關注 - Yahoo新聞",
@@ -190,7 +253,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -352,7 +415,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
@@ -441,7 +504,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -468,7 +531,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-04T06:56:37Z",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
       "risk_type": "待查證資安報導"
     },
     {
@@ -487,7 +550,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -505,7 +568,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z",
+      "last_enriched_at": "2026-12-05T12:42:53Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -532,7 +595,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-05T12:42:53Z"
     },
     {
       "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
@@ -614,7 +677,6 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T03:51:43Z",
       "risk_type": "待查證資安報導"
     },
     {
@@ -3103,52 +3165,6 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-03T14:59:11Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 - 海基會兩岸經貿網",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nNktUeDJOREoydzNYTTd4dkR0VGNMbTFIdWxCbUxqV1hSOU9lQmo3NWt6bkdXMGYtRjZUODZXR01JTmE2T2IyUVpDcjRSMkx2WmlyT1k2UQ",
-      "published_at": "2026-12-02T21:33:36Z",
-      "source": "海基會兩岸經貿網",
-      "source_url": "https://www.seftb.org",
-      "summary": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 海基會兩岸經貿網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "雲林宮廟爆上統戰課 陸委會：依法查辦 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vWkE4aHlNQnI2MmNKdEpXbnRUd3I4em9qZnVzU0xhTExVelM4LXFmamFpRXgwZGVKb1NIcmhBeWdfVDZNeWJQc3FHdVdoYlVVRzRzbzZlWXZkSVh1VXJ1TtIBZkFVX3lxTE1YUjVjNTU1aG9vQi1hMGwzQkRjWHBLNHQyZ3VhclVfNnJmcjVtd0Y1d1NmVE5vS05jZEJXUHdaYVF6bXQwLTVodHl5U2p2UmVURl9JWF9faWV4cXY0amVrSnJqdXU0Zw",
-      "published_at": "2026-12-02T21:30:00Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "雲林宮廟爆上統戰課 陸委會：依法查辦 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iLWRXUG16WnMwM2N5QXc2MUZscGJwSnVBaktFYUZKZmdOMHYtUEZqR2FGVU5tUHYyeHUxZExWV09XX3lhUjFoLUQtdlBFQ3RxaVZvMFJwZk4",
-      "published_at": "2026-12-02T21:25:25Z",
-      "source": "CMoney",
-      "summary": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟- 股市爆料同學會 CMoney",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     }
   ]
 }

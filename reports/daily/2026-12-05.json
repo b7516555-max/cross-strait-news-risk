@@ -4,12 +4,15 @@
     "end": "2026-12-05"
   },
   "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
-  "event_count": 2,
+  "event_count": 4,
   "category_counts": {
-    "軍事動態": 2
+    "經濟措施": 1,
+    "軍事動態": 3
   },
   "event_ids": [
+    "evt_bd89369897db8d16",
     "evt_7b2a133477b57d4c",
-    "evt_f163565b08712fab"
+    "evt_f163565b08712fab",
+    "evt_8d5138f9bb8d76b6"
   ]
 }
