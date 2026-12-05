@@ -8,15 +8,109 @@ import unittest
 import urllib.error
 from unittest import mock
 import xml.etree.ElementTree as ET
+import importlib.util
 
 
 SCRIPT = pathlib.Path(__file__).resolve().parents[1] / "scripts" / "fetch_all.py"
 SPEC = importlib.util.spec_from_file_location("fetch_all", SCRIPT)
 fetch_all = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(fetch_all)
+AUDIT_SPEC = importlib.util.spec_from_file_location("audit_data_quality", SCRIPT.parents[0] / "audit_data_quality.py")
+audit_data_quality = importlib.util.module_from_spec(AUDIT_SPEC)
+AUDIT_SPEC.loader.exec_module(audit_data_quality)
 
 
 class FetchPipelineTests(unittest.TestCase):
+    def test_military_parser_chinese_ordering_and_separate_vessels(self):
+        text = "偵獲共機11架次，其中10架次逾越中線進入北部、西南及東部空域，另有7艘共艦及1艘公務船。"
+        values, evidence = fetch_all.parse_military_indicators(text)
+        self.assertEqual(values, {"aircraft": 11, "median_line_or_adiz": 10, "ships": 7, "official_vessels": 1})
+        self.assertIn("median_line_or_adiz", evidence)
+
+    def test_military_parser_inverted_order_and_full_width_digits(self):
+        values, _ = fetch_all.parse_military_indicators("７艘共艦、１艘公務船，以及６架次共機越中線。")
+        self.assertEqual(values, {"aircraft": None, "median_line_or_adiz": 6, "ships": 7, "official_vessels": 1})
+
+    def test_military_parser_does_not_infer_total_from_crossing_count_or_procurement(self):
+        values, _ = fetch_all.parse_military_indicators("共機11架次；10架次越中線。共艦7艘次。")
+        self.assertEqual(values["median_line_or_adiz"], 10)
+        self.assertEqual(values["aircraft"], 11)
+        procurement, _ = fetch_all.parse_military_indicators("國軍採購11架無人機，國防預算7億元。")
+        self.assertTrue(all(value is None for value in procurement.values()))
+
+    def test_military_observation_uses_observation_window_and_official_source(self):
+        row = {
+            "title": "中共解放軍臺海周邊海、空域動態（115年12月3日）",
+            "summary": "一、日期：中華民國115年12月3日0600時至115年12月4日0600時止。二、活動動態：偵獲共機11架次（逾越中線進入北部、西南及東部空域計10架次）、共艦7艘及公務船1艘。",
+            "url": "https://www.mnd.gov.tw/news/plaact/88395", "source": "國防部",
+            "published_at": "2026-12-04T06:00:00Z"
+        }
+        observed = fetch_all.parse_military_observation(row)
+        self.assertIsNotNone(observed)
+        self.assertEqual(observed["observation_date"], "2026-12-04")
+        self.assertEqual(observed["aircraft"], 11)
+        self.assertEqual(observed["median_line_or_adiz"], 10)
+        self.assertEqual(observed["ships"], 7)
+        self.assertEqual(observed["official_vessels"], 1)
+        self.assertEqual(observed["source_type"], "official")
+
+    def test_official_daily_fetch_parses_air_force_pages_and_keeps_old_on_failure(self):
+        listing = '<a href="/TW/News/News_Detail.aspx?CID=213&ID=59441">最新動態</a>'
+        detail = """<html><head><title>中共解放軍臺海周邊海、空域動態（115年12月4日）</title></head>
+        <body><p>一、日期：中華民國115年12月3日0600時至115年12月4日0600時止。</p>
+        <p>二、活動動態：偵獲共機11架次（逾越中線進入北部、西南及東部空域計10架次）、共艦7艘及公務船1艘。</p></body></html>"""
+        fetch_all.SOURCE_HEALTH.clear()
+        with mock.patch.object(fetch_all, "fetch_url", side_effect=[listing, detail]):
+            rows = fetch_all.fetch_mnd_daily()
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["aircraft"], 11)
+        self.assertEqual(rows[0]["official_vessels"], 1)
+        self.assertEqual(rows[0]["source_type"], "official")
+        with mock.patch.object(fetch_all, "fetch_url", side_effect=OSError("offline")):
+            self.assertEqual(fetch_all.fetch_mnd_daily(), [])
+        self.assertEqual(fetch_all.SOURCE_HEALTH[-1]["status"], "connection_failed")
+
+    def test_military_observation_merge_deduplicates_period_and_preserves_data(self):
+        base = {"id":"a","observation_date":"2026-12-04","period_start":"2026-12-02T22:00:00Z","period_end":"2026-12-03T22:00:00Z","aircraft":11,"ships":7,"official_vessels":1,"median_line_or_adiz":10,"source_type":"official","source_url":"https://mnd.gov.tw/a","field_sources":{},"corrections":[]}
+        weaker = dict(base, id="b", aircraft=None, ships=None, source_type="media_citing_official", source_url="https://cna.com.tw/a")
+        merged = fetch_all.merge_military_daily([base], [weaker])
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["aircraft"], 11)
+        self.assertEqual(merged[0]["ships"], 7)
+
+    def test_official_military_correction_updates_value_and_records_history(self):
+        old = {"id":"m1","observation_date":"2026-12-04","period_start":"2026-12-02T22:00:00Z","period_end":"2026-12-03T22:00:00Z","aircraft":10,"ships":7,"official_vessels":1,"median_line_or_adiz":9,"source_type":"official","source_url":"https://mnd.gov.tw/a","field_sources":{},"corrections":[]}
+        revised = dict(old, aircraft=11, median_line_or_adiz=10)
+        merged = fetch_all.merge_military_daily([old], [revised])
+        self.assertEqual(merged[0]["aircraft"], 11)
+        self.assertEqual(merged[0]["median_line_or_adiz"], 10)
+        self.assertEqual(len(merged[0]["corrections"]), 2)
+
+    def test_data_quality_audit_treats_unknown_military_values_as_valid_null(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            (root / "data").mkdir()
+            row = {
+                "id": "m1", "observation_date": "2026-12-04", "period_start": "2026-12-02T22:00:00Z",
+                "period_end": "2026-12-03T22:00:00Z", "aircraft": None, "ships": 7,
+                "official_vessels": None, "median_line_or_adiz": None, "source_url": "https://mnd.gov.tw/a"
+            }
+            (root / "data" / "military_daily.json").write_text(json.dumps({"data": [row]}), encoding="utf-8")
+            result = audit_data_quality.audit(root, write=True)
+            item = result["data"][0]
+            self.assertEqual(item["missing_field_count"], 0)
+            self.assertEqual(item["duplicate_count"], 0)
+            self.assertTrue((root / "data" / "data_quality.json").exists())
+
+    def test_daily_trend_render_uses_observation_dates_and_not_news_publish_dates(self):
+        rows = [{"observation_date": "2026-12-04", "aircraft": 11, "ships": 7,
+                 "period_end": "2026-12-03T22:00:00Z", "source_name": "國防部",
+                 "source_url": "https://mnd.gov.tw/a"}]
+        markup = fetch_all.pla_trend_markup(rows)
+        self.assertIn("11", markup)
+        self.assertIn("12-04", markup)
+        self.assertIn("datetime=\"2026-12-03T22:00:00Z\"", markup)
+
     def test_config_contains_existing_feed_and_search_sources(self):
         self.assertGreaterEqual(len(fetch_all.NEWS_FEEDS), 4)
         self.assertGreaterEqual(len(fetch_all.GOOGLE_NEWS_QUERIES), 13)
@@ -195,7 +289,7 @@ class FetchPipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = pathlib.Path(directory); (root / "data").mkdir(); (root / "config").mkdir()
             source_root = SCRIPT.parents[1]
-            for name in ("news.json", "pla_activity.json", "politicians_visit.json", "cyber_cognitive.json", "party_contact.json", "factcheck.json", "politician_ranking.json"):
+            for name in ("news.json", "pla_activity.json", "military_daily.json", "politicians_visit.json", "cyber_cognitive.json", "party_contact.json", "factcheck.json", "politician_ranking.json"):
                 shutil.copy(source_root / "data" / name, root / "data" / name)
             shutil.copy(source_root / "index.html", root / "index.html")
             shutil.copy(source_root / "config/official_records.json", root / "config/official_records.json")
@@ -204,6 +298,7 @@ class FetchPipelineTests(unittest.TestCase):
             fetch_all.SOURCE_HEALTH.clear()
             fetch_all.SOURCE_HEALTH.append({"source":"test source","url":"https://example.org/feed","checked_at":fetch_all.stamp(fetch_all.now()),"status":"connection_failed","records":0})
             with mock.patch.object(fetch_all, "fetch_all", return_value=([], 0)), \
+                 mock.patch.object(fetch_all, "fetch_mnd_daily", return_value=[]), \
                  mock.patch.object(fetch_all, "fetch_tfc_factchecks", return_value=([], False)), \
                  mock.patch.object(fetch_all, "fetch_official_records", return_value=[]), \
                  mock.patch.object(fetch_all, "page_meta", return_value=("", "")):

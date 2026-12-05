@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T12:42:52Z",
+  "updated_at": "2026-12-05T19:23:22Z",
   "data": [
     {
       "title": "網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數",
@@ -8,17 +8,17 @@
       "claim": "多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數 網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段",
       "explanation": "網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段。經過查證，當時確實記票有誤，但已當場修正並順利完成開票。來源：台灣事實查核中心",
       "source": "台灣事實查核中心",
-      "published_at": "2026-12-03T15:03:30Z",
+      "published_at": "2026-12-01T16:00:00Z",
       "url": "https://tfc-taiwan.org.tw/fact-check-reports/chiang-wan-an-two-extra-votes-counting-marking-error-corrected/",
       "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4428-5.jpg"
     },
     {
       "title": "「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數",
-      "verdict": "部分錯誤",
+      "verdict": "錯誤",
       "claim": "訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票",
       "explanation": "2026年地方選舉落幕。網路流傳訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票。經查，投開票所選務人員填寫「投開票報表」時誤植票數，台北市選委會已經通知中選會更正票數。來源：台灣事實查核中心",
       "source": "台灣事實查核中心",
-      "published_at": "2026-12-03T15:03:30Z",
+      "published_at": "2026-11-30T16:00:00Z",
       "url": "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
       "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg"
     },

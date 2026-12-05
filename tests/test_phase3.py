@@ -90,11 +90,14 @@ class Phase3Tests(unittest.TestCase):
             self.assertIn('https://example.org/source',page)
             self.assertIn('<base href="../../">',page)
 
-    def test_generated_page_asset_base_stays_on_current_origin(self):
+    def test_generated_page_assets_resolve_from_project_root(self):
         root_page=build.wrapper('測試','摘要','內容',build.BASE+'economy.html')
         nested_page=build.wrapper('測試','摘要','內容',build.BASE+'reports/daily/2026-12-03.html')
         self.assertIn('<base href="./">',root_page)
-        self.assertIn('<base href="../../../">',nested_page)
+        self.assertIn('<base href="../../">',nested_page)
+        self.assertIn('<link rel="manifest" href="manifest.webmanifest">',nested_page)
+        self.assertIn('<script defer src="assets/qrcode.min.js">',nested_page)
+        self.assertNotIn('href="../../manifest.webmanifest"',nested_page)
         self.assertNotIn('<base href="https://',root_page)
 
     def test_csv_formula_guard_remains_present(self):

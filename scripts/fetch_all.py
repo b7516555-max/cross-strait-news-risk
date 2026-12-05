@@ -66,6 +66,7 @@ POLITICIAN = ["立委", "議員", "縣市長", "縣長", "市長", "黨主席", 
 VISIT = ["赴中", "赴陸", "訪問北京", "國台辦", "海峽論壇", "雙城論壇", "兩岸交流"]
 CYBER = ["認知作戰", "網路攻擊", "網軍", "假訊息", "錯假訊息", "資安威脅", "駭客攻擊", "境外勢力操弄", "資訊戰", "AI深偽", "藍色天空1010", "深偽", "Deepfake", "AI變造", "介選"]
 PLA = ["共機", "共艦", "海峽中線", "西南空域", "東部空域", "北部空域", "臺海周邊", "台海周邊", "無人機"]
+PLA_EXCLUDE = ("國防預算", "預算刪凍", "採購", "軍購", "預算案", "政策評論", "國防創新")
 AD = re.compile(r"(廣告|業配|贊助|立即購買|限時優惠|延伸閱讀|更多影音|點我看)")
 TFC_BASE = "https://tfc-taiwan.org.tw/"
 TFC_FEEDS = [TFC_BASE + "feed/", TFC_BASE + "feed/?post_type=post"]
@@ -162,6 +163,17 @@ class MetaParser(HTMLParser):
             if text:self.ps.append(text)
             self.p=False
 
+class PlainTextParser(HTMLParser):
+    """讀取官方 HTML 純文字；忽略 script/style，絕不執行來源內容。"""
+    def __init__(self):
+        super().__init__();self.parts=[];self.skip=0
+    def handle_starttag(self,tag,attrs):
+        if tag.lower() in ("script","style","noscript"):self.skip+=1
+    def handle_endtag(self,tag):
+        if tag.lower() in ("script","style","noscript") and self.skip:self.skip-=1
+    def handle_data(self,data):
+        if not self.skip and data.strip():self.parts.append(data.strip())
+
 def source_failure_status(exc):
     if isinstance(exc,(ET.ParseError,ValueError)):return "parse_failed"
     if isinstance(exc,urllib.error.HTTPError) and exc.code in (404,410):return "service_stopped"
@@ -249,6 +261,36 @@ def fetch_url(url, timeout=8):
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
     with urllib.request.urlopen(req,timeout=timeout) as response:
         return response.read(1_500_000).decode("utf-8","replace")
+
+def fetch_mnd_daily():
+    """從空軍官方每日動態清單擷取最近公告；任一連線或解析失敗均保留舊紀錄。"""
+    listing="https://air.mnd.gov.tw/TW/News/News_List.aspx?CID=213"
+    checked=stamp(now());records=[];error=""
+    try:
+        body=fetch_url(listing,timeout=8)
+        links=re.findall(r'''href=["']([^"']*News_Detail\.aspx\?[^"']*\bID=\d+[^"']*)["']''',body,re.I)
+        urls=[]
+        for link in links:
+            absolute=urllib.parse.urljoin(listing,html.unescape(link))
+            if absolute not in urls:urls.append(absolute)
+        for url in urls[:5]:
+            try:
+                page=fetch_url(url,timeout=8);parser=MetaParser();parser.feed(page)
+                text_parser=PlainTextParser();text_parser.feed(page)
+                title=re.sub(r"\s+"," ",html.unescape(parser.title)).strip()
+                text=re.sub(r"\s+"," "," ".join(text_parser.parts)).strip()
+                row={"title":title,"summary":text,"url":url,"source":"中華民國空軍","published_at":parser.published_at or None}
+                observation=parse_military_observation(row)
+                if observation:records.append(observation)
+            except Exception as exc:
+                error=type(exc).__name__
+        status="success" if records else ("parse_failed" if not urls else "no_new_items")
+        SOURCE_HEALTH.append({"source_id":"mnd-air-daily","source":"國防部／空軍每日空域動態","url":listing,"source_type":"official_html","is_primary_source":True,"last_checked_at":checked,"last_success_at":checked if records else SOURCE_LAST_SUCCESS.get("mnd-air-daily",""),"records_fetched":len(urls[:5]),"records_accepted":len(records),"records_rejected":max(0,len(urls[:5])-len(records)),"rejection_reason":"頁面未包含明確期間及活動數字" if urls and not records else "","coverage_notes":"僅收錄明載06時觀測期間及共機／共艦／公務船活動數字的官方日報。","status":status,**({"error":error} if error else {})})
+    except Exception as exc:
+        error=type(exc).__name__
+        status=source_failure_status(exc)
+        SOURCE_HEALTH.append({"source_id":"mnd-air-daily","source":"國防部／空軍每日空域動態","url":listing,"source_type":"official_html","is_primary_source":True,"last_checked_at":checked,"last_success_at":SOURCE_LAST_SUCCESS.get("mnd-air-daily",""),"records_fetched":0,"records_accepted":0,"records_rejected":0,"rejection_reason":"官方清單連線或解析失敗；保留既有每日統計","coverage_notes":"僅收錄明載06時觀測期間及活動數字的官方日報。","status":status,"error":error})
+    return merge_military_daily([],records)
 
 def fetch_official_records():
     """定期重新讀取明確列入來源設定的司法／海巡公開頁面。"""
@@ -616,6 +658,130 @@ def visit_contact_types(text):
     if any(term in text for term in ("起訴","偵辦","偵查","羈押","交保","判決","不起訴","無罪")):
         labels.append("涉及司法程序；不代表有罪")
     return labels
+def normalize_digits(value):
+    """Convert full-width digits and reliable Chinese integers; unsupported forms return None."""
+    value=str(value or "").translate(str.maketrans("０１２３４５６７８９", "0123456789"))
+    if value.isdigit():return int(value)
+    digits={"零":0,"〇":0,"一":1,"二":2,"兩":2,"三":3,"四":4,"五":5,"六":6,"七":7,"八":8,"九":9}
+    if not value or any(ch not in digits and ch not in "十百千" for ch in value):return None
+    total=0;section=0;number=0
+    for ch in value:
+        if ch in digits:number=digits[ch]
+        elif ch=="十":section+=(number or 1)*10;number=0
+        elif ch=="百":section+=(number or 1)*100;number=0
+        elif ch=="千":section+=(number or 1)*1000;number=0
+    return total+section+number
+
+def _military_number(patterns,text):
+    for pattern in patterns:
+        match=re.search(pattern,text)
+        if match:
+            value=normalize_digits(match.group(1))
+            if value is not None:return value,match.group(0)
+    return None,""
+
+def parse_military_indicators(text):
+    """Extract aircraft, crossing, naval and official-vessel counts from daily public reports."""
+    text=html.unescape(str(text or "")).translate(str.maketrans("０１２３４５６７８９，：；（）", "0123456789,:;()"))
+    digits=r"([一二兩三四五六七八九十百千〇零\d]+)"
+    # 數值必須與「共機」實體配對，避免把他國軍機或國軍採購數量當作觀測值。
+    aircraft,e_air=_military_number((
+        r"共機\s*"+digits+r"\s*架次", digits+r"\s*架次\s*共機",
+        r"偵獲[^。；]{0,24}?共機\s*"+digits+r"\s*架次",
+    ),text)
+    # 「6架次共機越中線」是越線數，不能反推當日共機總架次。
+    if e_air and re.search(r"\d+架次\s*共機[^。；，,]{0,12}(?:越中線|逾越|越過|侵擾)",text):
+        aircraft,e_air=None,""
+    crossing_words=r"(?:逾越|越過|越中線|逾中線|進入[^。；，,]{0,18}?(?:空域|防空識別區))"
+    median,e_median=_military_number((
+        r"(?:其中|計有|有)?\s*"+digits+r"\s*架次(?:\s*共機)?[^。；，,;()]{0,42}?"+crossing_words,
+        crossing_words+r"[^。；，,;()]{0,30}?(?:計|共)?\s*"+digits+r"\s*架次",
+    ),text)
+    ships,e_ships=_military_number((r"共艦\s*"+digits+r"\s*(?:艘次|艘)",digits+r"\s*(?:艘次|艘)\s*共艦"),text)
+    vessels,e_vessels=_military_number((digits+r"\s*艘\s*(?:公務船|公務艦|海警船)",r"(?:公務船|公務艦|海警船)\s*"+digits+r"\s*艘"),text)
+    evidence={key:value for key,value in (("aircraft",e_air),("median_line_or_adiz",e_median),("ships",e_ships),("official_vessels",e_vessels)) if value}
+    return {"aircraft":aircraft,"median_line_or_adiz":median,"ships":ships,"official_vessels":vessels},evidence
+
+def military_period(row):
+    """Use the report's stated observation period; infer yesterday-to-today 06:00 only if explicit."""
+    text=str(row.get("summary") or "")+" "+str(row.get("title") or "")
+    matches=re.findall(r"(?:民國\s*)?(\d{2,3})[年./-](\d{1,2})[月./-](\d{1,2})日?",text)
+    parsed=[]
+    for yy,mm,dd in matches[:2]:
+        year=int(yy);year+=1911 if year<1911 else 0
+        try:parsed.append(dt.date(year,int(mm),int(dd)))
+        except ValueError:pass
+    if len(parsed)>=2:start_day,end_day=parsed[0],parsed[1]
+    elif len(parsed)==1:
+        # 國防部「某日臺海周邊動態」標題指該日 06:00 起的觀測日。
+        start_day=parsed[0];end_day=start_day+dt.timedelta(days=1)
+    elif re.search(r"(?:昨天|昨日上午|自昨天)\s*(?:上午)?6時.{0,100}(?:今天|今早|至今天)\s*(?:上午)?6時",text):
+        published=parse_date(row.get("published_at"))
+        if not published:return None,None
+        end_day=published.astimezone(dt.timezone(dt.timedelta(hours=8))).date();start_day=end_day-dt.timedelta(days=1)
+    else:return None,None
+    tz=dt.timezone(dt.timedelta(hours=8))
+    return (dt.datetime.combine(start_day,dt.time(6),tzinfo=tz).astimezone(dt.timezone.utc),dt.datetime.combine(end_day,dt.time(6),tzinfo=tz).astimezone(dt.timezone.utc))
+
+def is_pla_activity_report(row):
+    text=str(row.get("title") or "")+" "+str(row.get("summary") or "")
+    if not any(term in text for term in ("共機","共艦","臺海周邊海、空域動態","台海周邊海、空域動態")):return False
+    if any(term in text for term in PLA_EXCLUDE):return False
+    numbers,_=parse_military_indicators(text)
+    has_count=any(numbers[key] is not None for key in ("aircraft","ships","official_vessels"))
+    context=any(term in text for term in ("偵獲","周邊活動","海、空域動態","海空域動態","嚴密監控"))
+    return has_count and context and military_period(row)[1] is not None
+
+def parse_military_observation(row):
+    if not is_pla_activity_report(row):return None
+    text=str(row.get("title") or "")+" "+str(row.get("summary") or "")
+    start,end=military_period(row);indicators,evidence=parse_military_indicators(text)
+    host=(urllib.parse.urlsplit(str(row.get("url") or row.get("source_url") or "")).hostname or "").lower()
+    source_type="official" if host.endswith("mnd.gov.tw") else "media_citing_official"
+    areas=[]
+    for term,label in (("海峽中線","海峽中線"),("中線","中線"),("北部","北部空域"),("中部","中部空域"),("西南","西南空域"),("東部","東部空域"),("無人機","無人機")):
+        if term in text and label not in areas:areas.append(label)
+    response="、".join(term for term in ("任務機","岸置飛彈系統","廣播驅離","防空飛彈追監","嚴密監控與應處") if term in text)
+    url=norm_url(row.get("url") or row.get("source_url") or "")
+    return {"id":"mil_"+end.strftime("%Y%m%d%H%M"),"observation_date":end.astimezone(dt.timezone(dt.timedelta(hours=8))).date().isoformat(),"period_start":stamp(start),"period_end":stamp(end),
+        "aircraft":indicators["aircraft"],"ships":indicators["ships"],"official_vessels":indicators["official_vessels"],"median_line_or_adiz":indicators["median_line_or_adiz"],
+        "activity_areas":areas,"response_summary":response or "原始來源未提供明確應處文字","source_name":row.get("source") or "公開來源","source_url":url,
+        "source_type":source_type,"verification_status":"官方原始公告" if source_type=="official" else "媒體引述官方數據；待直接公告交叉核對","published_at":row.get("published_at"),"updated_at":stamp(now()),
+        "field_sources":{key:{"source_url":url,"evidence":value} for key,value in evidence.items()},"corrections":[]}
+
+def merge_military_daily(old_rows,new_rows):
+    """Merge by exact observation window; never sum duplicate outlets or overwrite known values with null."""
+    merged={}
+    for row in list(old_rows or [])+list(new_rows or []):
+        if not isinstance(row,dict) or not row.get("period_start") or not row.get("period_end"):continue
+        key=(row["period_start"],row["period_end"]);current=merged.get(key)
+        if current is None:merged[key]=dict(row);continue
+        official=row.get("source_type")=="official";previous_official=current.get("source_type")=="official"
+        if official and not previous_official:
+            replacement=dict(current);replacement.update({k:v for k,v in row.items() if v is not None and v!=""})
+            if current.get("source_url")!=row.get("source_url"):
+                replacement.setdefault("corrections",[]).append({"at":stamp(now()),"reason":"同一統計期間新增官方原始公告，更新來源優先序","previous_source_url":current.get("source_url"),"source_url":row.get("source_url")})
+            merged[key]=replacement;continue
+        target=merged[key]
+        if official and previous_official and row.get("source_url")==target.get("source_url"):
+            for field in ("aircraft","ships","official_vessels","median_line_or_adiz"):
+                new_value=row.get(field)
+                if new_value is None:continue
+                old_value=target.get(field)
+                if old_value is not None and old_value!=new_value:
+                    target.setdefault("corrections",[]).append({"at":stamp(now()),"field":field,"previous_value":old_value,"new_value":new_value,"source_url":row.get("source_url"),"note":"同一官方原始公告更新統計值，以最新公告內容更正"})
+                target[field]=new_value
+                if field in row.get("field_sources",{}):target.setdefault("field_sources",{})[field]=row["field_sources"][field]
+            for field in ("activity_areas","response_summary","verification_status","published_at","updated_at"):
+                if row.get(field) not in (None,"",[]):target[field]=row[field]
+            continue
+        for field in ("aircraft","ships","official_vessels","median_line_or_adiz"):
+            if target.get(field) is None and row.get(field) is not None:
+                target[field]=row[field];target.setdefault("field_sources",{})[field]=row.get("field_sources",{}).get(field,{"source_url":row.get("source_url"),"evidence":"備援來源"})
+            elif target.get(field) is not None and row.get(field) is not None and target[field]!=row[field]:
+                target.setdefault("corrections",[]).append({"at":stamp(now()),"field":field,"previous_value":target[field],"new_value":row[field],"previous_source_url":target.get("source_url"),"source_url":row.get("source_url"),"note":"來源數字不一致，保留優先來源數值並記錄差異"})
+    return sorted(merged.values(),key=lambda row:row["period_end"],reverse=True)
+
 def make_special(records):
     pla=[]; politicians=[]; cyber=[]
     party_words={
@@ -627,15 +793,15 @@ def make_special(records):
     substantive=list(travel_context)
     for x in records:
         text=x.get("title","")+" "+x.get("summary",""); cat=x.get("category","")
-        if any(k in text for k in PLA):
-            nums={"aircraft":None,"median_line_or_adiz":None,"ships":None}
-            m=re.search(r"共機\s*(\d+)\s*架次",text); nums["aircraft"]=int(m.group(1)) if m else None
-            m=re.search(r"(?:逾越|越過|進入|逾中線).*?(\d+)\s*(?:架次|架)",text); nums["median_line_or_adiz"]=int(m.group(1)) if m else None
-            m=re.search(r"共艦\s*(\d+)\s*(?:艘|艘次)",text); nums["ships"]=int(m.group(1)) if m else None
-            tags=[k for k in PLA if k in text]
-            response=[s for s in ("任務機","艦及岸置飛彈系統嚴密監控與應處","廣播驅離","防空飛彈追監","嚴密監控與應處") if s in text]
-            x["indicators"]=nums;x["activity_areas"]=tags;x["response_summary"]="、".join(response) or "原始報導未提供明確應處文字"
-            pla.append(x)
+        if is_pla_activity_report(x):
+            parsed=parse_military_observation(x)
+            if parsed:
+                x["indicators"]={key:parsed.get(key) for key in ("aircraft","median_line_or_adiz","ships","official_vessels")}
+                x["activity_areas"]=parsed["activity_areas"]
+                x["response_summary"]=parsed["response_summary"]
+                x["military_observation_id"]=parsed["id"]
+                x["field_sources"]=parsed["field_sources"]
+                pla.append(x)
         named_people=[(name,party,public_role) for name,party,public_role in POLITICIAN_DIRECTORY if name in text]
         has_person_or_role=bool(named_people) or any(w in text for w in POLITICIAN) or any(w in text for w in ("國民黨代表","民進黨代表","民眾黨代表","中國國民黨","台灣民眾黨","民主進步黨"))
         # 僅明確赴中行程／會見／參會句型入選；「是否赴中」等評論不計。
@@ -744,6 +910,7 @@ def validate_data_rows(name, rows):
     required={
         "news.json":("title","url","published_at","category"),
         "pla_activity.json":("title","url","published_at","indicators"),
+        "military_daily.json":("id","observation_date","period_start","period_end","aircraft","ships","official_vessels","median_line_or_adiz","activity_areas","source_name","source_url","source_type","verification_status","field_sources","corrections"),
         "politicians_visit.json":("title","url","published_at","party_tags"),
         "cyber_cognitive.json":("title","url","published_at","risk_type"),
         "factcheck.json":("title","url","published_at","verdict","source"),
@@ -757,6 +924,12 @@ def validate_data_rows(name, rows):
         missing=[key for key in required if key not in row]
         if missing:raise ValueError(f"{name}[{index}] missing fields: {', '.join(missing)}")
         if "sources" in required and not isinstance(row.get("sources"),list):raise ValueError(f"{name}[{index}].sources must be an array")
+        if name=="military_daily.json":
+            for field in ("aircraft","ships","official_vessels","median_line_or_adiz"):
+                value=row.get(field)
+                if value is not None and (not isinstance(value,int) or value<0):raise ValueError(f"{name}[{index}].{field} must be null or a non-negative integer")
+            if not row.get("period_start") or not row.get("period_end") or not str(row.get("source_url") or "").startswith("https://"):
+                raise ValueError(f"{name}[{index}] requires a time window and HTTPS source URL")
         if name in ("events.json","national_security.json","maritime.json"):
             if row.get("category") not in ("軍事動態","國安案件","海域安全","資安事件","經濟措施","兩岸交流","事實查核","法律與國際地位","國際台海情勢","公開交流活動","資訊操弄公開報導"):raise ValueError(f"{name}[{index}].category is invalid")
             if row.get("evidence_level") not in ("A","B","C","D"):raise ValueError(f"{name}[{index}].evidence_level is invalid")
@@ -1044,30 +1217,28 @@ def timeline_markup(items):
 def pla_trend_markup(rows):
     tz=dt.timezone(dt.timedelta(hours=8));today=now().astimezone(tz).date();by_day={}
     for row in rows:
-        date=parse_date(row.get("published_at"))
-        if date:
-            key=date.astimezone(tz).date().isoformat()
-            if key not in by_day:by_day[key]=row
+        key=str(row.get("observation_date") or "")
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}",key) and key not in by_day:by_day[key]=row
     days=[(today-dt.timedelta(days=i)).isoformat() for i in range(6,-1,-1)]
     values=[]
     for day in days:
         row=by_day.get(day,{})
-        values.extend([v for v in (row.get("indicators",{}).get("aircraft"),row.get("indicators",{}).get("ships")) if isinstance(v,(int,float))])
+        values.extend([v for v in (row.get("aircraft"),row.get("ships")) if isinstance(v,(int,float))])
     max_value=max(values+[1]);svg=['<svg class="trend-chart" viewBox="0 0 700 210" role="img" aria-label="近七日公開報導所列共機架次與共艦艘次趨勢"><text x="12" y="18">每日最新公開數值；來源未提供者不繪製長條</text>']
     for i,day in enumerate(days):
-        row=by_day.get(day,{});metrics=row.get("indicators",{});x=38+i*94
+        row=by_day.get(day,{});metrics=row;x=38+i*94
         for value,offset,klass in ((metrics.get("aircraft"),0,"trend-bars"),(metrics.get("ships"),30,"trend-ships")):
             if isinstance(value,(int,float)):
                 height=max(2,value/max_value*118);y=166-height
                 svg.append(f'<rect x="{x+offset}" y="{y:.1f}" width="26" height="{height:.1f}" rx="4" class="{klass}"/><text x="{x+offset+13}" y="{y-5:.1f}" text-anchor="middle">{value}</text>')
         svg.append(f'<text x="{x+24}" y="190" text-anchor="middle">{day[5:]}</text>')
     svg.append('</svg><div class="trend-legend"><span>共機架次</span><span class="ships">共艦艘次</span></div>')
-    recent=recent_public_items(rows,7)
+    recent=[row for row in rows if row.get("observation_date") in days]
     reports=[]
     for row in recent[:7]:
-        date=parse_date(row.get("published_at")) or now();amount=row.get("indicators",{}).get("aircraft")
-        label=(str(amount)+" 架次") if amount is not None else "架次未提供"
-        reports.append(f'<p><time datetime="{esc(row.get("published_at"))}">{date.astimezone(tz).strftime("%Y/%m/%d")}</time>｜{label}｜{esc(row.get("title"))} <a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">原始公告</a></p>')
+        date=parse_date(row.get("observation_date")) or now();amount=row.get("aircraft")
+        label=(str(amount)+" 架次") if amount is not None else "共機未提供"
+        reports.append(f'<p><time datetime="{esc(row.get("period_end"))}">{date.strftime("%Y/%m/%d")}</time>｜{label}｜{esc(row.get("source_name"))} <a href="{esc(row.get("source_url"))}" target="_blank" rel="noopener noreferrer">原始公告</a></p>')
     return "".join(svg)+("".join(reports) if reports else '<p class="muted">目前沒有近 7 日可列出的報導；尚無資料不代表沒有相關活動。</p>')
 
 def pla_history_markup():
@@ -1086,7 +1257,7 @@ def pla_history_markup():
     aggregate="".join(f'<p><b>另列官方期間累計（不併入月表）：</b>{esc(item.get("period_start"))} 至 {esc(item.get("period_end"))}，逾中線／進入西南與東部空域 {esc(item.get("aircraft_cross_median_or_enter_southwest_east_sorties"))} 架次；作戰艦駛入應變區 {esc(item.get("operational_ships_sorties"))} 艘次。<a href="{esc(item.get("source_url"))}" target="_blank" rel="noopener noreferrer">來源 ↗</a></p>' for item in payload.get("official_aggregates",[]))
     coverage=payload.get("coverage",{});pct=coverage.get("coverage_percent",0)
     return f'<h3>國防部官方報告月統計</h3><p>實際資料 {len(valid)} 個月；2022年至今完整月份涵蓋 {esc(pct)}%（缺漏月不補零）。月表共艦、公務／海警船欄是每日平均整數，與架次及期間累計採不同口徑。</p>{chart}{aggregate}<p><a href="data/pla_history.json">下載完整月資料與涵蓋率 JSON ↗</a> · <a href="https://www.mnd.gov.tw/newupload/ndr/114/114ndr.pdf#page=35" target="_blank" rel="noopener noreferrer">國防部114年國防報告書 ↗</a></p>'
-def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
+def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=None):
     # 首頁、摘要與 SEO 預渲染排除未通過專題範圍的舊報導；原始 news.json 仍保留供追溯。
     news=[row for row in news if row.get("category")!="待分類公開報導"]
     p=ROOT/"index.html";s=p.read_text(encoding="utf-8")
@@ -1098,8 +1269,13 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     s=replace_marker(s,"POLITICIAN_RANKING",ranking_html)
     faq_markup="".join(f'<details><summary>{esc(question)}</summary><p>{esc(answer)}</p></details>' for question,answer in FAQ_ITEMS)
     s=re.sub(r"<!-- GENERATED_FAQ_START -->.*?<!-- GENERATED_FAQ_END -->", "<!-- GENERATED_FAQ_START -->"+faq_markup+"<!-- GENERATED_FAQ_END -->",s,count=1,flags=re.S)
-    latest=pla[0] if pla else {}; nums=latest.get("indicators",{})
-    dashboard=(f'<div class="stat-grid"><div class="stat"><small>最新統計日期</small><strong>{esc((latest.get("published_at","未提供") or "未提供")[:10])}</strong></div><div class="stat"><small>偵獲共機架次</small><strong>{esc(nums.get("aircraft") if nums.get("aircraft") is not None else "未提供")}</strong></div><div class="stat"><small>逾越中線／進防空識別區</small><strong>{esc(nums.get("median_line_or_adiz") if nums.get("median_line_or_adiz") is not None else "未提供")}</strong></div><div class="stat"><small>共艦艘次</small><strong>{esc(nums.get("ships") if nums.get("ships") is not None else "未提供")}</strong></div></div><p>此看板僅轉錄公開報導文字中的數字；「未提供」表示來源沒有可確認的數字，不代表零架次。</p><p>主要活動空域：{esc("、".join(latest.get("activity_areas",[])) or "來源未明確列出")}。國軍應對：{esc(latest.get("response_summary", "來源未提供"))}</p>')
+    military_daily=sorted(military_daily or [],key=lambda row:row.get("period_end") or "",reverse=True)
+    latest=military_daily[0] if military_daily else {}; nums=latest
+    source_url=esc(latest.get("source_url") or "")
+    period_start=parse_date(latest.get("period_start"));period_end=parse_date(latest.get("period_end"))
+    tz=dt.timezone(dt.timedelta(hours=8))
+    period=(period_start.astimezone(tz).strftime("%Y/%m/%d %H:%M") if period_start else "")+" – "+(period_end.astimezone(tz).strftime("%Y/%m/%d %H:%M") if period_end else "")
+    dashboard=(f'<div class="stat-grid"><div class="stat"><small>最新統計日期</small><strong>{esc(latest.get("observation_date") or "資料尚未取得")}</strong></div><div class="stat"><small>偵獲共機架次</small><strong>{esc(nums.get("aircraft") if nums.get("aircraft") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>逾越中線／相關空域架次</small><strong>{esc(nums.get("median_line_or_adiz") if nums.get("median_line_or_adiz") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>共艦艘次</small><strong>{esc(nums.get("ships") if nums.get("ships") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>公務船艘次</small><strong>{esc(nums.get("official_vessels") if nums.get("official_vessels") is not None else "資料尚未取得")}</strong></div></div><p>統計期間（台灣時間）：{esc(period or "尚無可驗證期間")}。來源：{esc(latest.get("source_name") or "尚未取得")}；驗證狀態：{esc(latest.get("verification_status") or "資料尚未取得")}。</p><p>主要活動空域：{esc("、".join(latest.get("activity_areas",[])) or "來源未明確列出")}。國軍應對：{esc(latest.get("response_summary", "來源未提供"))}</p>{f'<p><a href="{source_url}" target="_blank" rel="noopener noreferrer">查看統計原始來源 ↗</a> · ' if source_url else ''}<a href="data/military_daily.json">每日觀測資料 JSON ↗</a></p>')
     s=replace_marker(s,"PLA_STATS",dashboard)
     hero_news_count=len(recent_public_items(news,7))
     hero_pla_count=(str(nums.get("aircraft")) if nums.get("aircraft") is not None else "—")+" / "+(str(nums.get("ships")) if nums.get("ships") is not None else "—")
@@ -1108,7 +1284,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     parties=party_counts(visits)
     hero_party_count=sum(item.get("count",0) for item in parties)
     s=replace_marker(s,"HERO_PARTY",str(hero_party_count))
-    s=replace_marker(s,"PLA_TREND",pla_trend_markup(pla))
+    s=replace_marker(s,"PLA_TREND",pla_trend_markup(military_daily))
     s=replace_marker(s,"PLA_HISTORY",pla_history_markup())
     max_count=max([x["count"] for x in parties]+[1])
     colors={"中國國民黨":"var(--blue)","台灣民眾黨":"var(--teal)","民主進步黨":"var(--green)","無黨籍／地方團體／未能判定":"var(--gray)"}
@@ -1132,7 +1308,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated):
     schema={"@context":"https://schema.org","@graph":[
         {"@type":"CollectionPage","url":BASE,"name":"紅色滲透資訊網｜台灣國家安全與社會韌性觀測平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":question,"acceptedAnswer":{"@type":"Answer","text":answer}} for question,answer in FAQ_ITEMS]},
-        {"@type":"Dataset","name":"台海周邊共機與共艦公開動態彙整","description":"彙整公開來源所載台海周邊共機、共艦動態與統計欄位；數據只代表已收錄報導。","url":BASE+"#pla-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/pla_activity.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
+        {"@type":"Dataset","name":"台海周邊共機與共艦每日觀測統計","description":"以國防部公開觀測期間為主，保存共機、共艦、公務船及相關空域數值、欄位來源與統計口徑；未知數值維持空值。","url":BASE+"#pla-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/military_daily.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
         {"@type":"Dataset","name":"台灣各政黨與中國公開接觸報導統計","description":"依公開報導整理政黨與中國公開接觸事件；同一報導涉及多黨時可能分別計數。","url":BASE+"#party-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/party_contact.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
     ]}
     ld='<script id="generated-jsonld" type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(",",":"))+'</script>'
@@ -1156,7 +1332,15 @@ def main():
     archive_expired_news(previous_news)
     combined=merge_records(previous_news,new,successful)
     pla_new,visits_new,cyber_new=make_special(combined)
-    pla=merge_special_records(load_json(names[1]),pla_new)
+    # 舊 pla_activity.json 曾混入預算與評論；只有通過每日觀測條件的報導可留在活動新聞列表。
+    legacy_pla=[row for row in load_json(names[1]) if is_pla_activity_report(row)]
+    pla=merge_special_records(legacy_pla,pla_new)
+    daily_candidates=[]
+    for row in combined:
+        observation=parse_military_observation(row)
+        if observation:daily_candidates.append(observation)
+    official_daily=fetch_mnd_daily()
+    military_daily=merge_military_daily(load_json("military_daily.json"),daily_candidates+official_daily)
     visits=merge_special_records(load_json(names[2]),visits_new)
     cyber=merge_special_records(load_json(names[3]),cyber_new)
     factcheck_new,factcheck_success=fetch_tfc_factchecks()
@@ -1167,7 +1351,7 @@ def main():
             factcheck_success=True
     factchecks=merge_factchecks(load_json("factcheck.json"),factcheck_new,factcheck_success)
     ranking=build_politician_ranking(visits)
-    write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
+    write_data(names[0],combined,updated);write_data(names[1],pla,updated);write_data("military_daily.json",military_daily,updated);write_data(names[2],visits,updated);write_data(names[3],cyber,updated);write_data("party_contact.json",party_counts(visits),updated)
     write_data("factcheck.json",factchecks,updated);write_data("politician_ranking.json",ranking,updated)
     official=fetch_official_records()
     previous_events=load_json("events.json");classification_review=load_json("event_classification_review.json");review_by_id={x.get("id"):x for x in classification_review if x.get("id")}
@@ -1206,6 +1390,6 @@ def main():
     counts={status:sum(1 for row in SOURCE_HEALTH if row.get("status")==status) for status in ("success","no_new_items","connection_failed","parse_failed","service_stopped")}
     source_status={"status":"success" if counts["success"] else ("not_yet_fetched" if not SOURCE_HEALTH else "partial_failure"),"updated_at":updated,"summary":{"checked":len(SOURCE_HEALTH),**counts,"error":counts["connection_failed"]+counts["parse_failed"]+counts["service_stopped"]},"data":SOURCE_HEALTH}
     atomic_json(ROOT/"data"/"source_health.json",source_status)
-    render_site(combined,pla,visits,cyber,factchecks,ranking,updated);update_sitemap(updated)
-    print("Feeds OK:",successful,"news:",len(combined),"PLA:",len(pla),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking),"national security:",len(national),"maritime:",len(maritime),"events:",len(unified))
+    render_site(combined,pla,visits,cyber,factchecks,ranking,updated,military_daily);update_sitemap(updated)
+    print("Feeds OK:",successful,"news:",len(combined),"PLA activity reports:",len(pla),"military observations:",len(military_daily),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking),"national security:",len(national),"maritime:",len(maritime),"events:",len(unified))
 if __name__=="__main__":main()

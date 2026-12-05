@@ -16,6 +16,10 @@
   var rankingFilter = "全部";
   var eventPayload = null;
   var eventRows = [];
+  var eventArchiveRows = [];
+  var eventArchiveLoaded = false;
+  var eventArchivePromise = null;
+  var eventSearchActive = false;
   var plaRange = 7;
   var lastUpdatedAt = "";
   var lastCheckAt = 0;
@@ -221,12 +225,14 @@
       Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
       return;
     }
+    var fragment = document.createDocumentFragment();
     unique.forEach(function (item) {
       var url = safeUrl(item.url);
-      if (url && playing[url]) { grid.appendChild(playing[url]); delete playing[url]; }
-      else grid.appendChild(card(item));
+      if (url && playing[url]) { fragment.appendChild(playing[url]); delete playing[url]; }
+      else fragment.appendChild(card(item));
     });
-    Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
+    Object.keys(playing).forEach(function (url) { fragment.appendChild(playing[url]); });
+    grid.appendChild(fragment);
   }
   function updateFilterCounts() {
     var counts = { "全部": allNews.length };
@@ -256,13 +262,15 @@
       grid.appendChild(emptyMessage(query ? "找不到符合關鍵字的報導。" : "找不到符合篩選條件的報導。"));
       Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
     } else {
+      var fragment = document.createDocumentFragment();
       unique.slice(0, visibleLimit).forEach(function (item) {
         var url = safeUrl(item.url);
-        if (url && playing[url]) { grid.appendChild(playing[url]); delete playing[url]; }
-        else grid.appendChild(card(item));
+        if (url && playing[url]) { fragment.appendChild(playing[url]); delete playing[url]; }
+        else fragment.appendChild(card(item));
       });
+      Object.keys(playing).forEach(function (url) { fragment.appendChild(playing[url]); });
+      grid.appendChild(fragment);
     }
-    Object.keys(playing).forEach(function (url) { grid.appendChild(playing[url]); });
     var more = document.getElementById("load-more");
     if (more) {
       var remaining = Math.max(0, unique.length - visibleLimit);
@@ -336,7 +344,7 @@
     target.textContent = "";
     rangeDays=Number(rangeDays)||7;
     var cutoff=Date.now()-rangeDays*86400000, byDay={};
-    (rows||[]).forEach(function(row){var date=new Date(row.published_at);if(isNaN(date.getTime())||date.getTime()<cutoff)return;var key=taipeiDayKey(date);if(!byDay[key])byDay[key]=row;});
+    (rows||[]).forEach(function(row){var key=String(row.observation_date||"");var date=new Date(key+"T12:00:00+08:00");if(!/^\d{4}-\d{2}-\d{2}$/.test(key)||isNaN(date.getTime())||date.getTime()<cutoff)return;if(!byDay[key])byDay[key]=row;});
     var dates=Object.keys(byDay).sort();
     var note=document.getElementById("pla-period-note");if(note)note.textContent="期間內可驗證統計日："+dates.length+" 日；僅加總來源明載的每日架次，不推算戰爭機率。";
     if(!dates.length){target.appendChild(el("p","empty","此期間尚無可驗證的歷史統計資料。"));return;}
@@ -350,7 +358,7 @@
     if(buckets.length>28)buckets=buckets.slice(-28);
     var width=700,step=(width-70)/Math.max(1,buckets.length),svg=svgNode("svg",{viewBox:"0 0 700 230",role:"img","class":"trend-chart","aria-label":"近"+rangeDays+"日公開資料所列共機與共艦架次趨勢"});
     svg.appendChild(svgNode("text",{x:"12",y:"18"},"分組期間內公開數值加總；缺漏日不補值。"));
-    var max=1;buckets.forEach(function(bucket){bucket.air=0;bucket.ships=0;bucket.airSeen=false;bucket.shipSeen=false;bucket.rows.forEach(function(row){var ind=row.indicators||{};if(ind.aircraft!=null&&isFinite(Number(ind.aircraft))){bucket.air+=Number(ind.aircraft);bucket.airSeen=true;}if(ind.ships!=null&&isFinite(Number(ind.ships))){bucket.ships+=Number(ind.ships);bucket.shipSeen=true;}});max=Math.max(max,bucket.air,bucket.ships);});
+    var max=1;buckets.forEach(function(bucket){bucket.air=0;bucket.ships=0;bucket.airSeen=false;bucket.shipSeen=false;bucket.rows.forEach(function(row){if(row.aircraft!=null&&isFinite(Number(row.aircraft))){bucket.air+=Number(row.aircraft);bucket.airSeen=true;}if(row.ships!=null&&isFinite(Number(row.ships))){bucket.ships+=Number(row.ships);bucket.shipSeen=true;}});max=Math.max(max,bucket.air,bucket.ships);});
     buckets.forEach(function(bucket,i){var x=40+i*step,barW=Math.max(4,Math.min(16,step*.32));
       [[bucket.air,bucket.airSeen,0,"trend-bars"],[bucket.ships,bucket.shipSeen,barW+2,"trend-ships"]].forEach(function(v){if(!v[1])return;var h=Math.max(2,v[0]/max*145);svg.appendChild(svgNode("rect",{x:String(x+v[2]),y:String(190-h),width:String(barW),height:String(h),rx:"3","class":v[3]}));});
       var every=buckets.length>14?Math.ceil(buckets.length/10):1;if(i%every===0||i===buckets.length-1)svg.appendChild(svgNode("text",{x:String(x+barW),y:"212","text-anchor":"middle"},bucket.label));
@@ -365,15 +373,15 @@
     if (!box) return;
     if (!latest) { box.innerHTML = '<p class="muted">目前沒有可確認的最新統計；尚無資料不代表零架次。</p>'; }
     else {
-      var indicators = latest.indicators || {};
+      var indicators = latest;
       box.textContent = "";
       var grid = el("div", "stat-grid");
-      [["最新統計日期", fmt(latest.published_at, true)], ["偵獲共機架次", indicators.aircraft == null ? "未提供" : indicators.aircraft], ["逾越中線／進防空識別區", indicators.median_line_or_adiz == null ? "未提供" : indicators.median_line_or_adiz], ["共艦艘次", indicators.ships == null ? "未提供" : indicators.ships]].forEach(function (pair) {
+      [["最新統計日期", latest.observation_date || "資料尚未取得"], ["偵獲共機架次", indicators.aircraft == null ? "資料尚未取得" : indicators.aircraft], ["逾越中線／相關空域架次", indicators.median_line_or_adiz == null ? "資料尚未取得" : indicators.median_line_or_adiz], ["共艦艘次", indicators.ships == null ? "資料尚未取得" : indicators.ships], ["公務船艘次", indicators.official_vessels == null ? "資料尚未取得" : indicators.official_vessels]].forEach(function (pair) {
         var stat = el("div", "stat"); stat.appendChild(el("small", "", pair[0])); stat.appendChild(el("strong", "", String(pair[1]))); grid.appendChild(stat);
       });
       box.appendChild(grid);
-      box.appendChild(el("p", "", "主要活動空域：" + (latest.activity_areas || []).join("、") + "。國軍應對：" + (latest.response_summary || "來源未提供")));
-      var url = safeUrl(latest.url);
+      box.appendChild(el("p", "", "統計期間（台灣時間）：" + fmt(latest.period_start) + " 至 " + fmt(latest.period_end) + "。來源：" + (latest.source_name || "未提供") + "；狀態：" + (latest.verification_status || "未提供") + "。活動空域：" + (latest.activity_areas || []).join("、") + "。國軍應對：" + (latest.response_summary || "來源未提供")));
+      var url = safeUrl(latest.source_url);
       if (url) { var source = el("a", "read", "查看原始公告 ↗"); source.href = url; source.target = "_blank"; source.rel = "noopener noreferrer"; box.appendChild(source); }
     }
     var details = document.getElementById("pla-detail");
@@ -390,7 +398,7 @@
 
     if (plaData) {
       var rows = plaData.data || [];
-      var indicators = rows.length ? (rows[0].indicators || {}) : {};
+      var indicators = rows.length ? rows[0] : {};
       var aircraft = indicators.aircraft == null ? "—" : String(indicators.aircraft);
       var ships = indicators.ships == null ? "—" : String(indicators.ships);
       var plaNode = document.getElementById("hero-pla");
@@ -592,6 +600,24 @@
     });
   }
   function boot() {
+    function updateOfflineNotice() {
+      var notice = document.getElementById("offline-status-banner");
+      if (!navigator.onLine) {
+        if (!notice) {
+          notice = document.createElement("div");
+          notice.id = "offline-status-banner";
+          notice.className = "offline-banner";
+          notice.setAttribute("role", "status");
+          notice.textContent = "目前離線：畫面中的動態觀測資料可能過期，請恢復連線後重新更新；未知資料不等於零。";
+          document.body.insertBefore(notice, document.body.firstChild);
+        }
+      } else if (notice) {
+        notice.remove();
+      }
+    }
+    window.addEventListener("online", updateOfflineNotice);
+    window.addEventListener("offline", updateOfflineNotice);
+    updateOfflineNotice();
     try {
       var savedTheme = localStorage.getItem("news-theme");
       if (savedTheme === "dark" || savedTheme === "light") root.setAttribute("data-theme", savedTheme);
@@ -613,7 +639,18 @@
     var search = document.getElementById("search");
     if (search) search.addEventListener("input", function (event) { query = event.target.value.trim().toLocaleLowerCase(); visibleLimit = pageSize; renderNews(); });
     ["event-query","event-from","event-to","event-category","event-evidence","event-source","event-verification"].forEach(function(id){var field=document.getElementById(id);if(field)field.addEventListener("input",renderEventExplorer);if(field&&field.tagName==="SELECT")field.addEventListener("change",renderEventExplorer);});
-    var exportButton=document.getElementById("export-events");if(exportButton)exportButton.addEventListener("click",exportEventsCsv);
+    var eventSection=document.getElementById("event-search");
+    if(eventSection){
+      eventSection.addEventListener("focusin",activateEventSearch,{once:true});
+      eventSection.addEventListener("click",activateEventSearch,{once:true});
+      if(location.hash==="#event-search"){
+        activateEventSearch();
+      }else if("IntersectionObserver" in window){
+        var eventObserver=new IntersectionObserver(function(entries){if(entries.some(function(entry){return entry.isIntersecting;})){eventObserver.disconnect();activateEventSearch();}},{rootMargin:"240px 0px"});
+        eventObserver.observe(eventSection);
+      }
+    }
+    var exportButton=document.getElementById("export-events");if(exportButton)exportButton.addEventListener("click",function(){activateEventSearch();loadEventArchive().then(function(){if(eventArchiveLoaded)exportEventsCsv();});});
     var resetParty = document.getElementById("party-reset");
     if (resetParty) resetParty.addEventListener("click", function () { partyContactFilter = ""; renderBars(partyContactFilter); });
     var loadMore = document.getElementById("load-more");
@@ -661,6 +698,7 @@
   function renderEventCards(targetId, rows, emptyText) {
     var host=document.getElementById(targetId);if(!host)return;host.textContent="";
     if(!rows||!rows.length){host.appendChild(el("p","empty",emptyText||"資料尚未取得"));return;}
+    var fragment=document.createDocumentFragment();
     rows.slice(0,30).forEach(function(row){
       var cardNode=el("article","event-card");var title=el("h3","",row.title||"未提供標題");if(row.id){var detail=el("a","event-detail-link","查看事件詳情 ↗");detail.href="events/"+encodeURIComponent(row.id)+"/";title.appendChild(document.createTextNode(" "));title.appendChild(detail);}cardNode.appendChild(title);
       cardNode.appendChild(el("p","event-summary",row.summary||"原始來源未提供摘要。"));
@@ -669,21 +707,22 @@
       if(row.attribution_status)tags.appendChild(el("span","tag",row.attribution_status));cardNode.appendChild(tags);
       var date=el("p","event-meta","事件日期："+(row.event_date?fmt(row.event_date,true):"來源未提供")+"｜發布日期："+(row.published_at?fmt(row.published_at,true):"未提供"));cardNode.appendChild(date);
       (row.sources||[]).forEach(function(source){var url=safeUrl(source.url);if(url){var a=el("a","read",(source.name||"原始來源")+" ↗");a.href=url;a.target="_blank";a.rel="noopener noreferrer";cardNode.appendChild(a);}});
-      host.appendChild(cardNode);
+      fragment.appendChild(cardNode);
     });
+    host.appendChild(fragment);
   }
   function renderSecurityMetrics(pla,events,visits,checks,health){
     var host=document.getElementById("security-metrics");if(!host)return;host.textContent="";
     var recentCut=Date.now()-30*86400000;
     function recentCount(rows){return (rows||[]).filter(function(x){var d=new Date(x.event_date||x.published_at);return !isNaN(d.getTime())&&d.getTime()>=recentCut;}).length;}
-    var latest=(pla&&pla.data&&pla.data[0])||null,ind=latest&&latest.indicators||{};
+    var latest=(pla&&pla.data&&pla.data[0])||null,ind=latest||{};
     var rows=(events&&events.data)||[];var dataChecks=(checks&&checks.data)||[];
     var byCat={};rows.forEach(function(x){byCat[x.category]=(byCat[x.category]||[]).concat(x);});
     var visitEvents=byCat["兩岸交流"];
     var metrics=[
-      ["最新共機架次",latest&&ind.aircraft!=null?String(ind.aircraft):"資料尚未取得","來源發布日期；查看軍事動態","#pla-title"],
-      ["最新共艦艘次",latest&&ind.ships!=null?String(ind.ships):"資料尚未取得","來源發布日期；查看軍事動態","#pla-title"],
-      ["穿越中線／相關空域架次",latest&&ind.median_line_or_adiz!=null?String(ind.median_line_or_adiz):"資料尚未取得","來源發布日期；查看軍事動態","#pla-title"],
+      ["最新共機架次",latest&&ind.aircraft!=null?String(ind.aircraft):"資料尚未取得",latest?"統計日 "+latest.observation_date+"；原始來源可查":"統計期間與來源尚未取得","#pla-title"],
+      ["最新共艦艘次",latest&&ind.ships!=null?String(ind.ships):"資料尚未取得",latest?"統計日 "+latest.observation_date+"；原始來源可查":"統計期間與來源尚未取得","#pla-title"],
+      ["穿越中線／相關空域架次",latest&&ind.median_line_or_adiz!=null?String(ind.median_line_or_adiz):"資料尚未取得",latest?"統計日 "+latest.observation_date+"；原始來源可查":"統計期間與來源尚未取得","#pla-title"],
       ["近 30 日公開國安案件",byCat["國安案件"]?recentCount(byCat["國安案件"]):"資料尚未取得","近 30 日公開事件；司法程序以來源為準","#national-security"],
       ["近 30 日海上安全事件",byCat["海域安全"]?recentCount(byCat["海域安全"]):"資料尚未取得","近 30 日公開事件；未確認者不歸因","#maritime-safety"],
       ["近 30 日事實查核事件",dataChecks.length?recentCount(dataChecks):"資料尚未取得","近 30 日已收錄查核資料","#factcheck-news"],
@@ -693,13 +732,14 @@
     metrics.forEach(function(item){var a=el("a","security-metric");a.href=item[3];a.appendChild(el("span","security-metric-label",item[0]));a.appendChild(el("strong","security-metric-value",item[1]));a.appendChild(el("small","",item[2]));host.appendChild(a);});
   }
   function renderEventExplorer(){
+    if (!eventSearchActive) return;
     var q=(document.getElementById("event-query")||{}).value||"";q=q.toLocaleLowerCase().trim();
     var from=(document.getElementById("event-from")||{}).value||"",to=(document.getElementById("event-to")||{}).value||"";
     var category=(document.getElementById("event-category")||{}).value||"",evidence=(document.getElementById("event-evidence")||{}).value||"";
     var source=(document.getElementById("event-source")||{}).value||"",verification=(document.getElementById("event-verification")||{}).value||"";
     var filtered=eventRows.filter(function(row){var date=(row.event_date||row.published_at||"").slice(0,10);var sourceNames=(row.sources||[]).map(function(s){return s.name;});var search=[row.title,row.summary,row.category].concat(sourceNames).join(" ").toLocaleLowerCase();return (!q||search.indexOf(q)>=0)&&(!from||date>=from)&&(!to||date<=to)&&(!category||row.category===category)&&(!evidence||row.evidence_level===evidence)&&(!source||sourceNames.indexOf(source)>=0)&&(!verification||row.verification_status===verification);});
     var host=document.getElementById("event-search-results");if(!host)return;renderEventCards("event-search-results",filtered,"找不到符合條件的事件；若資料來源尚未完成更新，請稍後再查。");
-    var status=document.getElementById("event-search-status");if(status)status.textContent="目前顯示 "+filtered.length+" / "+eventRows.length+" 筆可查詢事件（含目前及封存資料）";
+    var status=document.getElementById("event-search-status");if(status&&status.dataset.archiveState!=="error")status.textContent="目前顯示 "+filtered.length+" / "+eventRows.length+" 筆可查詢事件（含目前及封存資料）";
     return filtered;
   }
   function populateEventFilters(){
@@ -714,7 +754,75 @@
   function csvCell(value){var text=String(value==null?"":value);if(/^[\u0000-\u0020]*[=+\-@]/.test(text))text="\'"+text;return '"'+text.replace(/"/g,'""')+'"';}
   function exportEventsCsv(){var rows=renderEventExplorer();var columns=["id","title","category","subcategory","event_date","published_at","summary","evidence_level","verification_status","attribution_status","judicial_status","sources"];
     var csv=[columns.map(csvCell).join(",")].concat(rows.map(function(row){return columns.map(function(key){var value=key==="sources"?(row.sources||[]).map(function(s){return s.name+" <"+s.url+">";}).join(" | "):row[key];return csvCell(value);}).join(",");}));
-    var blob=new Blob(["\ufeff"+csv.join("\r\n")],{type:"text/csv;charset=utf-8"});var url=URL.createObjectURL(blob);var a=el("a");a.href=url;a.download="cross-strait-events.csv";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+    var blob=new Blob(["\ufeff"+csv.join("\r\n")],{type:"text/csv;charset=utf-8"});var url=URL.createObjectURL(blob);var a=el("a");a.href=url;a.download="cross-strait-events.csv";document.body.appendChild(a);a.click();a.remove();window.setTimeout(function(){URL.revokeObjectURL(url);},1000);
+  }
+  function mergeArchivedEvents(currentRows, archivedRows) {
+    var merged = [];
+    var ids = Object.create(null);
+    var urls = Object.create(null);
+    (currentRows || []).concat(archivedRows || []).forEach(function (row) {
+      var id = row && row.id ? String(row.id) : "";
+      var sources = row && Array.isArray(row.sources) ? row.sources : [];
+      var keys = sources.map(function (source) { return safeUrl(source.url); }).filter(Boolean);
+      if ((id && ids[id]) || keys.some(function (key) { return urls[key]; })) return;
+      if (id) ids[id] = true;
+      keys.forEach(function (key) { urls[key] = true; });
+      merged.push(row);
+    });
+    return merged;
+  }
+  function loadEventArchive() {
+    if (eventArchiveLoaded) return Promise.resolve(eventRows);
+    if (eventArchivePromise) return eventArchivePromise;
+    var loadingStatus = document.getElementById("event-search-status");
+    if (loadingStatus) { loadingStatus.dataset.archiveState = "loading"; loadingStatus.textContent = "正在載入歷史封存資料…"; }
+    eventArchivePromise = getJson("data/archive/index.json").then(function (index) {
+      var newsMonths = Array.isArray(index.news_months) ? index.news_months : (index.months || []);
+      var eventMonths = Array.isArray(index.event_months) ? index.event_months : [];
+      var months = Array.from(new Set(newsMonths.concat(eventMonths)));
+      return Promise.all(months.map(function (month) {
+        return Promise.all([
+          newsMonths.indexOf(month) >= 0 ? getJson("data/archive/" + month + "/news.json").catch(function () { return null; }) : Promise.resolve(null),
+          eventMonths.indexOf(month) >= 0 ? getJson("data/archive/" + month + "/events.json").catch(function () { return null; }) : Promise.resolve(null)
+        ]);
+      })).then(function (payloads) {
+        var archived = [];
+        payloads.forEach(function (pair) {
+          (pair[0] && pair[0].data || []).forEach(function (row) {
+            archived.push({ id: "arch_" + String(row.url || "").slice(-20), title: row.title, category: row.category, event_date: row.event_date || null, published_at: row.published_at, summary: row.summary, sources: [{ name: row.source, url: row.url, published_at: row.published_at }], evidence_level: "C", verification_status: "封存公開報導，待交叉查證", attribution_status: "未確認", judicial_status: "未提供" });
+          });
+          (pair[1] && pair[1].data || []).forEach(function (row) { archived.push(row); });
+        });
+        eventArchiveRows = archived;
+        eventArchiveLoaded = true;
+        eventRows = mergeArchivedEvents(eventPayload && eventPayload.data || eventRows, eventArchiveRows);
+        populateEventFilters();
+        var loadedStatus = document.getElementById("event-search-status");
+        if (loadedStatus) loadedStatus.dataset.archiveState = "loaded";
+        renderEventExplorer();
+        renderUnifiedTimeline();
+        return eventRows;
+      });
+    }).catch(function () {
+      eventArchivePromise = null;
+      var status = document.getElementById("event-search-status");
+      if (status) {
+        status.dataset.archiveState = "error";
+        status.textContent = "歷史封存暫時無法載入；目前顯示已取得的事件資料。 ";
+        var retry = el("button", "small-button", "重試載入歷史資料");
+        retry.type = "button";
+        retry.addEventListener("click", function () { loadEventArchive(); });
+        status.appendChild(retry);
+      }
+      return eventRows;
+    });
+    return eventArchivePromise;
+  }
+  function activateEventSearch() {
+    if (eventSearchActive) return;
+    eventSearchActive = true;
+    renderEventExplorer();
+    loadEventArchive();
   }
   function refreshAllData(isManual) {
     if (refreshInFlight) return Promise.resolve(false);
@@ -726,36 +834,27 @@
       getJson("data/news.json"), optional("data/pla_activity.json"), optional("data/politicians_visit.json"),
       optional("data/cyber_cognitive.json"), optional("data/party_contact.json"), optional("data/factcheck.json"),
       optional("data/politician_ranking.json"), optional("data/source_health.json"), optional("data/events.json"),
-      optional("data/national_security.json"), optional("data/maritime.json"), optional("data/archive/index.json"),
-      optional("data/cybersecurity.json"), optional("data/information_operations.json")
+      optional("data/national_security.json"), optional("data/maritime.json"), Promise.resolve(null),
+      optional("data/cybersecurity.json"), optional("data/information_operations.json"), optional("data/military_daily.json")
     ]).then(function (result) {
       lastCheckAt = Date.now();
       updateRefreshStatus();
       if (result[7]) renderSourceHealth(result[7]);
-      if(result[8]){eventPayload=result[8];eventRows=(eventPayload.data||[]).slice();}
-      if(result[11]&&Array.isArray(result[11].months)){
-        var newsMonths=Array.isArray(result[11].news_months)?result[11].news_months:result[11].months;
-        var eventMonths=Array.isArray(result[11].event_months)?result[11].event_months:[];
-        var archiveMonths=Array.from(new Set(newsMonths.concat(eventMonths)));
-        var archiveLoads=archiveMonths.map(function(month){return Promise.all([newsMonths.indexOf(month)>=0?optional("data/archive/"+month+"/news.json"):Promise.resolve(null),eventMonths.indexOf(month)>=0?optional("data/archive/"+month+"/events.json"):Promise.resolve(null)]);});
-        Promise.all(archiveLoads).then(function(payloads){payloads.forEach(function(pair){(pair[0]&&pair[0].data||[]).forEach(function(row){var url=safeUrl(row.url);var same=eventRows.some(function(old){return url&&((old.sources||[]).some(function(source){return safeUrl(source.url)===url;}));});if(!same)eventRows.push({id:"arch_"+String(row.url).slice(-20),title:row.title,category:row.category,event_date:row.event_date||null,published_at:row.published_at,summary:row.summary,sources:[{name:row.source,url:row.url,published_at:row.published_at}],evidence_level:"C",verification_status:"封存公開報導，待交叉查證",attribution_status:"未確認",judicial_status:"未提供"});});(pair[1]&&pair[1].data||[]).forEach(function(row){var same=eventRows.some(function(old){return old.id===row.id||(row.sources||[]).some(function(source){return (old.sources||[]).some(function(prior){return safeUrl(prior.url)===safeUrl(source.url);});});});if(!same)eventRows.push(row);});});populateEventFilters();renderEventExplorer();renderUnifiedTimeline();});
-      }
+      if(result[8]){eventPayload=result[8];eventRows=mergeArchivedEvents(eventPayload.data||[],eventArchiveLoaded?eventArchiveRows:[]);if(eventSearchActive){populateEventFilters();renderEventExplorer();renderUnifiedTimeline();}}
       renderEventCards("national-security-list",result[9]&&result[9].data,"尚無可驗證國安案件資料；請查看來源狀態與更新時間。 ");
       renderEventCards("maritime-list",result[10]&&result[10].data,"尚無可驗證海上安全資料；請查看來源狀態與更新時間。 ");
-      renderEventExplorer();
+      if (eventSearchActive) renderEventExplorer();
       var newsPayload = result[0];
       var updated = String(newsPayload.updated_at || "");
       if (lastUpdatedAt && updated === lastUpdatedAt) return false;
       lastUpdatedAt = updated;
       allNews = uniqueItems(newsPayload.data || []);
       renderNews();
-      if (result[1]) plaPayload = result[1];
+      if (result[14]) plaPayload = result[14];
       if (result[2]) visitsPayload = result[2];
       if (result[5]) factcheckPayload = result[5];
-      if (plaPayload) {
-        showPla(plaPayload);
-        renderGrid("pla-news", (plaPayload.data || []).map(normalize));
-      }
+      if (plaPayload) showPla(plaPayload);
+      if (result[1]) renderGrid("pla-news", (result[1].data || []).map(normalize));
       if (visitsPayload) renderGrid("visit-news", (visitsPayload.data || []).map(normalize));
       var verifiedCyber=[];
       [result[12],result[13]].forEach(function(payload){(payload&&payload.data||[]).forEach(function(item){var source=(item.sources||[])[0]||{};verifiedCyber.push(Object.assign({},item,{source:item.source||source.name||"公開來源",url:item.url||source.url||"",published_at:item.published_at||item.event_date||""}));});});

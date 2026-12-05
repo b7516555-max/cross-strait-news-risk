@@ -1,0 +1,117 @@
+name: Lighthouse 手機與桌面檢測
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ['phase5/**']
+  workflow_dispatch:
+  schedule:
+    - cron: '15 3 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-${{ github.event.pull_request.head.ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 執行八個頁面的手機及桌面 Lighthouse
+        run: |
+          # Actions 會在步驟結束時清理背景程序，因此伺服器與 Lighthouse 放在同一步。
+          python -m http.server 8000 --bind 127.0.0.1 >/tmp/site.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          mkdir -p lighthouse-results
+          first_event="$(find events -mindepth 2 -maxdepth 2 -name index.html -print -quit)"
+          pages=(
+            "home:/"
+            "military:/index.html#pla-title"
+            "national-security:/index.html#national-security"
+            "resilience:/resilience.html"
+            "literacy:/literacy.html"
+            "preparedness:/preparedness.html"
+            "event:/${first_event}"
+            "transparency:/transparency.html"
+          )
+          for entry in "${pages[@]}"; do
+            name="${entry%%:*}"
+            url="${entry#*:}"
+            for mode in mobile desktop; do
+              preset=perf
+              if [[ "$mode" == "desktop" ]]; then preset=desktop; fi
+              npx --yes lighthouse "http://127.0.0.1:8000${url}" \
+                --preset="${preset}" --chrome-flags="--headless --no-sandbox" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --output=html,json \
+                --output-path="lighthouse-results/${name}-${mode}.report"
+            done
+          done
+      - name: 將逐頁 Lighthouse 指標寫入 Job Summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          from pathlib import Path
+
+          files = sorted(glob.glob('lighthouse-results/*.report.report.json'))
+          summary = ['## Lighthouse 逐頁結果', '', '實驗室測量結果；不代表真實使用者 Core Web Vitals。', '']
+          if not files:
+              summary.append('本次沒有可解析的 Lighthouse JSON 報告。')
+          else:
+              summary.append('| 頁面 | 裝置 | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS |')
+              summary.append('|---|---|---:|---:|---:|---:|---:|---:|---:|---:|')
+              for filename in files:
+                  with open(filename, encoding='utf-8') as report_file:
+                      report = json.load(report_file)
+                  name = Path(filename).name.replace('.report.report.json', '')
+                  page, _, mode = name.rpartition('-')
+                  categories = report.get('categories', {})
+                  audits = report.get('audits', {})
+                  def score(key):
+                      value = categories.get(key, {}).get('score')
+                      return 'N/A' if value is None else str(round(value * 100))
+                  def metric(key):
+                      audit = audits.get(key, {})
+                      display = audit.get('displayValue')
+                      if display:
+                          return str(display).replace('|', '\\|')
+                      value = audit.get('numericValue')
+                      if value is None:
+                          return 'N/A'
+                      unit = audit.get('numericUnit')
+                      return f'{value:.3f} {unit}' if unit == 'unitless' else f'{value:.0f} {unit or ""}'.strip()
+                  summary.append('| ' + ' | '.join([
+                      page, mode, score('performance'), score('accessibility'),
+                      score('best-practices'), score('seo'), metric('first-contentful-paint'),
+                      metric('largest-contentful-paint'), metric('total-blocking-time'),
+                      metric('cumulative-layout-shift')
+                  ]) + ' |')
+              summary.extend(['', '目標：Performance ≥90、Accessibility/Best Practices/SEO ≥95、LCP ≤2.5s、TBT ≤200ms、CLS ≤0.1。'])
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as output:
+              output.write('\n'.join(summary) + '\n')
+          PY
+      - name: 保存 Lighthouse HTML 與 JSON 報告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-phase5-results
+          path: lighthouse-results/
+          if-no-files-found: warn
+          retention-days: 30

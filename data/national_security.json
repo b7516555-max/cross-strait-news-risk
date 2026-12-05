@@ -47,7 +47,7 @@
       "category": "國安案件",
       "subcategory": "國家安全法／起訴",
       "event_date": "2025-11-18T00:00:00Z",
-      "published_at": "2015-11-30T00:00:00Z",
+      "published_at": "2025-11-18T00:00:00Z",
       "summary": "調查局協同國安團隊偵辦「港籍陸人丁○等涉犯國家安全法等罪案」 臺灣高等檢察署起訴被告7人、臺灣臺北地方檢察署起訴被告3人 發布日期： 2025/11/18 上午 11:27:45…",
       "sources": [
         {
@@ -68,8 +68,17 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-03T00:00:00Z",
-      "corrections": [],
+      "last_updated_at": "2026-12-06T00:00:00Z",
+      "corrections": [
+        {
+          "date": "2026-12-06",
+          "field": "published_at",
+          "previous_value": "2015-11-30T00:00:00Z",
+          "corrected_value": "2025-11-18T00:00:00Z",
+          "reason": "法務部調查局原始新聞稿標示發布日期為2025/11/18；原列2015/11/30與原文不符。",
+          "source_url": "https://www.mjib.gov.tw/news/Details/1/1141"
+        }
+      ],
       "url": "https://www.mjib.gov.tw/news/Details/1/1141",
       "source": "法務部調查局／臺灣高等檢察署",
       "source_url": "https://www.mjib.gov.tw/news/Details/1/1141",
