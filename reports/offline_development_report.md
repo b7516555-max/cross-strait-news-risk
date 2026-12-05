@@ -82,3 +82,12 @@
 - 固定原文抽樣清單268筆目前8 PASS、7 PARTIALLY_REVIEWED、253 NOT_TESTED；AI輔助來源比對，非人工專家審查。
 - 本機新增搜尋狀態競態修正、WebKit離線拒絕處理、skip link及axe-core WCAG測試。Python 50/50、三個 JS 檔案語法檢查及 `git diff --check` 通過；axe／Playwright 尚未對這些本機修改執行。
 - iOS Safari與Android Chrome實體驗收未做。PR仍 Draft，未合併、未部署、未建立v2.0.0。
+
+
+## 第四輪遠端驗收延續（2026-12-06）
+
+- GitHub Connector：PR #6 head `2ec35913ec6fb39003a1c28e1bb465f91f6c7355`、base `0541a3e75233a4930038bc25b473cfb53a1743a2`，Draft、mergeable、未合併。
+- Run `47557369624` / Job `145790589740` / Artifact `15948198773`：Python 50/50；Playwright 81通過、6失敗、0略過。trace 定位首頁重複 id 導致主要內容選擇器失敗。修正已在本機工作樹，未提交或由 CI 驗收。
+- Run `47557369598` / Job `145790589024` / Artifact `15947794268`：Lighthouse八頁手機／桌面16份JSON已解析。首頁手機69／TBT1540ms，軍事74／1200ms，國安74／1270ms；多頁CLS>0.1。完整數值見 `reports/v2.0_phase5_report.md`。
+- 追加2筆固定樣本來源核對：共10 PASS、7部分核對、251未測；修正海巡事件日期並保留永久ID與網址。
+- 本機工作樹還含首頁 id 修正、海巡資料更正及報告更新。最新測試仍對應遠端候選2ec，不能視為本地尚未提交修改的通過證據。

@@ -51,3 +51,10 @@
 本機第四輪只新增 skip-link 樣式、離線／錯誤狀態更新及測試依賴，未引入前端 CDN 或第三方執行期 script；axe 套件只用於開發測試。新增程式尚需在 push 後重新跑靜態與執行期安全檢查。前述舊版靜態檢查結果只適用其檢查時的提交，不作為本輪候選安全 PASS。
 
 實體裝置：iOS Safari、Android Chrome均未實際操作，清單維持未勾選。尚未完成事項及目前發布阻斷狀態記於 `reports/v2.0_release_gate.json`。
+
+
+## 第四輪遠端 axe／鍵盤結果（2026-12-06）
+
+Run `47557369624`、Artifact `15948198773` 對候選 `2ec35913ec6fb39003a1c28e1bb465f91f6c7355` 執行 axe 及 skip-link 鍵盤測試，總計81通過、6失敗、0略過。6個失敗分布於 Chromium、Firefox、WebKit，原因一致：首頁 `<main>` 重複設定 `id="top"` 與 `id="main-content"`，HTML DOM 未提供測試所需的 `main#main-content`。已把 `top` 錨點移至 header，main 保留唯一 `main-content` id；待下一候選 Actions 重跑。這是可重現的標記缺陷修正，不是放寬斷言。
+
+本次 Lighthouse run `47557369598` / Artifact `15947794268` 的 Accessibility 為99–100，仍不代表 WCAG 2.2 AA全面合規。色彩對比、焦點與真實讀屏器的人工檢查、實體 iOS／Android操作均未完成。

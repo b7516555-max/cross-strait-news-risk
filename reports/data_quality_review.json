@@ -2,24 +2,25 @@
   "schema_version": "1.0",
   "snapshot": {
     "repository": "b7516555-max/cross-strait-news-risk",
-    "commit_sha": "2e9e6e8b19bf79bb6a07dcff764441106406caa3",
+    "commit_sha": "7b28d9aab5da3ea009cb8d4edda3bfb9394cb17f",
     "known_main_sha": "0541a3e75233a4930038bc25b473cfb53a1743a2",
     "rc_sha_before_sync": "cdf44c33fef6596df12317baf521d9dc84cf018c",
     "data_updated_at": "2026-12-05T12:42:52Z",
-    "checked_at": "2026-12-06T02:50:48+08:00",
+    "checked_at": "2026-12-06T03:15:41+08:00",
     "dataset_files_sha256": {
       "data/cyber_cognitive.json": "fb41d7fefabb858754fe85564f2b77a0f68e2c0a49b5daca7cb5e14bcec3208f",
       "data/cybersecurity.json": "185f8723d2580e6b6abf8c5920dfde25ec4cb2ac33a10a28d468265dba53d676",
       "data/economy.json": "b2e627131c94582cafe55690df25ee9b0522f2b8c6d336d99015586588ca245f",
+      "data/event.schema.json": "ce3dba13f92314137203b138cecb9d516e37a00b008bc280891049ca86c72f48",
       "data/event_classification_review.json": "0f36a75437bf633bb10bbe8bcad7a25689ca0e3eeab52faced055c3ddc2dc5cf",
-      "data/events.json": "be20b0e2dad0b91b6099b95bcc9a9e387bfb465562ea2e06dbb3241a3890a2ba",
+      "data/events.json": "7d5f6f9aa2d16d9f1c26c0700b1fdf0d3ece6f2590b98f94bbe761db6a5259ec",
       "data/exchange_events.json": "b3e1a6e303e3595edd1bc159c7217aed293455c8ad68c805ec0fe818115f2145",
       "data/factcheck.json": "c1183a821f4a90f005f485c3cca77ed94a3372b89432b4a9f296671bbdcb98d4",
       "data/information_operations.json": "ae319e55e751b57d8c6fe35ea228d11c7ee738d16600df870486c92d0dce8f08",
       "data/international.json": "4c0745745d287333436bd764ba3832c475380cbc5b4a53b0d210d7570112285d",
       "data/legal_warfare.json": "f8b1fadc2ace10fe5def296316ac22710b28cdd790f0876abf0cdfc19fb0a9ca",
       "data/literacy_questions.json": "dfcc3707fe88033ff7221ef43e8651a44b3e9d5130d1f33a1cb29ae18b89ed67",
-      "data/maritime.json": "f45102f95c26ca27557aeb79506b7ba891c3001c283ade74486de57a0ef333cf",
+      "data/maritime.json": "235e04e3d3d7e49b58cb5aa927aa25462be275bc96e75d8204b3405fcbe05dbe",
       "data/military_daily.json": "83dfaede39231b85f92ab87f1c8ae4c509e2e3bf4884daff81e68c570514aab6",
       "data/national_security.json": "d224a60d584562b3260d79df30d0dd002f10fb81d9e051d8a26ad361c6f11c78",
       "data/news.json": "71b0290a2570ac7d07ad04c9625b43733a5084d66e23da76d0f717bea53fd8a8",
@@ -32,7 +33,7 @@
       "data/source_audit.json": "e6384a03ff3e41cae4210154432ad847524c208c1b3345d4aa12983eab1ff3b7",
       "data/source_health.json": "8be7d03ae48e3e07fcda04994e84beddfd556ee95e8c556f97d1df66ea0d0b48"
     },
-    "reviewed_candidate_sha": "2e9e6e8b19bf79bb6a07dcff764441106406caa3",
+    "reviewed_candidate_sha": "7b28d9aab5da3ea009cb8d4edda3bfb9394cb17f",
     "latest_military_updated_at": "2026-12-06T02:25:15Z"
   },
   "sampling": {
@@ -184,12 +185,12 @@
     "datasets": 23,
     "structural_records": 661,
     "sampled_records": 268,
-    "semantic_records_passed": 8,
-    "semantic_records_not_tested": 253,
+    "semantic_records_passed": 10,
+    "semantic_records_not_tested": 251,
     "semantic_records_partially_reviewed": 7,
-    "semantic_source_checks_completed_at": "2026-12-06T02:34:00+08:00",
+    "semantic_source_checks_completed_at": "2026-12-06T03:15:41+08:00",
     "latest_official_military_observation": "2026-12-05",
-    "latest_review_batch_checked_at": "2026-12-06T02:50:48+08:00",
+    "latest_review_batch_checked_at": "2026-12-06T03:15:41+08:00",
     "semantic_review_note": "AI-assisted primary-source review; source-body search rendering was used where the primary page content was returned. Partial items remain incomplete."
   },
   "records": [
@@ -1371,7 +1372,7 @@
       "dataset": "events.json",
       "event_id": "cga-2026-kinmen-latest",
       "source_url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
-      "checked_at": "2026-12-04T17:16:51Z",
+      "checked_at": "2026-12-06T03:15:41+08:00",
       "review_status": "NOT_TESTED",
       "title_check": "NOT_TESTED",
       "summary_check": "NOT_TESTED",
@@ -1586,7 +1587,7 @@
       "dataset": "events.json",
       "event_id": "evt_ffab5d13addc6d4a",
       "source_url": "https://www.cna.com.tw/news/aipl/202612020010.aspx",
-      "checked_at": "2026-12-04T17:16:51Z",
+      "checked_at": "2026-12-06T03:15:41+08:00",
       "review_status": "NOT_TESTED",
       "title_check": "NOT_TESTED",
       "summary_check": "NOT_TESTED",
@@ -2220,37 +2221,37 @@
       "dataset": "maritime.json",
       "event_id": "evt_ffab5d13addc6d4a",
       "source_url": "https://www.cna.com.tw/news/aipl/202612020010.aspx",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
-      "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T03:15:41+08:00",
+      "review_status": "PASS",
+      "title_check": "PASS",
+      "summary_check": "PASS",
+      "date_check": "PASS",
+      "numeric_check": "NOT_APPLICABLE",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "中央社原文可讀。核對標題、2026/12/2 04:38發布時間（台灣時間；資料欄位以UTC表示）、內文記載的11/30及11/12海巡觀測情況，並核對美國國務院發言人引述歸因。資料未將報導引述提升為本站的法律結論；事件涵蓋兩個日期，event_date留空合理。來源：turn431068986view0。"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "無須修正；保留單一媒體來源、未確認歸因及無司法狀態的呈現。",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "maritime.json",
       "event_id": "cga-2026-kinmen-latest",
       "source_url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
-      "checked_at": "2026-12-04T17:16:51Z",
-      "review_status": "NOT_TESTED",
-      "title_check": "NOT_TESTED",
-      "summary_check": "NOT_TESTED",
-      "date_check": "NOT_TESTED",
-      "numeric_check": "NOT_TESTED",
-      "attribution_check": "NOT_TESTED",
-      "judicial_status_check": "NOT_TESTED",
+      "checked_at": "2026-12-06T03:15:41+08:00",
+      "review_status": "PASS",
+      "title_check": "PASS",
+      "summary_check": "PASS",
+      "date_check": "PASS",
+      "numeric_check": "NOT_APPLICABLE",
+      "attribution_check": "PASS",
+      "judicial_status_check": "NOT_APPLICABLE",
       "issues": [
-        "此輪離線作業未取得原始來源，未核對語意或更正狀態。"
+        "海巡署金馬澎分署官方原文可讀。核對標題、更新日期2026/11/09、內文「今(9)日」、東北季風與海況、四艘中國海警船14:50進入及16:50全數離開限制水域，及機關歸因。資料摘要保留官方機關陳述屬性。來源：turn512104212view0，正文95–106行。"
       ],
-      "correction_action": "未修改；待網路恢復後對照原文。",
-      "reviewer_type": "offline_automated_candidate_selection"
+      "correction_action": "已將 data/maritime.json 與 events.json 的 event_date 從空值補為2026-11-09；保留原 ID 與永久事件路徑，重建事件頁。",
+      "reviewer_type": "AI-assisted_primary_source_review"
     },
     {
       "dataset": "military_daily.json",
@@ -5028,9 +5029,9 @@
   ],
   "limitations": [
     "結構稽核不是原文語意核對。",
-    "固定抽樣清單 268 筆：8 PASS、7 PARTIALLY_REVIEWED、253 NOT_TESTED；沒有把部分查核視為通過。",
-    "資料集在固定清單建立後仍更新；此清單保留原抽樣，不替換樣本。後續新增的 2026-12-05 國防部公告另記於 supplemental_checks，不計入 268 筆。",
-    "原文語意核對為 AI 輔助來源比對，非人工專家審核。"
+    "固定抽樣清單268筆：10 PASS、7 PARTIALLY_REVIEWED、251 NOT_TESTED；部分查核不算通過。",
+    "固定清單不替換樣本；抽樣後新增的2026-12-05國防部公告另列 supplemental_checks，不計入268筆。",
+    "原文語意核對為AI輔助來源比對，非人工專家審查。"
   ],
   "supplemental_checks": [
     {
