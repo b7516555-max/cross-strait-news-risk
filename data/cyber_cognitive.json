@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T22:44:08Z",
+  "updated_at": "2026-12-05T03:51:42Z",
   "data": [
     {
       "title": "偽造美國學歷 醫師國考證書遭撤銷",
@@ -9,7 +9,7 @@
       "source": "自由時報",
       "source_url": "",
       "summary": "〔記者林曉雲、洪瑞琴／綜合報導〕台南永康某診所的吳姓醫師遭檢舉持不實美國學歷報考醫師國考。考選部昨日公布查證結果，吳所附學歷文件與駐外館處原核驗文件不符，美國加州大學河濱分校（U…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/05/71.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -18,7 +18,8 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "risk_type": "待查證資安報導"
+      "risk_type": "待查證資安報導",
+      "last_enriched_at": "2026-12-05T03:51:43Z"
     },
     {
       "title": "台中普發5萬元現金確定是謠言！事實查核中心澄清網傳假消息 - Yahoo新聞",
@@ -56,7 +57,7 @@
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
       "risk_type": "待查證資安報導",
-      "last_enriched_at": "2026-12-04T22:44:09Z"
+      "last_enriched_at": "2026-12-05T03:51:43Z"
     },
     {
       "title": "「藍色天空」境外IP對照蘿莉塔發文她示警：認知作戰已進入台灣人日常| 政治焦點 - 太報 TaiSounds",
