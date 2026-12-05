@@ -15,11 +15,11 @@ const targets = [
   ['透明度頁', '/transparency.html']
 ];
 
-test('axe WCAG AA scan for release-critical pages in light and dark themes', async ({ page }) => {
-  const findings = [];
-  for (const [name, path] of targets) {
+for (const [name, path] of targets) {
+  test(`axe WCAG AA scan: ${name}, light and dark themes`, async ({ page }) => {
     await page.goto(path);
     await expect(page.locator('main#main-content')).toBeAttached();
+    const findings = [];
     for (const theme of ['light', 'dark']) {
       if (theme === 'dark') {
         const toggle = page.locator('#theme, #theme-toggle').first();
@@ -39,9 +39,9 @@ test('axe WCAG AA scan for release-critical pages in light and dark themes', asy
         });
       }
     }
-  }
-  expect(findings, JSON.stringify(findings, null, 2)).toEqual([]);
-});
+    expect(findings, JSON.stringify(findings, null, 2)).toEqual([]);
+  });
+}
 
 test('keyboard can skip the navigation and focus main content', async ({ page }) => {
   await page.goto('/');

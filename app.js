@@ -643,10 +643,12 @@
     if(eventSection){
       eventSection.addEventListener("focusin",activateEventSearch,{once:true});
       eventSection.addEventListener("click",activateEventSearch,{once:true});
-      if("IntersectionObserver" in window){
+      if(location.hash==="#event-search"){
+        activateEventSearch();
+      }else if("IntersectionObserver" in window){
         var eventObserver=new IntersectionObserver(function(entries){if(entries.some(function(entry){return entry.isIntersecting;})){eventObserver.disconnect();activateEventSearch();}},{rootMargin:"240px 0px"});
         eventObserver.observe(eventSection);
-      }else if(location.hash==="#event-search")activateEventSearch();
+      }
     }
     var exportButton=document.getElementById("export-events");if(exportButton)exportButton.addEventListener("click",function(){activateEventSearch();loadEventArchive().then(function(){if(eventArchiveLoaded)exportEventsCsv();});});
     var resetParty = document.getElementById("party-reset");

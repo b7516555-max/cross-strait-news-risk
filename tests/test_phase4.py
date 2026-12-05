@@ -23,6 +23,15 @@ class Phase4ContentTests(unittest.TestCase):
         self.assertTrue(fetch_all.is_factcheck_listing({"title":"TFC Podcast 節目預告","source_url":"https://tfc-taiwan.org.tw/articles/example"}))
         old={"id":"evt-india","title":"台灣印度直航台商布局轉型","category":"經濟措施","summary":"台灣企業布局印度市場","published_at":"2026-12-03T00:00:00Z","url":"https://example.org/a"}
         self.assertEqual(fetch_all.build_unified_events([old]),[])
+    def test_factcheck_official_publication_dates_and_verdicts(self):
+        payload=json.loads((ROOT/"data/factcheck.json").read_text(encoding="utf-8"))
+        by_url={row["url"]:row for row in payload["data"]}
+        first="https://tfc-taiwan.org.tw/fact-check-reports/chiang-wan-an-two-extra-votes-counting-marking-error-corrected/"
+        second="https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/"
+        self.assertEqual(by_url[first]["published_at"],"2026-12-01T16:00:00Z")
+        self.assertEqual(by_url[first]["verdict"],"部分錯誤")
+        self.assertEqual(by_url[second]["published_at"],"2026-11-30T16:00:00Z")
+        self.assertEqual(by_url[second]["verdict"],"錯誤")
     def test_local_privacy_and_explicit_search(self):
         js=(ROOT/"education.js").read_text(encoding="utf-8")
         self.assertIn("localStorage.setItem(STORE",js)

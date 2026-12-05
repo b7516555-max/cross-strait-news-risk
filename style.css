@@ -370,7 +370,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .toolbar { display: grid; grid-template-columns: 1fr minmax(230px, 300px); gap: 18px; align-items: end; margin: 26px 0 14px; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .filter { color: var(--muted); font-size: 12px; }
-.filter[aria-pressed="true"] { border-color: var(--brand); background: var(--brand); color: #fff; }
+.filter[aria-pressed="true"] { border-color: var(--brand); background: var(--brand); color: var(--brand-deep); }
 .searchlabel { display: block; margin-bottom: 4px; color: var(--muted); font-size: 12px; }
 .search { width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
 .section-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
@@ -505,7 +505,7 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 .ranking-method p { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
 .ranking-filters { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0; }
 .ranking-filter { padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); cursor: pointer; font-size: 11px; font-weight: 750; }
-.ranking-filter.is-active { border-color: var(--brand); background: var(--brand); color: #fff; }
+.ranking-filter.is-active { border-color: var(--brand); background: var(--brand); color: var(--brand-deep); }
 .ranking-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin-top: 12px; }
 .ranking-card { display: grid; gap: 13px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
 .ranking-card:hover { transform: translateY(-2px); border-color: var(--brand); box-shadow: var(--shadow-raised); }
@@ -665,3 +665,4 @@ footer { margin-top: 30px; padding: 22px 0; border-top: 1px solid var(--line); c
 @media print { .event-share { display:none!important; } }
 .skip-link { position:absolute; inset-inline-start:12px; top:8px; z-index:1100; padding:10px 14px; color:#fff; background:#102f49; border-radius:8px; transform:translateY(-160%); }
 .skip-link:focus-visible { transform:translateY(0); }
+:root[data-theme="dark"] .button-primary:hover { color:var(--brand-deep); }
