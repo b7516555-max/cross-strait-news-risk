@@ -1,7 +1,48 @@
 {
   "status": "success",
-  "updated_at": "2026-12-04T07:20:07Z",
+  "updated_at": "2026-12-06T02:25:15Z",
   "data": [
+    {
+      "id": "mil_202612042200",
+      "observation_date": "2026-12-05",
+      "period_start": "2026-12-03T22:00:00Z",
+      "period_end": "2026-12-04T22:00:00Z",
+      "aircraft": 23,
+      "ships": 9,
+      "official_vessels": 1,
+      "median_line_or_adiz": 18,
+      "activity_areas": [
+        "中線",
+        "北部空域",
+        "中部空域",
+        "西南空域",
+        "東部空域"
+      ],
+      "response_summary": "國軍運用任務機、艦及岸置飛彈系統嚴密監控與應處",
+      "source_name": "中華民國國防部",
+      "source_url": "https://www.mnd.gov.tw/news/plaact/88398",
+      "source_type": "official",
+      "verification_status": "官方原始公告；AI輔助逐欄比對公開原文",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://www.mnd.gov.tw/news/plaact/88398",
+          "evidence": "共機23架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://www.mnd.gov.tw/news/plaact/88398",
+          "evidence": "逾越中線進入北部、中部、西南及東部空域計18架次"
+        },
+        "ships": {
+          "source_url": "https://www.mnd.gov.tw/news/plaact/88398",
+          "evidence": "共艦9艘"
+        },
+        "official_vessels": {
+          "source_url": "https://www.mnd.gov.tw/news/plaact/88398",
+          "evidence": "公務船1艘"
+        }
+      },
+      "corrections": []
+    },
     {
       "id": "mil_202612032200",
       "observation_date": "2026-12-04",

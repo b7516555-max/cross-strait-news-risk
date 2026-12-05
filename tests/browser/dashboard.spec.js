@@ -44,7 +44,7 @@ for (const width of widths) {
     await expect(page.locator('#event-search-status')).toHaveText(allResults);
     const firstDate = await page.locator('#event-search-results .event-card .event-meta').evaluateAll(nodes => {
       for (const node of nodes) {
-        const match = node.textContent.match(/事件日期：(\d{4})\/(\d{2})\/(\d{2})/);
+        const match = node.textContent.match(/(?:事件日期|發布日期)：(\d{4})\/(\d{2})\/(\d{2})/);
         if (match) return `${match[1]}-${match[2]}-${match[3]}`;
       }
       return null;
@@ -102,7 +102,9 @@ for (const width of widths) {
   });
 }
 
-test('event search deep link loads archives and offers retry after a source failure', async ({ page }) => {
+test('event search deep link loads archives and offers retry after a source failure', async ({ browser }) => {
+  const context = await browser.newContext({ serviceWorkers: 'block' });
+  const page = await context.newPage();
   let archiveAttempts = 0;
   await page.route('**/data/archive/index.json', route => {
     archiveAttempts += 1;
@@ -114,6 +116,7 @@ test('event search deep link loads archives and offers retry after a source fail
   await page.getByRole('button', { name: '重試載入歷史資料' }).click();
   await expect(page.locator('#event-search-status')).toHaveAttribute('data-archive-state', 'loaded', { timeout: 15000 });
   expect(archiveAttempts).toBe(2);
+  await context.close();
 });
 
 for (const [path, heading] of [
