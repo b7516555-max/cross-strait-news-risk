@@ -1,7 +1,131 @@
 {
   "status": "success",
-  "updated_at": "2026-12-06T02:02:21Z",
+  "updated_at": "2026-12-06T10:13:23Z",
   "data": [
+    {
+      "title": "武統中配「亞亞」若想來台居留 檢察官林達：應嚴格審查",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664811",
+      "published_at": "2026-12-06T09:59:12Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "武統中配「亞亞」劉振亞2025年因發表「武力統一台灣」言論，被內政部移民署廢止依親居留許可。中國國台辦同年遂將撰文支持「武統中配」驅逐出境的檢察官林達列為「台獨打手幫兇」名單。.…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "讓上海官員來台參加雙城論壇？ 邱垂正：「去統戰化」列審查參考 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaXB2QlZJaG56cnRkZjlLUFZzMnJnR1NmWFpleDNjMkZkRDhwaEJhREFLcllYbXVxR194WnRveU94a2J3c3BiNlQ3bjJxV3lZajR5NWNoQUMwbVB4T3QyZnFpdFo3dm00RUHSAW9BVV95cUxNclAzUEpReDc0VU9sT09RRmVtVjNxWlFhV0lfWjh5T3BmRGstZkZNbmd1aUZTak5oVUxsZk5QME85c2QxdWh3R0dyVTJrZEhoejRoR3VURDRDc1UtVWJyQ3JJZ3c2TVlFNGtoN1pDRUk",
+      "published_at": "2026-12-06T08:39:44Z",
+      "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
+      "summary": "讓上海官員來台參加雙城論壇？ 邱垂正：「去統戰化」列審查參考 自由時報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "談陸配亞亞案 檢察官林達：應嚴格審查",
+      "url": "https://www.cna.com.tw/news/acn/202612060103.aspx",
+      "published_at": "2026-12-06T06:52:11Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者呂佳蓉台北6日電）檢察官林達在2025年被國台辦列為「台獨打手、幫兇」名單，外界認為原因是談及陸配亞亞案相關。林達今天說，台灣人民的言論自由應受到充分保障，但如果是來…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
+      "url": "https://news.pts.org.tw/article/838818",
+      "published_at": "2026-12-06T04:58:34Z",
+      "source": "公視新聞網",
+      "source_url": "",
+      "summary": "共軍對台軍事施壓不斷，我國防部單日偵獲2架次共機、7艘共艦、1艘公務船擾台，也讓外界持續關注，美國對台140億美元的軍售案，何時能有進展。美國總統川普4日鬆口會做出決定。而除了軍…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "中國央行：進一步擴大內需 大力提振消費",
+      "url": "https://www.cna.com.tw/news/acn/202612060030.aspx",
+      "published_at": "2026-12-06T02:56:31Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社台北6日電）中國經濟不佳，官方近年來持續擴大內需政策，中國人民銀行（央行）副行長宣昌能表示，中國將在「十五五」（2026至2030年）時期進一步擴大有效內需，大力提振消費…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "7艘共艦1艘公務船擾台 國軍嚴密監控",
+      "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
+      "published_at": "2026-12-06T01:22:57Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北6日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及1架共機越中線侵擾北部空域，國軍運用任務機艦及岸置飛彈系統…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": 1
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "北部空域"
+      ],
+      "response_summary": "任務機"
+    },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyX3l5LVlHOXBZcXJnWXNlVHJ2RXZNNXphbVVUeXdIM0ZLb3JzYXFHZ0J1UXZhVmNaNl9hZXM3TjZQMGEyU2owUUtkVjh2cWRhc1E",
@@ -17,6 +141,33 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T02:02:21Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T10:13:23Z",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DaWhmcmJkVFlmeHFnTzhpZFE5R0VZUzBIZ1AxU1FHX0RoRzhsMW5aeHlPbTdTSzhqcUtpMEprVjRaZ3dlR0c4emh0U0ZOUTFudmttTi1n",
+      "published_at": "2026-12-05T19:29:26Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
       "indicators": {
         "aircraft": null,
@@ -79,7 +230,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z"
+      "last_enriched_at": "2026-12-06T10:13:23Z"
     },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
@@ -126,7 +277,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -153,7 +304,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -199,7 +350,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -226,7 +377,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -253,7 +404,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -280,7 +431,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -307,7 +458,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -334,7 +485,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z",
+      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -344,6 +495,23 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "紅色濾鏡揭中共宣傳謊言 示警台青提防統戰滲透 - 新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNeUJfbGQ2SXl6Um1YYjl2R0hpb1RtajBVM05DZGNVS2NDZUNSU2dPeER6cXRXcDFRMGp5N2pBTWpVOEVQX2h4UGwzbURxalZnb2RaZGRaTi16dmJLbnJoTVVvRk1ZZ01MWFRZMC15ZVd4NEdpT3NxMzRqdVJ6RUF2RzhNaVVIS1paeHhEREFnM3piR2xoYVc3Nm1qcV9URTBTM1FDZlltR3BmYnJsdmQ4OFhCV3dla2Q5dmdIdUllMHNVSUZySk00cWNoS0EzMWhXMHUtTkVvRVlaR2pfMGJ5Q1JlYU1KZUpoOF9mcHFOci1UUXZBX1M3azRTeG04WE9CcnpCMml1WHJpWGhMTU5Ea0dCY3ZMeVVQek1VLXpKUWxLWkVqd2c2S0tReWdwRUZOVVY1SzNnR3JXZ2Y3LUZiY2xWYmQwUE96WlFYdUpCdy01b3d3anJfRkl6bVZTclhJOEF5d2hB",
+      "published_at": "2026-12-04T12:19:48Z",
+      "source": "新唐人亞太電視台",
+      "source_url": "https://www.ntdtv.com.tw",
+      "summary": "紅色濾鏡揭中共宣傳謊言 示警台青提防統戰滲透 新唐人亞太電視台",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "赴中失聯及遭留置累計485人 王美惠要求陸委會強化風險預警、確保港澳辦事處服務不中斷 - 台灣新聞雲",
@@ -379,7 +547,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T02:02:23Z"
+      "last_enriched_at": "2026-12-06T10:13:24Z"
     },
     {
       "title": "郭姓台商傳滯陸兩岸協處窗口能否落實｢台商權益保障｣受關注- 政治新聞 - PChome Online 新聞",
@@ -424,7 +592,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-06T10:13:24Z"
     },
     {
       "title": "15架次共機越中線配合共艦擾台 國軍嚴密掌握應處",
@@ -3073,139 +3241,6 @@
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41SUs4WmhtVnp1UHdDUE12OVUzYXV5ZVhTYXZjcXhDLWVtclVzTmlvaEVkZUFsUTc2T0FweG9kSUNxZy00VWpzaNIBTEFVX3lxTE9zZTNITHVQcXZvV1NWdkZmS3BINndWaDEtazRvT2VfTW1WYWdiNW1wbUVqODhWdDdrWG1pbUFCMTVNQWs1NTkzVDROMUE",
-      "published_at": "2026-12-03T01:46:00Z",
-      "source": "三立新聞",
-      "summary": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 三立新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "7艘共艦6架次共機擾台 國軍嚴密監控",
-      "url": "https://www.cna.com.tw/news/aipl/202612030035.aspx",
-      "published_at": "2026-12-03T01:32:26Z",
-      "source": "中央社",
-      "summary": "（中央社記者游凱翔台北3日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及6架次共機越中線侵擾北部、中部及西南空域，國軍運用任務機艦…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "共機",
-        "共艦",
-        "西南空域"
-      ],
-      "response_summary": "任務機",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKcWx4Y3VqYmdHNVdFM0MybzQ3ck1PSk9QdFRzUHBEd2g3Mng0QjRFZkVWTmFVSFg4UXNFaTNtU0ZYSkc2RFNJNWNnMWVqc0JWUEE",
-      "published_at": "2026-12-03T01:24:46Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "source_url": "https://www.mnd.gov.tw",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-defense",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "military",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-04T22:44:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字"
-    },
-    {
-      "title": "赴中國大陸資訊登錄 從裁罰轉為輔導 安全管理與市場需求應並存！ - udn",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EeWhlcHlHV0hvZGhHS09PRTU2dDZEdHpRUFBndFJaYXh4eDNJc2lKa1NDRU1BTkg5ZWdIVFY1cG9lLVhHaVc0VGgzeFNmbi1IMkY4T29DeTYzRVFa",
-      "published_at": "2026-12-03T01:01:15Z",
-      "source": "udn",
-      "source_url": "https://travel.udn.com",
-      "summary": "赴中國大陸資訊登錄 從裁罰轉為輔導 安全管理與市場需求應並存！ udn",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-04T02:45:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 - iThome",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50S0xzTmtmclhsUnAzWWNNa0tzNnhaMmpkMFRqR0t4M2lLdjJVYURudXVzQ0ZNb3JJN0ZnYmlkU08xWUJiTjhXTGV3YWJGQQ",
-      "published_at": "2026-12-03T00:35:32Z",
-      "source": "iThome",
-      "summary": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 iThome",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "涉收賄、赴中旅遊護航違建北市建管處前工程員聲押禁見- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04dTAyUU13d2hwdm1KdzY0ZUUxbHJCbWtISEs2UGhlZFhWSDE2SnNzUUNOam11aUNqck5mT2dubzlwcnhpSjRmVnBTUHp5dlhfSnQ3WGZka1o",
-      "published_at": "2026-12-03T00:24:26Z",
-      "source": "CMoney",
-      "summary": "涉收賄、赴中旅遊護航違建北市建管處前工程員聲押禁見- 股市爆料同學會 CMoney",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "洪浦釗專欄》宮廟統戰課程 培養對中國的忠誠 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVjNIMFpFZjR5Sm4wMU5oOXZDUnpNV1BkVnl2Qk8zU09VYUwwRF9RTGkyS29yY3BZMWEtb19Ma0E3cmVVak5uS05peHlZbWFjVDE5MWhXR3o",
-      "published_at": "2026-12-03T00:24:12Z",
-      "source": "Rti 中央廣播電臺",
-      "source_url": "https://www.rti.org.tw",
-      "summary": "洪浦釗專欄》宮廟統戰課程 培養對中國的忠誠 Rti 中央廣播電臺",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "涉收賄、赴中旅遊護航違建 北市建管處前工程員聲押禁見 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qblRBVUJjaXhaQWxDWmpnajNNcUdETkNSd2xxY3pORUg2aGN3M0JhNmZyTFFKTjlBQmkzazk1ekJ1QjhpaUdVa3U0ZHVMekUzaWEzaXpFSGtuTGd0Zk94OWlTYVE1OXla0gFuQVVfeXFMUDVOaWZMclZHNzU4R0NydnVYazh2VkFwNDBGTWp2aEtDUTRFbEtrTkY1RDhrN0lnMXl5dUprcEdELVBUMDNVTGxwX2JtQmNGWFkteU5yaXVEZFJBRFBEN0FGX0M4WDRKOGZXbnhtUWc",
-      "published_at": "2026-12-03T00:17:00Z",
-      "source": "自由時報",
-      "summary": "涉收賄、赴中旅遊護航違建 北市建管處前工程員聲押禁見 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
