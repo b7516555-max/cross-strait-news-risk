@@ -1,7 +1,41 @@
 {
   "status": "success",
-  "updated_at": "2026-12-06T10:13:23Z",
+  "updated_at": "2026-12-06T18:44:26Z",
   "data": [
+    {
+      "title": "【專家之眼】台商赴陸投資僅占1.1% 北京為何仍招手？ - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRDFfY1pRSzRteTFpNEl1bDBBeUVJMUh6Z3Z3TFFmbzNFQmM0cUZvdmh6MXlrSE05M1RMbkdrY210SHpvbnVqTWh4TkY3WXFEZENr",
+      "published_at": "2026-12-06T10:48:16Z",
+      "source": "UDN",
+      "source_url": "https://udn.com",
+      "summary": "【專家之眼】台商赴陸投資僅占1.1% 北京為何仍招手？ UDN",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-06T18:44:26Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "教召擴大 軍事專家余宗基：未必針對戴維森窗口",
+      "url": "https://www.cna.com.tw/news/acn/202612060164.aspx",
+      "published_at": "2026-12-06T10:47:26Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者呂佳蓉台北6日電）116年後備軍人教召流路及人數增加，前國防大學政戰學院院長余宗基今天表示，台灣後備戰力的形成一直是國軍戰力較脆弱的一環，國防部強化教召訓練，不一定是…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T18:44:26Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "武統中配「亞亞」若想來台居留 檢察官林達：應嚴格審查",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664811",
@@ -9,7 +43,7 @@
       "source": "自由時報",
       "source_url": "",
       "summary": "武統中配「亞亞」劉振亞2025年因發表「武力統一台灣」言論，被內政部移民署廢止依親居留許可。中國國台辦同年遂將撰文支持「武統中配」驅逐出境的檢察官林達列為「台獨打手幫兇」名單。.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/06/5664811_1_1.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -17,7 +51,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z"
     },
     {
       "title": "讓上海官員來台參加雙城論壇？ 邱垂正：「去統戰化」列審查參考 - 自由時報",
@@ -34,7 +69,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z"
     },
     {
       "title": "談陸配亞亞案 檢察官林達：應嚴格審查",
@@ -43,7 +79,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者呂佳蓉台北6日電）檢察官林達在2025年被國台辦列為「台獨打手、幫兇」名單，外界認為原因是談及陸配亞亞案相關。林達今天說，台灣人民的言論自由應受到充分保障，但如果是來…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-mainland-rss",
       "source_type": "rss",
@@ -51,7 +87,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z"
     },
     {
       "title": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
@@ -60,7 +97,7 @@
       "source": "公視新聞網",
       "source_url": "",
       "summary": "共軍對台軍事施壓不斷，我國防部單日偵獲2架次共機、7艘共艦、1艘公務船擾台，也讓外界持續關注，美國對台140億美元的軍售案，何時能有進展。美國總統川普4日鬆口會做出決定。而除了軍…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303971/conversions/HygmgdCp31odUAPZEdnIsPaE1GNm1JkfglRASH1T-og_jpg.jpg",
       "media_type": "news",
       "source_id": "pts-news-rss",
       "source_type": "rss",
@@ -69,6 +106,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -88,7 +126,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社台北6日電）中國經濟不佳，官方近年來持續擴大內需政策，中國人民銀行（央行）副行長宣昌能表示，中國將在「十五五」（2026至2030年）時期進一步擴大有效內需，大力提振消費…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-mainland-rss",
       "source_type": "rss",
@@ -96,7 +134,8 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z"
     },
     {
       "title": "7艘共艦1艘公務船擾台 國軍嚴密監控",
@@ -105,7 +144,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者游凱翔台北6日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及1架共機越中線侵擾北部空域，國軍運用任務機艦及岸置飛彈系統…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -114,6 +153,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -142,7 +182,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T02:02:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:23Z",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -169,6 +209,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -230,7 +271,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:23Z"
+      "last_enriched_at": "2026-12-06T18:44:27Z"
     },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
@@ -277,7 +318,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:23Z",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -304,7 +345,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:23Z",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -350,7 +391,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:24Z",
+      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -377,7 +418,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -404,7 +444,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -431,7 +470,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -485,7 +523,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:24Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -546,8 +583,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T10:13:24Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "郭姓台商傳滯陸兩岸協處窗口能否落實｢台商權益保障｣受關注- 政治新聞 - PChome Online 新聞",
@@ -694,6 +730,23 @@
       "last_enriched_at": "2026-12-04T22:44:09Z"
     },
     {
+      "title": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 - 海基會兩岸經貿網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xMDFxYWhJZ1dVV0ZqM1UtSnd6dHhDeHhDenpLRFRnZ1pUX04yQkZTaFhwaXVFVWV3RzZ0RWk1OHR2cm82bWNiUGRJZDVfWGRqR3BiU2ZnOA",
+      "published_at": "2026-12-04T08:00:00Z",
+      "source": "海基會兩岸經貿網",
+      "source_url": "https://www.seftb.org",
+      "summary": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 海基會兩岸經貿網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-06T18:44:26Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "網傳「謝龍介喊了10次、只畫5次」影片，是選務人員唱票後，記票員隨後複誦，不是作票 - 台灣事實查核中心",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdy1mT2dsRU9rNHpkNUFoSGFuOFJvVWdranJhd0hDb2RqMEU4MVQ3UHh5UWxsaFBMR1JrSFJUUVV0RTdlU1U0Mm5vVjhWbGd5ZlgwU3ZBTEhZVDFsbGVoekhrTVdWd0I4LWI3WnRUSnd4TkZkWHY4RHV4bkI3cHBGQW5ON2NQbTRJVk1DQg",
       "published_at": "2026-12-04T07:44:08Z",
@@ -710,6 +763,32 @@
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-04T22:44:09Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xS3V0cTZPeHAxNTFuOG03VWdDVmg4cjR3OFd0WWh2ckc3dEhrcWdJa1h2UHVYYk1tSGUtMTB3b2FTeTl5Mkk1eEFlNC01U0FqZEVsRGN5dDM3dWFydjZEaTlIczdfVEZWakU2Y2NwUjE",
+      "published_at": "2026-12-04T06:24:54Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T18:44:26Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "陳玉珍選後急赴中.蔣萬安喊九二共識？范世平揭親中內幕：防洋流發揮｜#台灣最前線｜民視讚夯.com - 民視新聞網",
@@ -847,7 +926,7 @@
     {
       "title": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jb0otRHNWYUtWVXVTMjNidTlxY0lZYlNLX1B6dFZhX3R3ZGJiYWRtcWUxSkZBYXFPb0FsZmQzWG1UeTFmLTJIb1RweEN3ZDVPMEowNHF3",
-      "published_at": "2026-12-04T04:16:04Z",
+      "published_at": "2026-12-04T04:15:14Z",
       "source": "LINE TODAY",
       "source_url": "https://today.line.me",
       "summary": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 LINE TODAY",
@@ -3190,56 +3269,6 @@
       "category": "待分類公開報導",
       "fetched_at": "2026-12-03T06:38:33Z",
       "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPS2RnaFVJUXhfaXhZUFVSdEFVc3RBczhzVlpqMV9pWDZNT2p6cVMyaVdUX3JuZGdUck1maGEzOVhkSDl6dzBadEFUbnpBZkFZRDhZTmNYclJ6QTdKQUx3VnkwbWZod2llb09aZHFneWUxalBQMDlIVTVrRUkxRU00VG5kWXdlQXcyaERFc3dtVFQ1ZTFwV3gzaF9VaFVyRGEySTVPUUpKNXBMMG5ETWhtdlRQSHNPQ2xCekVhNkNjVGJwVHZPTGZTVzFCSk5XTV9PMmw3OHZMZlBtdVpxUG96dERKMkFwQjNUdEh6OXpUOExoZXppUGVNa1FrZndodkFCWVBhSkZiU00tLWZ0U1MzbTd3VDFNbV83VjRyS1N6M2ltcWprWU5iTEhfa0FtNnJHcmxlUnlqQnR0aXFGY3czZmtJZW5YTkdUdFQ0eEViVFRFeS1QOTZDTFBDUmFqVVppaEt3WVhjRUhFUW5NTWtIYjc2Vkszdm11T0xsU2NZSmVKWW9ra0NoNWpqWXZDbXpDSmVNc1d3dC1XUks5VDhfeW81YmJ0WVFFSEV2M240aEduWFRn",
-      "published_at": "2026-12-03T01:57:26Z",
-      "source": "Yahoo新聞",
-      "summary": "台南人辦「鍘妃藝術節」罷免陳亭妃？鍘美主辦人駁斥：別讓網軍分化我們 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | 政治 | CTWANT - CTWANT",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mODVMX2FfbXhrbm5zNWVDdEpZWHNEV3Z2a09US0dKcVRWd3FzZDNFV09rRnByTE40RzJiRy1pekpnb0ZUa1NfVkRxUWZHREnSAVRBVV95cUxNc3JTLWFORFhaTVJ0YWZiR05vQXhiOHVVLTNuVnJwcWJORms4YkJ3R2ZpX0tSQ0VLS2VHZWI2ZzNmYXZIaEc2Q1I4TmxxM0dDOTN6Ykg",
-      "published_at": "2026-12-03T01:53:31Z",
-      "source": "CTWANT",
-      "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 | 政治 | CTWANT CTWANT",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "立委指阿帕契模擬器維護預算超支 顧立雄：檢討處分",
-      "url": "https://www.cna.com.tw/news/aipl/202612030041.aspx",
-      "published_at": "2026-12-03T01:50:39Z",
-      "source": "中央社",
-      "summary": "（中央社記者游凱翔台北3日電）國民黨立委馬文君昨天審查國防預算時批評，陸軍AH-64E阿帕契攻擊直升機模擬器維護費超支586倍。國防部長顧立雄今天表示，此案是在同科目、同用途下編…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "國民黨當選台灣民選首長，馬上急著促統？ - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rRUlPOGVnd0J2N2p6cUM0Y1l3Y014b2s1SG5BemVZMFlyaWlLYk9OdTJiekRLUnU3YUxxanJsM3FwZU5KOWpBSFdPWmJtR0E0Ql9feHBGYnZXSzZa",
-      "published_at": "2026-12-03T01:46:00Z",
-      "source": "鏡週刊Mirror Media",
-      "summary": "國民黨當選台灣民選首長，馬上急著促統？ 鏡週刊Mirror Media",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     }
   ]
