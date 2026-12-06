@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T20:56:19Z",
+  "updated_at": "2026-12-06T02:02:21Z",
   "data": [
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyX3l5LVlHOXBZcXJnWXNlVHJ2RXZNNXphbVVUeXdIM0ZLb3JzYXFHZ0J1UXZhVmNaNl9hZXM3TjZQMGEyU2owUUtkVjh2cWRhc1E",
+      "published_at": "2026-12-06T01:11:40Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T02:02:21Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "俄國巡弋飛彈侵入波蘭 德軍最高將領定調：這是攻擊",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5664280",
@@ -9,7 +35,7 @@
       "source": "自由時報",
       "source_url": "",
       "summary": "俄羅斯3枚巡弋飛彈日前在歐洲部隊軍演期間，侵入北大西洋公約組織（NATO）成員國波蘭領空，並墜落該國境內。德國軍事首長布洛爾（Carsten Breuer）4日將此事稱為俄羅斯.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/05/5664280_1_1.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -17,7 +43,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T02:02:23Z"
     },
     {
       "title": "國防部：明年教召12/9開放上網查詢 無試行20天規劃",
@@ -34,8 +61,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T12:42:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 - 中央社 CNA",
@@ -53,7 +79,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z"
+      "last_enriched_at": "2026-12-06T02:02:23Z"
     },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
@@ -100,7 +126,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -127,7 +153,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -173,6 +199,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -199,6 +226,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -225,7 +253,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -252,6 +280,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -278,7 +307,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -305,7 +334,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
+      "last_enriched_at": "2026-12-06T02:02:23Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -350,7 +379,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-04T15:39:36Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T12:42:53Z"
+      "last_enriched_at": "2026-12-06T02:02:23Z"
     },
     {
       "title": "郭姓台商傳滯陸兩岸協處窗口能否落實｢台商權益保障｣受關注- 政治新聞 - PChome Online 新聞",
@@ -367,7 +396,8 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-05T20:56:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-06T02:02:23Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -528,8 +558,7 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T15:39:36Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
@@ -618,7 +647,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -663,8 +691,7 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-04T06:11:43Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -682,7 +709,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -708,8 +734,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T06:11:43Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-05T20:56:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "藍委提266案刪凍預算 卓榮泰：若全刪國防將空洞",
@@ -3179,23 +3204,6 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍急什麼？剛選上金門縣長就衝中國 學者揭背後算計：獲國台辦認可 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WWJnUUpUemlGbFhLTlhzYmVQWlBERFl2eGpuXzRDQzVZQkY0OGpfMENDVDZhNEZ0azVpVkJxSldjRUNvNjVndtIBTEFVX3lxTE82QnRBYVU0R3h4VlZPYXBEZnhBbWpUZlY5WGRST1FFenFPQXhHOUVFZHVHczBuMXhTcnVOTEhmY2RMXzBfQ0I1bENOYm4",
-      "published_at": "2026-12-03T00:05:00Z",
-      "source": "三立新聞",
-      "source_url": "https://www.setn.com",
-      "summary": "陳玉珍急什麼？剛選上金門縣長就衝中國 學者揭背後算計：獲國台辦認可 三立新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
       "fetched_at": "2026-12-03T06:38:33Z",
       "classification_status": "依事件與公開來源規則分類"
     }
