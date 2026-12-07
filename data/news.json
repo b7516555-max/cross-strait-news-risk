@@ -1,7 +1,24 @@
 {
   "status": "success",
-  "updated_at": "2026-12-06T18:44:26Z",
+  "updated_at": "2026-12-07T00:42:04Z",
   "data": [
+    {
+      "title": "12/07各報重點新聞一覽",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5665047",
+      "published_at": "2026-12-06T23:04:10Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "自由時報 研議「外國代理人登記制」？ 陸委會：無法接受中共在台代理 中共運用在地協力者對台跨國鎮壓及統戰滲透，民團日前呼籲行政院應盡速提出「反滲透法」修法，並研議「外國代理人登記…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T00:42:04Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "【專家之眼】台商赴陸投資僅占1.1% 北京為何仍招手？ - UDN",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRDFfY1pRSzRteTFpNEl1bDBBeUVJMUh6Z3Z3TFFmbzNFQmM0cUZvdmh6MXlrSE05M1RMbkdrY210SHpvbnVqTWh4TkY3WXFEZENr",
@@ -17,7 +34,8 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-06T18:44:26Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T00:42:05Z"
     },
     {
       "title": "教召擴大 軍事專家余宗基：未必針對戴維森窗口",
@@ -26,7 +44,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者呂佳蓉台北6日電）116年後備軍人教召流路及人數增加，前國防大學政戰學院院長余宗基今天表示，台灣後備戰力的形成一直是國軍戰力較脆弱的一環，國防部強化教召訓練，不一定是…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261206/1226x900_wmky_0_C20261206000120.jpg",
       "media_type": "news",
       "source_id": "cna-politics-rss",
       "source_type": "rss",
@@ -34,7 +52,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T18:44:26Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T00:42:05Z"
     },
     {
       "title": "武統中配「亞亞」若想來台居留 檢察官林達：應嚴格審查",
@@ -70,7 +89,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z"
+      "last_enriched_at": "2026-12-07T00:42:05Z"
     },
     {
       "title": "談陸配亞亞案 檢察官林達：應嚴格審查",
@@ -87,8 +106,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
@@ -106,7 +124,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -134,8 +151,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "7艘共艦1艘公務船擾台 國軍嚴密監控",
@@ -153,7 +169,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -182,7 +197,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T02:02:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -209,7 +224,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -271,7 +286,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z"
+      "last_enriched_at": "2026-12-07T00:42:05Z"
     },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
@@ -318,7 +333,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -345,7 +360,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -391,7 +406,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-06T18:44:27Z",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -418,6 +433,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -444,6 +460,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -470,6 +487,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T00:42:05Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -2630,6 +2648,23 @@
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
+      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPdUZWUUh4WG55Q1VwcTI4cmdPdzV5Z1NmakM3MjMydGdwYmJrVm9OQUE0YWp2T2NNU043Z0QxOHpxdW9kbHA3TnlUSU9KZF9nT0ZRcGVGRFUyaFBBLTZMSDdtcWxIamtmeUM5Zk1FLU1OWUVkVFFleTNKZTE0MnpjYWMwdmpNNUR1dHQwQmpmbXRnNVlONm9OUjliWFdrUFNwNlN6SWVGY0R0WFNHb2xlQ1BXOWFfWF9BMTBpemhZSHJuZ2otbkhXMTMyal9SeVJfay1Hd1E5V0hqNGhyTC1LLUhyX082bG1oYkRRQmoxT3AyUHhwbjZ6MHB2eU1qdzFxYi01Y3puVzF1QVFaRk94bzBLV3FfbURNeHMzbWJIeE1uQWZybmQzWnVCamZIVG9HeW0tbzBJZnJrX0djOGJNMkhnVnE5Z1ZfWXd2YlhQd29ZNVM1NUdtd2tYbmZsWXBtNjZ2bDlLTm5hVVhodE9HRXVyejZIRk1rcldpcHQ0ZFItU1lHNHBYczJPNmhGRmFNU1dUazZJekx3eDh0ZW84ZHg0X2FmZmxvQi1WU3JPODhweklqSU1QM2x4UzBrTlFaZzFtMVQ0WWxNUk0tTXhYWHVIdjNYLS1pU2JhNl9FalRvX3QyZXA0Qml1Y3pzaEdyZGF6XzhfMHJscnVZNWloVjhkOWdiODZpZnFpS2xjOUNFUGpDc3paMw",
+      "published_at": "2026-12-03T06:10:02Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-03T06:38:33Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "謝票車掃平溪雙溪貢寮 李四川：做好建設讓市民感受新北進步",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661788",
       "published_at": "2026-12-03T06:10:00Z",
@@ -2689,19 +2724,6 @@
       "fetched_at": "2026-12-03T06:38:33Z",
       "last_enriched_at": "2026-12-03T08:34:17Z",
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPdUZWUUh4WG55Q1VwcTI4cmdPdzV5Z1NmakM3MjMydGdwYmJrVm9OQUE0YWp2T2NNU043Z0QxOHpxdW9kbHA3TnlUSU9KZF9nT0ZRcGVGRFUyaFBBLTZMSDdtcWxIamtmeUM5Zk1FLU1OWUVkVFFleTNKZTE0MnpjYWMwdmpNNUR1dHQwQmpmbXRnNVlONm9OUjliWFdrUFNwNlN6SWVGY0R0WFNHb2xlQ1BXOWFfWF9BMTBpemhZSHJuZ2otbkhXMTMyal9SeVJfay1Hd1E5V0hqNGhyTC1LLUhyX082bG1oYkRRQmoxT3AyUHhwbjZ6MHB2eU1qdzFxYi01Y3puVzF1QVFaRk94bzBLV3FfbURNeHMzbWJIeE1uQWZybmQzWnVCamZIVG9HeW0tbzBJZnJrX0djOGJNMkhnVnE5Z1ZfWXd2YlhQd29ZNVM1NUdtd2tYbmZsWXBtNjZ2bDlLTm5hVVhodE9HRXVyejZIRk1rcldpcHQ0ZFItU1lHNHBYczJPNmhGRmFNU1dUazZJekx3eDh0ZW84ZHg0X2FmZmxvQi1WU3JPODhweklqSU1QM2x4UzBrTlFaZzFtMVQ0WWxNUk0tTXhYWHVIdjNYLS1pU2JhNl9FalRvX3QyZXA0Qml1Y3pzaEdyZGF6XzhfMHJscnVZNWloVjhkOWdiODZpZnFpS2xjOUNFUGpDc3paMw",
-      "published_at": "2026-12-03T06:00:02Z",
-      "source": "Yahoo新聞",
-      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-03T15:37:19Z"
     },
     {
       "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo股市",
@@ -3257,19 +3279,6 @@
         "涉及公開確認統戰職能組織"
       ],
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbnhOekJ5UDNmSkswSm5sNndrTllGdHBVNmdqUF9iOGdHeF9VN2ZtWnRuZU1MRGlxclc0OUhtUjRDUURRa2JwMVlaQ3hVWW1NMjNoR3loSTh4TXEwYno3X0tYUTVqcUFXVWE0NjRrem9ReFhSanRZbFpEU0tWMWdtSXY3VUxadkgxallrbGNpWEhfdjA0amRpTGVseElhaEdka19HdUY5UWk1YlNncEFYYWlIRVRHYm4tUjBBXzFValdjN3VSVWhHbEkyYlhINEgxUmpkNHVja3hzdzJ0b1U0cEFKRHgya1FtVGlBQXF6b1h0dlJXNElRMjZOMlFLT3Z3eDI1Qm5IbFdBeURCcVJoVUdjOWRPV21vMjFja25mWTNrNDgwQVNoVWpxTW1CU3RQNXVhc0V1dHQ1X2Y0RkZJN21tUjNpcHVsWTAtaUoyMm84NE81TE05WlhjWVRHWGdKbXRQbGJ1cHNsTGtxaHF6WjBOZ0xYVVZU",
-      "published_at": "2026-12-03T02:14:41Z",
-      "source": "Yahoo新聞",
-      "summary": "173票之差聲請驗票！張嘉郡深夜首發Threads 喊網軍消停「窩要驗牌」 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     }
   ]
 }

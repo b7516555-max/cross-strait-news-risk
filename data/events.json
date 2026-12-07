@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-06T18:44:26Z",
+  "updated_at": "2026-12-07T00:42:04Z",
   "data": [
     {
       "id": "evt_957912141a3157e3",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T18:44:26Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -51,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T10:13:23Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -77,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T10:13:23Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -103,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T10:13:23Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -197,7 +197,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -229,7 +229,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T12:42:52Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -255,7 +255,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T12:42:52Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -286,7 +286,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -312,7 +312,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T22:44:08Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -338,7 +338,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -364,7 +364,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T20:56:19Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -390,7 +390,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -416,7 +416,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -442,7 +442,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -468,7 +468,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -494,7 +494,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -520,7 +520,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -546,7 +546,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -572,7 +572,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:56:37Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -598,7 +598,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:56:37Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -624,7 +624,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -655,7 +655,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -681,7 +681,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -753,7 +753,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -778,7 +778,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -803,7 +803,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -830,7 +830,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T02:56:47Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -856,7 +856,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -967,7 +967,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1016,7 +1016,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1043,7 +1043,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -1072,7 +1072,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1198,7 +1198,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1230,7 +1230,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -1254,7 +1254,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1279,7 +1279,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1304,7 +1304,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1329,7 +1329,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -2287,7 +2287,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -2352,7 +2352,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -2384,7 +2384,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-06T18:44:55Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     }
   ]
