@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-07T08:58:19Z",
+  "updated_at": "2026-12-07T22:36:06Z",
   "data": [
     {
       "id": "judicial-2026-natl-115-1",
@@ -23,7 +23,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-07T08:58:35Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
       "corrections": [],
       "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
       "source": "司法院／臺灣高等法院臺南分院",
@@ -106,7 +106,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-07T08:58:35Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
       "corrections": [],
       "related_event_ids": []
     },
@@ -138,7 +138,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-07T08:58:35Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
       "corrections": [],
       "related_event_ids": []
     }

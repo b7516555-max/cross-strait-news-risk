@@ -1,7 +1,58 @@
 {
   "status": "success",
-  "updated_at": "2026-12-07T08:58:19Z",
+  "updated_at": "2026-12-07T22:36:06Z",
   "data": [
+    {
+      "title": "陳玉珍赴中 邱垂正盼兩岸條例付委審查 - 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Y3UzclZKQ2JLSEJWeGdDa1pvQWF2VVJNU1Y1SXlBX1J6c2h0bTJhbmNFaURCVEcwTTJweEY0dWxTNXUwQk5SMzd3RW9pM3Ewb3dZVmVSNnltX3U3T1JfadIBZkFVX3lxTE1vWkJDN2YyYXJmcFBzTlZDSUhBU0ltNEdMOXk3T3o3em1mOExYbUV4ZnVqeFctbEhrWFNBTF9wTW0xUEJFNS1vQXdNZDFtZE1SRG1uQUoySFlwRG85RHNmbV9JWXVXdw",
+      "published_at": "2026-12-07T13:28:00Z",
+      "source": "大紀元",
+      "source_url": "https://www.epochtimes.com",
+      "summary": "陳玉珍赴中 邱垂正盼兩岸條例付委審查 大紀元",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-07T22:36:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOS3FEemFvWEotWEc1ZkF3bThVLWppaUFvMGp0enlYdFc2TXJteGtVbVZhZTZmejU5RlJYcUhTMVlSZEZjZXQwZm01dTBncW1JOGpxMVpFQWVFYXJiQ09NVWdaLTB4QzRDM202NnJXWlNxM19wRzFGVDhDRHdpLUl1YVBJVFJfUml2NDJaWURWM2RaVk1EVXYtd1dKYzJ5aU9DMDBydUJETDhNd2drb1FHQWtEVGJHX1NaVk9FandRZmtfOWkwYUhfZWhkMU5KM2FyTmY2VjVTSDBUaVlrV0Y1ZVNQNnVkMjM4NEFjcHh2R3NtcURMbU5hdlBqaEpqeEdhWUpMT2FWaklMQUZHcHNfMFAyRkFRWjJ4eVdzVGxZUm5SOFp5VFhUUEc1RzRFaFZscEt5S2p6THB5aEt2VWx3SU00Y3A2Z1NiNzJON2s5ejhMZF9HTzNodW11dFZxZUpvUDBGdWtfQkFIbW9fNFB3Wk5IOVZhOEo4cm1TSmxsemNxdjND",
+      "published_at": "2026-12-07T12:14:56Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T22:36:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "雙城論壇12月中登場 陸委會：去統戰化納審查 - 台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhWmdoTHpiSU9DUFFTZEdwWDVhc0kwOE9IX0VfX2hic2RURWNBb0tVX2tjX0FVclFBZVFxczBhMTBtT1k5THliQWJ6MnlvU3RCaGs1eVZRUQ",
+      "published_at": "2026-12-07T09:20:21Z",
+      "source": "台視新聞網",
+      "source_url": "https://news.ttv.com.tw",
+      "summary": "雙城論壇12月中登場 陸委會：去統戰化納審查 台視新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T22:36:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "赴陸禁團令還在？陸委會揭「旅行社禁攬客」 國人可委託出團 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12dTNNdGdlc0ZzcXhDeTZzT0NuTWdLRlVqOFFvQkgycWZJeWE4eUljVlhiRzBZcGdEX1VHR05HQjJfeXNDZkVhRG9IUTdlM0xWWFRn",
@@ -17,7 +68,8 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:06Z"
     },
     {
       "title": "邱垂正：國人可委託合法旅行社出團赴陸",
@@ -26,7 +78,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者呂佳蓉台北7日電）針對現今是否還有赴陸禁團令，陸委會主委邱垂正今天在立法院表示，旅行社不能自行攬客，但是基於有考察中國大陸等需求，國人可以委託台灣合法旅行社出團，並且…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261207/776x407_499150926877.jpg",
       "media_type": "news",
       "source_id": "cna-mainland-rss",
       "source_type": "rss",
@@ -34,6 +86,41 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-07T08:58:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
+    },
+    {
+      "title": "邱垂正：國人可委託合法旅行社出團赴陸| 兩岸 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XZkhhWkt3b3VmSF96eTVpUHB0UER2eGRYUXRLLVlnNmVfNFFuVUFHbjdaNGpHYy1ERTk2MGxjdXpxQkVmdll2aFJhNkhnU3FUTDVaNy1NUVpwRVZ6MVE",
+      "published_at": "2026-12-07T08:04:00Z",
+      "source": "中央社 CNA",
+      "source_url": "https://www.cna.com.tw",
+      "summary": "邱垂正：國人可委託合法旅行社出團赴陸| 兩岸 中央社 CNA",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-07T22:36:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "阿帕契模擬器維護預算超支 審計部：行文國防部查明",
+      "url": "https://www.cna.com.tw/news/aipl/202612070167.aspx",
+      "published_at": "2026-12-07T07:52:54Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者黎婧、陳俊華台北7日電）立法院外交及國防委員會日前審查國防部預算，立委質疑陸軍AH-64E阿帕契攻擊直升機模擬器相關預算原編新台幣14.8萬元，實際支付金額卻超支58…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T22:36:06Z",
       "classification_status": "依事件與公開來源規則分類"
     },
     {
@@ -43,7 +130,7 @@
       "source": "中央社",
       "source_url": "",
       "summary": "（中央社記者張淑伶北京7日電）中共中央4日召開黨外人士座談會，中共總書記習近平在會中說，明年中國經濟發展面臨的國際、國內環境仍然複雜嚴峻，穩增長、調結構、防風險、惠民生需要克服一…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
       "media_type": "news",
       "source_id": "cna-mainland-rss",
       "source_type": "rss",
@@ -51,7 +138,8 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "政院擬設外國代理人制度 朝野看法不一",
@@ -60,7 +148,7 @@
       "source": "公視新聞網",
       "source_url": "",
       "summary": "國民黨金門縣長當選人陳玉珍在當選後隨即到北京會見中國國台辦主任宋濤，引發討論。陸委會主委邱垂正表示，希望加速《兩岸條例》修法，讓現任立委能比照縣市首長及政務官，由內政部聯審會審查…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/304029/conversions/qzpsuqmf2NkbzVCXT2bD0sImst6uY4Rb9oIlYzTR-og_jpg.jpg",
       "media_type": "news",
       "source_id": "pts-news-rss",
       "source_type": "rss",
@@ -68,7 +156,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "陸委會促修反滲透法 呼籲陳玉珍赴中慎思 | EBC 東森新聞 - LINE TODAY",
@@ -85,7 +174,8 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "陸委會促修反滲透法 呼籲陳玉珍赴中慎思 - 東森新聞",
@@ -102,7 +192,8 @@
       "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "「銀白髮」被扯統戰！遭疑呼應中國AI片 蔣萬安：只是染個頭髮 - TVBS新聞",
@@ -119,7 +210,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "陳玉珍選後會宋濤 邱垂正籲立院速審納管立委赴中法案 - Rti 中央廣播電臺",
@@ -136,7 +228,8 @@
       "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "陸委會喊「去統戰化」審雙城論壇 蔣萬安：已送件 - 中天新聞網",
@@ -153,7 +246,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "蔣「銀白髮」呼應中國統戰？ 陸委會籲自行說明 - 壹電視",
@@ -170,15 +264,16 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
-      "title": "陳玉珍不演了？上任縣長前「赴中見國台辦」 陸委會擬出1大招反制 - 民視新聞網",
+      "title": "快新聞／陳玉珍不演了？上任縣長前「赴中見國台辦」 陸委會擬出1大招反制 - 民視新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkMGU2REpISHBHZWtpdHo2eTBXbmltM0owSjVQTVgyczJOU3JwVjBXLUd5WmRYRmZwTVk4Y1I4am9XdTg1bHBDZnVWNDBPcTNPT0o2U0U2WTNtWktod2FoNQ",
       "published_at": "2026-12-07T04:24:22Z",
       "source": "民視新聞網",
       "source_url": "https://www.ftvnews.com.tw",
-      "summary": "陳玉珍不演了？上任縣長前「赴中見國台辦」 陸委會擬出1大招反制 民視新聞網",
+      "summary": "快新聞／陳玉珍不演了？上任縣長前「赴中見國台辦」 陸委會擬出1大招反制 民視新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-political-visits",
@@ -187,15 +282,16 @@
       "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
-      "title": "蔣萬安銀白髮復刻「中國AI片」飄統戰味綠緩頰：不會因染髮造成國安疑慮- 鏡報 - mirrordaily.news",
+      "title": "蔣萬安銀白髮復刻「中國AI片」飄統戰味 綠緩頰：不會因染髮造成國安疑慮 - 鏡報",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuSHJ6MVlHMm4xMFJ3LUJ5eFp2ZWoybGZqLVVubUhIZU1wQWNYcWpGbHM5VTVJUHdRSHlmQUJ6WDVBX1o2Ym9Jd2xXRjVzUUhtWEw4",
       "published_at": "2026-12-07T04:03:00Z",
-      "source": "mirrordaily.news",
+      "source": "鏡報",
       "source_url": "https://www.mirrordaily.news",
-      "summary": "蔣萬安銀白髮復刻「中國AI片」飄統戰味綠緩頰：不會因染髮造成國安疑慮- 鏡報 mirrordaily.news",
+      "summary": "蔣萬安銀白髮復刻「中國AI片」飄統戰味 綠緩頰：不會因染髮造成國安疑慮 鏡報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -204,7 +300,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-07T22:36:07Z"
     },
     {
       "title": "蔣萬安銀白髮復刻「中國AI片」飄統戰味 綠緩頰：不會因染髮造成國安疑慮 - 鏡週刊Mirror Media",
@@ -249,10 +346,10 @@
       "summary": "針對陳玉珍赴陸陸委會促速修法進行管制 台灣中評網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "source_id": "google-news-cross-strait",
+      "source_id": "google-news-political-visits",
       "source_type": "news_search",
       "is_primary_source": false,
-      "source_category": "news",
+      "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-07T08:58:19Z",
       "classification_status": "依事件與公開來源規則分類"
@@ -281,6 +378,23 @@
       "source": "民視新聞網",
       "source_url": "https://www.ftvnews.com.tw",
       "summary": "陳玉珍選後秒赴中！揭藍白擋下「立委赴中法案」次數 綠黨團全說了 民視新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-07T08:58:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "陳玉珍就任縣長前赴中 邱垂正提三大考量：盼勿淪為配合中國對台統戰 | 太報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBULU9rejJaV1JiYzlFR1B5N0ZFX1NLTDU0RHpUekdrQXRZY1c2UVozN0lSTkh4Y0ZtdmFDLXZabkVBQ3d4c1Q5Zmt5c3F2YnM4UjBleVFB",
+      "published_at": "2026-12-07T03:28:22Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "陳玉珍就任縣長前赴中 邱垂正提三大考量：盼勿淪為配合中國對台統戰 | 太報 LINE TODAY",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-political-visits",
@@ -394,29 +508,29 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "影／陸委會籲修法立委赴中納管 邱垂正：保護立委避免赴中淪統戰工具 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44TFFNUW1XTUQ3WldnM2puSElBdXAxTDBtVWRFa2toNFczM19iR3J6MG0xWHNxaDVRRHdmUzJ5dENyYThlZEM5Z0hSYXRsNW9D0gFWQVVfeXFMTlhmYTRLODYtcTZ4Z2wxYXk2bmxnRjY2MXc2SHFFS2dKY21CSjVaSExQR0wtaDNnMnhRMExzV2V4aVplSzVmZUlBYnV6SVRnNkZhQXpKdVE",
+      "published_at": "2026-12-07T02:58:38Z",
+      "source": "UDN",
+      "source_url": "https://udn.com",
+      "summary": "影／陸委會籲修法立委赴中納管 邱垂正：保護立委避免赴中淪統戰工具 UDN",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T22:36:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "陳玉珍赴陸惹議…邱垂正籲儘速修法立委赴陸擬比照縣市長審查| 2026九合一選舉 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ocFpiM1dUbDV5a3dIX3E1T05hVmFtUnp0SmJTUHJkbi0xanhLUFFBalNCeUxvZzRMZjdWSUhreEpXdFlHeXdBcVdWYmlzREN2bktiY3ln",
       "published_at": "2026-12-07T02:48:27Z",
       "source": "UDN",
       "source_url": "https://udn.com",
       "summary": "陳玉珍赴陸惹議…邱垂正籲儘速修法立委赴陸擬比照縣市長審查| 2026九合一選舉 UDN",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-07T08:58:19Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍就任縣長前赴中邱垂正提三大考量：盼勿淪為配合中國對台統戰| 太報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBULU9rejJaV1JiYzlFR1B5N0ZFX1NLTDU0RHpUekdrQXRZY1c2UVozN0lSTkh4Y0ZtdmFDLXZabkVBQ3d4c1Q5Zmt5c3F2YnM4UjBleVFB",
-      "published_at": "2026-12-07T02:36:15Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "陳玉珍就任縣長前赴中邱垂正提三大考量：盼勿淪為配合中國對台統戰| 太報 LINE TODAY",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-political-visits",
@@ -669,8 +783,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "談陸配亞亞案 檢察官林達：應嚴格審查",
@@ -778,7 +891,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T02:02:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -805,7 +917,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-06T10:13:23Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -866,8 +977,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-05T12:42:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
@@ -914,7 +1024,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -941,7 +1050,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T12:42:52Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -987,7 +1095,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -1014,7 +1121,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -1041,7 +1147,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T03:51:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -1068,7 +1173,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-05T20:56:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -1122,7 +1226,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-07T08:58:20Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,
@@ -3247,23 +3350,6 @@
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
     },
     {
-      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPdUZWUUh4WG55Q1VwcTI4cmdPdzV5Z1NmakM3MjMydGdwYmJrVm9OQUE0YWp2T2NNU043Z0QxOHpxdW9kbHA3TnlUSU9KZF9nT0ZRcGVGRFUyaFBBLTZMSDdtcWxIamtmeUM5Zk1FLU1OWUVkVFFleTNKZTE0MnpjYWMwdmpNNUR1dHQwQmpmbXRnNVlONm9OUjliWFdrUFNwNlN6SWVGY0R0WFNHb2xlQ1BXOWFfWF9BMTBpemhZSHJuZ2otbkhXMTMyal9SeVJfay1Hd1E5V0hqNGhyTC1LLUhyX082bG1oYkRRQmoxT3AyUHhwbjZ6MHB2eU1qdzFxYi01Y3puVzF1QVFaRk94bzBLV3FfbURNeHMzbWJIeE1uQWZybmQzWnVCamZIVG9HeW0tbzBJZnJrX0djOGJNMkhnVnE5Z1ZfWXd2YlhQd29ZNVM1NUdtd2tYbmZsWXBtNjZ2bDlLTm5hVVhodE9HRXVyejZIRk1rcldpcHQ0ZFItU1lHNHBYczJPNmhGRmFNU1dUazZJekx3eDh0ZW84ZHg0X2FmZmxvQi1WU3JPODhweklqSU1QM2x4UzBrTlFaZzFtMVQ0WWxNUk0tTXhYWHVIdjNYLS1pU2JhNl9FalRvX3QyZXA0Qml1Y3pzaEdyZGF6XzhfMHJscnVZNWloVjhkOWdiODZpZnFpS2xjOUNFUGpDc3paMw",
-      "published_at": "2026-12-03T06:10:02Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 Yahoo新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
       "title": "謝票車掃平溪雙溪貢寮 李四川：做好建設讓市民感受新北進步",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661788",
       "published_at": "2026-12-03T06:10:00Z",
@@ -3297,75 +3383,6 @@
         "一般公開交流"
       ],
       "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "車掃首站鎖定尖石五峰橫山 鄭朝方：以實事求是與施政成績回應期待",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661756",
-      "published_at": "2026-12-03T06:05:04Z",
-      "source": "自由時報",
-      "summary": "民進黨新竹縣長當選人鄭朝方今（3）日鎖定五峰鄉，作為他3天全縣大車掃的起點，向支持者與鄉親致意；雖然這次勝選狂吸逾17萬張選票，但鄭朝方表示，這次看到票數的那一刻，少了興奮卻多.…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661756_3_1.jpg",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:16Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "說到做到！賴瑞隆捐1500多萬選舉補助款做公益",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661826",
-      "published_at": "2026-12-03T06:04:55Z",
-      "source": "自由時報",
-      "summary": "高雄市長當選人賴瑞隆今（3）日宣布將把選舉補助款餘額捐作公益，用於助學獎學金、弱勢關懷及各項社會公益服務。粗估此次他可獲得約2324萬元補助款，依民進黨規定，將繳回1/3給中央.…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661826_1_1.jpg",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "last_enriched_at": "2026-12-03T08:34:17Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因"
-    },
-    {
-      "title": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxPa3ZtRURubF90M1ZGdWtOaUpkZ1BYMFMwQWlZYjI4WlpRQ3RacElJNTA5MFBrUlBPNy1rRXNUempPUTNBX1d6WFZieHFWRldWdkVqV1E3Tmw0aUd0ZG9TQkx5Wi1Hb0xxRFhTSUFFdTRrUlZ0QXRFc3NPLUFHcFBGTXlFM2JvS2NkcFJlbDNtbGw5OHZSN0JIWlJCYWdlS3YyOWdfSVRsSTFyUHZGeXIyRXhobzl5UlVEYjJ2ZlJGQlQzWThfaVJnbEliTmZjVjFsVHVrM1VrM0dzNVJvdjVWekFseVViUGdtUC03RlFuaVRmTFl3NWRFOU53UXAwZ2JjdV92am8yR1E5cVpvNHFHd21UTm54eEFqV1dHOGJteFVzRm4yR0hzWG1UaWV0RGN5TjUyVk4yOEhyT3RsdzY2NENfQUUzbFlZX1lNVEtIY0xPTEs1Wl82bEQtNm8zaENGc2N1cjY0a1ZNaHYtSENfU0JxN25JeWdvUHVWOVQ1ZDFHWFY0MEtXUzhBYjJDaldtWkJ2MHBDMDZzMVMwTHVQSTkwM3lwN2RVbV9famh4d0FtZ2xSTEZyLVlHYnMyVEZKSnExU1pKM3VfOFpFTmhBSTFENzlnSGg3RVB6dnlKRGY4a1N0QTV4M3YwNHZfRnluVWlFSWdZR2Z4TzBmcXNTbndSbk1neHFvU0VyZ2FQcnFMTUl3UWNJMXF3bDZXbTZS",
-      "published_at": "2026-12-03T06:00:02Z",
-      "source": "Yahoo股市",
-      "source_url": "https://tw.stock.yahoo.com",
-      "summary": "農業統戰！中國批准台灣釋迦果園名單、又提九二共識...農業部：對岸6次暫停進口34次突徵關稅「風險高」 Yahoo股市",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T14:59:11Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "秦慧珠兌現承諾發雞排 「中華民國派」支持者激動落淚相擁",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661777",
-      "published_at": "2026-12-03T05:57:57Z",
-      "source": "自由時報",
-      "summary": "國民黨籍台北市議員秦慧珠曾說台北市長蔣萬安連任要發雞排，雖然她此次選舉未順利連任，今（3）日仍兌現承諾在市府旁發雞排。秦慧珠哽咽表示要跟工作多年的市議會告別，更有支持者送上花束.…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661777_3_1.jpg",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
-      "last_enriched_at": "2026-12-03T15:47:07Z"
-    },
-    {
-      "title": "黃仁勳赴中帶私人手機！法務長不知中共國安部 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ueVhrOF9mTDNXWEZ4blVSTXZVME5uU3M1bnh0NlFaQnVQVWNhcm53eUd5Ujd5RlNyZEx3MDZZaDVieTUtNVFlX2t4WXVYSTJ3RHhFV1VFWkVkWVBuaTNkQUU4UC0",
-      "published_at": "2026-12-03T05:56:21Z",
-      "source": "新唐人亞太電視台",
-      "summary": "黃仁勳赴中帶私人手機！法務長不知中共國安部 新唐人亞太電視台",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "category": "待分類公開報導",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "classification_status": "未通過現行專題收錄條件；不作政治或國安歸因",
-      "last_enriched_at": "2026-12-03T15:47:07Z"
     }
   ]
 }
