@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-08T07:52:15Z",
+  "updated_at": "2026-12-08T19:49:47Z",
   "data": [
     {
       "title": "國軍擬擴大教召規模 查詢系統延至9日開放",
@@ -9,7 +9,7 @@
       "source": "公視新聞網",
       "source_url": "",
       "summary": "陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擬擴大教召人數及梯次，傳出規畫明（2027…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/304153/conversions/iXpcK5vjhkXmNgtC8mNp2jSxjrPPNvzDHV3N7OmQ-og_jpg.jpg",
       "media_type": "news",
       "source_id": "pts-news-rss",
       "source_type": "rss",
@@ -26,7 +26,8 @@
       "activity_areas": [
         "無人機"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-08T19:49:48Z"
     },
     {
       "title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
@@ -440,6 +441,32 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "last_enriched_at": "2026-12-06T10:13:24Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84aTUwSGU5cDVXR3RYUjVaNG5qNmFKTDJOQTRfam0xMGE4aUllSjR3bkJUdU1UcnVJRkxmUm1HQkpmT2xrcHdSR1RPbWNQUHFZN2VvYU9rOXhvX2FFbkQtQ2xseWVGY1NycTQwZXplUS0",
+      "published_at": "2026-12-04T16:25:48Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-08T19:49:47Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",

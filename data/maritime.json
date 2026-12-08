@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-08T07:52:15Z",
+  "updated_at": "2026-12-08T19:49:47Z",
   "data": [
     {
       "id": "evt_7048ff936c1c3f00",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-08T07:52:15Z",
-      "last_updated_at": "2026-12-08T07:52:27Z",
+      "last_updated_at": "2026-12-08T19:49:58Z",
       "corrections": []
     },
     {
@@ -51,7 +51,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T22:36:06Z",
-      "last_updated_at": "2026-12-08T07:52:27Z",
+      "last_updated_at": "2026-12-08T19:49:58Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_a6938de8606723c1",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界台南艦嚴正反制統戰廣播- 社會新聞 - PChome Online 新聞",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T12:14:56Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界台南艦嚴正反制統戰廣播- 社會新聞 PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmRhTEV4UGJIb3hOME40WllmNjBmcWs4Q3lldC00bDgyWDhkblVvbTc3RWI5SkQ5cUhDQVZNbFJrZlVhSDRDVTkzMFo2cXk5bjlpNjhtbWsxbHFmWE4ySVdDc3RXa1E5a0pHUXlScXFTOVZSQUxNUml3VXVWM2pVbUNYTmJRS3cxTkE",
+          "published_at": "2026-12-07T12:14:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T19:49:47Z",
+      "last_updated_at": "2026-12-08T19:49:58Z",
       "corrections": []
     },
     {
@@ -99,7 +125,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-08T07:52:27Z",
+      "last_updated_at": "2026-12-08T19:49:58Z",
       "corrections": [],
       "judicial_history": []
     }
