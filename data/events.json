@@ -1,7 +1,422 @@
 {
   "status": "success",
-  "updated_at": "2026-12-07T22:36:06Z",
+  "updated_at": "2026-12-08T07:52:15Z",
   "data": [
+    {
+      "id": "evt_205f5913a33ede79",
+      "case_id": null,
+      "title": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T07:13:00Z",
+      "summary": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXJiQ0ZwTG1TTk4wcVVXUTdnd0RqczRtbVRJbUpLS1J3QkxTbE1rYTh5QlJNMEhwUXgyUS1kSWxtcnFlYjQ4T3dNY0lqVlprSnBObWk5LUI1QlktZC1HMDZUcWxibHRTNkcxUTNuNlljcWVldi11Yk96dTB6alFRUVhwTElFZw",
+          "published_at": "2026-12-08T07:13:00Z"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OTTh1c3E2eXpSaFFlU1ZyQmRKRERPTmxNSzZtY1FmX2NhRG84N1VuQ1hsOF9sTkZzMURCVzBVbkluMjNkZDlJSW5PX1JaZkJPdFdpWkhFei02Rl92QjNtbXJyTEY4SHFzdmfSAW9BVV95cUxONjRRaUNLNTV1WHNNWThUME55bm5OeDlkMUtrYlBOQ3NUMUQwQ2Z1c1cxSFBWYUVyWFFMN1d0UjBXNXJpS2lkNVhpNGE3ZEU2eW53cVhKRXBac3Y1UFNYbE5tWkxGT2FqdFVMRzhzSUU",
+          "published_at": "2026-12-08T05:44:04Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c37ac95ced95286e",
+      "case_id": null,
+      "title": "劉兆玄期許台商：十五五提供轉型良機 - 中國評論新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T06:29:11Z",
+      "summary": "劉兆玄期許台商：十五五提供轉型良機 中國評論新聞",
+      "sources": [
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iUmtIY2Y4aUlxWmZwS1lsMTdKaHZYNWtWbm1NMjh5MGpoUm81MF92QWF6QzNTUUN6cUpVWjR4a0xTNkkxXzhmWXBDaDFpeE1uc05RbERnZU4wSnlrVHpLbTFWd0V5dw",
+          "published_at": "2026-12-08T06:29:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_cd7a2305e1a7a743",
+      "case_id": null,
+      "title": "國軍擬擴大教召規模 查詢系統延至9日開放",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T06:19:52Z",
+      "summary": "陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擬擴大教召人數及梯次，傳出規畫明（2027…",
+      "sources": [
+        {
+          "name": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/839092",
+          "published_at": "2026-12-08T06:19:52Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_45ee5c1764a22c89",
+      "case_id": null,
+      "title": "兩岸企業家峰會廈門開幕！劉兆玄揭台商赴陸投資僅占1.1% 籲盤活2100億美元存量 - 蕃新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:30:00Z",
+      "summary": "兩岸企業家峰會廈門開幕！劉兆玄揭台商赴陸投資僅占1.1% 籲盤活2100億美元存量 蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SNDZxdllyZ043ek9uNzNZSFZSSm9YWGpMdFp2eEJsOHZQMG1kTXh4ckVYTGJmd1Qtd0lDWEU2ZWstcGtmQlN1b1k0Q2xfYW5hUHc",
+          "published_at": "2026-12-08T04:30:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9a7551cf37417112",
+      "case_id": null,
+      "title": "兩岸企業家峰會登場 王滬寧籲台商把握「十五五」兩岸合作機遇 - UDN",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:14:12Z",
+      "summary": "兩岸企業家峰會登場 王滬寧籲台商把握「十五五」兩岸合作機遇 UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kWWd6UnJCeFZPUkxjU05qR2dCNnRILV9YLWQtbmQ1VHZrNFJFWURBVG9ZNThYNEY5X29Mb1RkbFpNMTBCNE9JSEpleWtueFl3VEpVLUN30gFWQVVfeXFMTmRZZ3pSckJ4Vk9STGNTTmpHZ0I2dEgtX1gtZC1uZDVUdms0UkVZREFUb1k1OFg0Rjlfb0xvVGRsWk0xMEI0T0lISmV5a254WXdUSlUtQ3c",
+          "published_at": "2026-12-08T04:14:12Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f49c788964bb8318",
+      "case_id": null,
+      "title": "劉兆玄提兩岸產業合作方向！喊話盤活台商投資、攜手拓展全球市場 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:09:33Z",
+      "summary": "劉兆玄提兩岸產業合作方向！喊話盤活台商投資、攜手拓展全球市場 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XQ1RxT0phVk9pRGtWdGhSLTJrakhwOTZwbzFUMFhGZWJRTHk4M1QwMEFzYkNFOU1WSV9lbTRRb3EybHhQemhreUdxSWpMVkRRVlBadnppejV5WW92a0FuUkMzSmZlTnNPOEszOG93",
+          "published_at": "2026-12-08T04:09:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2e3f22cb1a1a1816",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 - 經濟日報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T03:21:28Z",
+      "summary": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 經濟日報",
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaGRZQ2RhOGxWa1pCcVIwcHJrSDBKbDNuRTB2bXotc0gwMnBrQ1hzb1B6djR3eHpKUE5nT1NXUG9qa2ZpckQ4THNzNVU5Tk90UVZpUFFQVDl0Z9IBX0FVX3lxTFBHRDFUbldNUDBJUklhaHN3aEhoYWg0UHozTmh1d2JaREt5eHRoZHA2ZGRqQnNVZmFWVkFKU2ZiZnJFWXpPa3owaXZvbjFsOWs0QzZDd1ZIOUkxd3pPeDE0",
+          "published_at": "2026-12-08T03:21:28Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_87dcc612f6d38aa2",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T03:11:07Z",
+      "summary": "（中央社記者呂佳蓉台北8日電）國民黨立委陳玉珍當選金門縣長後，隨即前往北京會見中國大陸國台辦主任宋濤。陸委會主委邱垂正今天透露，陳玉珍赴陸前後都有致電給他，但事前未提及會與宋濤會…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612080056.aspx",
+          "published_at": "2026-12-08T03:11:07Z"
+        },
+        {
+          "name": "udn",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRWotWjR1cGxjcWY5dGJmLXJLLS1VOEFYY3ZSV2tsR2oyTEN4SlhaRVdZX2RBVXVIOEVKZ25ySTBtdmlmb085N1ZtUndtSm9n0gFWQVVfeXFMTUFNZnJIOGs0RXhtZFI4dUNwSldfcVAzZ2t0NG16YkpVdlV5UkRQLW5oZmpIc0RTMFVaWDdNNnhfTDkyc0c4SjVGNXZnVEhMVEU1Wnl5RHc",
+          "published_at": "2026-12-08T01:25:39Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTWZySDhrNEV4bWRSOHVDcEpXX3FQM2drdDRtemJKVXZVeVJEUC1uaGZqSHNEUzBVWlg3TTZ4X0w5MnNHOEo1RjV2Z1RITFRFNVp5eUR30gFWQVVfeXFMTUFNZnJIOGs0RXhtZFI4dUNwSldfcVAzZ2t0NG16YkpVdlV5UkRQLW5oZmpIc0RTMFVaWDdNNnhfTDkyc0c4SjVGNXZnVEhMVEU1Wnl5RHc",
+          "published_at": "2026-12-08T01:25:39Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ab12dd8ddbb7a53b",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸邱垂正：事前有致電未提見宋濤| 兩岸 - 中央社 CNA",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T03:11:00Z",
+      "summary": "陳玉珍選後赴陸邱垂正：事前有致電未提見宋濤| 兩岸 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YaUtLVDdJS2t0V3N0NUY0ZTlKanQ1WTdyNjBoWVBzLVA0X1VqUGNuaUlReEpNV1FDN18yVS1yX05EbFAxUHdpbnBzUHJuZDVPeG9UVGs0ZVI3QUMza3c",
+          "published_at": "2026-12-08T03:11:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_826365ade920ab93",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 - NOWnews今日新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T02:15:16Z",
+      "summary": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 NOWnews今日新聞",
+      "sources": [
+        {
+          "name": "NOWnews今日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FY0VmNnNGeGlqbGFJOTdpWXBUSGMtUnFvQzIzMFJGTThDTXJkb3pWTWR3OEtTUXhmUmxTSHRocExHcWhWX2dSRy1RS3hWaTl4QlHSAVJBVV95cUxORWNFZjZzRnhpamxhSTk3aVlwVEhjLVJxb0MyMzBSRk04Q01yZG96Vk1kdzhLU1F4ZlJsU0h0aHBMR3FoVl9nUkctUUt4Vmk5eEJR",
+          "published_at": "2026-12-08T02:15:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_81eb987254c14a26",
+      "case_id": null,
+      "title": "陳玉珍當選金門縣長後急赴中邱垂正：她說和宋濤偶遇| 政治 - Newtalk新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T01:46:19Z",
+      "summary": "陳玉珍當選金門縣長後急赴中邱垂正：她說和宋濤偶遇| 政治 Newtalk新聞",
+      "sources": [
+        {
+          "name": "Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12a3RHZHFIaERGVjl6Y0hoU0dzNXctZ1Z4VkQxcnZJSlk4R1BvRU9tLWdNUmN4bWU4LUV4cmxkM25Xakh1VHFGcVRQb3AxNHctZEJfc2J6blBGbGM",
+          "published_at": "2026-12-08T01:46:19Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2e9c03dba860d1b0",
+      "case_id": null,
+      "title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T01:27:06Z",
+      "summary": "（中央社記者游凱翔台北8日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、3艘公務船，以及1架共機侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
+          "published_at": "2026-12-06T01:22:57Z"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070021.aspx",
+          "published_at": "2026-12-07T01:18:39Z"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
+          "published_at": "2026-12-08T01:27:06Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-06T10:13:23Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_a993ad55610142c7",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 | 大陸政經 | 兩岸 - 經濟日報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T01:25:40Z",
+      "summary": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 | 大陸政經 | 兩岸 經濟日報",
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13MU9ZUy1NUXA5MEU5eWxsVHlOZ0JFbGVRUEZIRE83eExEZFFEMHlsSFhSYzdaXzFhODhNTUc4QjdjazZEU0tWTER0UXN6YUVvZFJ4NVBuZG93RnY0LWdtdHRjQlJlVGJsRllrbU1rN2I4WG9hS1htTGF2VQ",
+          "published_at": "2026-12-08T01:25:40Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_448a7b22ba6d302a",
+      "case_id": null,
+      "title": "陳玉珍選後赴中見宋濤 邱垂正：她打電話說到北京才遇到 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T00:55:00Z",
+      "summary": "陳玉珍選後赴中見宋濤 邱垂正：她打電話說到北京才遇到 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WaTV3UkZ4WWpJMnY0WkNqVl9GaXhucFdmNElXREVVcVRVeHlkdW5jQVZQdHpOVVJuSlo1Z2RtbkdGbkIzMGF0eVcxN0lGSzFIUzFlMERPaDJFRDFiMHJ6Y1RXbzZoeFlfUHfSAW9BVV95cUxOOHJXUFhEX0JZUmdUSzZpMGpyLTZ4ZkZvWlFOcGFpQ1VYZ245MkNoTGhRUVNCRVpKSERmU3QzNTI1ZDJHVFN6emZqVk9SSWZYYnVMZVJZdmJhTjJSMjRfQmYtT0V2OVFybGtEYjcxLVU",
+          "published_at": "2026-12-08T00:55:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7048ff936c1c3f00",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - 記者爆料網",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T17:00:11Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 記者爆料網",
+      "sources": [
+        {
+          "name": "記者爆料網",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeWZMYW00U1VObGl0TUNYR3JDVTU1UW5FbmlubDI5NlBmdmljTXp1bmxDdTU0Mk1jVHBmOG1HeGlpaEZ0ZTIwSFAxY21uQQ",
+          "published_at": "2026-12-07T17:00:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
     {
       "id": "evt_b63eb97dbad067a4",
       "case_id": null,
@@ -25,7 +440,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T22:36:06Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -51,7 +466,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T22:36:06Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -77,7 +492,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -103,7 +518,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -129,7 +544,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -155,7 +570,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -181,7 +596,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -212,7 +627,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -238,7 +653,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -264,7 +679,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -295,7 +710,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -321,7 +736,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -347,7 +762,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -373,7 +788,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -399,7 +814,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -425,7 +840,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -451,7 +866,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -477,7 +892,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -503,7 +918,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -602,40 +1017,9 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_67268ba43f3a16e2",
-      "case_id": null,
-      "title": "6艘共艦2艘公務船擾台 國軍嚴密監控",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-07T01:18:39Z",
-      "summary": "（中央社記者游凱翔台北7日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲6艘共艦、2艘公務船，以及2架次共機越中線侵擾北部空域，國軍運用任務機艦及岸置飛彈系…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
-          "published_at": "2026-12-06T01:22:57Z"
-        },
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612070021.aspx",
-          "published_at": "2026-12-07T01:18:39Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-06T10:13:23Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
-      "corrections": []
     },
     {
       "id": "evt_957912141a3157e3",
@@ -665,7 +1049,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T18:44:26Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -691,7 +1075,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T10:13:23Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -717,7 +1101,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-06T10:13:23Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -748,7 +1132,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T12:42:52Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -774,7 +1158,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T12:42:52Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -805,7 +1189,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -831,7 +1215,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T22:44:08Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -857,7 +1241,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T08:58:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -883,7 +1267,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -909,7 +1293,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T20:56:19Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -935,7 +1319,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -961,7 +1345,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -987,7 +1371,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1013,7 +1397,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1039,7 +1423,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1065,7 +1449,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1091,7 +1475,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1117,7 +1501,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:56:37Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1143,7 +1527,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:56:37Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1169,7 +1553,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1200,7 +1584,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1226,7 +1610,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1298,7 +1682,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1323,7 +1707,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1348,7 +1732,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1375,7 +1759,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T02:56:47Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1401,7 +1785,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -1512,7 +1896,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -2832,7 +3216,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -2864,7 +3248,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -2897,7 +3281,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -2929,7 +3313,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     }
   ]

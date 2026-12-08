@@ -1,7 +1,61 @@
 {
   "status": "success",
-  "updated_at": "2026-12-07T22:36:06Z",
+  "updated_at": "2026-12-08T07:52:15Z",
   "data": [
+    {
+      "title": "國軍擬擴大教召規模 查詢系統延至9日開放",
+      "url": "https://news.pts.org.tw/article/839092",
+      "published_at": "2026-12-08T06:19:52Z",
+      "source": "公視新聞網",
+      "source_url": "",
+      "summary": "陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擬擴大教召人數及梯次，傳出規畫明（2027…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-08T07:52:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
+      "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
+      "published_at": "2026-12-08T01:27:06Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北8日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、3艘公務船，以及1架共機侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-08T07:52:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": 3
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "北部空域"
+      ],
+      "response_summary": "任務機"
+    },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQ2JQUF9uMHJpWHRjRkJKNk9WMHpLWVpyTGo5UlBVbzUtNDNfczgzR1ZMeXJiX0E1Vk9EWVZtdzJ2VWJRNk9RaXdOZ3dxR3p5YUE",

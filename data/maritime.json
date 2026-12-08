@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-07T22:36:06Z",
+  "updated_at": "2026-12-08T07:52:15Z",
   "data": [
+    {
+      "id": "evt_7048ff936c1c3f00",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - 記者爆料網",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T17:00:11Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 記者爆料網",
+      "sources": [
+        {
+          "name": "記者爆料網",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeWZMYW00U1VObGl0TUNYR3JDVTU1UW5FbmlubDI5NlBmdmljTXp1bmxDdTU0Mk1jVHBmOG1HeGlpaEZ0ZTIwSFAxY21uQQ",
+          "published_at": "2026-12-07T17:00:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
+      "corrections": []
+    },
     {
       "id": "evt_9901d0026e05137f",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T22:36:06Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": []
     },
     {
@@ -73,7 +99,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     }
