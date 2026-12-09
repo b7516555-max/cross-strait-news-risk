@@ -1,7 +1,57 @@
 {
   "status": "success",
-  "updated_at": "2026-12-09T04:22:38Z",
+  "updated_at": "2026-12-09T18:07:07Z",
   "data": [
+    {
+      "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RXzlLMl81VFdsSlhhZm41cVJJVXMzWWlqblVPcG5fSXBIWFY4NFBMem1NdU84dUo5SzZKbk1LdTNTakNpZ2xiUWtMeFFKb0xMT3lnajZiYmpMWndfSXBKSG9DWlVSOUVrZkc1dkhR",
+      "published_at": "2026-12-09T04:50:44Z",
+      "source": "中時新聞網",
+      "source_url": "https://www.chinatimes.com",
+      "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 中時新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-09T18:07:07Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "contact_types": [
+        "一般公開交流"
+      ]
+    },
+    {
+      "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大- 兩岸 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQ1RWT3lEaWl6ckl3cVNjVXlpR1gzVEx0WmJZZVFBZ01US2pOT190Qk0tWUNnUVh4UGFnczBrakhDNmNLQ0R4cEZkbmVkMDZVcEJjbU9CSkRKdGpyckh3",
+      "published_at": "2026-12-09T04:50:00Z",
+      "source": "工商時報",
+      "source_url": "https://www.ctee.com.tw",
+      "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大- 兩岸 工商時報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-09T18:07:07Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "party_tags": [
+        "中國國民黨"
+      ],
+      "party_tag": "#中國國民黨",
+      "itinerary_tag": "#交流行程",
+      "contact_types": [
+        "一般公開交流"
+      ]
+    },
     {
       "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
       "url": "https://news.pts.org.tw/article/838526",

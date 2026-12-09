@@ -4,15 +4,28 @@
     "end": "2026-12-09"
   },
   "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
-  "event_count": 5,
+  "event_count": 18,
   "category_counts": {
-    "兩岸交流": 3,
-    "經濟措施": 2
+    "兩岸交流": 12,
+    "經濟措施": 6
   },
   "event_ids": [
+    "evt_c116bc6d33efbf71",
+    "evt_c58acd27efe8a0dd",
+    "evt_82a1cf2e254c1df4",
+    "evt_f34c8a53e415264e",
+    "evt_772f73b391a63ed3",
+    "evt_07cdf9c289280fb8",
+    "evt_ea0f8f5216422f78",
+    "evt_ef05ec6e7a3a7c6a",
+    "evt_73d8cb639b6cd833",
+    "evt_dea4b16ead7cefab",
+    "evt_c784c224242825b9",
+    "evt_4e19060c4120d684",
+    "evt_479bcc2d6269d0d6",
     "evt_f10777224404e139",
-    "evt_ec1d523f5199e462",
-    "evt_eabd1f16544a4332",
+    "evt_b1ef5c6e8cb04b30",
+    "evt_9762b3191c6cec3c",
     "evt_ded3c1bf333f7d67",
     "evt_f9c8f471595e21fc"
   ]

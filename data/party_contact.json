@@ -1,11 +1,22 @@
 {
   "status": "success",
-  "updated_at": "2026-12-09T04:22:38Z",
+  "updated_at": "2026-12-09T18:07:07Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 32,
+      "count": 33,
       "events": [
+        {
+          "date": "2026-12-09T04:50:44Z",
+          "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
+          "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 中時新聞網",
+          "itinerary_tag": "#交流行程",
+          "contact_types": [
+            "一般公開交流"
+          ],
+          "source": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RXzlLMl81VFdsSlhhZm41cVJJVXMzWWlqblVPcG5fSXBIWFY4NFBMem1NdU84dUo5SzZKbk1LdTNTakNpZ2xiUWtMeFFKb0xMT3lnajZiYmpMWndfSXBKSG9DWlVSOUVrZkc1dkhR"
+        },
         {
           "date": "2026-12-03T12:59:26Z",
           "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
@@ -51,17 +62,6 @@
           ],
           "source": "自由時報",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
-        },
-        {
-          "date": "2026-12-03T06:05:13Z",
-          "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
-          "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
-          "itinerary_tag": "#論壇交流",
-          "contact_types": [
-            "一般公開交流"
-          ],
-          "source": "自由時報",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784"
         }
       ]
     },

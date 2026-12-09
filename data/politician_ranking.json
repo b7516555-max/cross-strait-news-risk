@@ -1,39 +1,39 @@
 {
   "status": "success",
-  "updated_at": "2026-12-09T04:22:38Z",
+  "updated_at": "2026-12-09T18:07:07Z",
   "data": [
     {
       "name": "陳玉珍",
       "party": "中國國民黨",
       "photo_url": "",
-      "contact_count": 31,
+      "contact_count": 33,
       "recent_contacts": [
+        {
+          "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
+          "date": "2026-12-09T04:50:44Z",
+          "itinerary_tag": "#交流行程",
+          "source": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RXzlLMl81VFdsSlhhZm41cVJJVXMzWWlqblVPcG5fSXBIWFY4NFBMem1NdU84dUo5SzZKbk1LdTNTakNpZ2xiUWtMeFFKb0xMT3lnajZiYmpMWndfSXBKSG9DWlVSOUVrZkc1dkhR"
+        },
+        {
+          "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大- 兩岸 - 工商時報",
+          "date": "2026-12-09T04:50:00Z",
+          "itinerary_tag": "#交流行程",
+          "source": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQ1RWT3lEaWl6ckl3cVNjVXlpR1gzVEx0WmJZZVFBZ01US2pOT190Qk0tWUNnUVh4UGFnczBrakhDNmNLQ0R4cEZkbmVkMDZVcEJjbU9CSkRKdGpyckh3"
+        },
         {
           "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
           "date": "2026-12-03T12:59:26Z",
           "itinerary_tag": "#官方會見",
           "source": "公視新聞網",
           "url": "https://news.pts.org.tw/article/838526"
-        },
-        {
-          "title": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 - Newtalk新聞",
-          "date": "2026-12-03T10:15:17Z",
-          "itinerary_tag": "#交流行程",
-          "source": "Newtalk新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NmJFbmtscXpDbVFRYTFKQWNVY0dGT2E5cGh0NDBMN2ZhMnYzd0hkdXQtenBHOVU5b2thelNZdE5xOFBHYWVNQmVmQjVQanltRV9vWGJUcklDdlE"
-        },
-        {
-          "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
-          "date": "2026-12-03T07:19:35Z",
-          "itinerary_tag": "#交流行程",
-          "source": "中國評論新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk"
         }
       ],
       "risk_index": 100,
       "risk_level": "高",
       "index_basis": [
-        "接觸次數：31 則 × 10 分（上限 50，得 50 分）",
+        "接觸次數：33 則 × 10 分（上限 50，得 50 分）",
         "國台辦／官方層級會見：是，+20 分",
         "具公職或政黨高層身分：是，+30 分"
       ],
