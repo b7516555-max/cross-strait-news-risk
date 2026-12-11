@@ -1,8 +1,34 @@
 {
   "status": "success",
-  "updated_at": "2026-12-10T07:34:31Z",
+  "updated_at": "2026-12-11T00:36:50Z",
   "unit": "公開活動/事件；不建立民間個人名單",
   "data": [
+    {
+      "id": "exchange_bfebfa16163b51",
+      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
+      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 風傳媒",
+      "person": "賴清德",
+      "activity_type": "#論壇交流",
+      "contact_object": "雙城論壇",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
+          "published_at": "2026-12-10T11:37:00Z"
+        }
+      ],
+      "related_reports": [
+        {
+          "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
+          "published_at": "2026-12-10T11:37:00Z"
+        }
+      ],
+      "published_at": "2026-12-10T11:37:00Z",
+      "category": "公開交流活動",
+      "event_date": null,
+      "attribution_status": "不適用；不由交流行為推定風險",
+      "evidence_level": "C"
+    },
     {
       "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
       "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
@@ -56,6 +82,26 @@
         }
       ],
       "related_reports": [
+        {
+          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
+          "published_at": "2026-12-03T12:59:26Z"
+        },
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - Yahoo新聞",
+          "published_at": "2026-12-01T10:25:07Z"
+        },
+        {
+          "title": "金門縣長當選人陳玉珍當選後赴陸會見宋濤 陸委會邱垂正盼注意社會觀感 - 蕃新聞",
+          "published_at": "2026-12-01T10:15:10Z"
+        },
+        {
+          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
+          "published_at": "2026-12-01T09:22:16Z"
+        },
         {
           "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
           "published_at": "2026-12-03T12:59:26Z"
@@ -714,6 +760,10 @@
         }
       ],
       "related_reports": [
+        {
+          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
         {
           "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！ - 自由時報",
           "published_at": "2026-12-03T06:18:19Z"

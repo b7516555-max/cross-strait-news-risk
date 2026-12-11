@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-10T07:34:18Z",
+  "updated_at": "2026-12-11T00:36:39Z",
   "data": [
     {
       "party": "中國國民黨",
@@ -67,8 +67,19 @@
     },
     {
       "party": "民主進步黨",
-      "count": 5,
+      "count": 6,
       "events": [
+        {
+          "date": "2026-12-10T11:37:00Z",
+          "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
+          "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 風傳媒",
+          "itinerary_tag": "#論壇交流",
+          "contact_types": [
+            "一般公開交流"
+          ],
+          "source": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw"
+        },
         {
           "date": "2026-12-03T06:05:13Z",
           "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
@@ -114,18 +125,6 @@
           ],
           "source": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPN3drdjJpQ1RVSm9KbmhFVEh5V01rT2F1ZUVBbExzUnVvTFQzZy11cHlOS0V6blgybU9semN0WVhGRm54MXE1d1NETFJKdVVJenk1VTlQb0w4MHpuWDRhRTFsaTFPcFRWWkZtVFdUWF9tRDRIN1VKVjE5ckI5ODY0X0pMUFpOTUhJSjZVRmJEV1lqdXhhWDBBeGVKbG90Q29OQ2dLSEFuRkVWVTJRRElSNTA2RUJwLTZwYV8tdVdqT1FjUTZjbmhsTnJZS0JZdzdIMDdnaXBGV3pqRkFwWUxqSFZnRmNEa3JHUWhaNnIyV0l0WjF5ZC1CLW9CcF8xMjc0VnAwQzBnZi1jUW1FTzh1cFk0R3I5dEUzc28tZnozLW4xamF1WWhYWHlNSU4xekNKdWlVMkJlRm9fSE5PaGtyVUVRc3NqOUhpMmMtZ1FSTGcxMHlaTUJBd3FTejlMY0xJS1BRcHRRbzE4dnBrQjlyMGJ4OTI1WnJmd3FZV1o2dG04T3gxbWFBSjdQZDdwYWRHSXd5c1JMQ2d3SzAwMlh2cWdhZ0VJSGx0VVpnVnZkNDYwTEdMbGNEZWtuTUhPcW1lbXRKYUNyQUstakhVNzlPd2lCYlY"
-        },
-        {
-          "date": "2026-12-01T09:22:16Z",
-          "title": "藍選後赴中綠籲勿成打壓台灣幫凶 陳玉珍爭取金門民生議題",
-          "summary": "（中央社記者王揚宇、劉冠廷台北1日電）國民黨副主席張榮恭在九合一選舉結束後，率金門縣長當選人陳玉珍等人赴北京，與中國國台辦主任宋濤會面。民進黨發言人林楚茵今天說，國民黨一行人接受…",
-          "itinerary_tag": "#官方會見",
-          "contact_types": [
-            "一般公開交流",
-            "涉及公開確認統戰職能組織"
-          ],
-          "source": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612010257.aspx"
         }
       ]
     },
