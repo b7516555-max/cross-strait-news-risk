@@ -1,7 +1,32 @@
 {
   "status": "success",
-  "updated_at": "2026-12-11T00:36:39Z",
+  "updated_at": "2026-12-11T15:44:58Z",
   "data": [
+    {
+      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WV9tZzQ5c1ppQ3RNYVM3c0haTHJULV93VWN4cUFnVnVVSE5fRS1abW5xVzllMnY0ejl2T2xZb2Yxbm9IdjczWGlXLUlEQktUOTREREZOQmQ",
+      "published_at": "2026-12-10T11:55:33Z",
+      "source": "CMoney",
+      "source_url": "https://www.cmoney.tw",
+      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 CMoney",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-11T15:44:58Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "party_tags": [
+        "民主進步黨"
+      ],
+      "party_tag": "#民主進步黨",
+      "itinerary_tag": "#論壇交流",
+      "contact_types": [
+        "一般公開交流"
+      ]
+    },
     {
       "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
@@ -25,7 +50,8 @@
       "itinerary_tag": "#論壇交流",
       "contact_types": [
         "一般公開交流"
-      ]
+      ],
+      "last_enriched_at": "2026-12-11T15:44:59Z"
     },
     {
       "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",

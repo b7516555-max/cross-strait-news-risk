@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-11T00:36:39Z",
+  "updated_at": "2026-12-11T15:44:58Z",
   "data": [
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnZjeV9RX3RZNFUtSWhKYTEwdHFlZFN5ZUk3S2hrSDdlY0JuR0VwRTFrbmRfeXR3aWMtTWtrTGkzMlp3NWxSQ29mVGtfQUJwUlE",
+      "published_at": "2026-12-11T01:05:15Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-11T15:44:58Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態",
       "url": "https://news.ltn.com.tw/news/def/breakingnews/5668970",
