@@ -1,7 +1,59 @@
 {
   "status": "success",
-  "updated_at": "2026-12-11T15:44:58Z",
+  "updated_at": "2026-12-12T07:52:46Z",
   "data": [
+    {
+      "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5670907",
+      "published_at": "2026-12-12T07:21:11Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "俄羅斯軍隊在入冬之際明顯加大了對烏克蘭的空中打擊力道，不僅大規模發射遠程巡弋飛彈，更派出大量高速噴射無人機進行飽和攻擊。根據烏克蘭國防部在12月10日發布的最新戰報，烏克...…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-12T07:52:46Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KbHBkQVFxaTBKRWt3TmNoVDZFZFJaanNlWENaQ19iME9oZzh2YV9ORWRCZXF3TWF5NU03X21uY3NWcW5mZW9ZbndWeXhtM1doWnc",
+      "published_at": "2026-12-12T03:13:12Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-12T07:52:46Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnZjeV9RX3RZNFUtSWhKYTEwdHFlZFN5ZUk3S2hrSDdlY0JuR0VwRTFrbmRfeXR3aWMtTWtrTGkzMlp3NWxSQ29mVGtfQUJwUlE",

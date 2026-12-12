@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-11T15:44:58Z",
+  "updated_at": "2026-12-12T07:52:46Z",
   "data": [
     {
       "id": "evt_7048ff936c1c3f00",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-08T07:52:15Z",
-      "last_updated_at": "2026-12-11T15:45:09Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
       "corrections": []
     },
     {
@@ -51,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-07T22:36:06Z",
-      "last_updated_at": "2026-12-11T15:45:09Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
       "corrections": []
     },
     {

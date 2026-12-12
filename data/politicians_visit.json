@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-11T15:44:58Z",
+  "updated_at": "2026-12-12T07:52:46Z",
   "data": [
     {
       "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 - CMoney",
@@ -62,10 +62,10 @@
       "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 中時新聞網",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "source_id": "google-news-cross-strait",
+      "source_id": "google-news-political-visits",
       "source_type": "news_search",
       "is_primary_source": false,
-      "source_category": "news",
+      "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-09T18:07:07Z",
       "classification_status": "依事件與公開來源規則分類",
