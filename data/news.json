@@ -1,7 +1,101 @@
 {
   "status": "success",
-  "updated_at": "2026-12-12T23:27:06Z",
+  "updated_at": "2026-12-13T10:10:19Z",
   "data": [
+    {
+      "title": "「貸款免還」誘赴中辦證藏3大風險！民進黨示警：別為眼前利益交出自由 - 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xVE9lNkRLbDljeEhzaTVLSEY4LXJuSnc3c3dhUGpraVNLQUdRajdOR0pwQlo3b1FtQ3VsVnl6Zk5zSHZ2NXZyaWVTeHEzWnN0MWgzSzZVajVCemxnUEpMRA",
+      "published_at": "2026-12-13T05:19:05Z",
+      "source": "民視新聞網",
+      "source_url": "https://www.ftvnews.com.tw",
+      "summary": "「貸款免還」誘赴中辦證藏3大風險！民進黨示警：別為眼前利益交出自由 民視新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "民進黨示警中國身分證3風險 勿為眼前優惠犧牲安全自由",
+      "url": "https://www.cna.com.tw/news/aipl/202612130066.aspx",
+      "published_at": "2026-12-13T04:16:36Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者楊堯茹台北13日電）中國以「銀行貸款免償還」吸引台灣人赴中辦身分證，疑涉「騙貸」。民進黨中國部今天示警3項風險，以典型詐騙話術誘人入局，以債務與身分把柄逼迫配合滲透…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "揭代辦中國身分證三大風險！民進黨：勿貪圖眼前利益 落入統戰滲透陷阱 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLTFNxXzlGSjg0LWtMeG03aHJ5RjI0TGE3dDhzT0djLTZ3cU9ocVdEdGp1UXpHLWNzbF9LcldraXNmMXFycm1XRNIBTEFVX3lxTFBZVlF4TXlMaGJ1RFp2N3Y0TDdjT0E0SjgzTVo0N3VPWkNmanl1b1ZlNlNaVTBrRld1dFBPQzNjZ3F6VUxJelIydG5fMmM",
+      "published_at": "2026-12-13T01:33:00Z",
+      "source": "三立新聞",
+      "source_url": "https://www.setn.com",
+      "summary": "揭代辦中國身分證三大風險！民進黨：勿貪圖眼前利益 落入統戰滲透陷阱 三立新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zZERaeVpLSzVhODNMZVE3TVRuT2dEQnNsWVJ5akVHNHBSOUpfNzc2YmJQczB1WnE5NGFEMnVjTWQ2WGpDelF4OTlFSEhxdVRHM3c",
+      "published_at": "2026-12-13T01:16:43Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "【兩岸論壇】影視包裝統戰 慎防「中」認知作戰陷阱 - 青年日報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZUTVZTkdObEQwSXVJVnBkTzlzd3FLTno5UmdqdzhTZ3RuaUZYNTUtMHlVMy1oX0VPeWh6Z0JNTDdaQ085NldWbllhMEFSUlBTTHF6QVFWckRsR2hnSVBPaXJKbmY3SWtXdENRZUZn",
+      "published_at": "2026-12-12T21:59:27Z",
+      "source": "青年日報",
+      "source_url": "https://www.ydn.com.tw",
+      "summary": "【兩岸論壇】影視包裝統戰 慎防「中」認知作戰陷阱 青年日報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "痛批鄭麗文幹嘛說習近平的手很柔軟 林郁方：不想說妳三八",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671216",
@@ -9,7 +103,7 @@
       "source": "自由時報",
       "source_url": "",
       "summary": "國民黨2026敗選，黨主席鄭麗文堅決不下台。前立委林郁方諷刺，鄭麗文打敗仗假裝自己打了勝仗嗎？他也批評鄭在兩岸政策做過頭跟台灣許多民意是違背的。林更痛斥，鄭麗文幹嘛去講中共中央.…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/5671216_1_1.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -17,7 +111,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "國防部：教召選員非隨機抽籤 依各部隊任務需求辦理",
@@ -26,7 +121,7 @@
       "source": "公視新聞網",
       "source_url": "",
       "summary": "明（2027）年開始，後備軍人教育召集制度，將調整成連續4年、每年召訓1次，每次14天。國防部表示，新制是為了因應敵情威脅和強化戰力，依實戰化演訓經驗，逐年檢討精進。面對外界質疑…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/304726/conversions/Fav71h0fZByG916fpeTpuXB6UpFSqkFxhChMbwOe-og_jpg.jpg",
       "media_type": "news",
       "source_id": "pts-news-rss",
       "source_type": "rss",
@@ -34,7 +129,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "自由開講》選後北京喊融合 地方選舉成統戰觀察 - 自由評論網",
@@ -51,7 +147,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "攻頂也統戰？內政部硬推「登頂」惹議！黃揚明酸：這句型根本源自中國 - 中天新聞網",
@@ -68,7 +165,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
@@ -112,8 +210,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T07:52:46Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T23:27:07Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -194,7 +291,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T23:27:07Z"
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "川習4會前 中美舉行國防部工作會晤",
@@ -232,6 +329,23 @@
       "last_enriched_at": "2026-12-12T07:52:47Z"
     },
     {
+      "title": "藝人赴中參與統戰會議 立委擬修法撤銷國籍 - 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QTkJER3VxZUQ2azlOVmV4dXdyM0trb0dUZ3B5VmlUamNaUnhUZDF3YjMyNE9qWDFxQ1I2OThfeGpKRHplQW5RM3l3TGktQVdmUVJaRndXU2ZQQzhRd0VMLWxB0gFnQVVfeXFMUDVnSUhUQmNCdTlFTzF6YlRMckJCSG9fSGtYS0ZBeG9DRlBQMWhoYVdmdWNLZUhOWnNKZW5oci1PNnFfbWlmVTdUbVVrQi1jUUgzS2RGUzBmWElLaGtSYlJRNmtRQVFRcw",
+      "published_at": "2026-12-11T13:01:00Z",
+      "source": "大紀元",
+      "source_url": "https://www.epochtimes.com",
+      "summary": "藝人赴中參與統戰會議 立委擬修法撤銷國籍 大紀元",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "台港交流 策進會：2027年力促經貿、觀光交流互訪",
       "url": "https://www.cna.com.tw/news/acn/202612110273.aspx",
       "published_at": "2026-12-11T12:59:49Z",
@@ -264,7 +378,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T23:27:07Z"
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "明道、吳克群出席中國文聯大會 立委邱議瑩籲修法撤銷國籍",
@@ -317,7 +431,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T23:27:07Z"
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "綠委出手了！台藝人出席文聯掀統戰爭議 將提修法納「這機制」嚴懲 - 民視新聞網",
@@ -335,7 +449,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T07:52:47Z"
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "綠委出手了！台藝人出席文聯掀統戰爭議 將提修法納「這機制」嚴懲 - Yahoo新聞",
@@ -352,7 +466,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "海基會人員赴陸屢遭拒 羅文嘉籲對等交流",
@@ -390,6 +505,23 @@
       "last_enriched_at": "2026-12-12T07:52:48Z"
     },
     {
+      "title": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54Z09VSWF5bmp1WTlGUy1aR1dhSkdvOUZrRU01eWFCY2pYN0J2MGwzRVdhNTh6UlMzN2FGV0Y0WXdBRkRKSXItX28wNWNjWnR2dVp5Sjln",
+      "published_at": "2026-12-11T08:51:57Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "明道、吳克群出席中國文聯大會 卓榮泰：絕不樂見參加統戰場合 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOd3kxWVdsMVBBb21YOXpiVkxVNWJUT196VUhXcmJXdkpBX2JXMVRKcFVtSFJYUEtwVTJwc09PdEk0MlpNSl9ZN1huT1ZYem95elQ1UFEtSmNJbUpkTWhxZW9QZVp2NEhwWlFsaWZQSm9vajdxX1RwMWJPLWZkM2k1UnROTHRkbVl0QU5zUWxRUnlLeVp6ZkVpVV9wVkF1R3dsaVN1NlRXMFliLXZoRktaSWlwSUxDUDdxRUN0RlhXMnpYa1ltV28taWluV3UwVkx1S1pfUmlJYV9ockFqYjJ3RnhTVmxYNTlncVNEUHBEWDBqWU1KNmNvU0k1MlRjeGlaUjZJdkZ3TTFMNVpRai1mWVhwMGZyR3hpaFQ5bmczclNwaUpsdWpNVXl4dmI2MGFfNnVwOVg1Q1R4MmNpbzQ5QXJLa19IYzJfU2R4anQ0QWktNVM1cDVXTmdhZnFNYU1UMUNLYTByY2ZTUnN2UThfRzdsRFNyWGZZX3U2elNOVUFUMGpnTGdrSW1EanBnTGs",
       "published_at": "2026-12-11T07:59:09Z",
@@ -405,7 +537,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T23:27:07Z"
+      "last_enriched_at": "2026-12-13T10:10:19Z"
+    },
+    {
+      "title": "陸委會擬開罰吳克群 沈伯洋籲國人建立風險認知：統戰手法日新月異 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2ZnRlakVWcTd5YnZUY1FmMTM1TUNqd3pWS0thZzA0U0lZOEpELUhzZzBQRVNiV0FFS0xZdUJZc1d2Mi1nMkxZellSNExFVldnN3c",
+      "published_at": "2026-12-11T07:18:00Z",
+      "source": "鏡新聞",
+      "source_url": "https://www.mnews.tw",
+      "summary": "陸委會擬開罰吳克群 沈伯洋籲國人建立風險認知：統戰手法日新月異 鏡新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "藝人赴中任代表惹議 邱議瑩提修法卓榮泰籲交流對等",
@@ -459,7 +608,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-12T23:27:08Z"
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -476,7 +625,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-13T10:10:19Z"
     },
     {
       "title": "邱議瑩喊撤吳克群國籍 卓揆盼「強化國內演藝環境」防範文化統戰 - 鏡週刊Mirror Media",
@@ -1783,6 +1933,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "「她」臥底2年揭中國統戰黑幕！誘台人辦身分證 八炯紀錄片竟離奇「被消失」 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPaDFPV3I5RTFDTENCMGdvMk5hOW9RV0VCSzRlSGhDWU9ZVzUzbUZSUjRwX1FDWjJhdkZKaGcwQnNpQThkNmpTV3ZZUEkxblZyMm9VT1VIaUZxamxiYVJMMWI0aEx3Zkd4X0U0UDRhaEV3MXBXMGpvNzJDZTh6VGo0LWo4bWVLVHNhX2MteU00T0UwZHF3TXZjMmYyMFZ3TEJXSWNtWkx3bTlPLUY2OHZZY3phWm5TSUxLS0MxNGlwSUNBSXNjTEdjU055cF9oMjVXWWtnZGJRMXdfLUozQVFXTEZMOGJ6MXJUNGJESTlHOE9mbUZGVWZ5YW9XbTNLbjVUMkpiaFJ4amd4MkVObFZKcUxGLVZ6dUh3V1U5VFlXUnFZTVhWNmhVZ2NiVHNVTHVVTmt0NWpqbWVxd29NQllqSlZmOHlmOHJtOTItUjFlemJqSHFLUXFNTU1VNllWVTJySS1MMDB2S3lkQ2VqZkotX2hjNmEzLXh5cHM0Q2VxamNTYjYxRWhrNE5oa3VJSXVjNHV4M3NROFo5R253eWROcmZBODZaaGhsaE5ETWd4dzBCc3p6NUE",
+      "published_at": "2026-12-09T09:39:35Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "「她」臥底2年揭中國統戰黑幕！誘台人辦身分證 八炯紀錄片竟離奇「被消失」 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fQ01mVGhpa214RWhTaEJJdE1iQUVLQlM1MGJBRnFNVE1LaktPZzhPTjRJM0hlS1locHJ1cTltV1pDSWljUXJHZUUyNHVUa1NpX2c",
       "published_at": "2026-12-09T09:20:00Z",
@@ -1797,6 +1964,23 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-09T18:07:07Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局- 生活新聞 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRW9yMEpYRGFORkY1YU1uZ05rM2hEMFczdWUwMjBMMVJzRFlsQ0hhSjZmNk4yOFpRTm52ZjEwOVl0Ynpfdmp1NTVMaFJZeVc1WUgzSXN2TlVFWkFfY2NYSVA5cWo0VHYyQTlhTFU5MGJJa2ppMjVOS1BHUlZKanhiaHJBdVlubjhE",
+      "published_at": "2026-12-09T09:20:00Z",
+      "source": "PChome Online 新聞",
+      "source_url": "https://news.pchome.com.tw",
+      "summary": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局- 生活新聞 PChome Online 新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類"
     },
     {
@@ -1882,6 +2066,23 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-12T23:27:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 - 海基會兩岸經貿網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LQk8wanF4RjFQQk5iUkxWQXJkLWphWUFZOEFEaEd2TnVkYWVGdUlRUVhXUVc2TTVKWXhnQ1Q0aERTVWdmbVhEUXdIcUtLblJxcXBDemZzeWc",
+      "published_at": "2026-12-09T08:00:00Z",
+      "source": "海基會兩岸經貿網",
+      "source_url": "https://www.seftb.org",
+      "summary": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 海基會兩岸經貿網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類"
     },
     {
@@ -2123,6 +2324,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "中共統戰新招？她揭「台人遭誘辦中國身分證」 沈伯洋發聲了 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNRkN3cC1reEU5MER1OHFCM2ljY0xrYVJ0M2RGYVVJaFhLNHZWWlhLNVh6X1R5WFVqZHdxdDZXWFBreXo2MVlPZ2hzNlB5bDE3ZzlVbGxWYWxrUWhvWWsybjk4Vm5ZYVpYYkM2NG9uVndQcFo5MzIzaFlsd0RFRDVtR05jcTFjV3VkZ09JTnJycTUxNWNhejJ4WG4zZ0pUaWp6aFFDeUtzbXU1TFFzaEQ2OGpFNUJSQ0E5N3B3WjBjS0Q3ZkFFekQ4eGhKR2hZam0yY3hmWHlOLXMzNjZ5YV83cEJmenVTZEhuQ201YlBaTVFtSnhJNE5JTVVISDhzNm1WU2JSSU9kWS1xVFJCQTQ3ZTdjN0x1UFVmOFhVMS1yWDdqaGdKWU9rbENNR2d4eFpQR243SHVXQ0xoR1l2Qkd1RzdUY1d4cUhqRFlxY3VuTFpzTjJqV2s4WXZMSUluNFZCeGQ0NzZXdnhBSTlQRVZkT0FfckQxcnc",
+      "published_at": "2026-12-09T05:18:32Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "中共統戰新招？她揭「台人遭誘辦中國身分證」 沈伯洋發聲了 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "中共統戰新招？她揭「台人遭誘辦中國身分證」 沈伯洋發聲了 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OLTBralZzYkF4cjBDY09qSFpPYXZqc3BrZGlQZEY1cHREMk9oRnQ1V3BodnJEVDVubHg0VTYzR1h4dVRwcHhBZdIBTEFVX3lxTE0waXFJOUd1ZTNrVmhFcFNTM1BQaUZ3TmtLVFd4OW1LczFlby1mTnZaVlh2azRjOFk0MHJCMlE3NVppcTBYRi1MWERyV3o",
       "published_at": "2026-12-09T05:09:00Z",
@@ -2208,6 +2426,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "兩岸企業家峰會》台商看好「十五五」商機韓螢煥：不能錯過陸內需市場- 兩岸 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16TTZ1alFPd3VjWDNMcDJKWEh2cGFJYkVmNmdyYzhCRW5sRUw5eUtPNXlWUUZBQmJQRzYwNmQzZ3RELUk2bUpIbHo3aEYxVm5qelU1bHRXVUdReGFDaWdj",
+      "published_at": "2026-12-09T04:55:00Z",
+      "source": "工商時報",
+      "source_url": "https://www.ctee.com.tw",
+      "summary": "兩岸企業家峰會》台商看好「十五五」商機韓螢煥：不能錯過陸內需市場- 兩岸 工商時報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RXzlLMl81VFdsSlhhZm41cVJJVXMzWWlqblVPcG5fSXBIWFY4NFBMem1NdU84dUo5SzZKbk1LdTNTakNpZ2xiUWtMeFFKb0xMT3lnajZiYmpMWndfSXBKSG9DWlVSOUVrZkc1dkhR",
       "published_at": "2026-12-09T04:50:44Z",
@@ -2241,10 +2476,10 @@
       "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大- 兩岸 工商時報",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
-      "source_id": "google-news-cross-strait",
+      "source_id": "google-news-political-visits",
       "source_type": "news_search",
       "is_primary_source": false,
-      "source_category": "news",
+      "source_category": "politicians",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-09T18:07:07Z",
       "classification_status": "依事件與公開來源規則分類",
@@ -3095,6 +3330,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 | 自由電子報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NVnJwbnlyTEs1UmR6azd0VW90MXJqVFlBR1BOaGdNRUdqUkNTeGdkdC1MVHlCbkxNbHlNem1QbGZkbm9wY3RocXRUUEd5b21sbU56bXRn",
+      "published_at": "2026-12-08T06:23:19Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 | 自由電子報 LINE TODAY",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "藍委提案刪陸委會預算 綠：相信民眾會有不同看法",
       "url": "https://www.cna.com.tw/news/aipl/202612080141.aspx",
       "published_at": "2026-12-08T06:20:09Z",
@@ -3308,256 +3560,6 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVFVzbUdKeW92bTNkYjFTTlVNcXdtd1Jhc2kwS2RrUU1zYWx6ZnFlUWFfUWxjbWJ3a2tTblZDVzAySVM0eG5CcnBqNmJsVmVzTnpnbTMtdXJBTXBiM25BbEIzbXlTc3dLTWgweG5YUmxTYVBiTHd2WmdfYjV6b09kSdIBX0FVX3lxTE1IbEZBblduOW81d05Nb2dhTjBhcFhWVVVyaHpyWkZIazhwX2owQkc4V1NXeDRpOHV0UDBwOURubUZCRWE3SFBCakhNc01Nc3ktLTVLZWJZZ3ZfeVVmcGdj",
-      "published_at": "2026-12-08T03:25:03Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaGRZQ2RhOGxWa1pCcVIwcHJrSDBKbDNuRTB2bXotc0gwMnBrQ1hzb1B6djR3eHpKUE5nT1NXUG9qa2ZpckQ4THNzNVU5Tk90UVZpUFFQVDl0Z9IBX0FVX3lxTFBHRDFUbldNUDBJUklhaHN3aEhoYWg0UHozTmh1d2JaREt5eHRoZHA2ZGRqQnNVZmFWVkFKU2ZiZnJFWXpPa3owaXZvbjFsOWs0QzZDd1ZIOUkxd3pPeDE0",
-      "published_at": "2026-12-08T03:21:28Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1STGd6QVFKcDdyZlJrT2UyS3pTc3RDamVwdG1xbjkzUlNfYU1EZE83eXhnS3l5bjZuQ184anNYU0dMaU1ENTFsUmh1OHMyeEF5b2NJTFZPMkx2QTEyY2hDTWdVZE5jcERVRm9HUnlxa3RmS1hUMjZGZVBjMNIBX0FVX3lxTE1IbEZBblduOW81d05Nb2dhTjBhcFhWVVVyaHpyWkZIazhwX2owQkc4V1NXeDRpOHV0UDBwOURubUZCRWE3SFBCakhNc01Nc3ktLTVLZWJZZ3ZfeVVmcGdj",
-      "published_at": "2026-12-08T03:21:28Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-09T04:22:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm90aTdib1JQUTZkamlSSXQxUVVUQUx2cUlqLUFOZlVxdDlvWHpPemRSYTJLaWRiX0xlTVNSMEp0UnJSdXpqYXZ1U3Z4bnBQQnJsQ3MyaDVsMC0wcDFhOXdTZ3lFd01Xd2M3dGszU05FUkJ0eG1hU1k0TkwyREVlM9IBX0FVX3lxTFBHRDFUbldNUDBJUklhaHN3aEhoYWg0UHozTmh1d2JaREt5eHRoZHA2ZGRqQnNVZmFWVkFKU2ZiZnJFWXpPa3owaXZvbjFsOWs0QzZDd1ZIOUkxd3pPeDE0",
-      "published_at": "2026-12-08T03:21:28Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤",
-      "url": "https://www.cna.com.tw/news/acn/202612080056.aspx",
-      "published_at": "2026-12-08T03:11:07Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北8日電）國民黨立委陳玉珍當選金門縣長後，隨即前往北京會見中國大陸國台辦主任宋濤。陸委會主委邱垂正今天透露，陳玉珍赴陸前後都有致電給他，但事前未提及會與宋濤會…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261208/1023x767_551051124603.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-08T19:49:49Z"
-    },
-    {
-      "title": "陳玉珍選後赴陸邱垂正：事前有致電未提見宋濤| 兩岸 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YaUtLVDdJS2t0V3N0NUY0ZTlKanQ1WTdyNjBoWVBzLVA0X1VqUGNuaUlReEpNV1FDN18yVS1yX05EbFAxUHdpbnBzUHJuZDVPeG9UVGs0ZVI3QUMza3c",
-      "published_at": "2026-12-08T03:11:00Z",
-      "source": "中央社 CNA",
-      "source_url": "https://www.cna.com.tw",
-      "summary": "陳玉珍選後赴陸邱垂正：事前有致電未提見宋濤| 兩岸 中央社 CNA",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FY0VmNnNGeGlqbGFJOTdpWXBUSGMtUnFvQzIzMFJGTThDTXJkb3pWTWR3OEtTUXhmUmxTSHRocExHcWhWX2dSRy1RS3hWaTl4QlHSAVJBVV95cUxORWNFZjZzRnhpamxhSTk3aVlwVEhjLVJxb0MyMzBSRk04Q01yZG96Vk1kdzhLU1F4ZlJsU0h0aHBMR3FoVl9nUkctUUt4Vmk5eEJR",
-      "published_at": "2026-12-08T02:15:16Z",
-      "source": "NOWnews今日新聞",
-      "source_url": "https://www.nownews.com",
-      "summary": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 NOWnews今日新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LTmRVR3RHVkVINy12TFowTVhiR0d2YzVMVzktSzBaZlp3YXN5RG1sOGotSlpIZ3ZIRTAyTG1iMXAwMEFNUFQ5V2dpUEjSAVJBVV95cUxORWNFZjZzRnhpamxhSTk3aVlwVEhjLVJxb0MyMzBSRk04Q01yZG96Vk1kdzhLU1F4ZlJsU0h0aHBMR3FoVl9nUkctUUt4Vmk5eEJR",
-      "published_at": "2026-12-08T02:15:16Z",
-      "source": "NOWnews今日新聞",
-      "source_url": "https://www.nownews.com",
-      "summary": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 NOWnews今日新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍當選金門縣長後急赴中邱垂正：她說和宋濤偶遇| 政治 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12a3RHZHFIaERGVjl6Y0hoU0dzNXctZ1Z4VkQxcnZJSlk4R1BvRU9tLWdNUmN4bWU4LUV4cmxkM25Xakh1VHFGcVRQb3AxNHctZEJfc2J6blBGbGM",
-      "published_at": "2026-12-08T01:46:19Z",
-      "source": "Newtalk新聞",
-      "source_url": "https://newtalk.tw",
-      "summary": "陳玉珍當選金門縣長後急赴中邱垂正：她說和宋濤偶遇| 政治 Newtalk新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
-      "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
-      "published_at": "2026-12-08T01:27:06Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者游凱翔台北8日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、3艘公務船，以及1架共機侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "cna-politics-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": 3
-      },
-      "activity_areas": [
-        "共機",
-        "共艦",
-        "北部空域"
-      ],
-      "response_summary": "任務機"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 | 大陸政經 | 兩岸 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13MU9ZUy1NUXA5MEU5eWxsVHlOZ0JFbGVRUEZIRE83eExEZFFEMHlsSFhSYzdaXzFhODhNTUc4QjdjazZEU0tWTER0UXN6YUVvZFJ4NVBuZG93RnY0LWdtdHRjQlJlVGJsRllrbU1rN2I4WG9hS1htTGF2VQ",
-      "published_at": "2026-12-08T01:25:40Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 | 大陸政經 | 兩岸 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95MkZQbjZKN18xbFREZ3h2LV9MMW9fNWt6OVVmOVpkcV9SU1FTMkFCa0E4c1kwSW16Mmpmekw3cG4yQk54bS1yRG45bXZsNzhpSnQteW11enR0U0tpYmJYWmZOdmxEc3hxTXdnWHFTVXZIVkpoTlY40gFfQVVfeXFMT3Y5Q25WZWNHQVlwb3BxODZjZ18tNVNwaWw2ZmlBWHRBdC14MHNNVXZKN2lEamUxcGRlb29ldkNNZXlTU1ZOYVVUMG9nb3FJNU5Nbmx2VkZiRW5FLVFaNUU",
-      "published_at": "2026-12-08T01:25:40Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T19:49:47Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRWotWjR1cGxjcWY5dGJmLXJLLS1VOEFYY3ZSV2tsR2oyTEN4SlhaRVdZX2RBVXVIOEVKZ25ySTBtdmlmb085N1ZtUndtSm9n0gFWQVVfeXFMTUFNZnJIOGs0RXhtZFI4dUNwSldfcVAzZ2t0NG16YkpVdlV5UkRQLW5oZmpIc0RTMFVaWDdNNnhfTDkyc0c4SjVGNXZnVEhMVEU1Wnl5RHc",
-      "published_at": "2026-12-08T01:25:39Z",
-      "source": "UDN",
-      "source_url": "https://udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 UDN",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTWZySDhrNEV4bWRSOHVDcEpXX3FQM2drdDRtemJKVXZVeVJEUC1uaGZqSHNEUzBVWlg3TTZ4X0w5MnNHOEo1RjV2Z1RITFRFNVp5eUR30gFWQVVfeXFMTUFNZnJIOGs0RXhtZFI4dUNwSldfcVAzZ2t0NG16YkpVdlV5UkRQLW5oZmpIc0RTMFVaWDdNNnhfTDkyc0c4SjVGNXZnVEhMVEU1Wnl5RHc",
-      "published_at": "2026-12-08T01:25:39Z",
-      "source": "UDN",
-      "source_url": "https://udn.com",
-      "summary": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 UDN",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
