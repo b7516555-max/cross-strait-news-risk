@@ -52,13 +52,13 @@ test('Service Worker controls the site and caches the offline shell', async ({ p
   const state = await page.evaluate(async () => {
     const registration = await navigator.serviceWorker.getRegistration('./');
     const names = await caches.keys();
-    const cache = await caches.open('tw-resilience-v2.0-rc5');
+    const cache = await caches.open('tw-resilience-v2.0-rc7');
     const urls = (await cache.keys()).map(request => new URL(request.url).pathname);
     return { scope: registration && registration.scope, active: !!(registration && registration.active), names, urls };
   });
   expect(state.scope).toContain(new URL('.', page.url()).pathname);
   expect(state.active).toBe(true);
-  expect(state.names).toContain('tw-resilience-v2.0-rc5');
+  expect(state.names).toContain('tw-resilience-v2.0-rc7');
   for (const suffix of ['/preparedness.html', '/literacy.html', '/app.js', '/data/resilience.json', '/data/literacy_questions.json', '/assets/pwa-icon-192.png']) {
     expect(state.urls.some(url => url.endsWith(suffix))).toBe(true);
   }
@@ -170,7 +170,7 @@ test('New Service Worker activation clears obsolete cache versions', async ({ pa
   }), { timeout: 15000 }).toBe(true);
   await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-obsolete-phase5-test'))).toBe(false);
   await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc4'))).toBe(false);
-  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc5'))).toBe(true);
+  await expect.poll(() => page.evaluate(() => caches.has('tw-resilience-v2.0-rc7'))).toBe(true);
 });
 
 test('Education pages fit a 320px viewport', async ({ page }) => {

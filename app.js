@@ -837,6 +837,96 @@
     renderEventExplorer();
     loadEventArchive();
   }
+
+  function frontLink(item, text) {
+    var a = el("a", "", text === undefined ? item.title : text);
+    a.href = safeUrl(item.url); a.target = "_blank"; a.rel = "noopener noreferrer";
+    return a;
+  }
+  function renderFrontpage(news, plaItems, factchecks, military) {
+    var leadHost = document.getElementById("front-lead");
+    if (!leadHost) return;
+    var dateNode = document.getElementById("masthead-date");
+    if (dateNode) dateNode.textContent = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(new Date());
+    var lead = (plaItems || []).filter(function (i) { return /共機|軍機|擾台|共艦/.test(i.title); })[0] || (plaItems || [])[0] || news[0];
+    if (lead) {
+      leadHost.textContent = "";
+      var art = el("article", "front-lead");
+      var imgLink = frontLink(lead, ""); imgLink.className = "front-lead-img";
+      var img = el("img"); img.src = safeUrl(lead.thumbnail_url) || fallbackImage; img.alt = ""; img.loading = "eager";
+      img.onerror = function () { img.onerror = null; img.src = fallbackImage; };
+      imgLink.appendChild(img); imgLink.appendChild(el("span", "", "共機動態 · 國防部公告")); art.appendChild(imgLink);
+      art.appendChild(el("p", "front-kicker", "頭條 · 共機動態"));
+      var h = el("h2", "front-lead-title"); h.appendChild(frontLink(lead)); art.appendChild(h);
+      appendSummary(art, lead, "front-summary");
+      var meta = el("p", "front-meta", (lead.source || "公開來源") + " · " + fmt(lead.published_at).slice(5) + " · ");
+      meta.appendChild(frontLink(lead, "原始公告可查證 ↗")); art.appendChild(meta);
+      leadHost.appendChild(art);
+    }
+    var latest = document.getElementById("front-latest-list");
+    if (latest && news.length) {
+      latest.textContent = "";
+      var todayKey = taipeiDayKey(new Date());
+      news.slice(0, 5).forEach(function (item) {
+        var li = el("li"); var d = new Date(item.published_at);
+        var label = isNaN(d.getTime()) ? "" : (taipeiDayKey(d) === todayKey ? fmt(item.published_at).slice(11) : fmt(item.published_at, true).slice(5));
+        var time = el("time", "", label); time.dateTime = item.published_at || "";
+        li.appendChild(time); li.appendChild(frontLink(item)); latest.appendChild(li);
+      });
+    }
+    var cards = document.getElementById("front-cards");
+    if (cards) {
+      cards.textContent = "";
+      [["赴中風險", "旅遊與出差風險", "tag-red"], ["兩岸交流", "兩岸公開交流", "tag-blue"]].forEach(function (spec) {
+        var row = news.filter(function (i) { return i.category === spec[1]; })[0];
+        if (!row) return;
+        var cardEl = el("article", "front-card");
+        cardEl.appendChild(el("span", "front-tag " + spec[2], spec[0]));
+        var h3 = el("h3"); h3.appendChild(frontLink(row)); cardEl.appendChild(h3);
+        cardEl.appendChild(el("p", "front-meta", (row.source || "") + " · " + fmt(row.published_at).slice(5)));
+        cards.appendChild(cardEl);
+      });
+      var fc = (factchecks && factchecks.data || [])[0];
+      if (fc) {
+        var fItem = normalize(fc); var fCard = el("article", "front-card");
+        fCard.appendChild(el("span", "front-tag tag-green", "事實查核"));
+        var fh = el("h3"); fh.appendChild(frontLink(fItem)); fCard.appendChild(fh);
+        fCard.appendChild(el("p", "front-meta", (fItem.source || "") + " · " + fmt(fItem.published_at).slice(5)));
+        cards.appendChild(fCard);
+      }
+    }
+    var dataGrid = document.getElementById("front-data-grid");
+    if (dataGrid) {
+      var rows = ((military && military.data) || []).slice().sort(function (a, b) { return String(b.period_end || "").localeCompare(String(a.period_end || "")); });
+      var latestRow = rows[0] || {};
+      var weekAgo = Date.now() - 7 * 86400000;
+      var weekly = news.filter(function (i) { return new Date(i.published_at).getTime() >= weekAgo; });
+      dataGrid.textContent = "";
+      [["#pla-title", "最新偵獲共機", (latestRow.aircraft == null ? "未提供" : latestRow.aircraft) + " 架次", "逾越中線／相關空域 " + (latestRow.median_line_or_adiz == null ? "未提供" : latestRow.median_line_or_adiz) + " · " + (latestRow.observation_date || "")],
+       ["#weekly-digest", "近 7 日收錄報導", weekly.length + " 則", "統戰政策、交流、經商等分類彙整"],
+       ["#pretrip-checklist", "赴中行前查核", "12 項清單", "點此開始勾選準備"]].forEach(function (spec) {
+        var a = el("a", "front-data-card"); a.href = spec[0];
+        a.appendChild(el("span", "", spec[1])); a.appendChild(el("strong", "", spec[2])); a.appendChild(el("small", "", spec[3]));
+        dataGrid.appendChild(a);
+      });
+    }
+    var catList = document.getElementById("front-category-list");
+    if (catList) {
+      var catRows = news.filter(function (i) { return i.category === "統戰與政策動態"; }).slice(0, 5);
+      if (catRows.length) {
+        catList.textContent = "";
+        catRows.forEach(function (item) {
+          var row = el("article", "front-row");
+          var thumb = el("img"); thumb.src = safeUrl(item.thumbnail_url) || fallbackImage; thumb.alt = ""; thumb.loading = "lazy";
+          thumb.onerror = function () { thumb.onerror = null; thumb.src = fallbackImage; };
+          row.appendChild(thumb);
+          var body = el("div"); var h3 = el("h3"); h3.appendChild(frontLink(item)); body.appendChild(h3);
+          body.appendChild(el("p", "front-meta", (item.source || "") + " · " + fmt(item.published_at).slice(5)));
+          row.appendChild(body); catList.appendChild(row);
+        });
+      }
+    }
+  }
   function refreshAllData(isManual) {
     if (refreshInFlight) return Promise.resolve(false);
     refreshInFlight = true;
@@ -878,6 +968,7 @@
       renderHeroStats(allNews, plaPayload, partyLoaded ? partyData : null);
       renderSecurityMetrics(plaPayload,eventPayload,visitsPayload,factcheckPayload,result[7]);
       renderWeekly(allNews);
+      renderFrontpage(allNews, result[1] ? (result[1].data || []).filter(isPlaBoardItem).map(normalize) : [], factcheckPayload, plaPayload);
       if (factcheckPayload) renderFactChecks(factcheckPayload);
       if (result[6]) rankingPayload = result[6];
       if (rankingPayload) {

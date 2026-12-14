@@ -194,6 +194,24 @@ class FetchPipelineTests(unittest.TestCase):
             self.assertIsNotNone(match, section_id)
             self.assertIn("hidden", match.group(0), section_id)
 
+
+    def test_news_frontpage_markup(self):
+        now = fetch_all.stamp(fetch_all.now())
+        pla = [{"title": "共機3架次擾台 國防部公告", "summary": "國軍偵獲共機3架次逾越中線。", "url": "https://example.org/pla", "source": "國防部", "published_at": now, "category": "統戰與政策動態"}]
+        news = [
+            {"title": "赴中辦證風險示警", "url": "https://example.org/risk", "source": "中央社", "published_at": now, "category": "旅遊與出差風險"},
+            {"title": "雙城論壇交流", "url": "https://example.org/exchange", "source": "公視", "published_at": now, "category": "兩岸公開交流"},
+            {"title": "統戰政策動態一則", "url": "https://example.org/policy", "source": "自由時報", "published_at": now, "category": "統戰與政策動態"},
+        ]
+        lead = fetch_all.front_lead_markup(news, pla)
+        self.assertIn("front-lead-title", lead); self.assertIn("共機3架次擾台", lead)
+        self.assertIn("赴中風險", fetch_all.front_cards_markup(news, [{"title": "查核一則", "url": "https://example.org/fc", "source": "查核中心", "published_at": now}]))
+        self.assertIn("統戰政策動態一則", fetch_all.front_category_markup(news))
+        html = (SCRIPT.parents[1] / "index.html").read_text(encoding="utf-8")
+        for marker in ("FRONT_LEAD", "FRONT_LATEST", "FRONT_CARDS", "FRONT_DATA", "FRONT_CATEGORY"):
+            self.assertIn(marker + "_START", html)
+        self.assertIn('class="cat-nav wrap"', html)
+
     def test_ranking_supports_fewer_than_ten_people(self):
         row = {"title": "陳玉珍赴中會見宋濤並進行兩岸交流", "summary": "代表團赴北京拜會", "url": "https://example.org/visit", "published_at": fetch_all.stamp(fetch_all.now()), "source": "測試媒體"}
         _pla, visits, _cyber = fetch_all.make_special([row])

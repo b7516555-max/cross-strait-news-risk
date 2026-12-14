@@ -1287,6 +1287,60 @@ def pla_history_markup():
     aggregate="".join(f'<p><b>另列官方期間累計（不併入月表）：</b>{esc(item.get("period_start"))} 至 {esc(item.get("period_end"))}，逾中線／進入西南與東部空域 {esc(item.get("aircraft_cross_median_or_enter_southwest_east_sorties"))} 架次；作戰艦駛入應變區 {esc(item.get("operational_ships_sorties"))} 艘次。<a href="{esc(item.get("source_url"))}" target="_blank" rel="noopener noreferrer">來源 ↗</a></p>' for item in payload.get("official_aggregates",[]))
     coverage=payload.get("coverage",{});pct=coverage.get("coverage_percent",0)
     return f'<h3>國防部官方報告月統計</h3><p>實際資料 {len(valid)} 個月；2022年至今完整月份涵蓋 {esc(pct)}%（缺漏月不補零）。月表共艦、公務／海警船欄是每日平均整數，與架次及期間累計採不同口徑。</p>{chart}{aggregate}<p><a href="data/pla_history.json">下載完整月資料與涵蓋率 JSON ↗</a> · <a href="https://www.mnd.gov.tw/newupload/ndr/114/114ndr.pdf#page=35" target="_blank" rel="noopener noreferrer">國防部114年國防報告書 ↗</a></p>'
+def front_time(row):
+    d=parse_date(row.get("published_at")) or now();return d.astimezone(dt.timezone(dt.timedelta(hours=8)))
+def front_lead_markup(news,pla):
+    lead=None
+    for row in pla:
+        if any(k in str(row.get("title") or "") for k in ("共機","軍機","擾台","共艦")):lead=row;break
+    if lead is None and pla:lead=pla[0]
+    if lead is None and news:lead=news[0]
+    if lead is None:return '<p class="empty">目前沒有可列出的頭條報導。</p>'
+    when=front_time(lead).strftime("%m/%d %H:%M")
+    summary="" if summary_redundant(lead.get("summary"),lead.get("title"),lead.get("source")) else f'<p class="front-summary">{esc(lead.get("summary"))}</p>'
+    image=lead.get("thumbnail_url") or PLACEHOLDER
+    return (f'<article class="front-lead"><a class="front-lead-img" href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer"><img src="{esc(image)}" alt="" loading="eager" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';"><span>共機動態 · 國防部公告</span></a>'
+      f'<p class="front-kicker">頭條 · 共機動態</p><h2 class="front-lead-title"><a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(lead.get("title"))}</a></h2>{summary}'
+      f'<p class="front-meta">{esc(lead.get("source") or "公開來源")} · {when} · <a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">原始公告可查證 ↗</a></p></article>')
+def front_latest_markup(news):
+    rows=unique_public_items(sorted(news,key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True))[:5]
+    if not rows:return '<li class="empty">目前沒有最新消息。</li>'
+    out=[]
+    for row in rows:
+        d=front_time(row);today=now().astimezone(dt.timezone(dt.timedelta(hours=8))).date()
+        label=d.strftime("%H:%M") if d.date()==today else d.strftime("%m/%d")
+        out.append(f'<li><time datetime="{esc(row.get("published_at"))}">{label}</time><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></li>')
+    return "".join(out)
+def front_cards_markup(news,factchecks):
+    specs=[("赴中風險","旅遊與出差風險","tag-red"),("兩岸交流","兩岸公開交流","tag-blue")]
+    out=[]
+    for label,cat,cls in specs:
+        row=next((r for r in news if r.get("category")==cat),None)
+        if row:out.append(f'<article class="front-card"><span class="front-tag {cls}">{label}</span><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></article>')
+    if factchecks:
+        row=factchecks[0]
+        out.append(f'<article class="front-card"><span class="front-tag tag-green">事實查核</span><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></article>')
+    return "".join(out) or '<p class="empty">目前沒有分類新聞。</p>'
+def front_data_markup(news,military_daily):
+    latest=sorted(military_daily or [],key=lambda r:r.get("period_end") or "",reverse=True)
+    row=latest[0] if latest else {}
+    aircraft=row.get("aircraft");cross=row.get("median_line_or_adiz")
+    weekly=recent_public_items(news,7)
+    counts={}
+    for item in weekly:counts[item.get("category","未分類")]=counts.get(item.get("category","未分類"),0)+1
+    detail=" · ".join(f'{k.replace("與政策動態","政策").replace("公開交流","交流").replace("與就業實況","就業")} {v}' for k,v in list(counts.items())[:3])
+    return (f'<a class="front-data-card" href="#pla-title"><span>最新偵獲共機</span><strong>{esc(aircraft if aircraft is not None else "未提供")} <small>架次</small></strong><small>逾越中線／相關空域 {esc(cross if cross is not None else "未提供")} · {esc(row.get("observation_date") or "")}</small></a>'
+      f'<a class="front-data-card" href="#weekly-digest"><span>近 7 日收錄報導</span><strong>{len(weekly)} <small>則</small></strong><small>{esc(detail)}</small></a>'
+      '<a class="front-data-card" href="#pretrip-checklist"><span>赴中行前查核</span><strong>12 <small>項清單</small></strong><small>點此開始勾選準備</small></a>')
+def front_category_markup(news):
+    rows=[r for r in news if r.get("category")=="統戰與政策動態"][:5]
+    if not rows:return '<p class="empty">目前沒有統戰與政策動態報導。</p>'
+    out=[]
+    for row in rows:
+        image=row.get("thumbnail_url") or PLACEHOLDER
+        out.append(f'<article class="front-row"><img src="{esc(image)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';"><div><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></div></article>')
+    return "".join(out)
+
 def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=None):
     # 首頁、摘要與 SEO 預渲染排除未通過專題範圍的舊報導；原始 news.json 仍保留供追溯。
     news=[row for row in news if row.get("category")!="待分類公開報導"]
@@ -1335,6 +1389,11 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     weekly=recent_public_items(news,7);weekly_text,weekly_cards=weekly_markup(weekly)
     s=replace_marker(s,"WEEKLY_SUMMARY",esc(weekly_text));s=replace_marker(s,"WEEKLY_HIGHLIGHTS",weekly_cards)
     s=replace_marker(s,"TIMELINE",timeline_markup(weekly))
+    s=replace_marker(s,"FRONT_LEAD",front_lead_markup(news,pla))
+    s=replace_marker(s,"FRONT_LATEST",front_latest_markup(news))
+    s=replace_marker(s,"FRONT_CARDS",front_cards_markup(news,factchecks))
+    s=replace_marker(s,"FRONT_DATA",front_data_markup(news,military_daily))
+    s=replace_marker(s,"FRONT_CATEGORY",front_category_markup(news))
     s=replace_marker(s,"FRESHNESS","資料更新時間："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
     schema={"@context":"https://schema.org","@graph":[
         {"@type":"CollectionPage","url":BASE,"name":"紅色滲透資訊網｜台灣國家安全與社會韌性觀測平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
