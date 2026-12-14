@@ -1302,6 +1302,10 @@ def front_lead_markup(news,pla):
     return (f'<article class="front-lead"><a class="front-lead-img" href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer"><img src="{esc(image)}" alt="" loading="eager" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';"><span>共機動態 · 國防部公告</span></a>'
       f'<p class="front-kicker">頭條 · 共機動態</p><h2 class="front-lead-title"><a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(lead.get("title"))}</a></h2>{summary}'
       f'<p class="front-meta">{esc(lead.get("source") or "公開來源")} · {when} · <a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">原始公告可查證 ↗</a></p></article>')
+def front_ticker_markup(news):
+    rows=unique_public_items(sorted(news,key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True))[:8]
+    if not rows:return '<span class="ticker-item">目前沒有快訊。</span>'
+    return "".join(f'<a class="ticker-item" href="{esc(r.get("url"))}" target="_blank" rel="noopener noreferrer"><time datetime="{esc(r.get("published_at"))}">{front_time(r).strftime("%H:%M")}</time>{esc(r.get("title"))}</a>' for r in rows)
 def front_latest_markup(news):
     rows=unique_public_items(sorted(news,key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True))[:5]
     if not rows:return '<li class="empty">目前沒有最新消息。</li>'
@@ -1312,7 +1316,7 @@ def front_latest_markup(news):
         out.append(f'<li><time datetime="{esc(row.get("published_at"))}">{label}</time><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></li>')
     return "".join(out)
 def front_cards_markup(news,factchecks):
-    specs=[("赴中風險","旅遊與出差風險","tag-red"),("兩岸交流","兩岸公開交流","tag-blue")]
+    specs=[("赴中風險","旅遊與出差風險","tag-red"),("兩岸交流","兩岸公開交流","tag-blue"),("統戰政策","統戰與政策動態","tag-red"),("政黨滲透","台灣政黨與紅色滲透","tag-blue"),("經商就業","經商與就業實況","tag-green")]
     out=[]
     for label,cat,cls in specs:
         row=next((r for r in news if r.get("category")==cat),None)
@@ -1389,6 +1393,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     weekly=recent_public_items(news,7);weekly_text,weekly_cards=weekly_markup(weekly)
     s=replace_marker(s,"WEEKLY_SUMMARY",esc(weekly_text));s=replace_marker(s,"WEEKLY_HIGHLIGHTS",weekly_cards)
     s=replace_marker(s,"TIMELINE",timeline_markup(weekly))
+    s=replace_marker(s,"FRONT_TICKER",front_ticker_markup(news))
     s=replace_marker(s,"FRONT_LEAD",front_lead_markup(news,pla))
     s=replace_marker(s,"FRONT_LATEST",front_latest_markup(news))
     s=replace_marker(s,"FRONT_CARDS",front_cards_markup(news,factchecks))

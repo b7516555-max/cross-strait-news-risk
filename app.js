@@ -863,6 +863,16 @@
       meta.appendChild(frontLink(lead, "原始公告可查證 ↗")); art.appendChild(meta);
       leadHost.appendChild(art);
     }
+    var ticker = document.getElementById("front-ticker");
+    if (ticker && news.length) {
+      ticker.textContent = "";
+      news.slice(0, 8).forEach(function (item) {
+        var t = frontLink(item, ""); t.className = "ticker-item";
+        var tm = el("time", "", fmt(item.published_at).slice(11)); tm.dateTime = item.published_at || "";
+        t.appendChild(tm); t.appendChild(document.createTextNode(item.title));
+        ticker.appendChild(t);
+      });
+    }
     var latest = document.getElementById("front-latest-list");
     if (latest && news.length) {
       latest.textContent = "";
@@ -877,7 +887,7 @@
     var cards = document.getElementById("front-cards");
     if (cards) {
       cards.textContent = "";
-      [["赴中風險", "旅遊與出差風險", "tag-red"], ["兩岸交流", "兩岸公開交流", "tag-blue"]].forEach(function (spec) {
+      [["赴中風險", "旅遊與出差風險", "tag-red"], ["兩岸交流", "兩岸公開交流", "tag-blue"], ["統戰政策", "統戰與政策動態", "tag-red"], ["政黨滲透", "台灣政黨與紅色滲透", "tag-blue"], ["經商就業", "經商與就業實況", "tag-green"]].forEach(function (spec) {
         var row = news.filter(function (i) { return i.category === spec[1]; })[0];
         if (!row) return;
         var cardEl = el("article", "front-card");
