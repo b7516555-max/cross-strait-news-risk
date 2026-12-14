@@ -716,21 +716,36 @@ def parse_military_indicators(text):
 def military_period(row):
     """Use the report's stated observation period; infer yesterday-to-today 06:00 only if explicit."""
     text=str(row.get("summary") or "")+" "+str(row.get("title") or "")
-    matches=re.findall(r"(?:民國\s*)?(\d{2,3})[年./-](\d{1,2})[月./-](\d{1,2})日?",text)
-    parsed=[]
-    for yy,mm,dd in matches[:2]:
-        year=int(yy);year+=1911 if year<1911 else 0
-        try:parsed.append(dt.date(year,int(mm),int(dd)))
+    # Accept ROC years (2-3 digits, optionally prefixed with 民國) and
+    # four-digit Gregorian years; never truncate a Gregorian year to ROC.
+    found=[]
+    for match in re.finditer(r"(?<!\d)(?:民國\s*)?(\d{4}|\d{2,3})[年./-](\d{1,2})[月./-](\d{1,2})日?",text):
+        yy,mm,dd=match.groups();year=int(yy)
+        if year<1000:year+=1911
+        try:found.append((dt.date(year,int(mm),int(dd)),match.start(),match.end()))
         except ValueError:pass
-    if len(parsed)>=2:start_day,end_day=parsed[0],parsed[1]
-    elif len(parsed)==1:
+    parsed=[day for day,_,_ in found]
+    start_day=end_day=None
+    # Prefer the explicit "X至Y" observation window over any dated title
+    # that precedes it, and only accept a forward, short window.
+    for (first,_,first_end),(second,second_start,_) in zip(found,found[1:]):
+        between=text[first_end:second_start]
+        if re.search(r"至|到|~|～",between) and dt.timedelta(0)<second-first<=dt.timedelta(days=2):
+            start_day,end_day=first,second;break
+    if start_day is None and len(parsed)>=2:
+        for first,second in zip(parsed,parsed[1:]):
+            if dt.timedelta(0)<second-first<=dt.timedelta(days=2):
+                start_day,end_day=first,second;break
+    if start_day is None and len(parsed)==1:
         # 國防部「某日臺海周邊動態」標題指該日 06:00 起的觀測日。
         start_day=parsed[0];end_day=start_day+dt.timedelta(days=1)
-    elif re.search(r"(?:昨天|昨日上午|自昨天)\s*(?:上午)?6時.{0,100}(?:今天|今早|至今天)\s*(?:上午)?6時",text):
+    elif start_day is None and re.search(r"(?:昨天|昨日上午|自昨天)\s*(?:上午)?6時.{0,100}(?:今天|今早|至今天)\s*(?:上午)?6時",text):
         published=parse_date(row.get("published_at"))
         if not published:return None,None
         end_day=published.astimezone(dt.timezone(dt.timedelta(hours=8))).date();start_day=end_day-dt.timedelta(days=1)
-    else:return None,None
+    elif start_day is None:
+        return None,None
+    if not start_day<end_day:return None,None
     tz=dt.timezone(dt.timedelta(hours=8))
     return (dt.datetime.combine(start_day,dt.time(6),tzinfo=tz).astimezone(dt.timezone.utc),dt.datetime.combine(end_day,dt.time(6),tzinfo=tz).astimezone(dt.timezone.utc))
 
