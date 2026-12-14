@@ -1,7 +1,160 @@
 {
   "status": "success",
-  "updated_at": "2026-12-14T06:54:41Z",
+  "updated_at": "2026-12-14T16:29:41Z",
   "data": [
+    {
+      "title": "民主黨全面掌控國會 專家：可能削弱美國對中國外交耐心",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5672766",
+      "published_at": "2026-12-14T14:52:43Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "在美國期中選舉大勝的民主黨，將於明年1月掌控參、眾議院。專家認為，民主黨全面掌控國會可能顯著削減川普政府對中國的外交耐心。 在一篇談論美國可能以提升旅遊警示級別迫使中國釋...…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "俄軍證實 耶誕與新年假期將在烏克蘭停火",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5672762",
+      "published_at": "2026-12-14T14:21:35Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "俄羅斯軍方今天證實，耶誕節及新年假期期間將在烏克蘭停火。美國總統川普（Donald Trump）及克里姆林宮此前也已發出類似聲明。 法新社報導，俄羅斯國防部表示：「在這段期間，所…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "俄國宣布耶誕節對烏克蘭停火 跨年與東正教耶誕也休兵",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5672751",
+      "published_at": "2026-12-14T13:57:02Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "俄羅斯國防部今（14）日宣布，為了慶祝西方耶誕節，俄軍將在耶誕節期間停火，另外在跨年與東正教耶誕節期間，也會實施停火。 《路透》報導，俄羅斯國防部表示，耶誕節停火將從12月...…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "中共官方：2026年經濟成長估4.6% 2027年重政策連續",
+      "url": "https://www.cna.com.tw/news/acn/202612140256.aspx",
+      "published_at": "2026-12-14T11:55:57Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者呂佳蓉台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 - 海基會兩岸經貿網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xMDFxYWhJZ1dVV0ZqM1UtSnd6dHhDeHhDenpLRFRnZ1pUX04yQkZTaFhwaXVFVWV3RzZ0RWk1OHR2cm82bWNiUGRJZDVfWGRqR3BiU2ZnOA",
+      "published_at": "2026-12-14T10:09:51Z",
+      "source": "海基會兩岸經貿網",
+      "source_url": "https://www.seftb.org",
+      "summary": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 海基會兩岸經貿網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-11T15:44:58Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10VkpDdHVfcGR0ODM3ekotREpkUm9NeFczdzRxeUgySjJVVEYxbS1IMF9MVURYOEQwZVVjSEFaNXlZcDFvWjVZeW5WbW1vNG0yX2g1cW5sb01IbEtlckplZVB30gFnQVVfeXFMTXZfbkZWd2dDX1lnQzNDVFVhdERyVjI1cTBsRWV6RTI0eUZWbmRpbS1BNExrV0tFdjEzU29TTThfVzlaQ2dQYzdUelE1Sk5OWW1PZnc4aVlfTUhtN2JnY01WMjV1U3gzYw",
+      "published_at": "2026-12-14T09:49:01Z",
+      "source": "世界新聞網",
+      "source_url": "https://www.worldjournal.com",
+      "summary": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 世界新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "爭取被押公民獲釋 美媒：白宮揚言調高赴中旅行警告級別 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01dG5xY3B4ZF9VZDR2ZEJQRHhaWlMzR1IxNVZJeUwwMV96dXdCYV9Kcnppajlid0F3NXhLcHRXRHZ5ODRsbE0xTUZHWW96a2VwZmRON09kRmtzbUVmRjFWMEtnU0wwUdIBa0FVX3lxTE0xTWE2ajZjcjRRT2hQbmpCLTN5ZlcwMlQ3YkROUTVTZVRmelNBQlllRmtxM0l6ZjdUenhSb3dKTjA0MVRZbERLWnFvUS1EaHB1cHQ3YkV4T2V5OXk3M2FaeE1JSGxjeFpDRUdj",
+      "published_at": "2026-12-14T07:42:53Z",
+      "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
+      "summary": "爭取被押公民獲釋 美媒：白宮揚言調高赴中旅行警告級別 自由時報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zYUMwNTI0M0h6MEZjaEttdm5kRkY4YUd5dVRVRVRZd2RXYl9Uc0FwOUZZWHZ6aDdlVWpadnQxb05aWktLSXZSamg4SVdFUzQtZ083alA5MTc",
+      "published_at": "2026-12-14T07:39:03Z",
+      "source": "UDN",
+      "source_url": "https://udn.com",
+      "summary": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 UDN",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "吳克群變無客群！網友酸爆：令人難過的不是被統戰，是台灣不在乎到沒人要出征 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNRnExd29fa1JoamFCY0FpY2hLcEY5V1ZfLTQ2ZFlkV2dKRnRRaWZwZXBMY0VXTlh6NDQxQWRkalI3aks0bjVlT3hHeGNSMmZUdlRVb0ZhTnZuZjdWRjV3V3pMVklyVk5CLUFvdzkzNWNjSlZtVFNVZVJSdVYwRTlpa1h6YlNucnYzWnRGbHVWOTVDaHp0QzNMUDR1LVVNZXZCS3JEdzhvTWtSY0dvemhUakwyZ01yVWVpMDhUT3hoMGEzeHJONW9IZnlaUUtNckJjbDZyczFpYlF4WVI3X05EWVRQZG4wd1IyRzE3dHREQXRNeWZnYUdiSnJHaElhaVZwSGJMamlObWpoaFZGV1RKMW5DWHo0Y2RLOHNKYXU1T0w5UDZydDZSODN0SjByamNYSTFma3lFSXc5aHBGNWcyUnB6ZUVfLWxmWndiRko1ZjZ1c3Fyc080NDJSZ1RTZkJ1MHk5NVNHMXVhTFptQzlOSmVhLVBaMm15eXNHWjlSYzRSM0ZHaERQTTlfc245LW5JckVMWThrSzlHQkFLVF9UMVF0UmxmakdRSThIUUhvTjJlb1lPd2lpNFphS3BkM2IwNXRoMmxVZTdMRnVRYnBQQ2VvaU1UWWswOGJqOFhCMVRvU0E",
+      "published_at": "2026-12-14T07:30:11Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "吳克群變無客群！網友酸爆：令人難過的不是被統戰，是台灣不在乎到沒人要出征 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "教召明年起改1年1次、每次14天 國防部長顧立雄允研議補償機制",
       "url": "https://news.pts.org.tw/article/839918",
@@ -20,6 +173,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "美媒：爭取被押公民獲釋 美國揚言調高赴中旅行警告級別",
+      "url": "https://www.cna.com.tw/news/acn/202612140130.aspx",
+      "published_at": "2026-12-14T06:29:25Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社台北14日電）美國總統川普與中國國家主席習近平將於G20邁阿密峰會期間會晤前，華爾街日報引述知情人士透露，川普政府揚言提高國務院有關赴中人員安全的官方風險警告級別，以此向…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "川習4會前夕！ＷSJ：川普政府警告1事 恐升高中國旅遊警示 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43WDIwdUNTU291VlhUQVRxYmpOVFFxYTZMbm1BV2lmY01lWmc5dmlWMlBfdkJaRTJFMF94YTd0QmU4ejNIeGR1UU9qTVNwSTQ",
       "published_at": "2026-12-14T04:54:00Z",
@@ -35,7 +205,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-14T05:55:49Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:41Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "顧立雄：密切掌握非法導航基準站 籲民眾勿裝設不合法裝備",
@@ -119,12 +289,12 @@
       "last_enriched_at": "2026-12-14T05:55:52Z"
     },
     {
-      "title": "習近平才抵美國！外媒爆川普政府為1事警告北京 恐升高赴中國旅遊警示 - UDN",
+      "title": "習近平才抵美國！外媒爆川普政府為1事警告北京 恐升高赴中國旅遊警示 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14ckNGSWFOYmRLZ0oyMEVJLVBOUzNDb09aeUZqYkJfUzRkMXpQRlI1U3djaVZ1UEt5OEdobTdrdnhjRHRvVTZMSXMxaWtBRGln0gFWQVVfeXFMTmhDZTliSFp1SXVfMzlaNmNqd0pZOXNycHVYZ0pkazU5bVhZYUU5c2hCRUFSanpLQmw0OTRINjJqbWlzTXBUa1V6YzdEdmY1MEZPRk5MU1E",
       "published_at": "2026-12-14T01:30:27Z",
-      "source": "UDN",
+      "source": "udn",
       "source_url": "https://udn.com",
-      "summary": "習近平才抵美國！外媒爆川普政府為1事警告北京 恐升高赴中國旅遊警示 UDN",
+      "summary": "習近平才抵美國！外媒爆川普政府為1事警告北京 恐升高赴中國旅遊警示 udn",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -134,7 +304,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-14T05:55:49Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:41Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -214,7 +384,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-14T01:53:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:41Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "「貸款免還」誘赴中辦證藏3大風險！民進黨示警：別為眼前利益交出自由 - 民視新聞網",
@@ -232,7 +402,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:41Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "民進黨示警中國身分證3風險 勿為眼前優惠犧牲安全自由",
@@ -267,7 +437,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-14T05:55:49Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T05:56:41Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "揭代辦中國身分證三大風險！民進黨：勿貪圖眼前利益 落入統戰滲透陷阱 - 三立新聞",
@@ -285,7 +455,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -303,7 +473,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -393,7 +563,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "攻頂也統戰？內政部硬推「登頂」惹議！黃揚明酸：這句型根本源自中國 - 中天新聞網",
@@ -411,7 +581,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T23:27:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
@@ -500,7 +670,7 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "松南營區4棟建物文資評估出爐 台北市文化局決議不予列冊",
@@ -536,7 +706,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "川習4會前 中美舉行國防部工作會晤",
@@ -624,7 +794,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "last_enriched_at": "2026-12-14T16:29:41Z"
     },
     {
       "title": "明道、吳克群出席中國文聯大會 立委邱議瑩籲修法撤銷國籍",
@@ -676,8 +846,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T06:54:42Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "綠委出手了！台藝人出席文聯掀統戰爭議 將提修法納「這機制」嚴懲 - 民視新聞網",
@@ -1221,6 +1390,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPeUpZcDVBMlJNNFdrOG1wM3ZxTktmdnFCN2ZRVDc3cU84OHVERHNSUjBqYzh6RFFMLUVQTzZTTXpfdmF0TjAzMlhLS2NMVnZDNHhvR0pLSVY2V3owUk1UeUxRUHY0WjVTRzRmanRzZ1VoRWkwY0NKeS1WX3dLbXQ0cl83MHp6Y2I0QUEweWRHSXBjTklqOE14dERCXzdUNF9ieVBNY2h0Y0g2Z1hqdnpDNDUyVEF4YkJYX0JjRmM3SmM5R2tuZWdUMmlBcEs1RHpqbmpxZko3ZDUtVDVEcUNWdmNha1o2aFBBMWxqR05jQ1ZFYkpicks3ZUxta0RFVUdndW5Va09fRmFaT2ozT0xCS1RjNlpOM19FaFVjbE9mVTdPa3FFRXRiUFNJQWVJdw",
+      "published_at": "2026-12-10T11:17:50Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-14T16:29:41Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWnZnRUFTTnk5Y2lESTUyNG9nT0JoUzFsYU96bkpKM0VHd1NVcGxWazE4MW1HVFc2LUpRdFpVZ3ZPSmVtOHM1R3FPdjNtTTQzemlNMTduREZRV3NzdDYxN0xIWjRXTk1BeUFFeGdR",
       "published_at": "2026-12-10T11:12:50Z",
@@ -1289,12 +1475,12 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "國人能否組團赴陸旅遊？梁文傑說明禁團令限制 - UDN",
+      "title": "國人能否組團赴陸旅遊？梁文傑說明禁團令限制 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tYmdER1pzX0RkNEhjOTExOWRjTFBYLUdkWkNEdWx2Zm5YeXkyX2dYOXlXZG9NeENuQndVNzdrbkdyS25LRVZlZUgtWm0tb0xJ0gFWQVVfeXFMT2p5RHlJb2xON3NhN2Vmc2VHVlo0Tk9IQnQ5b2ZqRXhnWVNqeHRYblYzT0hSbHZmUk1pWDhrZ1FzbTVCaVd0QlVwdW5jcUpVVE1vcGM2eEE",
       "published_at": "2026-12-10T10:38:36Z",
-      "source": "UDN",
+      "source": "udn",
       "source_url": "https://udn.com",
-      "summary": "國人能否組團赴陸旅遊？梁文傑說明禁團令限制 UDN",
+      "summary": "國人能否組團赴陸旅遊？梁文傑說明禁團令限制 udn",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -1560,12 +1746,12 @@
       "last_enriched_at": "2026-12-11T00:36:40Z"
     },
     {
-      "title": "吳瑟致觀點》面對中共地方交流統戰 拒上海台辦正副主任來台參加「雙城論壇」 剛好而已！ | 中國 - Newtalk新聞",
+      "title": "吳瑟致觀點》面對中共地方交流統戰 拒上海台辦正副主任來台參加「雙城論壇」 剛好而已！ - Newtalk新聞",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxZ011NVo3X1B0Rl84dGE4SGF1R01mbmVJa3NxWUVRcjdsbjM0YnRlWGRkUWgyanBOVV9mZWI0QllFdmwxeW13RldOWER4cmZ0Y1V3SGRTb3JQRnc",
       "published_at": "2026-12-10T03:36:54Z",
       "source": "Newtalk新聞",
       "source_url": "https://newtalk.tw",
-      "summary": "吳瑟致觀點》面對中共地方交流統戰 拒上海台辦正副主任來台參加「雙城論壇」 剛好而已！ | 中國 Newtalk新聞",
+      "summary": "吳瑟致觀點》面對中共地方交流統戰 拒上海台辦正副主任來台參加「雙城論壇」 剛好而已！ Newtalk新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -2305,23 +2491,6 @@
       "source_category": "politicians",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 - 海基會兩岸經貿網",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xMDFxYWhJZ1dVV0ZqM1UtSnd6dHhDeHhDenpLRFRnZ1pUX04yQkZTaFhwaXVFVWV3RzZ0RWk1OHR2cm82bWNiUGRJZDVfWGRqR3BiU2ZnOA",
-      "published_at": "2026-12-09T08:00:00Z",
-      "source": "海基會兩岸經貿網",
-      "source_url": "https://www.seftb.org",
-      "summary": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 海基會兩岸經貿網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類"
     },
     {
@@ -3381,180 +3550,6 @@
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-09T04:22:38Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "自由日日Shoot》陳玉珍當選即赴中惹議 國民黨團再擋「立委赴中納管」修法 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vbDlubXY0RXpTcjVXVTl1N3FXV1N6R0d5aXZWWDQ0NThSOUV6STB5SG5id2F1NUcxa2t0YU12Q19Va3JDVGtLVmhGZUF2QWcxVHRzT0VSOENwczVkV20zcdIBZkFVX3lxTE1wZGl6VDBtcXJiN1NtLW41Nk9BRVc2WmdhUFBRY2tyNEhaOTc2Q3hiOEZjcUl4QmZGOGppeVEtcWFNSTJFYVNxU3NyWk85QURxd2o1blA2VWVYUFVJd2EyeEJQeXVxZw",
-      "published_at": "2026-12-08T21:30:00Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "自由日日Shoot》陳玉珍當選即赴中惹議 國民黨團再擋「立委赴中納管」修法 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-09T04:22:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tS3I4MjJoVTdTWDR2TkU1d05jNGRpa0V0QmJTZjhiNTlmY1pwRFlabVMzSUNLS0RtS2MwM1kxX2RJSXZCUktNUC16UmwzREpp0gFWQVVfeXFMTzN1U3FxX0g0cTlfMlRPa1FmV0phY0FubW51eV9Od2o5VU1sZlhPTC1pZUR4dVBEQkUyQXcwRE5PcGY5MENGMzRfMlA3WmR5OXliOGNEUkE",
-      "published_at": "2026-12-08T18:47:42Z",
-      "source": "UDN",
-      "source_url": "https://udn.com",
-      "summary": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 UDN",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-08T19:49:47Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-09T04:22:39Z"
-    },
-    {
-      "title": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zdVNxcV9INHE5XzJUT2tRZldKYWNBbm1udXlfTndqOVVNbGZYT0wtaWVEeHVQREJFMkF3MEROT3BmOTBDRjM0XzJQN1pkeTl5YjhjRFJB0gFWQVVfeXFMTzN1U3FxX0g0cTlfMlRPa1FmV0phY0FubW51eV9Od2o5VU1sZlhPTC1pZUR4dVBEQkUyQXcwRE5PcGY5MENGMzRfMlA3WmR5OXliOGNEUkE",
-      "published_at": "2026-12-08T18:47:42Z",
-      "source": "UDN",
-      "source_url": "https://udn.com",
-      "summary": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 UDN",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-09T04:22:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cnJrcmpmMUQ4NExMY014NnFRYXdwY2N2ZHZSUUlTT1B3Z2tBRVhqMm9JVEh5b2VFNFNxdV9CN1prTC1vV1E0d0JzYmR2NU01ZHhaNUhQZ2ZtUdIBX0FVX3lxTE9KREp3ZFR5WXdqZlpyS1hrZkVrZDNWeVBBZGZwOS1aN1RVVm9XVnN5RXFpd2gyaTdvSHRYNkVhT2JXMnpNYk9JNW1NNVk0aUt5SjBIQ1AwNHZjdVNJbllJ",
-      "published_at": "2026-12-08T17:40:18Z",
-      "source": "經濟日報",
-      "source_url": "https://money.udn.com",
-      "summary": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 經濟日報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-14T01:53:03Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯怎麼了？ 統戰紀錄片上架出槌？ - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ZGswNmMtcmNWU21NdUR4dUtqS21Kb3MtMXpVSlpFNXlqSjlJOVViNUlEUTA3Mk1iZmIzbGhjQWUzckpwUFpVUUo2T2phTWd6NDB5YUpRTXc5OXg4YUIxSFVNeGl0dw",
-      "published_at": "2026-12-08T17:25:00Z",
-      "source": "鏡週刊Mirror Media",
-      "source_url": "https://www.mirrormedia.mg",
-      "summary": "八炯怎麼了？ 統戰紀錄片上架出槌？ 鏡週刊Mirror Media",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-08T19:49:47Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "聯審會今審雙城論壇上海團名單 蔣萬安：尊重中央審查",
-      "url": "https://news.pts.org.tw/article/839190",
-      "published_at": "2026-12-08T12:35:16Z",
-      "source": "公視新聞網",
-      "source_url": "",
-      "summary": "雙城論壇今（2026）年輪到台北舉辦，陸委會、內政部移民署等單位，今（8）日下午召開聯合審查會，審查上海訪團名單，陸委會主委邱垂正表示，中方發布懲獨22條後，影響兩岸交流，我方原…",
-      "thumbnail_url": "https://news-data.pts.org.tw/media/304264/conversions/DPxvkmp2akuAVONqnNj44ZdLp9iGNZrrYot9zj1I-og_jpg.jpg",
-      "media_type": "news",
-      "source_id": "pts-news-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-08T19:49:47Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-09T04:22:39Z"
-    },
-    {
-      "title": "接見台商團體 卓榮泰：選舉順利是民主勝利 中共政權難望項背 | 三立新聞網 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWFVuQWp3Z2VDanBSX1kybVh1X1luYy1FNVg5bVdXLTR5S29CRklrMDRibjluSi1lS3B2TXF3UW56UDdkZzYwRDJxbW1hTGZueVpVbkZB",
-      "published_at": "2026-12-08T11:24:01Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "接見台商團體 卓榮泰：選舉順利是民主勝利 中共政權難望項背 | 三立新聞網 LINE TODAY",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-09T04:22:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "國人委託旅行社組團赴陸 邱垂正：目前僅領隊需做登錄",
-      "url": "https://www.cna.com.tw/news/acn/202612080202.aspx",
-      "published_at": "2026-12-08T08:40:20Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北8日電）國人可以委託台灣合法旅行社出團赴陸，並要由領隊代表去登錄「國人赴陸港澳動態登錄系統」。陸委會主委邱垂正今天表示，並非要求每一位前往大陸的旅客都要登錄…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-08T19:49:47Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-09T04:22:40Z"
-    },
-    {
-      "title": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXJiQ0ZwTG1TTk4wcVVXUTdnd0RqczRtbVRJbUpLS1J3QkxTbE1rYTh5QlJNMEhwUXgyUS1kSWxtcnFlYjQ4T3dNY0lqVlprSnBObWk5LUI1QlktZC1HMDZUcWxibHRTNkcxUTNuNlljcWVldi11Yk96dTB6alFRUVhwTElFZw",
-      "published_at": "2026-12-08T07:13:00Z",
-      "source": "自由時報",
-      "source_url": "https://video.ltn.com.tw",
-      "summary": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-08T07:52:15Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "委託旅行社組團赴陸需登錄 陸委會：仍在宣導階段",
-      "url": "https://www.cna.com.tw/news/acn/202612080151.aspx",
-      "published_at": "2026-12-08T06:37:30Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北8日電）10月1日起，國人可以委託台灣合法旅行社組團赴陸，但要由領隊代表去登錄「國人赴陸港澳動態登錄系統」。對於業者不登錄是否會有相關罰責，陸委會主委邱垂正…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261208/1200x900_wmky_0_C20261208000080.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-08T19:49:47Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-09T04:22:40Z"
     }
   ]
 }
