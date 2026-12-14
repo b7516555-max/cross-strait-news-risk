@@ -349,9 +349,20 @@ def verdict_from_text(text,title=""):
     if match:return match.group(1)
     for verdict in ("部分錯誤","事實釐清","證據不足","查核中","錯誤","正確"):
         if re.search(r"(?<!中心)"+re.escape(verdict)+r"(?:。|，|；|\s|$)",text):return verdict
-    if re.search(r"澄清|闢謠",title):return "事實釐清"
-    if re.search(r"查核|假訊息|錯假訊息|謠言|深偽|deepfake|ai變造|藍色天空1010",title+" "+text,re.I):return "查核報導"
-    return "查核中"
+    # 無明確判定文字時不給標籤，避免一般新聞被誤標為查核結論。
+    return ""
+
+FACTCHECK_VERDICTS=("錯誤","不實","部分錯誤","事實釐清","證據不足","正確","部分屬實","真實")
+def sanitize_factcheck(item):
+    """清除無依據的判定標籤與和標題重複的 claim/explanation，避免首頁重複呈現。"""
+    item=dict(item or {})
+    if item.get("verdict") not in FACTCHECK_VERDICTS:item["verdict"]=""
+    title=item.get("title") or "";source=item.get("source") or ""
+    claim=str(item.get("claim") or "").strip()
+    item["claim"]="" if summary_redundant(claim,title,source) else claim
+    explanation=re.sub(r"。?來源：[^。]+$","",str(item.get("explanation") or "")).strip()
+    item["explanation"]="" if summary_redundant(explanation,title,source) else explanation
+    return item
 
 def make_factcheck(item, article_html=""):
     parser=TFCArticleParser()
@@ -368,7 +379,7 @@ def make_factcheck(item, article_html=""):
     published=parser.meta.get("article:published_time") or item.get("published_at") or stamp(now())
     try:published=stamp(parse_date(published) or now())
     except Exception:published=stamp(now())
-    return {"title":title,"verdict":verdict_from_text(combined,title),"claim":extract_claim(combined,title),"explanation":explanation,"source":"台灣事實查核中心","published_at":published,"url":norm_url(item.get("url", "")),"thumbnail_url":parser.meta.get("og:image") or item.get("thumbnail_url") or PLACEHOLDER}
+    return sanitize_factcheck({"title":title,"verdict":verdict_from_text(combined,title),"claim":extract_claim(combined,title),"explanation":explanation,"source":"台灣事實查核中心","published_at":published,"url":norm_url(item.get("url", "")),"thumbnail_url":parser.meta.get("og:image") or item.get("thumbnail_url") or PLACEHOLDER})
 
 def fallback_factchecks(combined,cyber):
     """直連查核來源無資料時，從已收錄新聞中整理查核／澄清報導，不臆測判定。"""
@@ -388,7 +399,7 @@ def fallback_factchecks(combined,cyber):
         explanation=(summary or title).rstrip("，、；： 。")[:180]
         explanation += "。來源："+source
         published=row.get("published_at") or row.get("fetched_at") or stamp(now())
-        by_url[url]={"title":title,"verdict":verdict_from_text(text,title),"claim":extract_claim(text,title) or (summary[:120] if summary else "請查看原始報導確認網傳說法與查核脈絡。"),"explanation":explanation,"source":source,"published_at":published,"fetched_at":row.get("fetched_at") or stamp(now()),"url":url,"thumbnail_url":row.get("thumbnail_url") or PLACEHOLDER}
+        by_url[url]=sanitize_factcheck({"title":title,"verdict":verdict_from_text(text,title),"claim":extract_claim(text,title),"explanation":explanation,"source":source,"published_at":published,"fetched_at":row.get("fetched_at") or stamp(now()),"url":url,"thumbnail_url":row.get("thumbnail_url") or PLACEHOLDER})
     rows=sorted(by_url.values(),key=lambda row:parse_date(row.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
     return merge_factchecks([],rows,True)
 
@@ -732,6 +743,20 @@ def is_pla_activity_report(row):
     context=any(term in text for term in ("偵獲","周邊活動","海、空域動態","海空域動態","嚴密監控"))
     return has_count and context and military_period(row)[1] is not None
 
+def is_pla_board_report(row):
+    """共機看板只收國防部海空域動態公告與明確共機/共艦擾台報導。
+
+    單純提到無人機、共艦或國防部（俄烏戰爭、MQ-9B、教召、預算等）不入看板。
+    """
+    row=row or {}
+    title=str(row.get("title") or "");summary=str(row.get("summary") or "");text=title+" "+summary
+    sources=row.get("sources") if isinstance(row.get("sources"),list) else []
+    source_text=" ".join([str(row.get("source") or "")]+[str(x.get("name") or "")+" "+str(x.get("url") or "") for x in sources if isinstance(x,dict)])
+    host=(urllib.parse.urlsplit(str(row.get("url") or row.get("source_url") or "")).hostname or "").lower()
+    official=("mnd.gov.tw" in host or "mnd.gov.tw" in source_text or "國防部" in source_text or "空軍" in source_text)
+    if official and re.search(r"海、?空域動態|臺海周邊.*動態|台海周邊.*動態",title):return True
+    return is_pla_activity_report(row)
+
 def parse_military_observation(row):
     if not is_pla_activity_report(row):return None
     text=str(row.get("title") or "")+" "+str(row.get("summary") or "")
@@ -945,6 +970,7 @@ def build_unified_events(rows):
     for row in rows:
         title=str(row.get("title") or "");summary=str(row.get("summary") or "");text=title+" "+summary
         if is_factcheck_listing(row):continue
+        if row.get("category")=="軍事動態" and not is_pla_board_report(row):continue
         category=""
         source_host=(urllib.parse.urlsplit(row.get("source_url") or row.get("url") or "").hostname or "").lower()
         factcheck_host=source_host.endswith(("tfc-taiwan.org.tw","mygopen.com"))
@@ -959,7 +985,7 @@ def build_unified_events(rows):
             if strict_category=="網路資安與事實查核":
                 category="事實查核" if factcheck_signals and not factcheck_listing else ("資安事件" if not factcheck_listing else "")
             else:category={"兩岸公開交流":"兩岸交流","經商與就業實況":"經濟措施"}.get(strict_category,"")
-            if not category and any(t.lower() in text.lower() for t in PLA):category="軍事動態"
+            if not category and is_pla_board_report(row):category="軍事動態"
         if not category:continue
         url=norm_url(row.get("url") or "")
         if not url:continue
@@ -1095,12 +1121,12 @@ def is_relevant_factcheck(item):
 
 def merge_factchecks(old,new,successful):
     """保留近 30 日資料；Feed/HTML 同時失敗或回傳空集合時絕不清空既有查核紀錄。"""
-    by={norm_url(x.get("url","")):x for x in old if norm_url(x.get("url","")) and is_relevant_factcheck(x)}
+    by={norm_url(x.get("url","")):sanitize_factcheck(x) for x in old if norm_url(x.get("url","")) and is_relevant_factcheck(x)}
     if successful and new:
         for item in new:
             url=norm_url(item.get("url",""))
             if not url or not is_relevant_factcheck(item):continue
-            item["url"]=url
+            item=sanitize_factcheck(item);item["url"]=url
             previous=by.get(url,{})
             for key in ("claim","explanation","thumbnail_url"):
                 if not item.get(key) and previous.get(key):item[key]=previous[key]
@@ -1172,10 +1198,14 @@ def verdict_class(verdict):
     if verdict in ("部分錯誤","證據不足","查核中"):return "verdict-amber"
     return "verdict-teal"
 def factcheck_card_markup(item):
+    item=sanitize_factcheck(item)
     date=parse_date(item.get("published_at")) or now();when=date.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")
-    image=item.get("thumbnail_url") or PLACEHOLDER
-    explanation=re.sub(r"。?來源：[^。]+$", "", item.get("explanation") or "")
-    return f'<article class="factcheck-card"><div class="factcheck-card-head"><span class="verdict {verdict_class(item.get("verdict","查核中"))}">{esc(item.get("verdict") or "查核中")}</span><time datetime="{esc(item.get("published_at"))}">{when}</time></div><h3>{esc(item.get("title"))}</h3><div class="factcheck-content"><h4>網傳說法</h4><p>{esc(item.get("claim") or "原文未能擷取獨立的網傳說法摘要，請查看原始報導。")}</p><h4>查核／報導說明</h4><p>{esc(explanation or "請至原始報導閱讀說明。")}</p></div><div class="factcheck-footer"><span>{esc(item.get("source") or "公開媒體")}</span><a class="read" href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">查看原始報導 ↗</a></div></article>'
+    verdict=f'<span class="verdict {verdict_class(item["verdict"])}">{esc(item["verdict"])}</span>' if item.get("verdict") else ""
+    blocks=""
+    if item.get("claim"):blocks+=f'<h4>網傳說法</h4><p>{esc(item["claim"])}</p>'
+    if item.get("explanation"):blocks+=f'<h4>查核／報導說明</h4><p>{esc(item["explanation"])}</p>'
+    content=f'<div class="factcheck-content">{blocks}</div>' if blocks else ""
+    return f'<article class="factcheck-card"><div class="factcheck-card-head">{verdict}<time datetime="{esc(item.get("published_at"))}">{when}</time></div><h3>{esc(item.get("title"))}</h3>{content}<div class="factcheck-footer"><span>{esc(item.get("source") or "公開媒體")}</span><a class="read" href="{esc(item.get("url"))}" target="_blank" rel="noopener noreferrer">查看原始報導 ↗</a></div></article>'
 def party_emblem_markup(party,large=False):
     color={"中國國民黨":"#2456a6","台灣民眾黨":"#1b91bd","民主進步黨":"#25834c","無黨籍／地方團體／未能判定":"#687784"}.get(party,"#687784")
     shape={"中國國民黨":"<circle cx='12' cy='12' r='8' fill='none' stroke='white' stroke-width='2'/><circle cx='12' cy='12' r='2.5' fill='white'/>","台灣民眾黨":"<path d='M12 4 20 19H4z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/><circle cx='12' cy='14' r='2' fill='white'/>","民主進步黨":"<path d='M6 18c0-8 4-12 12-12-1 8-5 12-12 12Z' fill='none' stroke='white' stroke-width='2'/><path d='M6 18 15 9' stroke='white' stroke-width='2'/>","無黨籍／地方團體／未能判定":"<path d='M12 3 21 12 12 21 3 12z' fill='none' stroke='white' stroke-width='2'/><circle cx='12' cy='12' r='2' fill='white'/>"}
@@ -1260,6 +1290,7 @@ def pla_history_markup():
 def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=None):
     # 首頁、摘要與 SEO 預渲染排除未通過專題範圍的舊報導；原始 news.json 仍保留供追溯。
     news=[row for row in news if row.get("category")!="待分類公開報導"]
+    pla=[row for row in (pla or []) if is_pla_board_report(row)]
     p=ROOT/"index.html";s=p.read_text(encoding="utf-8")
     sections=section_markup("最新彙整",news,"news-list")+section_markup("共機擾台動態專區",pla,"pla-news")+section_markup("台灣政治人物赴中訊息專區",visits,"visit-news")+section_markup("數位安全與資訊查核（僅列具公開來源佐證資料）",cyber,"cyber-news")
     s=re.sub(r"<!-- GENERATED_SECTIONS_START -->.*?<!-- GENERATED_SECTIONS_END -->", "<!-- GENERATED_SECTIONS_START -->\n"+sections+"\n<!-- GENERATED_SECTIONS_END -->",s,flags=re.S)
@@ -1333,7 +1364,7 @@ def main():
     combined=merge_records(previous_news,new,successful)
     pla_new,visits_new,cyber_new=make_special(combined)
     # 舊 pla_activity.json 曾混入預算與評論；只有通過每日觀測條件的報導可留在活動新聞列表。
-    legacy_pla=[row for row in load_json(names[1]) if is_pla_activity_report(row)]
+    legacy_pla=[row for row in load_json(names[1]) if is_pla_board_report(row)]
     pla=merge_special_records(legacy_pla,pla_new)
     daily_candidates=[]
     for row in combined:

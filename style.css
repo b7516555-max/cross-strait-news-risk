@@ -377,6 +377,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .section-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
 .section-nav a { padding: 6px 10px; border-radius: 999px; background: var(--brand-soft); font-size: 12px; font-weight: 700; text-decoration: none; }
 .panel { scroll-margin-top: 88px; }
+section[hidden] { display: none !important; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin-top: 14px; }
 .card { display: flex; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
 .card:hover, .digest-item:hover, .timeline-item:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--brand) 52%, var(--line)); box-shadow: var(--shadow-raised); }

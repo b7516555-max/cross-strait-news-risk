@@ -162,6 +162,38 @@ class FetchPipelineTests(unittest.TestCase):
         self.assertFalse(fetch_all.is_relevant_factcheck(item))
         self.assertEqual(fetch_all.merge_factchecks([], [item], True), [])
 
+    def test_pla_board_excludes_unrelated_military_news(self):
+        unrelated = [
+            {"title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標", "summary": "俄羅斯軍隊派出大量噴射無人機。", "source": "自由時報", "url": "https://example.org/a", "published_at": "2026-12-12T07:21:11Z"},
+            {"title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態", "summary": "空軍首批MQ-9B無人機亮相。", "source": "自由時報", "url": "https://example.org/b", "published_at": "2026-12-10T07:07:01Z"},
+            {"title": "國軍擬擴大教召規模 查詢系統延至9日開放", "summary": "操演首次運用無人機加入。", "source": "公視新聞網", "url": "https://example.org/c", "published_at": "2026-12-08T06:19:52Z"},
+        ]
+        for row in unrelated:
+            self.assertFalse(fetch_all.is_pla_board_report(row), row["title"])
+        self.assertEqual([e for e in fetch_all.build_unified_events(unrelated) if e["category"] == "軍事動態"], [])
+        official = {"title": "中共解放軍臺海周邊海、空域動態", "summary": "", "source": "中華民國國防部", "url": "https://www.mnd.gov.tw/news/plaact/1", "published_at": "2026-12-13T01:16:43Z"}
+        report = {"title": "7艘共艦3艘公務船擾台 國軍嚴密監控", "summary": "國防部表示，自昨天上午6時至今天上午6時止，偵獲7艘共艦、3艘公務船，以及1架共機侵擾北部空域。", "source": "中央社", "url": "https://example.org/d", "published_at": "2026-12-08T01:27:06Z"}
+        self.assertTrue(fetch_all.is_pla_board_report(official))
+        self.assertTrue(fetch_all.is_pla_board_report(report))
+
+    def test_factcheck_without_verdict_is_not_mislabeled(self):
+        self.assertEqual(fetch_all.verdict_from_text("辨識深偽影音與防範詐騙教材", "台灣媒體素養計畫推出教材"), "")
+        item = fetch_all.sanitize_factcheck({"title": "選務人員開票便宜行事", "verdict": "查核報導",
+            "claim": "選務人員開票便宜行事 台灣事實查核中心", "explanation": "選務人員開票便宜行事。來源：台灣事實查核中心",
+            "source": "台灣事實查核中心", "url": "https://tfc-taiwan.org.tw/x", "published_at": "2026-12-04T09:02:52Z"})
+        self.assertEqual((item["verdict"], item["claim"], item["explanation"]), ("", "", ""))
+        markup = fetch_all.factcheck_card_markup(item)
+        self.assertNotIn("查核報導", markup)
+        self.assertNotIn("網傳說法", markup)
+        self.assertIn("選務人員開票便宜行事", markup)
+
+    def test_homepage_empty_sections_start_hidden(self):
+        html = (SCRIPT.parents[1] / "index.html").read_text(encoding="utf-8")
+        for section_id in ("security-dashboard", "national-security", "maritime-safety"):
+            match = re.search(r'<section[^>]*id="' + section_id + r'"[^>]*>', html)
+            self.assertIsNotNone(match, section_id)
+            self.assertIn("hidden", match.group(0), section_id)
+
     def test_ranking_supports_fewer_than_ten_people(self):
         row = {"title": "陳玉珍赴中會見宋濤並進行兩岸交流", "summary": "代表團赴北京拜會", "url": "https://example.org/visit", "published_at": fetch_all.stamp(fetch_all.now()), "source": "測試媒體"}
         _pla, visits, _cyber = fetch_all.make_special([row])

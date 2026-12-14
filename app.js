@@ -459,6 +459,12 @@
     var has = function (terms) { return terms.some(function (term) { return text.indexOf(term.toLowerCase()) >= 0; }); };
     return has(securityTerms) || (has(electionTerms) && has(misinformationTerms)) || has(cyberTerms);
   }
+  function isPlaBoardItem(item) {
+    var title = String(item.title || ""), text = title + " " + String(item.summary || ""), source = String(item.source || "");
+    if ((/國防部|空軍/.test(source) || /mnd\.gov\.tw/.test(String(item.url || ""))) && /海、?空域動態|臺海周邊.*動態|台海周邊.*動態/.test(title)) return true;
+    if (/俄軍|烏軍|MQ-9B|教召|預算|採購|軍購/.test(text)) return false;
+    return /(共機|共艦)/.test(text) && /\d+\s*(架次|架|艘次|艘)/.test(text) && /(偵獲|擾台|嚴密監控|侵擾|越中線|逾越|海、?空域動態)/.test(text);
+  }
   function renderFactChecks(payload) {
     var host = document.getElementById("factcheck-list");
     if (!host || !payload || !Array.isArray(payload.data)) return;
@@ -467,21 +473,25 @@
     relevant.slice(0, 12).forEach(function (item) {
       var article = el("article", "factcheck-card");
       var head = el("div", "factcheck-card-head");
-      var verdict = String(item.verdict || "查核中");
-      var verdictClass = verdict === "錯誤" || verdict === "不實" ? "verdict-red" : (verdict === "部分錯誤" || verdict === "證據不足" || verdict === "查核中" ? "verdict-amber" : "verdict-teal");
-      head.appendChild(el("span", "verdict " + verdictClass, verdict));
+      var verdict = ["錯誤", "不實", "部分錯誤", "事實釐清", "證據不足", "正確", "部分屬實", "真實"].indexOf(String(item.verdict || "")) >= 0 ? String(item.verdict) : "";
+      var verdictClass = verdict === "錯誤" || verdict === "不實" ? "verdict-red" : (verdict === "部分錯誤" || verdict === "證據不足" ? "verdict-amber" : "verdict-teal");
+      if (verdict) head.appendChild(el("span", "verdict " + verdictClass, verdict));
       var time = el("time", "", fmt(item.published_at));
       time.dateTime = item.published_at || "";
       head.appendChild(time);
       article.appendChild(head);
       article.appendChild(el("h3", "", item.title || "查核報告"));
       var content = el("div", "factcheck-content");
-      content.appendChild(el("h4", "", "網傳說法"));
-      content.appendChild(el("p", "", item.claim || "原文未能擷取獨立的網傳說法摘要，請查看完整查核報告。"));
-      content.appendChild(el("h4", "", "查核／報導說明"));
-      var explanation = String(item.explanation || "請至原始報導閱讀說明。").replace(/。?來源：[^。]+$/, "");
-      content.appendChild(el("p", "", explanation));
-      article.appendChild(content);
+      if (item.claim && !redundantSummary(item.claim, item.title, item.source)) {
+        content.appendChild(el("h4", "", "網傳說法"));
+        content.appendChild(el("p", "", item.claim));
+      }
+      var explanation = String(item.explanation || "").replace(/。?來源：[^。]+$/, "");
+      if (explanation && !redundantSummary(explanation, item.title, item.source)) {
+        content.appendChild(el("h4", "", "查核／報導說明"));
+        content.appendChild(el("p", "", explanation));
+      }
+      if (content.childNodes.length) article.appendChild(content);
       var footer = el("div", "factcheck-footer");
       footer.appendChild(el("span", "", item.source || "台灣事實查核中心"));
       var link = safeUrl(item.url);
@@ -697,6 +707,7 @@
   }
   function renderEventCards(targetId, rows, emptyText) {
     var host=document.getElementById(targetId);if(!host)return;host.textContent="";
+    if(targetId==="national-security-list"||targetId==="maritime-list"){var section=host.closest("section");if(section)section.hidden=!(rows&&rows.length);}
     if(!rows||!rows.length){host.appendChild(el("p","empty",emptyText||"資料尚未取得"));return;}
     var fragment=document.createDocumentFragment();
     rows.slice(0,30).forEach(function(row){
@@ -729,6 +740,8 @@
       ["近 30 日公開交流事件",visitEvents?recentCount(visitEvents):"資料尚未取得","依跨媒體去重事件計算；不代表完整行程","#visit-news"],
       ["資料來源更新狀態",health&&health.summary&&Number(health.summary.checked)>0?((Number(health.summary.success)||0)+" 個來源成功；"+(Number(health.summary.error)||0)+" 個來源異常"):"資料尚未取得","連線、解析與無新項目分開記錄","#source-health"]
     ];
+    metrics=metrics.filter(function(item){return item[1]!=="資料尚未取得";});
+    var dashboard=host.closest("section");if(dashboard)dashboard.hidden=!metrics.length;
     metrics.forEach(function(item){var a=el("a","security-metric");a.href=item[3];a.appendChild(el("span","security-metric-label",item[0]));a.appendChild(el("strong","security-metric-value",item[1]));a.appendChild(el("small","",item[2]));host.appendChild(a);});
   }
   function renderEventExplorer(){
@@ -854,7 +867,7 @@
       if (result[2]) visitsPayload = result[2];
       if (result[5]) factcheckPayload = result[5];
       if (plaPayload) showPla(plaPayload);
-      if (result[1]) renderGrid("pla-news", (result[1].data || []).map(normalize));
+      if (result[1]) renderGrid("pla-news", (result[1].data || []).filter(isPlaBoardItem).map(normalize));
       if (visitsPayload) renderGrid("visit-news", (visitsPayload.data || []).map(normalize));
       var verifiedCyber=[];
       [result[12],result[13]].forEach(function(payload){(payload&&payload.data||[]).forEach(function(item){var source=(item.sources||[])[0]||{};verifiedCyber.push(Object.assign({},item,{source:item.source||source.name||"公開來源",url:item.url||source.url||"",published_at:item.published_at||item.event_date||""}));});});
