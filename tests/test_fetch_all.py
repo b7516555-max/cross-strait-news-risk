@@ -103,13 +103,17 @@ class FetchPipelineTests(unittest.TestCase):
             self.assertTrue((root / "data" / "data_quality.json").exists())
 
     def test_daily_trend_render_uses_observation_dates_and_not_news_publish_dates(self):
-        rows = [{"observation_date": "2026-12-04", "aircraft": 11, "ships": 7,
-                 "period_end": "2026-12-03T22:00:00Z", "source_name": "國防部",
+        obs = fetch_all.now().date() - fetch_all.dt.timedelta(days=1)
+        period_end = fetch_all.stamp(fetch_all.dt.datetime.combine(
+            obs - fetch_all.dt.timedelta(days=1), fetch_all.dt.time(22, 0),
+            tzinfo=fetch_all.dt.timezone.utc))
+        rows = [{"observation_date": obs.isoformat(), "aircraft": 11, "ships": 7,
+                 "period_end": period_end, "source_name": "國防部",
                  "source_url": "https://mnd.gov.tw/a"}]
         markup = fetch_all.pla_trend_markup(rows)
         self.assertIn("11", markup)
-        self.assertIn("12-04", markup)
-        self.assertIn("datetime=\"2026-12-03T22:00:00Z\"", markup)
+        self.assertIn(obs.strftime("%m-%d"), markup)
+        self.assertIn(f'datetime="{period_end}"', markup)
 
     def test_config_contains_existing_feed_and_search_sources(self):
         self.assertGreaterEqual(len(fetch_all.NEWS_FEEDS), 4)
@@ -219,13 +223,13 @@ class FetchPipelineTests(unittest.TestCase):
 
     def test_event_update_on_same_official_url_does_not_duplicate(self):
         previous = {"id":"evt_old","title":"海巡新聞標題","category":"海域安全","event_date":None,"published_at":None,"summary":"menu-none 常用關鍵字搜尋","sources":[{"name":"海巡署","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
-        refreshed = {"id":"evt_new","title":"海巡新聞標題","category":"海域安全","event_date":"2026-11-09T00:00:00Z","published_at":"2026-11-09T00:00:00Z","summary":"海巡署公開說明事件經過及處置方式。","sources":[{"name":"海巡署","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
+        refreshed = {"id":"evt_new","title":"海巡新聞標題","category":"海域安全","event_date":fetch_all.stamp(fetch_all.now()),"published_at":fetch_all.stamp(fetch_all.now()),"summary":"海巡署公開說明事件經過及處置方式。","sources":[{"name":"海巡署","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
         merged = fetch_all.merge_event_records([previous],[refreshed])
         self.assertEqual(len(merged),1)
         self.assertEqual(merged[0]["summary"],refreshed["summary"])
 
     def test_existing_duplicate_event_rows_are_collapsed(self):
-        event = {"id":"evt_same","title":"海域事件","category":"海域安全","event_date":"2026-11-09T00:00:00Z","published_at":"2026-11-09T00:00:00Z","summary":"事件摘要","sources":[{"name":"來源","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"last_updated_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
+        event = {"id":"evt_same","title":"海域事件","category":"海域安全","event_date":fetch_all.stamp(fetch_all.now()),"published_at":fetch_all.stamp(fetch_all.now()),"summary":"事件摘要","sources":[{"name":"來源","url":"https://cga.gov.tw/a"}],"evidence_level":"A","verification_status":"官方公開資料","attribution_status":"來源有明確記載","judicial_status":"未提供","first_seen_at":fetch_all.stamp(fetch_all.now()),"last_updated_at":fetch_all.stamp(fetch_all.now()),"corrections":[]}
         self.assertEqual(len(fetch_all.merge_event_records([event,event],[])),1)
 
     def test_dc_metadata_has_priority_over_generic_meta(self):

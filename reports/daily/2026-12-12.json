@@ -1,0 +1,17 @@
+{
+  "period": {
+    "start": "2026-12-12",
+    "end": "2026-12-12"
+  },
+  "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
+  "event_count": 3,
+  "category_counts": {
+    "軍事動態": 2,
+    "兩岸交流": 1
+  },
+  "event_ids": [
+    "evt_2f9065d0e0a766d6",
+    "evt_9bda3a744ebc6d8f",
+    "evt_f2f706a872b59bcf"
+  ]
+}

@@ -1,7 +1,440 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T12:42:52Z",
+  "updated_at": "2026-12-13T10:10:19Z",
   "data": [
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zZERaeVpLSzVhODNMZVE3TVRuT2dEQnNsWVJ5akVHNHBSOUpfNzc2YmJQczB1WnE5NGFEMnVjTWQ2WGpDelF4OTlFSEhxdVRHM3c",
+      "published_at": "2026-12-13T01:16:43Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-13T10:10:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5670907",
+      "published_at": "2026-12-12T07:21:11Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "俄羅斯軍隊在入冬之際明顯加大了對烏克蘭的空中打擊力道，不僅大規模發射遠程巡弋飛彈，更派出大量高速噴射無人機進行飽和攻擊。根據烏克蘭國防部在12月10日發布的最新戰報，烏克...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/12/phpeRBgcm.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-12T07:52:46Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-12T23:27:07Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KbHBkQVFxaTBKRWt3TmNoVDZFZFJaanNlWENaQ19iME9oZzh2YV9ORWRCZXF3TWF5NU03X21uY3NWcW5mZW9ZbndWeXhtM1doWnc",
+      "published_at": "2026-12-12T03:13:12Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-12T07:52:46Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-12T23:27:07Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnZjeV9RX3RZNFUtSWhKYTEwdHFlZFN5ZUk3S2hrSDdlY0JuR0VwRTFrbmRfeXR3aWMtTWtrTGkzMlp3NWxSQ29mVGtfQUJwUlE",
+      "published_at": "2026-12-11T01:05:15Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-11T15:44:58Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5668970",
+      "published_at": "2026-12-10T07:07:01Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "空軍首批MQ-9B「海上衛士」無人機在花蓮基地正式亮相，最吸睛的莫過於機鼻與機腹下方掛載的兩大偵蒐裝備！這套「一遠一近、一雷達一光學」的超強組合，不僅能在極遠距離完成廣域...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/10/phps8briw.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-10T07:34:18Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "共艦",
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-11T00:36:40Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BU3RNT2VuWnRJaWVFMjBPYzU4a0NtWS1uQTJjWFdZSlhfVWdkX2pPb1loWFNEUjBCbVROaTctdGI0ZkZnSjJVREc5dUlMeFVFR2c",
+      "published_at": "2026-12-10T01:10:13Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-10T07:34:18Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtdWstQVBiRjNQZnNpSzQtby1rVjY5clM4eXF0bDA5ME8xOU11bHFuZmJzdkVWb0hrNUdiQ09pdWFhTEhXeFBuWjFNaGlsc1RGYmc",
+      "published_at": "2026-12-09T01:08:33Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-11T00:36:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "國軍擬擴大教召規模 查詢系統延至9日開放",
+      "url": "https://news.pts.org.tw/article/839092",
+      "published_at": "2026-12-08T06:19:52Z",
+      "source": "公視新聞網",
+      "source_url": "",
+      "summary": "陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擬擴大教召人數及梯次，傳出規畫明（2027…",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/304153/conversions/iXpcK5vjhkXmNgtC8mNp2jSxjrPPNvzDHV3N7OmQ-og_jpg.jpg",
+      "media_type": "news",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-08T07:52:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-08T19:49:48Z"
+    },
+    {
+      "title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
+      "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
+      "published_at": "2026-12-08T01:27:06Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北8日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、3艘公務船，以及1架共機侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-08T07:52:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": 3
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "北部空域"
+      ],
+      "response_summary": "任務機"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xM0x3bk4xMl9SbmxmVUVqZnZHLW5mTUJNYzVpbk5NTHBfMnBWN1BsNVpuWFctb3ZZalcwSjhYTHJVLUVtNG4tUXAwM1hseWtOYVE",
+      "published_at": "2026-12-08T01:08:26Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-09T04:22:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQ2JQUF9uMHJpWHRjRkJKNk9WMHpLWVpyTGo5UlBVbzUtNDNfczgzR1ZMeXJiX0E1Vk9EWVZtdzJ2VWJRNk9RaXdOZ3dxR3p5YUE",
+      "published_at": "2026-12-07T01:21:35Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T08:58:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
+    },
+    {
+      "title": "6艘共艦2艘公務船擾台 國軍嚴密監控",
+      "url": "https://www.cna.com.tw/news/aipl/202612070021.aspx",
+      "published_at": "2026-12-07T01:18:39Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北7日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲6艘共艦、2艘公務船，以及2架次共機越中線侵擾北部空域，國軍運用任務機艦及岸置飛彈系…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-07T08:58:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": 2
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "北部空域"
+      ],
+      "response_summary": "任務機"
+    },
+    {
+      "title": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
+      "url": "https://news.pts.org.tw/article/838818",
+      "published_at": "2026-12-06T04:58:34Z",
+      "source": "公視新聞網",
+      "source_url": "",
+      "summary": "共軍對台軍事施壓不斷，我國防部單日偵獲2架次共機、7艘共艦、1艘公務船擾台，也讓外界持續關注，美國對台140億美元的軍售案，何時能有進展。美國總統川普4日鬆口會做出決定。而除了軍…",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/303971/conversions/HygmgdCp31odUAPZEdnIsPaE1GNm1JkfglRASH1T-og_jpg.jpg",
+      "media_type": "news",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "無人機"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-06T18:44:27Z"
+    },
+    {
+      "title": "7艘共艦1艘公務船擾台 國軍嚴密監控",
+      "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
+      "published_at": "2026-12-06T01:22:57Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北6日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及1架共機越中線侵擾北部空域，國軍運用任務機艦及岸置飛彈系統…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": 1
+      },
+      "activity_areas": [
+        "共機",
+        "共艦",
+        "北部空域"
+      ],
+      "response_summary": "任務機",
+      "last_enriched_at": "2026-12-06T18:44:27Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyX3l5LVlHOXBZcXJnWXNlVHJ2RXZNNXphbVVUeXdIM0ZLb3JzYXFHZ0J1UXZhVmNaNl9hZXM3TjZQMGEyU2owUUtkVjh2cWRhc1E",
+      "published_at": "2026-12-06T01:11:40Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T02:02:21Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-07T08:58:20Z"
+    },
+    {
+      "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DaWhmcmJkVFlmeHFnTzhpZFE5R0VZUzBIZ1AxU1FHX0RoRzhsMW5aeHlPbTdTSzhqcUtpMEprVjRaZ3dlR0c4emh0U0ZOUTFudmttTi1n",
+      "published_at": "2026-12-05T19:29:26Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T10:13:23Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-07T08:58:20Z"
+    },
     {
       "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
       "url": "https://www.cna.com.tw/news/aipl/202612050032.aspx",
@@ -57,7 +490,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T12:42:53Z"
+      "last_enriched_at": "2026-12-07T08:58:20Z"
     },
     {
       "title": "中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -83,7 +516,62 @@
       "activity_areas": [
         "臺海周邊"
       ],
-      "response_summary": "原始報導未提供明確應處文字"
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-07T08:58:20Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Va09NQjZjYU41djJqS19jZWtnWGtfLTloUjhpYkw2ODNOdXZ5dnpEUVBTSmRoS3RTY1VYVDhpMTZEZG16aGEyX1VYZk9USTYxazJSdHotbjdNVURUaTBxYjc5WmllT2ZPcmpvY3ZyZVc",
+      "published_at": "2026-12-04T20:26:56Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-05T20:56:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-07T08:58:20Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DWFQ5WVp2djZKOXoya1Y0bXZ0UXJKWi1zNk9vc3dsS3ZCZWVSbTFaYnZYSUZQaTM4RFlkaUF6d2JqSjh4WURQTWhqUzdieDhMYWZoUkNkY0Y4cko0QW9rY1c5Yjc4ZEdSeUMyUUZscjc",
+      "published_at": "2026-12-04T20:08:23Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-05T20:56:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-07T08:58:20Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -110,7 +598,34 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T12:42:53Z"
+      "last_enriched_at": "2026-12-07T08:58:20Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zM0ZXSFVNYWgtS2ZSS0F3RnN6N2t4S2Z1cUwwRkZaOTR2VmM1UTR2am9qRUs2RVd5S2t1M2xHWHg4QmVfbHN0TXg2RkhGQ2toTzVMTmsxSmhBdXhtWktvOFEyc1NNanVra3BKUmxTRFA",
+      "published_at": "2026-12-04T18:25:23Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-05T20:56:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字",
+      "last_enriched_at": "2026-12-07T08:58:20Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -137,7 +652,33 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-06T10:13:24Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84aTUwSGU5cDVXR3RYUjVaNG5qNmFKTDJOQTRfam0xMGE4aUllSjR3bkJUdU1UcnVJRkxmUm1HQkpmT2xrcHdSR1RPbWNQUHFZN2VvYU9rOXhvX2FFbkQtQ2xseWVGY1NycTQwZXplUS0",
+      "published_at": "2026-12-04T16:25:48Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-08T19:49:47Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -164,7 +705,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T12:42:53Z"
+      "last_enriched_at": "2026-12-07T08:58:20Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -191,7 +732,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T03:51:43Z"
+      "last_enriched_at": "2026-12-06T10:13:24Z"
     },
     {
       "title": "15架次共機越中線配合共艦擾台 國軍嚴密掌握應處",
@@ -220,6 +761,32 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "last_enriched_at": "2026-12-04T22:44:09Z"
+    },
+    {
+      "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xS3V0cTZPeHAxNTFuOG03VWdDVmg4cjR3OFd0WWh2ckc3dEhrcWdJa1h2UHVYYk1tSGUtMTB3b2FTeTl5Mkk1eEFlNC01U0FqZEVsRGN5dDM3dWFydjZEaTlIczdfVEZWakU2Y2NwUjE",
+      "published_at": "2026-12-04T06:24:54Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-06T18:44:26Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "indicators": {
+        "aircraft": null,
+        "median_line_or_adiz": null,
+        "ships": null
+      },
+      "activity_areas": [
+        "臺海周邊"
+      ],
+      "response_summary": "原始報導未提供明確應處文字"
     },
     {
       "title": "民進黨批藍委刪凍國防預算 連飛航安全也不放過",
@@ -300,7 +867,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T12:42:53Z"
+      "last_enriched_at": "2026-12-05T20:56:20Z"
     },
     {
       "title": "全球資訊網- 新聞與公告- 區域動態- 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -327,7 +894,7 @@
         "臺海周邊"
       ],
       "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-05T12:42:53Z"
+      "last_enriched_at": "2026-12-05T20:56:20Z"
     },
     {
       "title": "中共19機艦船台海周邊活動 國軍嚴密監控應處",

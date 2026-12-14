@@ -1,7 +1,85 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T12:42:52Z",
+  "updated_at": "2026-12-13T10:10:19Z",
   "data": [
+    {
+      "id": "evt_7048ff936c1c3f00",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - 記者爆料網",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T17:00:11Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 記者爆料網",
+      "sources": [
+        {
+          "name": "記者爆料網",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeWZMYW00U1VObGl0TUNYR3JDVTU1UW5FbmlubDI5NlBmdmljTXp1bmxDdTU0Mk1jVHBmOG1HeGlpaEZ0ZTIwSFAxY21uQQ",
+          "published_at": "2026-12-07T17:00:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9901d0026e05137f",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - Yahoo新聞",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T12:14:56Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOS3FEemFvWEotWEc1ZkF3bThVLWppaUFvMGp0enlYdFc2TXJteGtVbVZhZTZmejU5RlJYcUhTMVlSZEZjZXQwZm01dTBncW1JOGpxMVpFQWVFYXJiQ09NVWdaLTB4QzRDM202NnJXWlNxM19wRzFGVDhDRHdpLUl1YVBJVFJfUml2NDJaWURWM2RaVk1EVXYtd1dKYzJ5aU9DMDBydUJETDhNd2drb1FHQWtEVGJHX1NaVk9FandRZmtfOWkwYUhfZWhkMU5KM2FyTmY2VjVTSDBUaVlrV0Y1ZVNQNnVkMjM4NEFjcHh2R3NtcURMbU5hdlBqaEpqeEdhWUpMT2FWaklMQUZHcHNfMFAyRkFRWjJ4eVdzVGxZUm5SOFp5VFhUUEc1RzRFaFZscEt5S2p6THB5aEt2VWx3SU00Y3A2Z1NiNzJON2s5ejhMZF9HTzNodW11dFZxZUpvUDBGdWtfQkFIbW9fNFB3Wk5IOVZhOEo4cm1TSmxsemNxdjND",
+          "published_at": "2026-12-07T12:14:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T22:36:06Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_a6938de8606723c1",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界台南艦嚴正反制統戰廣播- 社會新聞 - PChome Online 新聞",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T12:14:56Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界台南艦嚴正反制統戰廣播- 社會新聞 PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmRhTEV4UGJIb3hOME40WllmNjBmcWs4Q3lldC00bDgyWDhkblVvbTc3RWI5SkQ5cUhDQVZNbFJrZlVhSDRDVTkzMFo2cXk5bjlpNjhtbWsxbHFmWE4ySVdDc3RXa1E5a0pHUXlScXFTOVZSQUxNUml3VXVWM2pVbUNYTmJRS3cxTkE",
+          "published_at": "2026-12-07T12:14:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T19:49:47Z",
+      "last_updated_at": "2026-12-11T15:45:09Z",
+      "corrections": []
+    },
     {
       "id": "evt_ffab5d13addc6d4a",
       "title": "中國海警侵擾台灣東部海域 美國務院批蓄意脅迫、破壞穩定",
@@ -47,7 +125,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-08T19:49:58Z",
       "corrections": [],
       "judicial_history": [],
       "date_evidence": "來源頁面更新日期2026/11/09，內文記載「今(9)日」活動。"

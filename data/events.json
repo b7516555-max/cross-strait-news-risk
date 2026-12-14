@@ -1,71 +1,14 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T12:42:52Z",
+  "updated_at": "2026-12-13T10:10:19Z",
   "data": [
     {
-      "id": "evt_bd89369897db8d16",
-      "case_id": null,
-      "title": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 - 中央社 CNA",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-05T07:30:00Z",
-      "summary": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 中央社 CNA",
-      "sources": [
-        {
-          "name": "中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JTGt5SkpodzZHTVJSNmgycWRoeDdxdzdUNTVSQVkwOEhxZm9jVDF1dlVJNEoyQjFqMEg0bXFoZGRpc212WlRZTlBnLWFveUp3VXdmaENjSGFsYmlrNFE",
-          "published_at": "2026-12-05T07:30:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-05T12:42:52Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_7b2a133477b57d4c",
-      "case_id": null,
-      "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-05T01:52:59Z",
-      "summary": "（中央社記者吳書緯台北5日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機23架次，其中18架次逾越中線進入北部、中部、西南及東部空域，另有9艘共艦及1艘公務船，總計中共3…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612040040.aspx",
-          "published_at": "2026-12-04T01:57:17Z"
-        },
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612050032.aspx",
-          "published_at": "2026-12-05T01:52:59Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_f163565b08712fab",
+      "id": "evt_8d426c332714bde5",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-05T01:06:41Z",
+      "published_at": "2026-12-13T01:16:43Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -117,6 +60,71 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NYmhTTndJVmtjaEJWblVpOGkzbzMxVjVzZ1BKOGM5N0x2ZkN0cTI0Z0pzUElaMHRIUTNuSkJKQUI3ZGVpVGhKVkVxOU5pMExCVDBhMHRDdGJIb1dFWnY1SXZXZmxkYUY1c2kxcjRiaEM",
           "published_at": "2026-12-04T19:26:27Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Va09NQjZjYU41djJqS19jZWtnWGtfLTloUjhpYkw2ODNOdXZ5dnpEUVBTSmRoS3RTY1VYVDhpMTZEZG16aGEyX1VYZk9USTYxazJSdHotbjdNVURUaTBxYjc5WmllT2ZPcmpvY3ZyZVc",
+          "published_at": "2026-12-04T20:26:56Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DWFQ5WVp2djZKOXoya1Y0bXZ0UXJKWi1zNk9vc3dsS3ZCZWVSbTFaYnZYSUZQaTM4RFlkaUF6d2JqSjh4WURQTWhqUzdieDhMYWZoUkNkY0Y4cko0QW9rY1c5Yjc4ZEdSeUMyUUZscjc",
+          "published_at": "2026-12-04T20:08:23Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zM0ZXSFVNYWgtS2ZSS0F3RnN6N2t4S2Z1cUwwRkZaOTR2VmM1UTR2am9qRUs2RVd5S2t1M2xHWHg4QmVfbHN0TXg2RkhGQ2toTzVMTmsxSmhBdXhtWktvOFEyc1NNanVra3BKUmxTRFA",
+          "published_at": "2026-12-04T18:25:23Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyX3l5LVlHOXBZcXJnWXNlVHJ2RXZNNXphbVVUeXdIM0ZLb3JzYXFHZ0J1UXZhVmNaNl9hZXM3TjZQMGEyU2owUUtkVjh2cWRhc1E",
+          "published_at": "2026-12-06T01:11:40Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xS3V0cTZPeHAxNTFuOG03VWdDVmg4cjR3OFd0WWh2ckc3dEhrcWdJa1h2UHVYYk1tSGUtMTB3b2FTeTl5Mkk1eEFlNC01U0FqZEVsRGN5dDM3dWFydjZEaTlIczdfVEZWakU2Y2NwUjE",
+          "published_at": "2026-12-04T06:24:54Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQ2JQUF9uMHJpWHRjRkJKNk9WMHpLWVpyTGo5UlBVbzUtNDNfczgzR1ZMeXJiX0E1Vk9EWVZtdzJ2VWJRNk9RaXdOZ3dxR3p5YUE",
+          "published_at": "2026-12-07T01:21:35Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84aTUwSGU5cDVXR3RYUjVaNG5qNmFKTDJOQTRfam0xMGE4aUllSjR3bkJUdU1UcnVJRkxmUm1HQkpmT2xrcHdSR1RPbWNQUHFZN2VvYU9rOXhvX2FFbkQtQ2xseWVGY1NycTQwZXplUS0",
+          "published_at": "2026-12-04T16:25:48Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xM0x3bk4xMl9SbmxmVUVqZnZHLW5mTUJNYzVpbk5NTHBfMnBWN1BsNVpuWFctb3ZZalcwSjhYTHJVLUVtNG4tUXAwM1hseWtOYVE",
+          "published_at": "2026-12-08T01:08:26Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BU3RNT2VuWnRJaWVFMjBPYzU4a0NtWS1uQTJjWFdZSlhfVWdkX2pPb1loWFNEUjBCbVROaTctdGI0ZkZnSjJVREc5dUlMeFVFR2c",
+          "published_at": "2026-12-10T01:10:13Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtdWstQVBiRjNQZnNpSzQtby1rVjY5clM4eXF0bDA5ME8xOU11bHFuZmJzdkVWb0hrNUdiQ09pdWFhTEhXeFBuWjFNaGlsc1RGYmc",
+          "published_at": "2026-12-09T01:08:33Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnZjeV9RX3RZNFUtSWhKYTEwdHFlZFN5ZUk3S2hrSDdlY0JuR0VwRTFrbmRfeXR3aWMtTWtrTGkzMlp3NWxSQ29mVGtfQUJwUlE",
+          "published_at": "2026-12-11T01:05:15Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KbHBkQVFxaTBKRWt3TmNoVDZFZFJaanNlWENaQ19iME9oZzh2YV9ORWRCZXF3TWF5NU03X21uY3NWcW5mZW9ZbndWeXhtM1doWnc",
+          "published_at": "2026-12-12T03:13:12Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zZERaeVpLSzVhODNMZVE3TVRuT2dEQnNsWVJ5akVHNHBSOUpfNzc2YmJQczB1WnE5NGFEMnVjTWQ2WGpDelF4OTlFSEhxdVRHM3c",
+          "published_at": "2026-12-13T01:16:43Z"
         }
       ],
       "evidence_level": "C",
@@ -125,9 +133,2442 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_2f9065d0e0a766d6",
+      "case_id": null,
+      "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-12T07:21:11Z",
+      "summary": "俄羅斯軍隊在入冬之際明顯加大了對烏克蘭的空中打擊力道，不僅大規模發射遠程巡弋飛彈，更派出大量高速噴射無人機進行飽和攻擊。根據烏克蘭國防部在12月10日發布的最新戰報，烏克...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5670907",
+          "published_at": "2026-12-12T07:21:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-12T07:52:46Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f2f706a872b59bcf",
+      "case_id": null,
+      "title": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 - 東森新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-12T01:55:00Z",
+      "summary": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 東森新聞",
+      "sources": [
+        {
+          "name": "東森新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1teHZyb3JiaHA4dVh2ZGhUT0JCaHI0S2ZvY2hsRVQtbjRmSEZoa1dJUndJY0RmR3N4bUs2b3dCT3hWaDE4bGczRkNNUllwZ0lNcVBXRUNQWQ",
+          "published_at": "2026-12-12T01:55:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-12T07:52:46Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7452b8699135c8c8",
+      "case_id": null,
+      "title": "中共中央經濟會議關注內需 學者：共同富裕有助消費",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T11:13:46Z",
+      "summary": "（中央社記者張淑伶北京11日）部署明年經濟工作的中共中央經濟工作會議昨天閉幕，中國學者指出，從通報來看，中國經濟穩健成長，同時面臨多方面困難，擴大內需等政策會持續，「共同富裕」目…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612110244.aspx",
+          "published_at": "2026-12-11T11:13:46Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T15:44:58Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_161f46a9bc417369",
+      "case_id": null,
+      "title": "海基會人員赴陸屢遭拒 羅文嘉籲對等交流",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T09:21:11Z",
+      "summary": "（中央社記者廖文綺台北11日電）海基會秘書長羅文嘉今天表示，近2、3年海基會人員赴中國大陸僅3、4次。台商協會多次邀海基會人員參加活動對岸都未同意，海基會曾申請派副秘書長、主任秘…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612110201.aspx",
+          "published_at": "2026-12-11T09:21:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T15:44:58Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_98d1e45494923d4b",
+      "case_id": null,
+      "title": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T08:51:57Z",
+      "summary": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54Z09VSWF5bmp1WTlGUy1aR1dhSkdvOUZrRU01eWFCY2pYN0J2MGwzRVdhNTh6UlMzN2FGV0Y0WXdBRkRKSXItX28wNWNjWnR2dVp5Sjln",
+          "published_at": "2026-12-11T08:51:57Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-13T10:10:19Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7cfbcb5b3cae31a7",
+      "case_id": null,
+      "title": "中國大陸出口退稅新制上路 資誠籲台商重新檢視內外銷交易模式 - 資誠聯合會計師事務所PwC Taiwan",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T04:27:23Z",
+      "summary": "中國大陸出口退稅新制上路 資誠籲台商重新檢視內外銷交易模式 資誠聯合會計師事務所PwC Taiwan",
+      "sources": [
+        {
+          "name": "資誠聯合會計師事務所PwC Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrUFk4YXVXaWlFWWs4MXE4em56Sk5teTNLam1kU0Nja1NST0RJSGVpeVJOdk8yUExLQUJueXluMm9oZE9pOThEX3BKVU9hV2VFUkFWWHl5Z1lxQ0dkVWR6TmY5WUJta2FrcWdHZ1pvRQ",
+          "published_at": "2026-12-11T04:27:23Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-12T07:52:46Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_255573386c9f2812",
+      "case_id": null,
+      "title": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T20:10:00Z",
+      "summary": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZODlFSlhPRXhqSkFWbWlDbk5ZajRDVWY4c3FYbzZMWG1OUTdwcXRLZk5VU0w2aGZMczRTQl95UWowcC0yc1lkendWUmxSN0JQemZLamVsZGRPOG9tY3lHbHFoX3Itd0JxRDc4",
+          "published_at": "2026-12-10T20:10:00Z"
+        },
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92VVk3dWwzaFl4OXcxQklpY0tDZm1fX3I4czZnSkV4dEpYek1DVE50YlAySmFTckVhWFF3M01nR255QjdubUJpanRDRkxHZGJyT09UbTFHd092R0Yxamo4",
+          "published_at": "2026-12-10T19:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_3509b3697a5a5bc1",
+      "case_id": null,
+      "title": "中央經濟工作會議重提「共同富裕」 分析：反映中國經濟困境",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T13:18:49Z",
+      "summary": "（中央社記者呂佳蓉台北10日電）中共中央經濟工作會議9至10日在北京舉行，會議照慣例部署明年經濟工作，並且重新提及「共同富裕」。分析指出，明年是中共21大，因此不意外通報內容強調…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612100346.aspx",
+          "published_at": "2026-12-10T13:18:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_bf5d8b1f09f3e88f",
+      "case_id": null,
+      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 - CMoney",
+      "category": "兩岸交流",
+      "subcategory": "#論壇交流",
+      "event_date": null,
+      "published_at": "2026-12-10T11:55:33Z",
+      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 CMoney",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
+          "published_at": "2026-12-10T11:37:00Z"
+        },
+        {
+          "name": "CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WV9tZzQ5c1ppQ3RNYVM3c0haTHJULV93VWN4cUFnVnVVSE5fRS1abW5xVzllMnY0ejl2T2xZb2Yxbm9IdjczWGlXLUlEQktUOTREREZOQmQ",
+          "published_at": "2026-12-10T11:55:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_09027f25c7b9d44b",
+      "case_id": null,
+      "title": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T11:32:06Z",
+      "summary": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVFVc0N1d2V2ZVAwYVhnclljYWJkTGs2dGt0UjFqRXhWaHpPRWNJMTFjUTJMZ29RWllIa0diSDlFbVZpcEJCa1otWUFRQVotWVM1TnV3LTFrcWxDSzRBZ2hBMWRmd1JsS1HSAW9BVV95cUxQTlNJNXVFR2xJbUFlMy02TFJVRXZ6X3RCVURBYmJBaVY5Wm1MdnJxSkVkMVAwaEdSWjRkVEZ5RFNadko0WWlMQkRIdWFWekRodE1VbjlMZFVUXzVjZk1xZDhkdkd3Z0pUNEZJdFUwb0E",
+          "published_at": "2026-12-10T11:32:06Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b577d3b674cd9416",
+      "case_id": null,
+      "title": "陳玉珍會宋濤曝監督缺口！立委赴中該誰管，掀國安透明與權力分立兩難 - TNL The News Lens 關鍵評論網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T08:49:00Z",
+      "summary": "陳玉珍會宋濤曝監督缺口！立委赴中該誰管，掀國安透明與權力分立兩難 TNL The News Lens 關鍵評論網",
+      "sources": [
+        {
+          "name": "TNL The News Lens 關鍵評論網",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3MkZRSEQxWUIxdWczRm1fT3I5SzB1VmlGSmF3N1RpS0l2dFlLaFpSeS1DdUVXVi1tTllxSUpBNU9BdG8xYm9PM1paVVJCOE02MUw1RA",
+          "published_at": "2026-12-10T08:49:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2ab117b96cc9ddd7",
+      "case_id": null,
+      "title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T07:07:01Z",
+      "summary": "空軍首批MQ-9B「海上衛士」無人機在花蓮基地正式亮相，最吸睛的莫過於機鼻與機腹下方掛載的兩大偵蒐裝備！這套「一遠一近、一雷達一光學」的超強組合，不僅能在極遠距離完成廣域...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5668970",
+          "published_at": "2026-12-10T07:07:01Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-10T07:34:18Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1939b4f2b9d27720",
+      "case_id": null,
+      "title": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T06:30:16Z",
+      "summary": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQS3hBZVNJM21MOE9kN0t5YUVxMnYyVlJxOTZRdXZEdFk4OUhUT3lKTWtZeFNiUzRubmR0T3NSZ3BJYTR2cHBlWnFQU1ljb3g2cmJvRVdhYjlHVC11TWl2WWtheWxRV0psd0xQakFjTTZ2RUVzbjJiaE1LQXg0RTZqUlpOS004T2k3Z3VRVW1adjM4WlY2NjZ3aDAwUEgtQ1NWZFhNRHZ4VjdQa1VyWHZUX010azJVN2M1MlVHRHRtWGcwM2h3LV82bWJWZUg5R1JDQzIweXRTOEFsMlZIby0wMTl2dElCZDNKTXdObDhVcy1MaHFvckdVWWFUY055Y0FOZTNuUVkwaS05R0RsNDVqNUJOVk5xWTB4R3BzMmJDSzJFMkZ3ZndrdkYtSjNuNWtSNjI0LXNhS29WQjRlaGRGYnpjdHItSzUtX01XRG1KVEo3WXdFZmJiVGtOcW9VYWhUU2N3T0RhM2xFWkwzUjBnTkhNTWVQNm9fSENRcjZzSXVCOFhwY1BZSXJSbG1Yck5IOHVyRXBHemVCeHh1",
+          "published_at": "2026-12-10T06:30:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-10T07:34:18Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_5aff24bae66e6b1c",
+      "case_id": null,
+      "title": "看好十五五商機台商籲強強聯手- 兩岸新聞- 旺報 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T20:10:00Z",
+      "summary": "看好十五五商機台商籲強強聯手- 兩岸新聞- 旺報 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Tb3V6bm9ScXFzYnJtSFk1dUJnamVBQm9uUlJUcUdrUlc4YVBoQks1bHliczNRVThJeXM0cERYLUdVbHkwOHoyRkJBeTNETmx4Wm9ONmFrTi1pR1NLXzVQQmw0YmNKYUZLSktZ",
+          "published_at": "2026-12-09T20:10:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-10T07:34:18Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c116bc6d33efbf71",
+      "case_id": null,
+      "title": "為「鄭麗文這件事」動火 王義川罕見怒嗆林佳龍",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T16:34:05Z",
+      "summary": "立法院外交及國防委員會9日審查外交部及相關預算，針對國民黨主席鄭麗文率團赴中國見中共領導人習近平，向台灣民主基金會申請補助一事，民進黨立委王義川提案全額凍結民主基金會2.4億餘元…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668301",
+          "published_at": "2026-12-09T16:34:05Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c58acd27efe8a0dd",
+      "case_id": null,
+      "title": "我官員也不能赴中！北市府「遺憾」上海台辦遭禁 蔣萬安：只能接受 | 自由電子報 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T11:25:26Z",
+      "summary": "我官員也不能赴中！北市府「遺憾」上海台辦遭禁 蔣萬安：只能接受 | 自由電子報 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdTFoMy0zcnBGMmowNThWSjBGVUNhR1RjWUJvejhJNElWVmpJUWVQMXllQnAyenhMN0tKbllTQ1JGZUxhQlY5a1laRHlVUzZ4M08tYmZ3",
+          "published_at": "2026-12-09T11:25:26Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_82a1cf2e254c1df4",
+      "case_id": null,
+      "title": "鑽漏洞? 陳玉珍赴中\"稱巧遇宋濤\" 綠提修法遭藍封殺1447次 - 民視新聞網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T09:52:48Z",
+      "summary": "鑽漏洞? 陳玉珍赴中\"稱巧遇宋濤\" 綠提修法遭藍封殺1447次 民視新聞網",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpUlpFMk9BaUMtMHFKZkt3UnFjMVBaWXoyOU5JS21HZkFPQlIxV2Nlb3FGS2wyOXB4eG5aRlZ6WTVKV3UzakpCSG0teEhuMFluZWFybGY2YXZUWnpoUmhYNw",
+          "published_at": "2026-12-09T09:52:48Z"
+        },
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPV1JEY2ZhdzVIOUVnQzVybnNyendsbi1MSnRXank1ZUM0Q0xKRDYxTEN1emdtX2E1UkhTVG4yM3d3Q2tOLXUwMFpOYzdYbVliWHhZZWtoY1kxRkh3RkRnbEg0WlNIYkFvMmRwc2hQQXhkbE9Od1VDUXY4SDhEdzRxNXlhMDNJWHJGVzY3VHp3WDJfb1RPbWprZnp2SE1nYUpzNEwzS2RhY0FMWnpyTHZ6SGRZek1iQzdRZm44VFptWk81dG5PbkZVSXdib2EtSFFsX1Ayd25hQTRUa2VsWXJMSXNLSnF2RW5jZmZEUkNoSzFZLVA0Wk81UUhtM0h2S3kySDRIcFVETDZLQWtqU1UtdHM5eUx5RU53YU80QlVDelp3a1hPVGgxRkRnT3dUNlFNaWFhMC01Ymlha1hrd0hBNTJPMkNwSjBLcXNSN0l3bW9qYnJ5NGx4ZnpPRFk2eTdmRnNKaA",
+          "published_at": "2026-12-09T09:52:48Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f34c8a53e415264e",
+      "case_id": null,
+      "title": "快新聞／防中國洗產地搶AI晶！鍾佳濱促納管「台商境外廠」 點名《貿易法》規範不足 - 民視新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T09:46:43Z",
+      "summary": "快新聞／防中國洗產地搶AI晶！鍾佳濱促納管「台商境外廠」 點名《貿易法》規範不足 民視新聞網",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uUVFZWTdLUVNncURHb0Fubm84WVBSRzNfcUo5TzN2WHdpVkxtZFhHeDZNZW1iY1hyWjh4Q2lFRENTMEdVNDktX0xNNS16Y1FpWnJuNW02SFphVEliaG5YbA",
+          "published_at": "2026-12-09T09:46:43Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_772f73b391a63ed3",
+      "case_id": null,
+      "title": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局 - 蕃新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T09:20:00Z",
+      "summary": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局 蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fQ01mVGhpa214RWhTaEJJdE1iQUVLQlM1MGJBRnFNVE1LaktPZzhPTjRJM0hlS1locHJ1cTltV1pDSWljUXJHZUUyNHVUa1NpX2c",
+          "published_at": "2026-12-09T09:20:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_41508e8c47486dca",
+      "case_id": null,
+      "title": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局- 生活新聞 - PChome Online 新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T09:20:00Z",
+      "summary": "金磚論壇、兩岸企業家峰會接連登場！台商如何借力廈門？劉兆玄：盤活存量、擴大布局- 生活新聞 PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRW9yMEpYRGFORkY1YU1uZ05rM2hEMFczdWUwMjBMMVJzRFlsQ0hhSjZmNk4yOFpRTm52ZjEwOVl0Ynpfdmp1NTVMaFJZeVc1WUgzSXN2TlVFWkFfY2NYSVA5cWo0VHYyQTlhTFU5MGJJa2ppMjVOS1BHUlZKanhiaHJBdVlubjhE",
+          "published_at": "2026-12-09T09:20:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-13T10:10:19Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_07cdf9c289280fb8",
+      "case_id": null,
+      "title": "鄭麗文赴中見習近平，國民黨申請302萬元補助！王義川提案全凍外交部給台灣民主基金會的近2.5億元，要求3個月內交報告 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T09:14:26Z",
+      "summary": "鄭麗文赴中見習近平，國民黨申請302萬元補助！王義川提案全凍外交部給台灣民主基金會的近2.5億元，要求3個月內交報告 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxPU09GX1o0N0xsNGVEQ0x0a01LLW8zWGZRNEtFS0p3NDFkRGtRQm56ZkVpRUFJMW1xQlRvU3JvSW9IR0VrMGVmZlpJNVNjeTAzbFhkZzhEMWZ1REVpUHVvWjBubkVMZ3hXd0FjVGc2QTlKN3J2d2x6MkxXcVA0OXJWRWdxOVNBaFBieWl1UWc3M1I4NnF4M3dQaDRHazZmalVNaGxxSU1vYzFwdWtZWS1WSW50TG9oWkJqeHJiSE1lNTlHeDlSX0F1WnFrUms5cl8yc2N6TU5HaURqbGhlUEh4TkxUV3IxS2lLYmxuYjMwRmpjLURraUs0cW1vWkFlZXNRMFFCYW5lYVo2NE5oOVE4dk5Xa0xidVpUYmNyWkJqOENGMkF6Vno5bFZsZWtXcjNvenF5cXdKU25PUUo5T0drQ281Z3JCS19naWcxNGUwWER0bTNsYnRncTd6U0xpVXdhMVRsTk1uVTZFNVBRU1lUVF9WSkV1MkhiT0FNM2tMRWxvd2lEVFpabUlvclZkS1RwazFGVk5LUklUbTNYRXl0OS1WMFBjenhXbDZjZGY0aDBqVy1ZbzlrUUk5YXZmcV8yRTFCbnJDZHBkZmZMd3pBa0JtYnFsdEd4XzJXemlaMDZTZTRtMm8zLWZ2VktQX3hvRzNTYU0tNXUwcmx2NXFuUndpTEc2NEVGeFBNbHk2dDkycHNzdV85eFVjNGhzaGZxZ2laaGV4MHN4NkRzMVppb3duRk1HSnV0RzdVdzR5NlJFM1lmRDl6d3BLcno0Tk9DeUpuLVhHY19DQ2NfUGdDRGdTOVo1cFJBYk1wY2UyRnhvN0Ywc2ZnRHRDTy1jbFJpenBONU1DcEtLQmluUXlzbW4yUzVXOENqXzgxWjNiSzc",
+          "published_at": "2026-12-09T09:14:26Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ea0f8f5216422f78",
+      "case_id": null,
+      "title": "德銀預測中國2027年經濟成長率4.5%",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T08:32:16Z",
+      "summary": "（中央社記者李雅雯上海9日電）德意志銀行（Deutsche Bank，德銀）發布最新中國經濟展望指出，預測2027年中國經濟成長率達4.5%，內需對於國內生產毛額（GDP）貢獻度…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612090214.aspx",
+          "published_at": "2026-12-09T08:32:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f77bcf62efdff630",
+      "case_id": null,
+      "title": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 - 海基會兩岸經貿網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T08:00:00Z",
+      "summary": "海基會舉辦台商秋節座談 聚焦中共入出境新規 蘇嘉全：台灣永遠是台商的家 海基會兩岸經貿網",
+      "sources": [
+        {
+          "name": "海基會兩岸經貿網",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LQk8wanF4RjFQQk5iUkxWQXJkLWphWUFZOEFEaEd2TnVkYWVGdUlRUVhXUVc2TTVKWXhnQ1Q0aERTVWdmbVhEUXdIcUtLblJxcXBDemZzeWc",
+          "published_at": "2026-12-09T08:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-13T10:10:19Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_e8761e715ef9f29c",
+      "case_id": null,
+      "title": "立委赴中納管修法遭擋1447次民進黨：陳玉珍有義務說清楚與國台辦官員談什麼| 政治焦點 - 太報 TaiSounds",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T07:06:27Z",
+      "summary": "立委赴中納管修法遭擋1447次民進黨：陳玉珍有義務說清楚與國台辦官員談什麼| 政治焦點 太報 TaiSounds",
+      "sources": [
+        {
+          "name": "太報 TaiSounds",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YS2xJYlJlUTJycE81MFVMNThtOHNlYk9vWmNPNU5Jb1ozTU5heWUwb0xoMUdQU1NzemYyVEcwZWhSYnczdVhPeDAzNWF1RUhwUGJheWRvSHFyb3No",
+          "published_at": "2026-12-09T07:06:27Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T15:44:58Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_03140aa3f5c325ac",
+      "case_id": null,
+      "title": "自由日日Shoot》陳玉珍當選即赴中惹議 國民黨團再擋「立委赴中納管」修法 | 自由電子報 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T06:34:48Z",
+      "summary": "自由日日Shoot》陳玉珍當選即赴中惹議 國民黨團再擋「立委赴中納管」修法 | 自由電子報 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VZUNicHczcXdBWmdxTFc1WTNFX1lVTmV4d2VqYTZTcXd2T3hDbUJQbmF6NzFSVVR0MkNjcE92YzdWb2ZRLU9NcVNUQmVaMDlrQXVLd2dn",
+          "published_at": "2026-12-08T21:36:51Z"
+        },
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zTGlVZno5UnZKcWlmVFU4Z29yTk1JZE1SeG43VVc1QnBaT3gwR0VycG90enppdE5lN25JYnI1WGhZaUFuNUVWVzVkbjFCaVplVXJ2eGxLaXFSYUdtemo1RC1EVUxCdkpYV0FQYlJYcGpSd1VjWWc",
+          "published_at": "2026-12-08T22:03:15Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ef05ec6e7a3a7c6a",
+      "case_id": null,
+      "title": "為國民黨赴陸補助 王義川嗆派系龍頭林佳龍 - 中國評論新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T05:40:50Z",
+      "summary": "為國民黨赴陸補助 王義川嗆派系龍頭林佳龍 中國評論新聞",
+      "sources": [
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN0pEWFhKOXB1TGlJZnZhT1VWYWFGazFIeW5EcXlFMjZLeVo0RjQ4VkdwMllhRktmenNkUlY4amhhZzBvTUdGMmgxX09sdC0tRHFQRk14ckxYc096MkFWZW5keURFd2xYSlVNS2FRZ1QwZlBkVlNvTUhKWmd5bGE1dVkzTDFZNHc",
+          "published_at": "2026-12-09T05:40:50Z"
+        },
+        {
+          "name": "台灣中評網",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13MlhaenM5N1FKX0lmSE5wNUh0ckpLNkl5RnRqbWx3Z280ZG5adlk4eU5QcVJoX0dGdVRvX1FtbE9pR2VTckhiNVc2MFkyVjR3WTAwb29ndGNQcWp1SmgzN2VuRjdDOEFuOERpYm1iQzRqV185ZWhiMEtLNDcyQQ",
+          "published_at": "2026-12-09T05:40:50Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_73d8cb639b6cd833",
+      "case_id": null,
+      "title": "兩岸企業家峰會》台商看好「十五五」商機 韓螢煥：不能錯過陸內需市場 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:55:13Z",
+      "summary": "兩岸企業家峰會》台商看好「十五五」商機 韓螢煥：不能錯過陸內需市場 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsb01KZFNFWGc2U2pTNWJvSTRlMUpWUzM0ZHNNWVc1MXdBTXhNdU8yMUxwcFEzMldYUllnbmVwalVNZXFXQVBpUndUR2NzdWd0T1AwaUJ1M2c0YnRyOFZrZnZGTnhiRDNHQzFuNnVR",
+          "published_at": "2026-12-09T04:55:13Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_dea4b16ead7cefab",
+      "case_id": null,
+      "title": "陳玉珍選後赴中惹議！中國國台辦：金門鄉親代表到中國反應心聲理所應當 - 三立新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:55:00Z",
+      "summary": "陳玉珍選後赴中惹議！中國國台辦：金門鄉親代表到中國反應心聲理所應當 三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SVEVDYWVmTlY5cnkzbHZJZ0JXMGRIS1FGUllYajV2UFZaZXNnNnZwMXlJZFFIQXNVQXk4YjdOWXpXbmU0QzBGQtIBTEFVX3lxTE1iLVNZZWhCbFB5ZUlSUlpacjh4WmpQQmtPSU1FeUt5UWNZWTdrR2JXQ0d3c0dEQzBrVHF1dzJsS0dSbmdzRTZhc0kxZUQ",
+          "published_at": "2026-12-09T04:55:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_e6b0faa9c6eb9bbd",
+      "case_id": null,
+      "title": "兩岸企業家峰會》台商看好「十五五」商機韓螢煥：不能錯過陸內需市場- 兩岸 - 工商時報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:55:00Z",
+      "summary": "兩岸企業家峰會》台商看好「十五五」商機韓螢煥：不能錯過陸內需市場- 兩岸 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16TTZ1alFPd3VjWDNMcDJKWEh2cGFJYkVmNmdyYzhCRW5sRUw5eUtPNXlWUUZBQmJQRzYwNmQzZ3RELUk2bUpIbHo3aEYxVm5qelU1bHRXVUdReGFDaWdj",
+          "published_at": "2026-12-09T04:55:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-13T10:10:19Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c784c224242825b9",
+      "case_id": null,
+      "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
+      "category": "兩岸交流",
+      "subcategory": "#交流行程",
+      "event_date": null,
+      "published_at": "2026-12-09T04:50:44Z",
+      "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RXzlLMl81VFdsSlhhZm41cVJJVXMzWWlqblVPcG5fSXBIWFY4NFBMem1NdU84dUo5SzZKbk1LdTNTakNpZ2xiUWtMeFFKb0xMT3lnajZiYmpMWndfSXBKSG9DWlVSOUVrZkc1dkhR",
+          "published_at": "2026-12-09T04:50:44Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_4e19060c4120d684",
+      "case_id": null,
+      "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大- 兩岸 - 工商時報",
+      "category": "兩岸交流",
+      "subcategory": "#交流行程",
+      "event_date": null,
+      "published_at": "2026-12-09T04:50:00Z",
+      "summary": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大- 兩岸 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQ1RWT3lEaWl6ckl3cVNjVXlpR1gzVEx0WmJZZVFBZ01US2pOT190Qk0tWUNnUVh4UGFnczBrakhDNmNLQ0R4cEZkbmVkMDZVcEJjbU9CSkRKdGpyckh3",
+          "published_at": "2026-12-09T04:50:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_479bcc2d6269d0d6",
+      "case_id": null,
+      "title": "「立委赴中透明」修法卡關 沈伯洋批卡在程序：國安制度須補上 - 壹蘋新聞網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:43:00Z",
+      "summary": "「立委赴中透明」修法卡關 沈伯洋批卡在程序：國安制度須補上 壹蘋新聞網",
+      "sources": [
+        {
+          "name": "壹蘋新聞網",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0dDcThvelNUM2JaWVFzNGhyNDJHTDd2LXdxcXpoT3pCV0t3MVk0Q09LOFFuWUI5ZldrZkFLelRYcWNFeVRiQzRHU1dXVlFJN3VScTJ4QVFkVFU1XzV5THhHRU1YczZDRk10QkY0THFDZUx6UEFOLU5tdE5uejVCWmMzdw",
+          "published_at": "2026-12-09T04:43:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9762b3191c6cec3c",
+      "case_id": null,
+      "title": "陳玉珍、張榮恭赴中巧遇宋濤 綠質疑：向中共請示鄭麗文去留？ | Newtalk - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:24:22Z",
+      "summary": "陳玉珍、張榮恭赴中巧遇宋濤 綠質疑：向中共請示鄭麗文去留？ | Newtalk LINE TODAY",
+      "sources": [
+        {
+          "name": "Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNVNyczZaMWZkcVdKcXBRX2UyTFJfTWVxVG4xVFpDMjVMT3gxVEVLWVV1VThVWjVNSXktMmowWU9Za0RGdGVFUjRZVlBzd2dEZnE0V2l2X0dNbDA",
+          "published_at": "2026-12-09T03:24:26Z"
+        },
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRYXlMdDBuVGNURE5aT1Y5SVNOQ0UzTGEzWEpoc2toLTlleHp5NU93YnBNYVNiQWQwVWlKcGdCeW1nZTdrVS1TaUdmWFN2SHM2eFptcVZR",
+          "published_at": "2026-12-09T03:49:04Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f10777224404e139",
+      "case_id": null,
+      "title": "鄭麗文赴中申請補助3百萬元王義川提案全凍民主基金會2.5億元| 政治 - Newtalk新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:13:09Z",
+      "summary": "鄭麗文赴中申請補助3百萬元王義川提案全凍民主基金會2.5億元| 政治 Newtalk新聞",
+      "sources": [
+        {
+          "name": "Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HT3dlZFpzdUoxWXZFSFFIcGdDSUcxU1BpaUZiNUNCMWJzYzRSY3lPRkNWamJKc3JobXJfckF1cTFLQ3k1UEcyZVlBWHhVd3ZUWjZQRGJsREtlOUk",
+          "published_at": "2026-12-09T04:13:09Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b1ef5c6e8cb04b30",
+      "case_id": null,
+      "title": "不滿鄭麗文赴中申請補助302萬！王義川怒嗆前老闆林佳龍：副董事長管好執行長 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T04:09:36Z",
+      "summary": "不滿鄭麗文赴中申請補助302萬！王義川怒嗆前老闆林佳龍：副董事長管好執行長 Yahoo新聞",
+      "sources": [
+        {
+          "name": "FTNN 新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9obFo0LW1rSzJuZGRVYks5LXpkZUVFWnl4c3BDVXJBTllaQ1NfZGRjcFI5OE56SVA4V2hVa1B5RUpoT1pfRHI3c1Utcw",
+          "published_at": "2026-12-09T03:58:00Z"
+        },
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPWUFBUEV2YjVMSktRc0NaOXJrWWQyalQxWjhRaFJTWVgzZjh6U3dsVjZadmE0ekZXSkl2ZjF0c2gwYzAzVjBockllelF4TXpYVFhJTVgtWFcxOU5YRGNxUDJ4M1dLaUl4eFYzUHAyUzh2UEtkYWtsb2c5Vm05RldvMmlweURnZEdUMVlCam5XNGhtbVRnMnNRMTA1bEw5NUN1MHpMRTM5Ml9Mbzh4MFJ5WEtDOW9RUTBHLW9nc25aSVlOVkZQYVdHRnJqb0VSZVFkQ1RGdl8yb2dxLVhpM2hSQWxLVTRCZkpacG81RVZTTno4dmZ6S2xSekdIaDlVZWNxRFpFNzRtZU8xSTJ0RmlSeTc3SjRYODJ4VHluU3piU1pScTdKck95U0t5Zms0YUh6R054ZHU0M201ak44d052LTNEdW1aTzRZNVVaSzRwVjJyelBENzhtbl9tYjZoc214dWFyY2gzVlNuaGhhMUhqMlpZNkEwZndpZVViT25WR0hwMGIyR0Y1bm1kcmVRdDR4djI1ZG9WZEtNeUR2LXNTb0RCMG0yWkJWUkRteGtnVHI0TzFzdDQ4TGhkZklYVFdxeEtoakJQRktVcmdUWEhlakNxaHkwVlE0eGc",
+          "published_at": "2026-12-09T04:09:36Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_bebc38664a914e3d",
+      "case_id": null,
+      "title": "邱垂正批陸「未統先治」朱鳳蓮回擊：陸委會恐嚇台商- 兩岸 - 工商時報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T03:29:00Z",
+      "summary": "邱垂正批陸「未統先治」朱鳳蓮回擊：陸委會恐嚇台商- 兩岸 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4THlRdDZLUjFycVdMQ1M2VXF3QVFLSDN3NHc4ZUI3NWFsR1pfc3FzVUxOSUxUUzI0bU1qay1LR3Jub3o3Q21FcDU0Ym85RWluR0NWZ2kzV29CVzRVQmhz",
+          "published_at": "2026-12-09T03:29:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-10T07:34:18Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ded3c1bf333f7d67",
+      "case_id": null,
+      "title": "兩岸企業家峰會 台商：單打獨鬥時代已經過了 企業應強強聯手 - UDN",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T01:47:47Z",
+      "summary": "兩岸企業家峰會 台商：單打獨鬥時代已經過了 企業應強強聯手 UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBWGhpVEhTVzFnSEp2RkJrLXBXdk5qbkZMX2x1N3FpUHNZNllRemQyaG42OWZ5Z25hSGhUOTFHVGdqVDFwbUl5d1BuUHR3NXVj0gFWQVVfeXFMT1NRclFRa25ELVFtYXpYdHNIZFF6TE83UEFGWmZLZDVlbmo4VXhxRVI3ejlpVnJMQjA5Y2xmcTAtOExkYzFHai1Uc0VmanNIMHNfWG5fa1E",
+          "published_at": "2026-12-09T01:47:47Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f9c8f471595e21fc",
+      "case_id": null,
+      "title": "兩岸產業迎變局 專家：台商下一步應掌握矽光子、AI終端等商機 - UDN",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-09T01:43:31Z",
+      "summary": "兩岸產業迎變局 專家：台商下一步應掌握矽光子、AI終端等商機 UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWGRXbGc3eTlteHBFeElGS2xIQVdFUmVka3pnU0dfSjVqbU04ZUIzVnR3TDQ0dFlxc2pBQ2NHR2lwU2J3MnE4QXloMzVmNW510gFWQVVfeXFMT1preFFOX29vYnQ4UHJlTlhhdFZyRURRMGpSY1dqVWZYWkh0ZXhfX09ZQXZpSnVFRUNscHVPN2NEQVpTWFBjRkFaRVdHZVBCR2plVWxhYVE",
+          "published_at": "2026-12-09T01:43:31Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_de64dffb4e76697b",
+      "case_id": null,
+      "title": "自由日日Shoot》陳玉珍當選即赴中惹議 國民黨團再擋「立委赴中納管」修法 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T21:30:00Z",
+      "summary": "自由日日Shoot》陳玉珍當選即赴中惹議 國民黨團再擋「立委赴中納管」修法 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vbDlubXY0RXpTcjVXVTl1N3FXV1N6R0d5aXZWWDQ0NThSOUV6STB5SG5id2F1NUcxa2t0YU12Q19Va3JDVGtLVmhGZUF2QWcxVHRzT0VSOENwczVkV20zcdIBZkFVX3lxTE1wZGl6VDBtcXJiN1NtLW41Nk9BRVc2WmdhUFBRY2tyNEhaOTc2Q3hiOEZjcUl4QmZGOGppeVEtcWFNSTJFYVNxU3NyWk85QURxd2o1blA2VWVYUFVJd2EyeEJQeXVxZw",
+          "published_at": "2026-12-08T21:30:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_534c2d499399bad1",
+      "case_id": null,
+      "title": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 - UDN",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T18:47:42Z",
+      "summary": "兩岸企業家峰會登場 大陸政協主席王滬寧：支持台商參與「十五五」 UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tS3I4MjJoVTdTWDR2TkU1d05jNGRpa0V0QmJTZjhiNTlmY1pwRFlabVMzSUNLS0RtS2MwM1kxX2RJSXZCUktNUC16UmwzREpp0gFWQVVfeXFMTzN1U3FxX0g0cTlfMlRPa1FmV0phY0FubW51eV9Od2o5VU1sZlhPTC1pZUR4dVBEQkUyQXcwRE5PcGY5MENGMzRfMlA3WmR5OXliOGNEUkE",
+          "published_at": "2026-12-08T18:47:42Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zdVNxcV9INHE5XzJUT2tRZldKYWNBbm1udXlfTndqOVVNbGZYT0wtaWVEeHVQREJFMkF3MEROT3BmOTBDRjM0XzJQN1pkeTl5YjhjRFJB0gFWQVVfeXFMTzN1U3FxX0g0cTlfMlRPa1FmV0phY0FubW51eV9Od2o5VU1sZlhPTC1pZUR4dVBEQkUyQXcwRE5PcGY5MENGMzRfMlA3WmR5OXliOGNEUkE",
+          "published_at": "2026-12-08T18:47:42Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T19:49:47Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c8e267bc88ab002e",
+      "case_id": null,
+      "title": "接見台商團體 卓榮泰：選舉順利是民主勝利 中共政權難望項背 | 三立新聞網 - LINE TODAY",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T11:24:01Z",
+      "summary": "接見台商團體 卓榮泰：選舉順利是民主勝利 中共政權難望項背 | 三立新聞網 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWFVuQWp3Z2VDanBSX1kybVh1X1luYy1FNVg5bVdXLTR5S29CRklrMDRibjluSi1lS3B2TXF3UW56UDdkZzYwRDJxbW1hTGZueVpVbkZB",
+          "published_at": "2026-12-08T11:24:01Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_205f5913a33ede79",
+      "case_id": null,
+      "title": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T07:13:00Z",
+      "summary": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXJiQ0ZwTG1TTk4wcVVXUTdnd0RqczRtbVRJbUpLS1J3QkxTbE1rYTh5QlJNMEhwUXgyUS1kSWxtcnFlYjQ4T3dNY0lqVlprSnBObWk5LUI1QlktZC1HMDZUcWxibHRTNkcxUTNuNlljcWVldi11Yk96dTB6alFRUVhwTElFZw",
+          "published_at": "2026-12-08T07:13:00Z"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OTTh1c3E2eXpSaFFlU1ZyQmRKRERPTmxNSzZtY1FmX2NhRG84N1VuQ1hsOF9sTkZzMURCVzBVbkluMjNkZDlJSW5PX1JaZkJPdFdpWkhFei02Rl92QjNtbXJyTEY4SHFzdmfSAW9BVV95cUxONjRRaUNLNTV1WHNNWThUME55bm5OeDlkMUtrYlBOQ3NUMUQwQ2Z1c1cxSFBWYUVyWFFMN1d0UjBXNXJpS2lkNVhpNGE3ZEU2eW53cVhKRXBac3Y1UFNYbE5tWkxGT2FqdFVMRzhzSUU",
+          "published_at": "2026-12-08T05:44:04Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c37ac95ced95286e",
+      "case_id": null,
+      "title": "劉兆玄期許台商：十五五提供轉型良機 - 中國評論新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T06:29:11Z",
+      "summary": "劉兆玄期許台商：十五五提供轉型良機 中國評論新聞",
+      "sources": [
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iUmtIY2Y4aUlxWmZwS1lsMTdKaHZYNWtWbm1NMjh5MGpoUm81MF92QWF6QzNTUUN6cUpVWjR4a0xTNkkxXzhmWXBDaDFpeE1uc05RbERnZU4wSnlrVHpLbTFWd0V5dw",
+          "published_at": "2026-12-08T06:29:11Z"
+        },
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12cXBwV0JWZDdHWjJwVmFEMG5qaXhTVURNcVo4VF9WTlZtWlZib3hPVEgzWHRWeUZRN3R2dlE1TGd2VDhHZlRiYUlTUEgzWVoweVUzcnpUWW9DalA4RGlKWlNpckhObDFOeWc",
+          "published_at": "2026-12-08T06:29:11Z"
+        },
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZDN2MjdKTzRaeXdJQVptZGlITTBERTFiTUtXbTNlNnVKanRJMXZNaEdTbFo0RHpsWVhPNHk0WnE0bzVvUGxFMmJnRTV2TkhjQXBuZ0JDZ2Z1LUNxNm5KU1g5bjJzT28",
+          "published_at": "2026-12-08T06:29:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c3d95408829a05c9",
+      "case_id": null,
+      "title": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 | 自由電子報 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T06:23:19Z",
+      "summary": "陳玉珍選後直奔北京 藍營阻立委赴中納管修法再擋19案 | 自由電子報 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NVnJwbnlyTEs1UmR6azd0VW90MXJqVFlBR1BOaGdNRUdqUkNTeGdkdC1MVHlCbkxNbHlNem1QbGZkbm9wY3RocXRUUEd5b21sbU56bXRn",
+          "published_at": "2026-12-08T06:23:19Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-13T10:10:19Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_cd7a2305e1a7a743",
+      "case_id": null,
+      "title": "國軍擬擴大教召規模 查詢系統延至9日開放",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T06:19:52Z",
+      "summary": "陸軍花東防衛指揮部今（8）日清晨在台東太麻里溪出海口展開正義操演，動員戰車、機槍、迫砲進行實彈射擊，也首度運用無人機加入操演。另外國防部擬擴大教召人數及梯次，傳出規畫明（2027…",
+      "sources": [
+        {
+          "name": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/839092",
+          "published_at": "2026-12-08T06:19:52Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_715896ef8950d135",
+      "case_id": null,
+      "title": "網傳「台中有13個投開票所候選人票數都一樣」是統計上的正常現象，無法推論作票 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T05:42:48Z",
+      "summary": "網傳「台中有13個投開票所候選人票數都一樣」是統計上的正常現象，無法推論作票 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTJLUlZReDhmWEYyemNDUm5EZUR1UGZibkdJNFFPTUV5OHJkQ1E0REdyVFVPd2RKQjlrY0RGcXdKTWIxSkMxX1RSRDUwMXNSb2xxZzBnQ0pzQ2lPTHczLWVMZFZRZXpOOUdmQUVXTWQtRUlqSW8xRmhqUkkzMGJfYzFjVzlnT05SUVVGYnN3",
+          "published_at": "2026-12-08T05:42:48Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_45ee5c1764a22c89",
+      "case_id": null,
+      "title": "兩岸企業家峰會廈門開幕！劉兆玄揭台商赴陸投資僅占1.1% 籲盤活2100億美元存量 - 蕃新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:30:00Z",
+      "summary": "兩岸企業家峰會廈門開幕！劉兆玄揭台商赴陸投資僅占1.1% 籲盤活2100億美元存量 蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SNDZxdllyZ043ek9uNzNZSFZSSm9YWGpMdFp2eEJsOHZQMG1kTXh4ckVYTGJmd1Qtd0lDWEU2ZWstcGtmQlN1b1k0Q2xfYW5hUHc",
+          "published_at": "2026-12-08T04:30:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_dc88de1d027e1ca5",
+      "case_id": null,
+      "title": "兩岸企業家峰會廈門開幕！劉兆玄揭台商赴陸投資僅占1.1% 籲盤活2100億美元存量- 生活新聞 - PChome Online 新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:30:00Z",
+      "summary": "兩岸企業家峰會廈門開幕！劉兆玄揭台商赴陸投資僅占1.1% 籲盤活2100億美元存量- 生活新聞 PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFlWQVlmWXkxMGFsSkJOb3FyU2NYWWpaQldWUkJEVG83ZE5vNi03M3Q5aEdnZEdxNXJpS1gwQnR4TjN0RHR2eFF3ZDRkZTNrQXpsTEhjaW5rdzVTV3dudkQ2NFlYWDFQN000SjNWd3ZCZ1o2S1J0Z0g3TEhKeVc2ZTItQVkzcV9u",
+          "published_at": "2026-12-08T04:30:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_cdda35493e5f62ea",
+      "case_id": null,
+      "title": "兩岸企業家峰會登場 王滬寧籲台商把握「十五五」兩岸合作機遇 - 經濟日報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:14:14Z",
+      "summary": "兩岸企業家峰會登場 王滬寧籲台商把握「十五五」兩岸合作機遇 經濟日報",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kWWd6UnJCeFZPUkxjU05qR2dCNnRILV9YLWQtbmQ1VHZrNFJFWURBVG9ZNThYNEY5X29Mb1RkbFpNMTBCNE9JSEpleWtueFl3VEpVLUN30gFWQVVfeXFMTmRZZ3pSckJ4Vk9STGNTTmpHZ0I2dEgtX1gtZC1uZDVUdms0UkVZREFUb1k1OFg0Rjlfb0xvVGRsWk0xMEI0T0lISmV5a254WXdUSlUtQ3c",
+          "published_at": "2026-12-08T04:14:12Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByaGxuS1BjaFNtWlZUS2VscDlPQlE5MnpQVk1NRkpuREZ6c3pXSGdSeVNTSjNkRHBlalRJV29LUWxJR3llZlB0cFJfc2lwSzVp0gFWQVVfeXFMTmRZZ3pSckJ4Vk9STGNTTmpHZ0I2dEgtX1gtZC1uZDVUdms0UkVZREFUb1k1OFg0Rjlfb0xvVGRsWk0xMEI0T0lISmV5a254WXdUSlUtQ3c",
+          "published_at": "2026-12-08T04:14:12Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByaGxuS1BjaFNtWlZUS2VscDlPQlE5MnpQVk1NRkpuREZ6c3pXSGdSeVNTSjNkRHBlalRJV29LUWxJR3llZlB0cFJfc2lwSzVp",
+          "published_at": "2026-12-08T04:14:12Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGandWSmRKYV9QWWMxWF9nWXNFNUxCWHdqSEdabXpMbmtUZno2akpIbFFvVmRrSUZfMFZUTndDVEpwT3Y2OWFqRlB5TXZnUHk0ajNhRDdudDNRZ9IBX0FVX3lxTE5NN3FTM3BELTVNMEM1ejdyaW5FcVNDN29BZ1RKRTMzYTREb1hYX1dDcGp6d0lxemY1SGI5MTYyRFhiaDlKSll3SVo1TWpZRVBwQUlBZTdxc1FuLWVla3Rj",
+          "published_at": "2026-12-08T04:14:14Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f49c788964bb8318",
+      "case_id": null,
+      "title": "劉兆玄提兩岸產業合作方向！喊話盤活台商投資、攜手拓展全球市場 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:09:33Z",
+      "summary": "劉兆玄提兩岸產業合作方向！喊話盤活台商投資、攜手拓展全球市場 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XQ1RxT0phVk9pRGtWdGhSLTJrakhwOTZwbzFUMFhGZWJRTHk4M1QwMEFzYkNFOU1WSV9lbTRRb3EybHhQemhreUdxSWpMVkRRVlBadnppejV5WW92a0FuUkMzSmZlTnNPOEszOG93",
+          "published_at": "2026-12-08T04:09:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_6e7379a216d566f8",
+      "case_id": null,
+      "title": "劉兆玄提兩岸產業合作方向！喊話盤活台商投資、攜手拓展全球市場- 兩岸 - 工商時報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T04:09:00Z",
+      "summary": "劉兆玄提兩岸產業合作方向！喊話盤活台商投資、攜手拓展全球市場- 兩岸 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14ZTJDZUVpRXBzQVpET255cy0zTGVSSm1XYWdYMVNDYTBLM3BrM1pzbVVHNzBtZFhQdnFVT0NuUGtlRF9KQll0Uk5nWnUzNDVrVjBRbVRJVnpoWVZUOEZv",
+          "published_at": "2026-12-08T04:09:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2e3f22cb1a1a1816",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 - 經濟日報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T03:25:03Z",
+      "summary": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤 經濟日報",
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaGRZQ2RhOGxWa1pCcVIwcHJrSDBKbDNuRTB2bXotc0gwMnBrQ1hzb1B6djR3eHpKUE5nT1NXUG9qa2ZpckQ4THNzNVU5Tk90UVZpUFFQVDl0Z9IBX0FVX3lxTFBHRDFUbldNUDBJUklhaHN3aEhoYWg0UHozTmh1d2JaREt5eHRoZHA2ZGRqQnNVZmFWVkFKU2ZiZnJFWXpPa3owaXZvbjFsOWs0QzZDd1ZIOUkxd3pPeDE0",
+          "published_at": "2026-12-08T03:21:28Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95MkZQbjZKN18xbFREZ3h2LV9MMW9fNWt6OVVmOVpkcV9SU1FTMkFCa0E4c1kwSW16Mmpmekw3cG4yQk54bS1yRG45bXZsNzhpSnQteW11enR0U0tpYmJYWmZOdmxEc3hxTXdnWHFTVXZIVkpoTlY40gFfQVVfeXFMT3Y5Q25WZWNHQVlwb3BxODZjZ18tNVNwaWw2ZmlBWHRBdC14MHNNVXZKN2lEamUxcGRlb29ldkNNZXlTU1ZOYVVUMG9nb3FJNU5Nbmx2VkZiRW5FLVFaNUU",
+          "published_at": "2026-12-08T01:25:40Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1STGd6QVFKcDdyZlJrT2UyS3pTc3RDamVwdG1xbjkzUlNfYU1EZE83eXhnS3l5bjZuQ184anNYU0dMaU1ENTFsUmh1OHMyeEF5b2NJTFZPMkx2QTEyY2hDTWdVZE5jcERVRm9HUnlxa3RmS1hUMjZGZVBjMNIBX0FVX3lxTE1IbEZBblduOW81d05Nb2dhTjBhcFhWVVVyaHpyWkZIazhwX2owQkc4V1NXeDRpOHV0UDBwOURubUZCRWE3SFBCakhNc01Nc3ktLTVLZWJZZ3ZfeVVmcGdj",
+          "published_at": "2026-12-08T03:21:28Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm90aTdib1JQUTZkamlSSXQxUVVUQUx2cUlqLUFOZlVxdDlvWHpPemRSYTJLaWRiX0xlTVNSMEp0UnJSdXpqYXZ1U3Z4bnBQQnJsQ3MyaDVsMC0wcDFhOXdTZ3lFd01Xd2M3dGszU05FUkJ0eG1hU1k0TkwyREVlM9IBX0FVX3lxTFBHRDFUbldNUDBJUklhaHN3aEhoYWg0UHozTmh1d2JaREt5eHRoZHA2ZGRqQnNVZmFWVkFKU2ZiZnJFWXpPa3owaXZvbjFsOWs0QzZDd1ZIOUkxd3pPeDE0",
+          "published_at": "2026-12-08T03:21:28Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVFVzbUdKeW92bTNkYjFTTlVNcXdtd1Jhc2kwS2RrUU1zYWx6ZnFlUWFfUWxjbWJ3a2tTblZDVzAySVM0eG5CcnBqNmJsVmVzTnpnbTMtdXJBTXBiM25BbEIzbXlTc3dLTWgweG5YUmxTYVBiTHd2WmdfYjV6b09kSdIBX0FVX3lxTE1IbEZBblduOW81d05Nb2dhTjBhcFhWVVVyaHpyWkZIazhwX2owQkc4V1NXeDRpOHV0UDBwOURubUZCRWE3SFBCakhNc01Nc3ktLTVLZWJZZ3ZfeVVmcGdj",
+          "published_at": "2026-12-08T03:25:03Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_87dcc612f6d38aa2",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸 邱垂正：事前有致電未提見宋濤",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T03:11:07Z",
+      "summary": "（中央社記者呂佳蓉台北8日電）國民黨立委陳玉珍當選金門縣長後，隨即前往北京會見中國大陸國台辦主任宋濤。陸委會主委邱垂正今天透露，陳玉珍赴陸前後都有致電給他，但事前未提及會與宋濤會…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612080056.aspx",
+          "published_at": "2026-12-08T03:11:07Z"
+        },
+        {
+          "name": "udn",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRWotWjR1cGxjcWY5dGJmLXJLLS1VOEFYY3ZSV2tsR2oyTEN4SlhaRVdZX2RBVXVIOEVKZ25ySTBtdmlmb085N1ZtUndtSm9n0gFWQVVfeXFMTUFNZnJIOGs0RXhtZFI4dUNwSldfcVAzZ2t0NG16YkpVdlV5UkRQLW5oZmpIc0RTMFVaWDdNNnhfTDkyc0c4SjVGNXZnVEhMVEU1Wnl5RHc",
+          "published_at": "2026-12-08T01:25:39Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTWZySDhrNEV4bWRSOHVDcEpXX3FQM2drdDRtemJKVXZVeVJEUC1uaGZqSHNEUzBVWlg3TTZ4X0w5MnNHOEo1RjV2Z1RITFRFNVp5eUR30gFWQVVfeXFMTUFNZnJIOGs0RXhtZFI4dUNwSldfcVAzZ2t0NG16YkpVdlV5UkRQLW5oZmpIc0RTMFVaWDdNNnhfTDkyc0c4SjVGNXZnVEhMVEU1Wnl5RHc",
+          "published_at": "2026-12-08T01:25:39Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ab12dd8ddbb7a53b",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸邱垂正：事前有致電未提見宋濤| 兩岸 - 中央社 CNA",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T03:11:00Z",
+      "summary": "陳玉珍選後赴陸邱垂正：事前有致電未提見宋濤| 兩岸 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YaUtLVDdJS2t0V3N0NUY0ZTlKanQ1WTdyNjBoWVBzLVA0X1VqUGNuaUlReEpNV1FDN18yVS1yX05EbFAxUHdpbnBzUHJuZDVPeG9UVGs0ZVI3QUMza3c",
+          "published_at": "2026-12-08T03:11:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_826365ade920ab93",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 - NOWnews今日新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T02:15:16Z",
+      "summary": "陳玉珍選後赴陸見宋濤 邱垂正曝：事前曾致電但未提要見他 NOWnews今日新聞",
+      "sources": [
+        {
+          "name": "NOWnews今日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FY0VmNnNGeGlqbGFJOTdpWXBUSGMtUnFvQzIzMFJGTThDTXJkb3pWTWR3OEtTUXhmUmxTSHRocExHcWhWX2dSRy1RS3hWaTl4QlHSAVJBVV95cUxORWNFZjZzRnhpamxhSTk3aVlwVEhjLVJxb0MyMzBSRk04Q01yZG96Vk1kdzhLU1F4ZlJsU0h0aHBMR3FoVl9nUkctUUt4Vmk5eEJR",
+          "published_at": "2026-12-08T02:15:16Z"
+        },
+        {
+          "name": "NOWnews今日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LTmRVR3RHVkVINy12TFowTVhiR0d2YzVMVzktSzBaZlp3YXN5RG1sOGotSlpIZ3ZIRTAyTG1iMXAwMEFNUFQ5V2dpUEjSAVJBVV95cUxORWNFZjZzRnhpamxhSTk3aVlwVEhjLVJxb0MyMzBSRk04Q01yZG96Vk1kdzhLU1F4ZlJsU0h0aHBMR3FoVl9nUkctUUt4Vmk5eEJR",
+          "published_at": "2026-12-08T02:15:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_81eb987254c14a26",
+      "case_id": null,
+      "title": "陳玉珍當選金門縣長後急赴中邱垂正：她說和宋濤偶遇| 政治 - Newtalk新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T01:46:19Z",
+      "summary": "陳玉珍當選金門縣長後急赴中邱垂正：她說和宋濤偶遇| 政治 Newtalk新聞",
+      "sources": [
+        {
+          "name": "Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12a3RHZHFIaERGVjl6Y0hoU0dzNXctZ1Z4VkQxcnZJSlk4R1BvRU9tLWdNUmN4bWU4LUV4cmxkM25Xakh1VHFGcVRQb3AxNHctZEJfc2J6blBGbGM",
+          "published_at": "2026-12-08T01:46:19Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2e9c03dba860d1b0",
+      "case_id": null,
+      "title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T01:27:06Z",
+      "summary": "（中央社記者游凱翔台北8日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、3艘公務船，以及1架共機侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
+          "published_at": "2026-12-06T01:22:57Z"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070021.aspx",
+          "published_at": "2026-12-07T01:18:39Z"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
+          "published_at": "2026-12-08T01:27:06Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-06T10:13:23Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_a993ad55610142c7",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 | 大陸政經 | 兩岸 - 經濟日報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T01:25:40Z",
+      "summary": "陳玉珍選後赴陸 邱垂正曝：事前致電未提要見宋濤 | 大陸政經 | 兩岸 經濟日報",
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13MU9ZUy1NUXA5MEU5eWxsVHlOZ0JFbGVRUEZIRE83eExEZFFEMHlsSFhSYzdaXzFhODhNTUc4QjdjazZEU0tWTER0UXN6YUVvZFJ4NVBuZG93RnY0LWdtdHRjQlJlVGJsRllrbU1rN2I4WG9hS1htTGF2VQ",
+          "published_at": "2026-12-08T01:25:40Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T23:27:16Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_448a7b22ba6d302a",
+      "case_id": null,
+      "title": "陳玉珍選後赴中見宋濤 邱垂正：她打電話說到北京才遇到 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-08T00:55:00Z",
+      "summary": "陳玉珍選後赴中見宋濤 邱垂正：她打電話說到北京才遇到 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WaTV3UkZ4WWpJMnY0WkNqVl9GaXhucFdmNElXREVVcVRVeHlkdW5jQVZQdHpOVVJuSlo1Z2RtbkdGbkIzMGF0eVcxN0lGSzFIUzFlMERPaDJFRDFiMHJ6Y1RXbzZoeFlfUHfSAW9BVV95cUxOOHJXUFhEX0JZUmdUSzZpMGpyLTZ4ZkZvWlFOcGFpQ1VYZ245MkNoTGhRUVNCRVpKSERmU3QzNTI1ZDJHVFN6emZqVk9SSWZYYnVMZVJZdmJhTjJSMjRfQmYtT0V2OVFybGtEYjcxLVU",
+          "published_at": "2026-12-08T00:55:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7048ff936c1c3f00",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - 記者爆料網",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T17:00:11Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 記者爆料網",
+      "sources": [
+        {
+          "name": "記者爆料網",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeWZMYW00U1VObGl0TUNYR3JDVTU1UW5FbmlubDI5NlBmdmljTXp1bmxDdTU0Mk1jVHBmOG1HeGlpaEZ0ZTIwSFAxY21uQQ",
+          "published_at": "2026-12-07T17:00:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T07:52:15Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b63eb97dbad067a4",
+      "case_id": null,
+      "title": "陳玉珍赴中 邱垂正盼兩岸條例付委審查 - 大紀元",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T13:28:00Z",
+      "summary": "陳玉珍赴中 邱垂正盼兩岸條例付委審查 大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40Y3UzclZKQ2JLSEJWeGdDa1pvQWF2VVJNU1Y1SXlBX1J6c2h0bTJhbmNFaURCVEcwTTJweEY0dWxTNXUwQk5SMzd3RW9pM3Ewb3dZVmVSNnltX3U3T1JfadIBZkFVX3lxTE1vWkJDN2YyYXJmcFBzTlZDSUhBU0ltNEdMOXk3T3o3em1mOExYbUV4ZnVqeFctbEhrWFNBTF9wTW0xUEJFNS1vQXdNZDFtZE1SRG1uQUoySFlwRG85RHNmbV9JWXVXdw",
+          "published_at": "2026-12-07T13:28:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T22:36:06Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9901d0026e05137f",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 - Yahoo新聞",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T12:14:56Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界 台南艦嚴正反制統戰廣播 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOS3FEemFvWEotWEc1ZkF3bThVLWppaUFvMGp0enlYdFc2TXJteGtVbVZhZTZmejU5RlJYcUhTMVlSZEZjZXQwZm01dTBncW1JOGpxMVpFQWVFYXJiQ09NVWdaLTB4QzRDM202NnJXWlNxM19wRzFGVDhDRHdpLUl1YVBJVFJfUml2NDJaWURWM2RaVk1EVXYtd1dKYzJ5aU9DMDBydUJETDhNd2drb1FHQWtEVGJHX1NaVk9FandRZmtfOWkwYUhfZWhkMU5KM2FyTmY2VjVTSDBUaVlrV0Y1ZVNQNnVkMjM4NEFjcHh2R3NtcURMbU5hdlBqaEpqeEdhWUpMT2FWaklMQUZHcHNfMFAyRkFRWjJ4eVdzVGxZUm5SOFp5VFhUUEc1RzRFaFZscEt5S2p6THB5aEt2VWx3SU00Y3A2Z1NiNzJON2s5ejhMZF9HTzNodW11dFZxZUpvUDBGdWtfQkFIbW9fNFB3Wk5IOVZhOEo4cm1TSmxsemNxdjND",
+          "published_at": "2026-12-07T12:14:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T22:36:06Z",
+      "last_updated_at": "2026-12-12T07:53:05Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_a6938de8606723c1",
+      "case_id": null,
+      "title": "東沙海域交鋒！中國海警「暗船」越界台南艦嚴正反制統戰廣播- 社會新聞 - PChome Online 新聞",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T12:14:56Z",
+      "summary": "東沙海域交鋒！中國海警「暗船」越界台南艦嚴正反制統戰廣播- 社會新聞 PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmRhTEV4UGJIb3hOME40WllmNjBmcWs4Q3lldC00bDgyWDhkblVvbTc3RWI5SkQ5cUhDQVZNbFJrZlVhSDRDVTkzMFo2cXk5bjlpNjhtbWsxbHFmWE4ySVdDc3RXa1E5a0pHUXlScXFTOVZSQUxNUml3VXVWM2pVbUNYTmJRS3cxTkE",
+          "published_at": "2026-12-07T12:14:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-08T19:49:47Z",
+      "last_updated_at": "2026-12-11T15:45:09Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1f3793e0af96b032",
+      "case_id": null,
+      "title": "習近平談中國經濟：2027年國際國內環境仍複雜嚴峻",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T07:46:50Z",
+      "summary": "（中央社記者張淑伶北京7日電）中共中央4日召開黨外人士座談會，中共總書記習近平在會中說，明年中國經濟發展面臨的國際、國內環境仍然複雜嚴峻，穩增長、調結構、防風險、惠民生需要克服一…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612070165.aspx",
+          "published_at": "2026-12-07T07:46:50Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T15:45:09Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_fadc2a3d16c233d9",
+      "case_id": null,
+      "title": "陸委會促修反滲透法 呼籲陳玉珍赴中慎思 | EBC 東森新聞 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T05:40:02Z",
+      "summary": "陸委會促修反滲透法 呼籲陳玉珍赴中慎思 | EBC 東森新聞 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3YTFDdXg1RV93VlR3UUhXd2cyZ1ZoZktydXhqQ09adERWUkhzZTBrQWhhTnhVc0J4blJWa290MGxMeVFwcGRGdkdBTm0wQ1VHajJoenRn",
+          "published_at": "2026-12-07T05:40:02Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T15:45:09Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1637e8319fa6408f",
+      "case_id": null,
+      "title": "陸委會促修反滲透法 呼籲陳玉珍赴中慎思 - 東森新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T05:26:00Z",
+      "summary": "陸委會促修反滲透法 呼籲陳玉珍赴中慎思 東森新聞",
+      "sources": [
+        {
+          "name": "東森新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrZXBsM1dFbnBXSHRVQ3RnanNuOGlzeDJBNVVTWWR0OTNhSTZLdEJub0FTQ3ZpUWZySWsxd3JFTndaV19HQnQxeXA2M3I0SUFHaHZhVDZLTQ",
+          "published_at": "2026-12-07T05:26:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T15:45:09Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ffd53d6614942851",
+      "case_id": null,
+      "title": "陳玉珍不演了？上任縣長前「赴中見國台辦」 陸委會擬出1大招反制 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T04:47:45Z",
+      "summary": "陳玉珍不演了？上任縣長前「赴中見國台辦」 陸委會擬出1大招反制 Yahoo新聞",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkMGU2REpISHBHZWtpdHo2eTBXbmltM0owSjVQTVgyczJOU3JwVjBXLUd5WmRYRmZwTVk4Y1I4am9XdTg1bHBDZnVWNDBPcTNPT0o2U0U2WTNtWktod2FoNQ",
+          "published_at": "2026-12-07T04:24:22Z"
+        },
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOYm1tZlptZVpjZV9xMUY5cjVIeGQ3SHlWb1BzTU1xVGkzN3pJaURLbWZSVzFWNzhHekVRSm5zV2lLdGl1WklPdWtsRW5FbEEzYUd5bDY0T2x4UVlvQnNJU3lOZE03dGE0cFBXd2pmQnh1RE9CSjUtTkUxNHFDOWJBempRa1ZjSnBqWW1abDNsS2gwMmY2R3hyNlpGRFBVZmxtOWpHWGpOMUVfSGpQREdtaDVyN3QwdGtISGx4YnFGbDJvaUhyb08wUnNUNjdzanNxTTRSUEZVMndOdnl4cnVmc2RYR0xkd0hacng2MFJEWW9vOGdJZ3dWV05lX1hGVVQ5ZkVWTTc4QVRreW1XamFFeGI1U3ZQc3FTU2VMTzgwS2d4S1NiWC1Jd1hQWExwcEM5UEdBVmstbnFqV3NDSF9vVjdoMnpxWFhYOGVMWE5QQW9tWlJuUlprZUM5TktKTFJHN1ZYSXFHcDlQRjdhcE9fajNWbjJidm5HYzJONHdqanpVcTl5ZndKaFhQY094YkNP",
+          "published_at": "2026-12-07T04:47:45Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d771bb20709f5fca",
+      "case_id": null,
+      "title": "陳玉珍選後會宋濤 邱垂正籲立院速審納管立委赴中法案 - Rti 中央廣播電臺",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T04:42:51Z",
+      "summary": "陳玉珍選後會宋濤 邱垂正籲立院速審納管立委赴中法案 Rti 中央廣播電臺",
+      "sources": [
+        {
+          "name": "Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iQXg0dUoyRk5XQThyNmdCd1RKQzhhMnZvc2RFSldObkljYzFTbVIySVRFR2xDdGg2T2VSM0ZycVVoRlk5cDhSOF82X2VmdjFqWmVtZVZiNE4",
+          "published_at": "2026-12-07T04:42:51Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_3bb89f705cc48b8e",
+      "case_id": null,
+      "title": "針對陳玉珍赴陸陸委會促速修法進行管制 - 台灣中評網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:41:34Z",
+      "summary": "針對陳玉珍赴陸陸委會促速修法進行管制 台灣中評網",
+      "sources": [
+        {
+          "name": "台灣中評網",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zLThCNkdEc2VTdnNLakxyeU85eElYRHVFUnRkZHZlejI4LV9fMVpBbXdWYnk2bFdnb2VybUF1aDUyTVN4bGhqWklQODhKeDZ1bVlPWDRSdktJNnoyNkR4NW52RnNIRy1FaHNobk5mQTlPdXVvblNLWlZMNTYxUQ",
+          "published_at": "2026-12-07T03:41:34Z"
+        },
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uZGRMVWdKSUxvWmc3WnBmNFBtYi1wZjBnZVRNUFNMdGxicnVxVkgyU3NFZXd5cGRtWmpqUjBNVE5jc2x4Szk5cERDMDRlSk90TjR6Yy15aU5yV2dBeWJHNVRXNmN1TzhRT3BlSl9n",
+          "published_at": "2026-12-07T03:41:34Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_62041053ef2f12ba",
+      "case_id": null,
+      "title": "陳玉珍選後秒赴中！揭藍白擋下「立委赴中法案」次數 綠黨團全說了 - 民視新聞網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:30:37Z",
+      "summary": "陳玉珍選後秒赴中！揭藍白擋下「立委赴中法案」次數 綠黨團全說了 民視新聞網",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwTGlpTDBja1pWRFJnY2NMT1BpUmlTTV92Z2N0d0hVUDdTSzMyYzBXNHpwZm9JYTZsbHZSUWRtTXZES3FUaGtkRTY3cDNaelZWWFdKNUhGd21FSHlnQUZtaQ",
+          "published_at": "2026-12-07T03:30:37Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d51474d8954b5be4",
+      "case_id": null,
+      "title": "陳玉珍就任縣長前赴中 邱垂正提三大考量：盼勿淪為配合中國對台統戰 | 太報 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:28:22Z",
+      "summary": "陳玉珍就任縣長前赴中 邱垂正提三大考量：盼勿淪為配合中國對台統戰 | 太報 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBULU9rejJaV1JiYzlFR1B5N0ZFX1NLTDU0RHpUekdrQXRZY1c2UVozN0lSTkh4Y0ZtdmFDLXZabkVBQ3d4c1Q5Zmt5c3F2YnM4UjBleVFB",
+          "published_at": "2026-12-07T02:36:15Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_22afe33c39e06764",
+      "case_id": null,
+      "title": "陳玉珍選後赴中 陸委會籲立委赴中納管修法速付委 - 美麗島電子報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:27:59Z",
+      "summary": "陳玉珍選後赴中 陸委會籲立委赴中納管修法速付委 美麗島電子報",
+      "sources": [
+        {
+          "name": "美麗島電子報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90M1hhNkpsMmlsZC1sQThjd092aEU0akJSV2V4bHRmZnZmTE1JTEZmVnhtYkR4YmlPQXVid1hlTmg3UFJKYWJaOTlHUHI2N2czTUhSRQ",
+          "published_at": "2026-12-07T03:27:59Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f5991e7e904453f5",
+      "case_id": null,
+      "title": "陳玉珍赴中見國台辦惹議 邱垂正籲速修法、立委赴中擬比照縣市長審查 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:20:59Z",
+      "summary": "陳玉珍赴中見國台辦惹議 邱垂正籲速修法、立委赴中擬比照縣市長審查 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPOFNJQXgzaGNrM1piWnRWX200V1czZE9JVUhHZFl2eDN1NksxejNxc2hEOFFlaUlQT0FvWjBqS1N4UUVUTlRxbHIxdEhkNVo3OXFyQTlmZE5RT21oVFJFbDlBdS1vUjM0cVFlSUUzNGswNWJydXJpU2JSSzhISW82TDZKRmxkZnZ4ZnItYUtLUnpYa3dZeVg5WXRlSjRTdnd3ekhJbEhFUVIyRnk3S0V1QjZYZUtPQXA3WWV5YVE4M0Q3V1Y5NTdETHFRVFlJNEdidnY2ajN2MUtBVldRTUtZUlo1M0F2cTNNWFB0ZFNFWnQ0cFJfVkZWY2NTMGZsalp5eHNpc19TS1c2YkpsTXZwZzROSG43d3o2TTlMQ3FpaWJseU5SRVZUVnRoZjZJLXN5VU02eDRSQVowUEQxRWVTNHlYM055bUtXNWlobGwtdlduSk1DSVhnQWVPTzZqclpvMnpQMEhzanZlNTBZamtxVS1VcE8tdTRKOXk3emhJVkhuOUFGSVNRMDhpcE1uc2lDaU56bXNielM2MEIyOFd0UTZ1UnZadFRsNmNaN1UwaFRxZHF1bHVDREQ4ck1odw",
+          "published_at": "2026-12-07T03:20:59Z"
+        },
+        {
+          "name": "FTNN新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SaUwzSlNmRG5UdzA3VWpmeVpmR2hJMERKbksyTmVGNUtfUnRRamZDUzFldl80b1BWLVI2RkpUeE51MGxyVUtPMEEzSQ",
+          "published_at": "2026-12-07T03:08:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f76f1c2de65e9b19",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸掀議 邱垂正籲速修《兩岸條例》：避免淪統戰工具 - 中時新聞網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:15:19Z",
+      "summary": "陳玉珍選後赴陸掀議 邱垂正籲速修《兩岸條例》：避免淪統戰工具 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1ZEF1WHk4UnZVd292dE1jU0gzdmNWRUE5VmlXUnMtcVIxdFJjdUx0c2dxejcwVEo2bThNd3ZDVTg4SmZYcmUxXzhOVmV0THJyZzN4X2Y2SnNkWEk3V1ptZ3BEVERVblBuRU5IMkx3",
+          "published_at": "2026-12-07T03:15:19Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9199dddb60e23262",
+      "case_id": null,
+      "title": "陳玉珍選後赴陸掀議邱垂正籲速修《兩岸條例》：避免淪統戰工具- 兩岸 - 工商時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:15:00Z",
+      "summary": "陳玉珍選後赴陸掀議邱垂正籲速修《兩岸條例》：避免淪統戰工具- 兩岸 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81cUo0VGhTbkxZNkNfbDE3X19FX0xDekJqRUZQNHROMFBjdVZaU0VIVmFaNkwzMEJfcnlaRFl3UnZBSkR0dWkwSFptajliWFB0Q3lBWFlRUzd1ZWpiVmI4",
+          "published_at": "2026-12-07T03:15:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T18:07:07Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_3dcd684737cddc01",
+      "case_id": null,
+      "title": "準金門縣長陳玉珍選後見國台辦，陸委會修法納管立委赴陸！邱垂正：目標是這「2件事」 | 楊騰凱 | 新聞 - 風傳媒",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:11:00Z",
+      "summary": "準金門縣長陳玉珍選後見國台辦，陸委會修法納管立委赴陸！邱垂正：目標是這「2件事」 | 楊騰凱 | 新聞 風傳媒",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iRl8zOGl0OFB4U2hJRDlDZnFKd2VsRS1QSFlBUGNZc3RncjBQX2duby16aklRYUp5WUVCc1ZoVFhYWUVhd1B4d3llNGhNZw",
+          "published_at": "2026-12-07T03:11:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d98fb127b09725a4",
+      "case_id": null,
+      "title": "陳玉珍就任縣長前赴中 邱垂正提三大考量：盼勿淪為配合中國對台統戰 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T03:02:45Z",
+      "summary": "陳玉珍就任縣長前赴中 邱垂正提三大考量：盼勿淪為配合中國對台統戰 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQnF6b2ttaGMwaDR4NUFYTXpJeTl1ZWNlTHVYNmlKbnBIX3VnUlgxMDRJRW9UMlVFZUdMSmRCMElGaUl2MzduZEh5TTdZVjdmYlpLa0l0UjQxT0RzcklpZjFCeUs2a2tQc1BPa0JnX0xabzFZQ01jNlYzYzRDWlNoN21XTkRSeGt0dFFBNjE0Q1h0empMa2g2SFBfbjV0cU1kSHRYWnBtd1h5a1R0LXFSbU5vRXZ3NFZtX09OTDV3QlY3TDlHdmVMWVJlQTFCYUFrSkE3emQ3X2dlUXpoT0xqTjhOc0xaeHN5aldUeWRxSk5hZE9aakN2dlZpdVY1ekozcjVVWmxfekhvT1lNSzJXTVZydDNWTndKd2Y3UElqbkl3QUkwR0h5cjJiODREbnRhSFNmcE9qd3FrSFVBNS00WXh4V1ZPWlFnd3BnaURfVl9OaHNXS0thTFI0WDljTjh5Q25QS2wxMlVIYlEwSVlDUGxPVEg2ZDNUOHZQSWRVWFd4NW41cXVlUjVXdDN0M0JDS2xVODlSeDB0N1hKb2pKaUNockRCQzVHRVdTYm40NHNfUFhqNFNFcXlFQWFIZw",
+          "published_at": "2026-12-07T03:02:45Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_018171164a4d94b7",
+      "case_id": null,
+      "title": "陳玉珍赴陸惹議…邱垂正籲儘速修法立委赴陸擬比照縣市長審查| 2026九合一選舉 - UDN",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:48:27Z",
+      "summary": "陳玉珍赴陸惹議…邱垂正籲儘速修法立委赴陸擬比照縣市長審查| 2026九合一選舉 UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ocFpiM1dUbDV5a3dIX3E1T05hVmFtUnp0SmJTUHJkbi0xanhLUFFBalNCeUxvZzRMZjdWSUhreEpXdFlHeXdBcVdWYmlzREN2bktiY3ln",
+          "published_at": "2026-12-07T02:48:27Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xRU95aUQ3a2FtcDlWSmlzZExmNVQyUk5lZzFQQWVBdm9hMzNUU0xoa2dRa3NSbjlUVkc2OXM0aElWOXd0aE84RGtfR3hUVEJP0gFWQVVfeXFMTUJiaXQ5U2xMQl8wZEJtMjRoVU9vU1ZDQl8yLXNSRm5oZ0hQZmNpLVZaWlB0eFVJV2ZIZmV2ZkVUVXdQd3otUWdKemlxX2hsN2d2MGNPbHc",
+          "published_at": "2026-12-07T02:48:27Z"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16cy1lTEZVOUtFeXZKUGlsb3A2cmhqLXhxY1dVQlY3WGxZaWFUZENDLUp0YU9BRjl4TnFQXzc2VHVVZUxDUFdxZHNtYWQ5XzBldTBkTm1aV0ZYUdIBX0FVX3lxTE5Gb25nTUowakZiWGhtc2hOQVFNZlhMWGpkMHp6YmUxSUJDLUloZFNmM0hXbTRyaUQ4dEt3amZXZTF1dW9WbGVONzFyaFdRTy1JbW1jOHhzQUM0aHd6ZUQ0",
+          "published_at": "2026-12-07T02:48:28Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_14203d7c7336be7d",
+      "case_id": null,
+      "title": "陳玉珍赴陸惹議邱垂正籲儘速修法立委赴陸擬比照縣市長審查| 兩岸要聞| 兩岸 - UDN",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:48:27Z",
+      "summary": "陳玉珍赴陸惹議邱垂正籲儘速修法立委赴陸擬比照縣市長審查| 兩岸要聞| 兩岸 UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSkNzMmRnRTlsS2pqYXh6TFdJb1dLTW5IeWluR2NrSElSX3BnOVRBVlp0TkxndlJ3Nk5EdVRjUDRIZUZKakhkT05uSUtHQjVrTlBRU1dQdkJTd1FWYzJHb2F1YnN5d1oyQndQWGNmR3pqQQ",
+          "published_at": "2026-12-07T02:48:27Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_966772529cbac0d0",
+      "case_id": null,
+      "title": "陳玉珍就任縣長前赴中邱垂正提三大考量：盼勿淪為配合中國對台統戰| 政治焦點 - 太報 TaiSounds",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:33:10Z",
+      "summary": "陳玉珍就任縣長前赴中邱垂正提三大考量：盼勿淪為配合中國對台統戰| 政治焦點 太報 TaiSounds",
+      "sources": [
+        {
+          "name": "太報 TaiSounds",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JTm5JV2ZUMjdOTThyNDdzSjFGQkxob1ZiSEUyM1NlZTlVWFJYVkpFWnBxT0RKVWpUVElzZlJ4U1U4RjVyTEZRTmhCUXZaeXdwRnBxUWM3cnNKbTY2",
+          "published_at": "2026-12-07T02:33:10Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-11T00:36:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_e73b0b09bc598626",
+      "case_id": null,
+      "title": "陳玉珍選後赴中！立委赴中納管修法卡關 邱垂正疾呼立法院儘速付委審查 - 三立新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:18:00Z",
+      "summary": "陳玉珍選後赴中！立委赴中納管修法卡關 邱垂正疾呼立法院儘速付委審查 三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XYmk3bGZsQ05NZUJCYTd2TXpiakxuR0RQbHZHMW1XMGNqMTFOOW9nMmRtTmhKTVRZZDlacm5Tc0oxM3RTWC0xTdIBTEFVX3lxTE9BNXBBTWtfMDdKcDdTSmZKR2VhODNzcnpZNXZ3VVdkeXN2SjNUOG1IVFM3Q3B2QUs2UTgzUUR4bTJvUks0c1BCeU5JQ0U",
+          "published_at": "2026-12-07T02:18:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c7ca11aa94e82931",
+      "case_id": null,
+      "title": "立委赴中納管 陸委會盼兩岸條例修法盡速付委審查",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:11:08Z",
+      "summary": "（中央社記者呂佳蓉台北7日電）國民黨金門縣長當選人陳玉珍選後赴中，外界質疑其在就職前利用立委身分規避審查機制。陸委會主委邱垂正今天表示，希望立法院及立法委員能早日讓陸委會兩岸條例…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612070034.aspx",
+          "published_at": "2026-12-07T02:11:08Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_0344473a033e4840",
+      "case_id": null,
+      "title": "陳玉珍就職前赴中！立委納管修法仍卡關 邱垂正示警勿淪統戰工具 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:07:45Z",
+      "summary": "陳玉珍就職前赴中！立委納管修法仍卡關 邱垂正示警勿淪統戰工具 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNWU9CeUNEV20yR0xjaXpuM1dhdTVCd0dyQjR5Wi1SSlZVcWRXd3lyUXFQUTBCNExaR0RkMVpXclk5WmRJWElmS0dNUnRuanIzeVBvOEpNN0RfVWtzNXptS29KUVhUVkdWYklYVjRhcVBxbUNxakQyVGVaZE1MemdWQzZ4LXVfRmRPQ3NkQVBwcm5BTm1Ga0dBa2dyUkFiOER0Q2tUcmlwOG9QWnVoRkVnd1ZXV01jajFUeUFPcm9zLXZGQ3NZbzVNZGNxdjBPOUt6RGF2ckFfN3k2WGh0RmNUeTc3ZkIyeVpzTHl3NzZUVEYtYVlVVjlTYWxPc0sxekNhMEQ0cGVUZi1CS01IQjhiVU9keTk5ekY5Q1dreVI3bEVseFlIUnRXalA1RzNCcXlOY1VpemJCdTIwVVhDbUE1YUpQc09pYkxLZFZGaEMwTVUzblhaUzBhQktnTkxJMFRVZXN5dFZHTEdWS2Q4OEVIa0FHNy1IcUpObVJ5V04zbWJnZk01YU5vSWJYaVNHaG1Sb1JlQzk3TTdvdHJuMDNXVmI3cHFuZw",
+          "published_at": "2026-12-07T02:07:45Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d37ad0c897dc68ac",
+      "case_id": null,
+      "title": "陳玉珍選後赴中見國台辦主任 陸委會：盼兩岸條例修法早日付委 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T02:00:33Z",
+      "summary": "陳玉珍選後赴中見國台辦主任 陸委會：盼兩岸條例修法早日付委 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Yc1o5N1BOUlVud1hvTUZCTE1rcmgyWXhETE1tejdySy1HcENnb3VXLTZPeWlyckd4bDVWRGl6dUpWdm4xcGgtSUk4VloxaElaZDJwYi1kZ1l4R2g3Z1FuZnpjbF9LTUpwT0HSAW9BVV95cUxNZHpzbk9mQ3ZBaHlQV214Y2Q4RUlZQnVyZDYtWmhiS1VKa3V1LUM4VFF3MnhqSzlZYnh6RmNvWjU4cmJiVXNIZG5rSllLX1MtbS1NUlhVSG5saEJsTVliMmlSVDRLNW1tYlFqbzJ4NEE",
+          "published_at": "2026-12-07T02:00:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7124d127fb7e4ee9",
+      "case_id": null,
+      "title": "陳玉珍就職前赴中！立委納管修法仍卡關邱垂正示警勿淪統戰工具| 政治 - Newtalk新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-07T01:47:55Z",
+      "summary": "陳玉珍就職前赴中！立委納管修法仍卡關邱垂正示警勿淪統戰工具| 政治 Newtalk新聞",
+      "sources": [
+        {
+          "name": "Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlN0daSjdBdmdWLVJXUUhaOHpjbmtrQ1l3RFBES3lpdzU5c1kxTVJYZ0tRZW1QUUFRNFFVbzVTN1dPZU1Ua3JmbEhzci1uaEpmcHdiRlgxdmIzZEU",
+          "published_at": "2026-12-07T01:47:55Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-09T04:22:38Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_957912141a3157e3",
+      "case_id": null,
+      "title": "【專家之眼】台商赴陸投資僅占1.1% 北京為何仍招手？ - UDN",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-06T10:48:16Z",
+      "summary": "【專家之眼】台商赴陸投資僅占1.1% 北京為何仍招手？ UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRDFfY1pRSzRteTFpNEl1bDBBeUVJMUh6Z3Z3TFFmbzNFQmM0cUZvdmh6MXlrSE05M1RMbkdrY210SHpvbnVqTWh4TkY3WXFEZENr",
+          "published_at": "2026-12-06T10:48:16Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HNzRJTDRYM3hPTlJsd1JscU8tQ3BWQjZJdFVnSER0a000V3EwaGwxT1p6ZUdUcXpoTDY1VnNmU2VmRkFnSmVvRUh4ci1JcDJW",
+          "published_at": "2026-12-06T10:48:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-06T18:44:26Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9d0baa13a3d62d69",
+      "case_id": null,
+      "title": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-06T04:58:34Z",
+      "summary": "共軍對台軍事施壓不斷，我國防部單日偵獲2架次共機、7艘共艦、1艘公務船擾台，也讓外界持續關注，美國對台140億美元的軍售案，何時能有進展。美國總統川普4日鬆口會做出決定。而除了軍…",
+      "sources": [
+        {
+          "name": "公視新聞網",
+          "url": "https://news.pts.org.tw/article/838818",
+          "published_at": "2026-12-06T04:58:34Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-06T10:13:23Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d8842bc8f7676dcb",
+      "case_id": null,
+      "title": "中國央行：進一步擴大內需 大力提振消費",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-06T02:56:31Z",
+      "summary": "（中央社台北6日電）中國經濟不佳，官方近年來持續擴大內需政策，中國人民銀行（央行）副行長宣昌能表示，中國將在「十五五」（2026至2030年）時期進一步擴大有效內需，大力提振消費…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612060030.aspx",
+          "published_at": "2026-12-06T02:56:31Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-06T10:13:23Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
     },
     {
       "id": "evt_8d5138f9bb8d76b6",
@@ -136,13 +2577,18 @@
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-05T00:00:17Z",
+      "published_at": "2026-12-05T19:29:26Z",
       "summary": "中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKYmdEcUtQN1hvVnlLX3M2bWJNLUtEQjdFUEpNUHNkZkFGeFpwQ0JFRVV3NFhiSm5DZHk1eGxxZGRHN0VSXzdRSUNyYzM4djFJNmdCbUZR",
           "published_at": "2026-12-05T00:00:17Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DaWhmcmJkVFlmeHFnTzhpZFE5R0VZUzBIZ1AxU1FHX0RoRzhsMW5aeHlPbTdTSzhqcUtpMEprVjRaZ3dlR0c4emh0U0ZOUTFudmttTi1n",
+          "published_at": "2026-12-05T19:29:26Z"
         }
       ],
       "evidence_level": "C",
@@ -152,7 +2598,64 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-05T12:42:52Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_bd89369897db8d16",
+      "case_id": null,
+      "title": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 - 中央社 CNA",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-05T07:30:00Z",
+      "summary": "專家：美中科技競爭預期持續升高台商面臨雙重法遵風險| 兩岸 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JTGt5SkpodzZHTVJSNmgycWRoeDdxdzdUNTVSQVkwOEhxZm9jVDF1dlVJNEoyQjFqMEg0bXFoZGRpc212WlRZTlBnLWFveUp3VXdmaENjSGFsYmlrNFE",
+          "published_at": "2026-12-05T07:30:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-05T12:42:52Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7b2a133477b57d4c",
+      "case_id": null,
+      "title": "中共33機艦船台海周邊活動 國軍嚴密監控應處",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-05T01:52:59Z",
+      "summary": "（中央社記者吳書緯台北5日電）國防部表示，自昨天上午6時至今天上午6時，偵獲共機23架次，其中18架次逾越中線進入北部、中部、西南及東部空域，另有9艘共艦及1艘公務船，總計中共3…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612040040.aspx",
+          "published_at": "2026-12-04T01:57:17Z"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050032.aspx",
+          "published_at": "2026-12-05T01:52:59Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-04T06:11:43Z",
+      "last_updated_at": "2026-12-10T07:34:30Z",
       "corrections": []
     },
     {
@@ -178,7 +2681,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T22:44:08Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ac10a90a7a398a49",
+      "case_id": null,
+      "title": "郭姓台商傳滯陸 兩岸協處窗口能否落實｢台商權益保障｣受關注 - 行銷人",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-04T13:20:20Z",
+      "summary": "郭姓台商傳滯陸 兩岸協處窗口能否落實｢台商權益保障｣受關注 行銷人",
+      "sources": [
+        {
+          "name": "行銷人",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOLVlDNWszTTYzaWFaQS1Ra0l5dzl3bkRJMGg2WmpIS1BFU040U3BBUExTcFZfLVR5bEdKUjJCOFc4blR3Z1VyNXU1cHBlSV9ZejBvTDViRDFtWVZJTzcxNVQyOW1pS2JySlFRZWlDTkdIWkJrdGJZQWxsNW5ESC1VUnpCSThZU1dNVDA0UUhiX2syTWhFdENBbThnTF9wMFdDeXVlaVVEZUZ5UnA1eVNldnJVcE0tbW4yYUotQXNkNFFBeVhCdzE2MlVyNVJSczc1NldybmVTMHAtSFUtaGx5aWkwUG9Hcl9DTERCN0ZQQWxfRC1jajVDODBJVG9NcGFDYnpNa2tUZ1c5TjlScWVhLTNheHozZ0RPNWtkMkZKTHNpbHhPX3hZc0FNQnoyU3pha2VHZVBpa3VHY2tjdG41NjROQkFIeHROenEzUDhJWHhMUW9yekdFS1h0Q0JVQW5BZjNQSGlkeXBueUktaEdxcE1LbkRMVXFCY0tqTG1OLWpWaFR2SVE",
+          "published_at": "2026-12-04T13:20:20Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-07T08:58:19Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -204,7 +2733,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_09765f132b1244f4",
+      "case_id": null,
+      "title": "郭姓台商傳滯陸兩岸協處窗口能否落實｢台商權益保障｣受關注- 政治新聞 - PChome Online 新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-04T12:13:49Z",
+      "summary": "郭姓台商傳滯陸兩岸協處窗口能否落實｢台商權益保障｣受關注- 政治新聞 PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZWZKODU0TVNDdUpheWhzVDZNbnZuYjNocHA0cFRBb1JlX0ZZRlQwNEZ1RXV2bW14di0yaXA4V2ZDVXk5Zm0tZEpTWXh5cEh1QnpzT0FKTnMxWGNwc1M1OWRZaWFkTmwzU05IRHhRMFhWOXpNY3JrY1dJZkp0QzRZdkFVSVhISkE0dXJr",
+          "published_at": "2026-12-04T12:13:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-05T20:56:19Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -230,7 +2785,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -256,7 +2811,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -282,7 +2837,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -308,7 +2863,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -334,7 +2889,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -360,7 +2915,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -386,7 +2941,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T15:39:36Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -412,7 +2967,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:56:37Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -438,7 +2993,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:56:37Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T18:07:26Z",
       "corrections": []
     },
     {
@@ -464,7 +3019,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": []
     },
     {
@@ -495,7 +3050,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": []
     },
     {
@@ -505,7 +3060,7 @@
       "category": "兩岸交流",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-04T04:16:04Z",
+      "published_at": "2026-12-04T04:15:14Z",
       "summary": "【有片】鄭麗文赴中申請480萬遭韓國瑜擱置 范雲籲：應主動撤案 | 上報 LINE TODAY",
       "sources": [
         {
@@ -521,7 +3076,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T06:11:43Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": []
     },
     {
@@ -593,7 +3148,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -618,7 +3173,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -643,7 +3198,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -670,7 +3225,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-04T02:56:47Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": []
     },
     {
@@ -696,7 +3251,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-08T19:49:58Z",
       "corrections": []
     },
     {
@@ -807,7 +3362,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-08T07:52:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -856,7 +3411,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -883,7 +3438,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
       "corrections": []
     },
     {
@@ -912,7 +3467,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1038,7 +3593,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1070,7 +3625,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": []
     },
     {
@@ -1094,7 +3649,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1119,7 +3674,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1144,7 +3699,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1169,7 +3724,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -1194,7 +3749,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-06T02:02:33Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -2127,7 +4682,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -2137,32 +4692,6 @@
           "source": "司法院／臺灣高等法院臺南分院"
         }
       ]
-    },
-    {
-      "id": "cga-2026-kinmen-latest",
-      "title": "海洋委員會海巡署金馬澎分署全球資訊網-海巡新聞-海象惡劣中國海警密集侵擾金門 海巡不畏風浪機先偵獲全數驅離",
-      "category": "海域安全",
-      "subcategory": "",
-      "event_date": "2026-11-09",
-      "published_at": "2026-11-09T00:00:00Z",
-      "summary": "今(9)日東北季風增強，海象惡劣，中國海警船再度以編隊方式侵擾金門限制水域，第十二巡防區機先偵獲，立即調派巡防艇前推部署，強勢對應，並將中國海警船全數驅離。 14時50分，中國海…",
-      "sources": [
-        {
-          "name": "海洋委員會海巡署",
-          "url": "https://www.cga.gov.tw/GipOpen/wSite/ct?ctNode=8195&mp=9996&xItem=169469",
-          "published_at": "2026-11-09T00:00:00Z"
-        }
-      ],
-      "evidence_level": "A",
-      "verification_status": "官方頁面可讀；案件涵蓋度有限",
-      "attribution_status": "依原始機關公告記載",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:43:07Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
-      "corrections": [],
-      "judicial_history": [],
-      "date_evidence": "來源頁面更新日期2026/11/09，內文記載「今(9)日」活動。"
     },
     {
       "id": "judicial-2023-natl-112-191",
@@ -2193,7 +4722,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
       "corrections": []
     },
     {
@@ -2225,7 +4754,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
+      "last_updated_at": "2026-12-13T10:10:28Z",
       "corrections": []
     }
   ]

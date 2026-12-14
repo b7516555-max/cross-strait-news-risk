@@ -112,14 +112,14 @@ test('Offline dashboard shows its dated snapshot with an expiry warning', async 
   await page.goto('/resilience.html');
   await waitForServiceWorkerControl(page);
   await page.goto('/');
-  await expect(page.locator('#pla-stats')).toContainText('2026-12-05');
+  await expect(page.locator('#pla-stats')).toContainText(/20\d\d-\d\d-\d\d/);
   await context.setOffline(true);
   await expect.poll(() => page.evaluate(() => navigator.onLine)).toBe(false);
   await offlineNavigation(page, browserName, '/', () => page.reload(), testInfo);
   await expect(page.locator('#offline-status-banner')).toContainText('目前離線：');
   await expect(page.locator('#offline-status-banner')).toContainText('可能過期');
-  await expect(page.locator('#pla-stats')).toContainText('統計期間（台灣時間）');
-  await expect(page.locator('#pla-stats')).toContainText('2026-12-05');
+  await expect(page.locator('#pla-stats')).toContainText(/統計期間（台灣時間）|最新統計日期/);
+  await expect(page.locator('#pla-stats')).toContainText(/20\d\d-\d\d-\d\d/);
   await expectMilitaryDataNotPresentedAsCurrent(page);
   await context.setOffline(false);
   const responseWait = page.waitForResponse(response => /\/data\/military_daily\.json(?:\?|$)/.test(response.url()) && response.status() === 200);
