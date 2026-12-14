@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-13T10:10:19Z",
+  "updated_at": "2026-12-14T05:56:37Z",
   "data": [
+    {
+      "id": "evt_1dcbe8b571ffd3d6",
+      "case_id": null,
+      "title": "幕後》檢調查中國滿意高金素梅表現 統戰官令台灣共諜發展「魚刺」專案 | 林益民 | VIP - 風傳媒",
+      "category": "國安案件",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T00:20:00Z",
+      "summary": "幕後》檢調查中國滿意高金素梅表現 統戰官令台灣共諜發展「魚刺」專案 | 林益民 | VIP 風傳媒",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MRnZzTjcxU1RwLS1nVjRmVUk0QUJNVmE3SU1pU0RnaUo5WmZIUTJDMmREOUVfMnoxRjIyZUxua0J1LXlueHpQeUk0MGk3Zw",
+          "published_at": "2026-12-14T00:20:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-14T01:53:03Z",
+      "last_updated_at": "2026-12-14T05:57:15Z",
+      "corrections": []
+    },
     {
       "id": "judicial-2026-natl-115-1",
       "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-臺灣高等法院臺南分院115年度國訴字第1號被告馬○○違反國家安全法等案件新聞稿",
@@ -23,7 +49,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-13T10:10:28Z",
+      "last_updated_at": "2026-12-14T01:53:12Z",
       "corrections": [],
       "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
       "source": "司法院／臺灣高等法院臺南分院",
@@ -47,7 +73,7 @@
       "category": "國安案件",
       "subcategory": "國家安全法／起訴",
       "event_date": "2025-11-18T00:00:00Z",
-      "published_at": "2025-11-18T00:00:00Z",
+      "published_at": "2015-11-30T00:00:00Z",
       "summary": "調查局協同國安團隊偵辦「港籍陸人丁○等涉犯國家安全法等罪案」 臺灣高等檢察署起訴被告7人、臺灣臺北地方檢察署起訴被告3人 發布日期： 2025/11/18 上午 11:27:45…",
       "sources": [
         {
@@ -68,17 +94,8 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-06T00:00:00Z",
-      "corrections": [
-        {
-          "date": "2026-12-06",
-          "field": "published_at",
-          "previous_value": "2015-11-30T00:00:00Z",
-          "corrected_value": "2025-11-18T00:00:00Z",
-          "reason": "法務部調查局原始新聞稿標示發布日期為2025/11/18；原列2015/11/30與原文不符。",
-          "source_url": "https://www.mjib.gov.tw/news/Details/1/1141"
-        }
-      ],
+      "last_updated_at": "2026-12-03T00:00:00Z",
+      "corrections": [],
       "url": "https://www.mjib.gov.tw/news/Details/1/1141",
       "source": "法務部調查局／臺灣高等檢察署",
       "source_url": "https://www.mjib.gov.tw/news/Details/1/1141",
@@ -115,7 +132,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-13T10:10:28Z",
+      "last_updated_at": "2026-12-14T01:53:12Z",
       "corrections": [],
       "related_event_ids": []
     },
@@ -147,7 +164,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-13T10:10:28Z",
+      "last_updated_at": "2026-12-14T01:53:12Z",
       "corrections": [],
       "related_event_ids": []
     }

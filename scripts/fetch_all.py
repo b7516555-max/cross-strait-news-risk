@@ -1128,7 +1128,7 @@ def merge_factchecks(old,new,successful):
             if not url or not is_relevant_factcheck(item):continue
             item=sanitize_factcheck(item);item["url"]=url
             previous=by.get(url,{})
-            for key in ("claim","explanation","thumbnail_url"):
+            for key in ("claim","explanation","thumbnail_url","published_at","verdict"):
                 if not item.get(key) and previous.get(key):item[key]=previous[key]
             by[url]=item
     cutoff=now()-MAX_AGE;rows=[]

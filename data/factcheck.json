@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-13T10:10:19Z",
+  "updated_at": "2026-12-14T05:56:37Z",
   "data": [
     {
       "title": "耗時一年打造！「台灣媒體素養計畫 2.0」推出青少年媒體識讀與防詐實戰教材",
@@ -65,6 +65,26 @@
       "fetched_at": "2026-12-04T15:39:36Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdy1mT2dsRU9rNHpkNUFoSGFuOFJvVWdranJhd0hDb2RqMEU4MVQ3UHh5UWxsaFBMR1JrSFJUUVV0RTdlU1U0Mm5vVjhWbGd5ZlgwU3ZBTEhZVDFsbGVoekhrTVdWd0I4LWI3WnRUSnd4TkZkWHY4RHV4bkI3cHBGQW5ON2NQbTRJVk1DQg",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
+    },
+    {
+      "title": "網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數",
+      "verdict": "部分錯誤",
+      "claim": "多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數 網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段",
+      "explanation": "網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段。經過查證，當時確實記票有誤，但已當場修正並順利完成開票",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-01T16:00:00Z",
+      "url": "https://tfc-taiwan.org.tw/fact-check-reports/chiang-wan-an-two-extra-votes-counting-marking-error-corrected/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4428-5.jpg"
+    },
+    {
+      "title": "「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數",
+      "verdict": "錯誤",
+      "claim": "訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票",
+      "explanation": "2026年地方選舉落幕。網路流傳訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票。經查，投開票所選務人員填寫「投開票報表」時誤植票數，台北市選委會已經通知中選會更正票數",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-11-30T16:00:00Z",
+      "url": "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg"
     },
     {
       "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活",
@@ -275,16 +295,6 @@
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
     },
     {
-      "title": "網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數",
-      "verdict": "部分錯誤",
-      "claim": "多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數 網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段",
-      "explanation": "網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段。經過查證，當時確實記票有誤，但已當場修正並順利完成開票",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-12-01T16:00:00Z",
-      "url": "https://tfc-taiwan.org.tw/fact-check-reports/chiang-wan-an-two-extra-votes-counting-marking-error-corrected/",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4428-5.jpg"
-    },
-    {
       "title": "吳思瑤列中國介選數據 卓榮泰：假訊息處理機制不放掉 - 蕃新聞",
       "verdict": "",
       "claim": "",
@@ -294,26 +304,6 @@
       "fetched_at": "2026-12-02T02:21:33Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kZ2k4ZVZLWkNqQW94RE5YX1Z0Uk51d2hMb3NZZm9LZUNFNk9VbHZBbFJSVklsOWg4bTZ4TDQxX1JuQ1hWeEtzc0s3dFBPTTYxSWc",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數",
-      "verdict": "錯誤",
-      "claim": "訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票",
-      "explanation": "2026年地方選舉落幕。網路流傳訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票。經查，投開票所選務人員填寫「投開票報表」時誤植票數，台北市選委會已經通知中選會更正票數",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-11-30T16:00:00Z",
-      "url": "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg"
-    },
-    {
-      "title": "【2026/11/23-2026/11/29】闢謠TOP10",
-      "verdict": "事實釐清",
-      "claim": "源於美國的選務謠言，要大家注意選... 〈 【2026/11/23-2026/11/29】闢謠TOP… 上週六結束今年九合一地方選舉，近日社群與選舉有關的傳言明顯增加",
-      "explanation": "上週六結束今年九合一地方選舉，近日社群與選舉有關的傳言明顯增加。選前，網路流傳源於美國的選務謠言，要大家注意選票不得畫線、註記；選舉開票當日，社群也湧現多則監票影片，宣稱計票失誤、整票等疑作票的訊息，查核中心正檢視多支熱傳影片，並將即時公開查核結果。讀者可至2026 選舉工具箱｜地方選舉與公投查核專區",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-11-30T12:00:20Z",
-      "url": "https://tfc-taiwan.org.tw/top10_20261123_20261129/",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/11/157075-1.jpg"
     },
     {
       "title": "【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問",
