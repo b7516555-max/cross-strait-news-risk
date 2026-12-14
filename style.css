@@ -754,3 +754,91 @@ body{background:#f7f5f0}
 .topin{grid-template-columns:auto minmax(0,1fr) auto auto}
 .theme{white-space:nowrap}
 @media(max-width:760px){.topin{grid-template-columns:auto 1fr auto}.masthead-date{display:none}.top-nav{grid-column:1/-1;order:3;justify-content:flex-start}}
+
+/* News unification lower page (news2) */
+.hero{border-top:3px solid #111;padding-top:30px}
+.hero h1{font-family:"Noto Serif TC",serif;font-weight:900}
+.hero h1 span{color:#b91c1c}
+.eyebrow{color:#b91c1c;letter-spacing:3px}
+.intro{font-size:17px}
+.button{border-radius:2px}
+.button-primary{background:#111}.button-primary:hover{background:#b91c1c}
+.note,.freshness{border-radius:2px;background:transparent}
+.defense-card{border-radius:4px;background:#111;border:0;box-shadow:none}
+.defense-card .eyebrow{color:#fca5a5}
+.alert-mark{border-radius:2px}
+.risk-callout{border-radius:2px;background:#1c1917}
+.hero-stat{border-radius:2px}
+.dashboard,.panel,.faq{background:transparent;border:0;border-top:3px solid #111;border-radius:0;box-shadow:none;padding:20px 0 8px;margin:30px 0}
+:root[data-theme="dark"] .dashboard,:root[data-theme="dark"] .panel,:root[data-theme="dark"] .faq{border-top-color:var(--ink)}
+.section-head h2,.panel h2,.faq h2,.section-shortcuts h2{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:900;line-height:1.35}
+.section-head{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+.stat{background:#111;color:#fff;border:0;border-radius:4px;padding:16px}
+.stat small{color:#fca5a5;font-weight:700}
+.stat strong{color:#fff;font-family:"Noto Serif TC",serif}
+.trend{border-radius:2px;background:var(--surface)}
+.trend-bars{fill:#b91c1c}.trend-ships{fill:#111}
+:root[data-theme="dark"] .trend-ships{fill:#d6d3d1}
+.bar-track{border-radius:2px;height:18px}
+.bar-fill{border-radius:0}
+.bar-name{font-family:"Noto Serif TC",serif}
+.security-metric{border-radius:2px;background:var(--surface);border-top:3px solid #111}
+.security-metric-value{font-family:"Noto Serif TC",serif;font-weight:900}
+.shortcut-grid{gap:0;border-top:1px solid var(--line)}
+.shortcut-grid a{border:0;border-bottom:1px solid var(--line);border-right:1px solid var(--line);border-radius:0;background:transparent;padding:16px}
+.shortcut-grid a strong{font-family:"Noto Serif TC",serif;font-size:18px}
+.shortcut-grid a:hover{background:var(--surface)}
+.check-group{border-radius:2px;background:var(--surface)}
+.check-group legend{font-family:"Noto Serif TC",serif;color:#b91c1c;font-size:16px}
+.check-group input{accent-color:#b91c1c}
+#checklist-progress-fill{background:#b91c1c}
+.toolbar{border-top:3px solid #111;padding-top:16px}
+.filter{border-radius:2px;background:transparent;font-weight:700}
+.filter[aria-pressed="true"]{background:#111;border-color:#111;color:#fff}
+.search{border-radius:2px}
+.section-nav a{border-radius:2px;background:#111;color:#fff}
+.section-nav a:hover{background:#b91c1c}
+.grid{gap:0;border-top:1px solid var(--line)}
+.card{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:14px}
+.card:hover,.digest-item:hover,.timeline-item:hover{transform:none;box-shadow:none;border-color:var(--line)}
+.card .title{font-family:"Noto Serif TC",serif;font-size:19px;font-weight:900;line-height:1.45}
+.card .title a:hover{text-decoration:underline}
+.badges{padding:0 0 8px}
+.media-tag,.tag{border-radius:2px}
+.media-tag{background:#b91c1c;border-color:#b91c1c}
+.category-tag{background:#111;color:#fff}
+:root[data-theme="dark"] .category-tag{background:var(--surface-2);color:var(--ink)}
+.imagebox{border-radius:2px;margin-top:0}
+.read{border-radius:2px;background:#111;color:#fff}
+.read:hover{background:#b91c1c;color:#fff}
+.foot{font-weight:700}
+.digest-grid{gap:0;border-top:1px solid var(--line)}
+.digest-item{border:0;border-bottom:1px solid var(--line);border-right:1px solid var(--line);border-radius:0;background:transparent;padding:14px}
+.digest-item h3{font-family:"Noto Serif TC",serif;font-size:17px;font-weight:900}
+.timeline-list{gap:0}
+.timeline-item{border:0;border-bottom:1px solid var(--line);border-left:3px solid #b91c1c;border-radius:0;background:transparent;padding:12px 14px}
+.timeline-date{color:#b91c1c;font-weight:800}
+.timeline-item h3{font-family:"Noto Serif TC",serif;font-size:16px;font-weight:900}
+.event-card,.event-item{border-radius:2px;background:var(--surface)}
+.event-card h3,.event-item h4{font-family:"Noto Serif TC",serif;font-weight:900}
+.factcheck-card,.ranking-card{border-radius:2px;box-shadow:none;border-top:3px solid #111}
+.factcheck-card h3{font-family:"Noto Serif TC",serif;font-weight:900;font-size:19px}
+.verdict{border-radius:2px}
+.ranking-disclaimer{border-left-color:#b91c1c;background:var(--surface);border-radius:0}
+.ranking-method{border-radius:2px;background:var(--surface)}
+.ranking-filter{border-radius:2px}
+.ranking-filter.is-active{background:#111;border-color:#111}
+.rank-number{font-family:"Noto Serif TC",serif;color:#b91c1c;font-size:24px}
+.ranking-person h3{font-family:"Noto Serif TC",serif;font-weight:900}
+.contact-number strong{font-family:"Noto Serif TC",serif;color:#111}
+:root[data-theme="dark"] .contact-number strong{color:var(--ink)}
+.faq details{border-radius:2px;background:var(--surface)}
+.faq summary{font-family:"Noto Serif TC",serif;font-size:17px;font-weight:900}
+footer{background:#111;color:#d6d3d1;border-top:4px solid #b91c1c;margin-top:44px;padding:30px 0}
+footer a{color:#fca5a5}
+.small-button,.theme{border-radius:2px}
+.event-search-controls input,.event-search-controls select{border-radius:2px}
+@media(max-width:760px){.section-head h2,.panel h2,.faq h2{font-size:22px}.card{border-right:0}.digest-item{border-right:0}}
+@media(max-width:760px){.topin{grid-template-columns:minmax(0,1fr) auto}.brand{white-space:nowrap;min-width:0}.brand-copy strong{font-size:24px;letter-spacing:1px}.brand-copy small{font-size:10px;letter-spacing:1px;white-space:nowrap}.theme{padding:7px 9px;font-size:12px}}
+:root[data-theme="dark"] .eyebrow,:root[data-theme="dark"] .hero h1 span,:root[data-theme="dark"] .timeline-date,:root[data-theme="dark"] .check-group legend{color:#fca5a5}
+:root[data-theme="dark"] .filter[aria-pressed="true"],:root[data-theme="dark"] .ranking-filter.is-active{color:#fff}
