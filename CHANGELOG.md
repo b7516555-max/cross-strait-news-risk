@@ -1,5 +1,13 @@
 # 更新紀錄
 
+## Unreleased — Phase 5 Release Candidate (2026-12-04)
+
+- 修復軍事每日數值語序解析，獨立建立 military_daily.json，依國防部觀測期間去重並分列共機、共艦、公務船及越線數。
+- 首頁與趨勢圖改讀每日正式觀測資料；未知值不補零，月／年度資料維持原統計口徑。
+- 新增每週 JSON 資料品質結構稽核、維護手冊、Search Console 提交清單與 Phase 5 品質抽樣紀錄。
+- 事件 QR Code 改為本機產生，加入 qrcodejs MIT 授權聲明，不再將事件 URL 傳至 QR 外部服務。
+- 新增 Lighthouse 手機／桌面 GitHub Actions workflow；正式發布仍待 Ubuntu Playwright、Lighthouse 與其他 RC 門檻完成。
+
 ## Unreleased — 2026-12-04
 
 - 新增全民安全指南、家庭本機準備清單、30 題附來源媒體識讀測驗、資訊查證指南及赴中官方警示入口。

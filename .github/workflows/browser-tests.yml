@@ -1,7 +1,7 @@
 name: 跨瀏覽器儀表板驗收
 on:
   push:
-    branches: [main, 'phase2/**', 'phase3/**', 'phase4/**']
+    branches: [main, 'phase2/**', 'phase3/**', 'phase4/**', 'phase5/**']
     paths:
       - 'index.html'
       - 'economy.html'

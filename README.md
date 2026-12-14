@@ -16,7 +16,11 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 - `scripts/fetch_all.py`：RSS/XML 解析、分類、30 日去重保留、摘要/縮圖擷取、專區統計與 HTML 預渲染。
 - `config/sources.json`：目前爬蟲採用的 RSS 及 Google News 查詢清單；每筆包含啟用狀態、用途分類、逾時與備援註記。
 - `data/news.json`：主要新聞資料。
-- `data/pla_activity.json`：共機動態與公告文字中的數字及區域標籤。
+- `data/pla_activity.json`：通過每日活動條件的共機／共艦動態新聞索引；不作為每日統計來源。
+- `data/military_daily.json`：依國防部觀測起訖期間去重的每日統計，分列共機、越線／相關空域、共艦及公務船；未知值維持 null。
+- `data/data_quality.json`：每週資料結構檢查結果；結構通過不代表來源文章語意已人工查核。
+- `scripts/audit_data_quality.py`：唯讀結構、欄位、日期、URL 及資料集識別鍵稽核。
+- `docs/MAINTENANCE.md`：來源管理、每日軍事資料口徑、資料更正、Actions、PWA 與回復操作。
 - `data/politicians_visit.json`：政治人物赴中公開接觸新聞與政黨標籤。
 - `data/cyber_cognitive.json`：資安攻擊與認知作戰報導。
 - `data/party_contact.json`：30 日內按政黨統計的去重報導數與各黨最新五則明細。
@@ -34,7 +38,7 @@ GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊
 
 首頁新聞區每次預設顯示 18 則，可逐批載入更多；同週摘要及時間線會以標題相似度合併同事件報導。`index.html` 的 `GENERATED_SECTIONS`、`WEEKLY_*`、`TIMELINE`、`PLA_*`、`PARTY_*`、`FRESHNESS` 標記是排程預渲染界線，請保留標記並在此檔與 Python 生成腳本同步調整。
 
-第三階段觀測專區與摘要由 `scripts/build_observatory.py` 靜態產生；教育頁以版本控制中的靜態 HTML 與 JSON 提供。`scripts/backfill_military.py` 只寫 `data/pla_history.json`，不覆寫每日軍事動態；來源稽核由 `.github/workflows/source-audit.yml` 每週及手動執行。正式站仍以 main 部署，第三階段須待 PR、Ubuntu 瀏覽器測試及資料檢查完成後才合併。
+觀測專區與摘要由 scripts/build_observatory.py 靜態產生；教育頁以版本控制中的靜態 HTML 與 JSON 提供。每日軍事數據優先讀取國防部空域日報；月份／年度資料維持獨立口徑。軍事歷史資料有限，首頁按已核對觀測日呈現，缺漏不補零。發布狀態與限制請見 reports/v2.0_phase5_report.md。
 
 ## 全民安全教育與社會韌性（v2.0 Beta 2）
 

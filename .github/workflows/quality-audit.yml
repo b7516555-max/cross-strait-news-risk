@@ -1,0 +1,36 @@
+name: 每週資料品質結構稽核
+
+on:
+  schedule:
+    - cron: '30 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-quality-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 產生資料結構與品質檢查摘要
+        run: python scripts/audit_data_quality.py
+      - name: 提交品質摘要（無變更時略過）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/data_quality.json
+          if git diff --cached --quiet; then
+            echo "資料品質摘要沒有變更。"
+          else
+            git commit -m "chore: refresh weekly data quality audit"
+            git push
+          fi
