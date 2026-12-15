@@ -1,7 +1,47 @@
 {
   "status": "success",
-  "updated_at": "2026-12-14T16:29:41Z",
+  "updated_at": "2026-12-15T12:58:06Z",
   "data": [
+    {
+      "title": "【TVBS新聞】AI 深偽技術越來越逼真！你的臉、聲音都可能被冒用 專家教你辨真假",
+      "verdict": "",
+      "claim": "",
+      "explanation": "【2026年7月25日／TVBS新聞】AI 讓影音創作門檻大幅降低，也讓深偽詐騙快速增加。事實查核中心總編輯陳偉婷指出，醫療產品詐騙常盜用醫師影像或生成聲音；AI 事故數據庫中 2025 年涉深偽案件占比達 81%",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-15T11:35:34Z",
+      "url": "https://tfc-taiwan.org.tw/tvbs-ai-deepfake-face-voice-misuse/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/tvbs-ai-deepfake-chen-weiting.jpg"
+    },
+    {
+      "title": "【三立新聞・島嶼解方】還在防 AI 深偽？看似平凡的幾行文字，為何更容易讓人卸下心防",
+      "verdict": "",
+      "claim": "",
+      "explanation": "【2026年12月1日／三立新聞・島嶼解方】大家都在防 AI 深偽，但選舉造謠抹黑只要幾行文字。刑事局統計顯示，選前受理的網路選舉假訊息近四分之三為文字形式，Threads 是主要散布平台之一",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-15T11:29:26Z",
+      "url": "https://tfc-taiwan.org.tw/setnews-island-solution-text-disinformation-election/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/island-solution-text-disinfo.jpg"
+    },
+    {
+      "title": "【TBS NEWS DIG】社群媒體假訊息增八成、AI 偽造候選人照片流傳：台灣地方選舉登場",
+      "verdict": "",
+      "claim": "",
+      "explanation": "【2026年11月28日／TBS NEWS DIG】台灣九合一地方選舉完成投票，警方受理的社群假訊息較上屆增加約八成，並出現 AI 偽造的候選人照片",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-15T11:16:14Z",
+      "url": "https://tfc-taiwan.org.tw/tbsnewsdig-taiwan-local-election-ai-fake-candidate-images/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/tbsnewsdig-huang-interview.jpg"
+    },
+    {
+      "title": "【西日本新聞】台灣地方選、中國介入深刻：AI 讓候選人假訊息更巧妙，投票 28 日舉行",
+      "verdict": "",
+      "claim": "",
+      "explanation": "【2026年11月27日／西日本新聞】台灣地方選舉 28 日投開票，中國介入情形嚴重；報導指出 AI 使候選人假訊息更為巧妙，造成個人資訊外洩，也可能以諷刺手法造成傷害",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-15T11:08:52Z",
+      "url": "https://tfc-taiwan.org.tw/nishinippon-taiwan-local-election-china-interference-ai/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/nishinippon-report-screenshot.jpg"
+    },
     {
       "title": "耗時一年打造！「台灣媒體素養計畫 2.0」推出青少年媒體識讀與防詐實戰教材",
       "verdict": "",
@@ -10,6 +50,16 @@
       "source": "台灣事實查核中心",
       "published_at": "2026-12-11T10:05:30Z",
       "url": "https://tfc-taiwan.org.tw/%e8%80%97%e6%99%82%e4%b8%80%e5%b9%b4%e6%89%93%e9%80%a0%ef%bc%81%e3%80%8c%e5%8f%b0%e7%81%a3%e5%aa%92%e9%ab%94%e7%b4%a0%e9%a4%8a%e8%a8%88%e7%95%ab-2-0%e3%80%8d%e6%8e%a8%e5%87%ba%e9%9d%92%e5%b0%91/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/watermarked_img_16957256800469650918.webp"
+    },
+    {
+      "title": "108課綱媒體素養與防詐實戰教材｜20小時教案簡報免費下載",
+      "verdict": "",
+      "claim": "",
+      "explanation": "呼應 108 課綱！台灣事實查核中心「台灣媒體素養計畫 2.0」推出 20 小時青少年媒體識讀與防詐實戰教材。從破解演算法、辨識 AI 深偽影音到防範網路交友與求職詐騙，由第一線名師與資安專家共同研發，提供國高中教師 20 小時完整媒體素養與防詐教案簡報，前往專區免費下載使用",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-11T10:05:30Z",
+      "url": "https://tfc-taiwan.org.tw/media-literacy-anti-fraud-teaching-materials-2026/",
       "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/watermarked_img_16957256800469650918.webp"
     },
     {
