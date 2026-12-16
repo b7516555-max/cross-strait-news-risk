@@ -1,0 +1,15 @@
+{
+  "period": {
+    "start": "2026-12-16",
+    "end": "2026-12-16"
+  },
+  "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
+  "event_count": 2,
+  "category_counts": {
+    "經濟措施": 2
+  },
+  "event_ids": [
+    "evt_fb8d4d8f8a5bbbe1",
+    "evt_45ce2942b670ca84"
+  ]
+}
