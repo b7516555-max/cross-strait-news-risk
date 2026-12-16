@@ -1,15 +1,32 @@
 {
   "status": "success",
-  "updated_at": "2026-12-16T17:26:03Z",
+  "updated_at": "2026-12-16T23:29:35Z",
   "data": [
     {
-      "title": "教召1年1次惹民怨！鄭運鵬提7建議：應折抵役期",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675058",
-      "published_at": "2026-12-16T14:59:00Z",
+      "title": "赴中國拍藏服寫真遭轟文化挪用！台灣網紅深夜二度道歉「捐款無法抵銷傷害」",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5675131",
+      "published_at": "2026-12-16T23:17:59Z",
       "source": "自由時報",
       "source_url": "",
-      "summary": "國防部明年起教育召集改為1年1訓、每次14天，並維持上限4次，引發正反討論。對此，前立委鄭運鵬有7點建議，認為教召應視為義務役延伸，也應該折抵役期，並固定時段等，掀起網友議論…",
+      "summary": "〔娛樂頻道／綜合報導〕台灣網紅Ivan Chang與同為網紅的「豬豬」李寶珠日前赴中國雲南香格里拉旅遊，穿著藏族傳統服飾拍攝寫真及短影音，豈料卻引爆文化挪用與宗教尊重爭議，兩人先…",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-16T23:29:35Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "建議教召折抵役期！鄭運鵬：政策不能鐵板一塊",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675058",
+      "published_at": "2026-12-16T22:32:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "首次上稿 12-16 23:08更新時間 12-17 06:32 國防部明年起教育召集改為1年1訓、每次14天，並維持上限4次，引發正反討論。對此，前立委鄭運鵬有7點建議，認為.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpQ7djxN.png",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -17,6 +34,24 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
+    },
+    {
+      "title": "吉林統戰部長邱江違法紀受查 - 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObnNLVzUxS2NnMGJOSi1EdlE0VDZlNWNIMlo1OHBjaHh6YWcyWlhadlJyRG5uc2tCMnowSE81WVV5czQwWlZVTzhoOTFQdDFaVGhPVnItS0lEQnpDa3dCd0d2ZWVBTzl2YmxSVkl6Ti1DRVI0dklUQXBSWEE1LTJKVXZ5Q09TVGx3ekw3SnA0UWlWdk5lQXhVazd5UlZxMjktdDJ2TFFWU1FIRDlaZFV2TUdUUFJuQ01WcU5OSXRXMTlLVE01WjBQeEJOR0ctX0pUcF9oRkJPN01Jc1dPalhoOXl5RFhzZGZ3MGNqWlZRS19fblRNamw5NGt6OE9EZw",
+      "published_at": "2026-12-16T18:27:35Z",
+      "source": "信報網站",
+      "source_url": "https://www.hkej.com",
+      "summary": "吉林統戰部長邱江違法紀受查 信報網站",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-16T23:29:35Z",
       "classification_status": "依事件與公開來源規則分類"
     },
     {
@@ -34,7 +69,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "鄭麗文力拼2028政黨輪替 中國國台辦高調附和「共享統一偉業」 - 三立新聞",
@@ -51,7 +87,8 @@
       "source_category": "politicians",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 - 自由時報",
@@ -68,7 +105,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "從藝人赴陸到雙城論壇 國台辦批民進黨阻交流、再喊廢台獨黨綱 - 梅花新聞網",
@@ -85,7 +123,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - Yahoo新聞",
@@ -102,7 +141,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "自由開講》中國「同城生活圈」暗藏政治算計 金廈大橋豈能犧牲國家安全",
@@ -155,7 +195,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "甘肅會寧地震 國台辦：目前沒有台灣人傷亡",
@@ -172,8 +213,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:04Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 - 自由時報",
@@ -191,7 +231,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:04Z"
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調",
@@ -208,8 +248,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:04Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "海基會人員赴陸屢遭拒國台辦搬出「九二共識」舊調| 兩岸 - 中央社 CNA",
@@ -227,7 +266,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:04Z"
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "蔣萬安：兩岸軍機艦對峙減少 雙城和平對話共好會越多",
@@ -263,7 +302,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:03Z"
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "吉林省委常委、統戰部長邱江涉嫌嚴重違紀違法 (12:23) - 20261216 - 兩岸 - 明報新聞網",
@@ -281,7 +320,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:04Z"
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
@@ -298,8 +337,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:05Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 - Yahoo新聞",
@@ -317,7 +355,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:05Z"
+      "last_enriched_at": "2026-12-16T23:29:36Z"
     },
     {
       "title": "台灣各界高度關注中央經濟工作會議國台辦回應- 台海 - 大公文匯網",
@@ -351,8 +389,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:05Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "吳克群赴中「正式代表」惹統戰爭議！文化部長發聲：若觸紅線依法處理 - 噓！星聞",
@@ -664,12 +701,12 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "賴清德示警：中共藉宗教統戰滲透台灣 - 大紀元新聞網",
+      "title": "賴清德示警：中共藉宗教統戰滲透台灣 - 大紀元",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJNHF2S0EwSVFobmwyM281MnFScncxYmY1UHRzbHQ1MERhZjRQSUEzemdMRWpwTTlKa1l1anpHX044QW9Bek9kRzRqS29Qek5FcUY4Qk5XYkRNUWQ4ZDZKTUdB0gFnQVVfeXFMTkx6WG5MMG1JY3NoblMxOUl3R3o1cmQ4ekEwZEk4NUp2MFNhckRQMi1IVlEtZ1VJZ0hQSVcwaUt5UzFQdll1d3BQallkdWd5TDdIZWI1OUcwc1NUenpRUXRQNDZrbVl1Yw",
       "published_at": "2026-12-15T08:39:24Z",
-      "source": "大紀元新聞網",
+      "source": "大紀元",
       "source_url": "https://www.epochtimes.com",
-      "summary": "賴清德示警：中共藉宗教統戰滲透台灣 大紀元新聞網",
+      "summary": "賴清德示警：中共藉宗教統戰滲透台灣 大紀元",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -3496,40 +3533,6 @@
       "is_primary_source": false,
       "source_category": "news",
       "category": "兩岸公開交流",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "明道、吳克群出席中國文聯大會 陸委會：持續關注",
-      "url": "https://www.cna.com.tw/news/acn/202612090291.aspx",
-      "published_at": "2026-12-09T10:54:01Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北9日電）中國文聯及中國作協全國代表大會8日在北京開幕，台灣藝人明道、吳克群以代表身分參加。對於這是否為統戰活動，陸委會今天表示，會持續關注並了解相關情形。",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "辦中國身分證\"借貸免還\" NONO案被害人臥底揭新統戰手法－民視新聞- 民視新聞網 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Tkx0Ry1pNURfOHN3TTQyWlU1MDFzS1RmU0NhR3JGekRfM1BpckNjSzBRX3J3Wnc1RGVqb2JVeFRDbUI1cjd4NFZ4Zm9jX1lBVzhCdjZWYlJZQm9VcnZYdTY5dmFCd1U",
-      "published_at": "2026-12-09T10:10:35Z",
-      "source": "民視新聞網",
-      "source_url": "https://www.ftvnews.com.tw",
-      "summary": "辦中國身分證\"借貸免還\" NONO案被害人臥底揭新統戰手法－民視新聞- 民視新聞網 民視新聞網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
       "fetched_at": "2026-12-09T18:07:07Z",
       "classification_status": "依事件與公開來源規則分類"
     }
