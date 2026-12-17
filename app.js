@@ -913,7 +913,7 @@
       clone.style.display = "";
       if (Math.abs(width - lastWidth) < 2 && move.classList.contains("is-animated")) return;
       lastWidth = width;
-      var seconds = width / 2.7;  // 約2.7px/秒（減少動態由CSS再放慢一倍）
+      var seconds = width / 55;  // 55px/秒：duration = 單份寬度 / 55，無縫 translateX(-50%)
       move.style.setProperty("--ticker-duration", seconds + "s");
       move.classList.add("is-animated");
     }
