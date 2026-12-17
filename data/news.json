@@ -1,7 +1,151 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17T03:58:40Z",
+  "updated_at": "2026-12-17T10:19:59Z",
   "data": [
+    {
+      "title": "高雄住都中心首件公辦都更案 逍遙園北側基地招商",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675996",
+      "published_at": "2026-12-17T10:07:01Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "高雄市住宅及都市更新中心成立後，首件公辦都市更新案「逍遙園北側基地公辦都更案」，於今（17）日正式公告招商，將公開評選都市更新事業實施者，受理申請至明年4月29日，開啟與國防部.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/17/5675996_1_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:00Z"
+    },
+    {
+      "title": "國台辦不評論「蔣先生」致詞 梁文傑拋這件事大酸蔣萬安",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676064",
+      "published_at": "2026-12-17T10:03:49Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "台北市長蔣萬安昨日在雙城論壇致詞提到，「兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好與美好就會越多」，卻遭中國國台辦冷回，對「蔣先生」談話不做評論；陸委會發言人梁文傑今天大.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/17/5676064_1_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:01Z"
+    },
+    {
+      "title": "知名團購「藍海饌」歇業連夜搬遷 新北消保官提醒消費者快做1動作",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675995",
+      "published_at": "2026-12-17T09:37:45Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "知名團購食品品牌「藍海饌」日前驚傳負責人失聯、停止營運，影響消費者及團購主權益；新北市法制局消費者保護官今會同勞工局人員，到樹林區廠房進行行政調查時，發現該公司已連夜搬遷、人去.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/17/5675995_3_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:01Z"
+    },
+    {
+      "title": "旅遊警示擋不住台港民眾往來 白手套機構明年還擴大交流 - 梅花新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iUWVhc044ZllnQmhaYlZOUHpjY2xneG5WN1Npd2syYTNxYnVsV05EZWtqalpCUWFhVzRCM2xmRy1DNkphLXAwZ0ZLbFh2TnpKQXhhbUtSXzg",
+      "published_at": "2026-12-17T07:38:00Z",
+      "source": "梅花新聞網",
+      "source_url": "https://www.i-meihua.com",
+      "summary": "旅遊警示擋不住台港民眾往來 白手套機構明年還擴大交流 梅花新聞網",
+      "thumbnail_url": "https://www.i-meihua.com/FileUploads/ArticlePhoto/b975571a0d174ea3b375b21df61738e2.png?v=639331189236700000",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:02Z"
+    },
+    {
+      "title": "國軍兵役改革恢復1年期義務役 青年民團盼重視學職涯銜接影響",
+      "url": "https://news.pts.org.tw/article/840418",
+      "published_at": "2026-12-17T06:33:54Z",
+      "source": "公視新聞網",
+      "source_url": "",
+      "summary": "國軍推動兵役改革恢復1年期義務役，2005年出生的役男明（2027）年將會大學畢業、大量入營，青年民團關切國軍有無落實配套措施。另外，國防部調整教召制度，明年採取1年1召、每次1…",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/305177/conversions/kk59toTTGyccg1K1AO2EF8AXI8GJvVwkpZEYiKqu-og_jpg.jpg",
+      "media_type": "news",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:02Z"
+    },
+    {
+      "title": "吳克群赴中國文聯惹統戰爭議！李遠稱不怪他 文化部：先以「陪伴」角度提醒可能擔負責任 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQd1hpTmlwSUJkRE5uRTZNMi1CQkVjNmxMZ1Vpd1kyTlBkNUZEWTlNWWdKaXZCN2RvWGtlV1NDdjdLR2xuWGJ0RkxKZEdnMVhoYWtDM1plOEx4UEtvakgwOElJMTEzWnVEODBrellrNWZDM21IeUVRc1gyVjJaQnc1NW9IYTJ2bG5lYkNLeDl5UHVyLXpHSEpvSzgya0F3YUVIOFc2NXh1YVFNbHhaMWlJRDU2Q2ttVGlmQlN3b1lkWDhuVmc5cU40RDJINWhtbDBPOFVsTXBIVTNMaWI4ZlhBNG1PcGFiTmdQME9ka3JhVlcyb3JjM3gwRFVpRi1YdXYydWFYal95cHY2eFBRc0IwM05ZNE5NZmxFcmNyZjBHOUNSeE5Gb05kX2lfRkxsOC14S3NmRW15TlBvczFzVkdtaVlKRW9WTDZESVktZUZaMFE0UERpYjVjS3AwbW8wSmRZQ1U1aU9CSlRxZktQY1haWFlxMWpCbEJjX1VLWkpuWWZZYUFyN3hYdGtYMlFybnVQ",
+      "published_at": "2026-12-17T05:23:42Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "吳克群赴中國文聯惹統戰爭議！李遠稱不怪他 文化部：先以「陪伴」角度提醒可能擔負責任 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/b83bff75f922cda9a7a699fdaaec13ec432af0c04941270dec718d3a1833959c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fftnn_com_tw_939%2F7ea1a344ca4490f8a7894efd860bd3a4.png_up.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:02Z"
+    },
+    {
+      "title": "赴陸團旅缺乏主導權 台灣旅行社面臨與中國業者競爭壓力 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZG1aRkx6bm5TeXZscU93UmxnU2tRUGRodC1yazNONFpzY3dBMC12enFVOWZrbTZQN3o5dGhRaVhGUXhYUElSZXROanIwTXVHZ3d4alBnTHc",
+      "published_at": "2026-12-17T03:43:10Z",
+      "source": "Rti 中央廣播電臺",
+      "source_url": "https://www.rti.org.tw",
+      "summary": "赴陸團旅缺乏主導權 台灣旅行社面臨與中國業者競爭壓力 Rti 中央廣播電臺",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:02Z"
+    },
+    {
+      "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
+      "url": "https://www.cna.com.tw/news/acn/202612170084.aspx",
+      "published_at": "2026-12-17T03:29:56Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者呂佳蓉台北17日電）港澳國安法制持續擴張，社會管控與法律風險日益升高。專家示警，北京也企圖透過強化統戰吸納、經濟依賴與法律威嚇等，試圖約束台灣人民的政治選擇與公共活動…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261217/1200x900_wmky_0_C20261217000118.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T10:19:59Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T10:20:02Z"
+    },
     {
       "title": "自由開講》教召民怨一半是誤會、一半該補 但不該退回兩年一召",
       "url": "https://talk.ltn.com.tw/article/breakingnews/5674959",
@@ -516,7 +660,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:40Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -723,7 +867,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T06:21:59Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "賴清德出席宗教表揚大會 示警中國藉宗教統戰滲透 - Yahoo新聞",
@@ -793,7 +937,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:40Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -950,7 +1094,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:40Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "示警！ 賴清德：中國藉宗教統戰滲透 24人遭中國關押 - 民視新聞網",
@@ -968,7 +1112,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:40Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "教召116年起改為1年1次 選員方式、交通補助一次看",
@@ -1105,7 +1249,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:40Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "赴中不講話就沒事？賴清德喊「手機會被查」 籲宗教界留意統戰滲透 - TVBS新聞",
@@ -1367,23 +1511,6 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "吳克群變無客群！網友酸爆：令人難過的不是被統戰，是台灣不在乎到沒人要出征 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNRnExd29fa1JoamFCY0FpY2hLcEY5V1ZfLTQ2ZFlkV2dKRnRRaWZwZXBMY0VXTlh6NDQxQWRkalI3aks0bjVlT3hHeGNSMmZUdlRVb0ZhTnZuZjdWRjV3V3pMVklyVk5CLUFvdzkzNWNjSlZtVFNVZVJSdVYwRTlpa1h6YlNucnYzWnRGbHVWOTVDaHp0QzNMUDR1LVVNZXZCS3JEdzhvTWtSY0dvemhUakwyZ01yVWVpMDhUT3hoMGEzeHJONW9IZnlaUUtNckJjbDZyczFpYlF4WVI3X05EWVRQZG4wd1IyRzE3dHREQXRNeWZnYUdiSnJHaElhaVZwSGJMamlObWpoaFZGV1RKMW5DWHo0Y2RLOHNKYXU1T0w5UDZydDZSODN0SjByamNYSTFma3lFSXc5aHBGNWcyUnB6ZUVfLWxmWndiRko1ZjZ1c3Fyc080NDJSZ1RTZkJ1MHk5NVNHMXVhTFptQzlOSmVhLVBaMm15eXNHWjlSYzRSM0ZHaERQTTlfc245LW5JckVMWThrSzlHQkFLVF9UMVF0UmxmakdRSThIUUhvTjJlb1lPd2lpNFphS3BkM2IwNXRoMmxVZTdMRnVRYnBQQ2VvaU1UWWswOGJqOFhCMVRvU0E",
-      "published_at": "2026-12-14T09:15:18Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "吳克群變無客群！網友酸爆：令人難過的不是被統戰，是台灣不在乎到沒人要出征 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/fefcdd036e1d829f2c3eb614cf2f9f57438402e61a680e018814456cefc5684b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fpl%2Ffountmedia_io_269%2F591aaf971328649fcbf186979dac3add_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-14T16:29:41Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
       "title": "爭取被押公民獲釋 美媒：白宮揚言調高赴中旅行警告級別 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01dG5xY3B4ZF9VZDR2ZEJQRHhaWlMzR1IxNVZJeUwwMV96dXdCYV9Kcnppajlid0F3NXhLcHRXRHZ5ODRsbE0xTUZHWW96a2VwZmRON09kRmtzbUVmRjFWMEtnU0wwUdIBa0FVX3lxTE0xTWE2ajZjcjRRT2hQbmpCLTN5ZlcwMlQ3YkROUTVTZVRmelNBQlllRmtxM0l6ZjdUenhSb3dKTjA0MVRZbERLWnFvUS1EaHB1cHQ3YkV4T2V5OXk3M2FaeE1JSGxjeFpDRUdj",
       "published_at": "2026-12-14T07:42:53Z",
@@ -1434,6 +1561,23 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-15T12:58:06Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "吳克群變無客群！網友酸爆：令人難過的不是被統戰，是台灣不在乎到沒人要出征 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNRnExd29fa1JoamFCY0FpY2hLcEY5V1ZfLTQ2ZFlkV2dKRnRRaWZwZXBMY0VXTlh6NDQxQWRkalI3aks0bjVlT3hHeGNSMmZUdlRVb0ZhTnZuZjdWRjV3V3pMVklyVk5CLUFvdzkzNWNjSlZtVFNVZVJSdVYwRTlpa1h6YlNucnYzWnRGbHVWOTVDaHp0QzNMUDR1LVVNZXZCS3JEdzhvTWtSY0dvemhUakwyZ01yVWVpMDhUT3hoMGEzeHJONW9IZnlaUUtNckJjbDZyczFpYlF4WVI3X05EWVRQZG4wd1IyRzE3dHREQXRNeWZnYUdiSnJHaElhaVZwSGJMamlObWpoaFZGV1RKMW5DWHo0Y2RLOHNKYXU1T0w5UDZydDZSODN0SjByamNYSTFma3lFSXc5aHBGNWcyUnB6ZUVfLWxmWndiRko1ZjZ1c3Fyc080NDJSZ1RTZkJ1MHk5NVNHMXVhTFptQzlOSmVhLVBaMm15eXNHWjlSYzRSM0ZHaERQTTlfc245LW5JckVMWThrSzlHQkFLVF9UMVF0UmxmakdRSThIUUhvTjJlb1lPd2lpNFphS3BkM2IwNXRoMmxVZTdMRnVRYnBQQ2VvaU1UWWswOGJqOFhCMVRvU0E",
+      "published_at": "2026-12-14T07:30:11Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "吳克群變無客群！網友酸爆：令人難過的不是被統戰，是台灣不在乎到沒人要出征 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/fefcdd036e1d829f2c3eb614cf2f9f57438402e61a680e018814456cefc5684b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fpl%2Ffountmedia_io_269%2F591aaf971328649fcbf186979dac3add_up.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-14T16:29:41Z",
       "classification_status": "依事件與公開來源規則分類"
     },
     {
@@ -1790,7 +1934,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:41Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -2367,7 +2511,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T03:58:41Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -2683,7 +2827,7 @@
     {
       "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
-      "published_at": "2026-12-10T11:37:00Z",
+      "published_at": "2026-12-10T11:40:19Z",
       "source": "風傳媒",
       "source_url": "https://www.storm.mg",
       "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 風傳媒",
@@ -3147,16 +3291,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-10T07:34:18Z",
       "classification_status": "依事件與公開來源規則分類",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字",
-      "last_enriched_at": "2026-12-17T01:05:12Z"
+      "last_enriched_at": "2026-12-17T10:20:02Z"
     },
     {
       "title": "赴中辦身分證「借貸回台免償還」？ 八炯揭中共最新統戰手法 - Yahoo新聞",
@@ -3401,145 +3536,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T07:52:46Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "辦中國身分證貸款免還？臥底揭統戰新招| 中共 | 統戰 | 臥底 - 台灣大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMkE3MEFHR0dfVEJtTUJyalJJNEtGcXB4X1FiUVJIX3NlRTFNclVGTkt3WWhDY2dNMDhxdzZmOFc3UUlZQVlQRTlIaFUzaEJsYmN4N3d4UmRwM3d4UHhQX3Y3al9xcjZfeUFZY0ltWDFudk01Yi1OWW1CRlFVbzE2UUVxRG13Vi1pSFJtbUtNeTdsOVlJOEtqOGVqWk5oaGFZWWpzVDM4SHA3Y2p4bnVnSFFxNXdnUVhHeklkZWY0NUdpOVNtSzhwbDdZNjNWMFRCcEtXemc1OHh3OEMxODlQMXZ3a3hEa3c5Zi1uTzZhOEEteGFOOXNUMWNyczZuZnRGSnQ5NjNqTC1YRHVsMHRuYnpiQ0Y5Z1gwa1E5Q2F1YU5FUnM",
-      "published_at": "2026-12-09T13:38:51Z",
-      "source": "台灣大紀元",
-      "source_url": "https://www.epochtimes.com.tw",
-      "summary": "辦中國身分證貸款免還？臥底揭統戰新招| 中共 | 統戰 | 臥底 台灣大紀元",
-      "thumbnail_url": "https://img.epochtimes.com.tw/upload/images/2026/12/09/889879_medium.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-10T07:34:18Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯統戰片驚爆「館長赴中賺1、2億」！臥底錄音曝光 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNV05HOTNJRkk1SmlLM281Um1TZllWSUVJUFhTSW82UTNMUjlSLU1femxrNm5vVGptSXl0S3lnMDBSdUNuS043UW1CRDUxVTFrdW5qS3h2LWdwb2c5OGgtWVk3QWdrSWNRejdMV1gzd1YtWVFTdi1EME8xTl9sVW5sRzFvcFppY2NRbHVTZ2RtV2tOY1RRVUI5R3hZUXRPdXZXTXRCVi1ad2tId1ZpRU1iT1BpUTJnSXFvQ2gyak9LQzJHbERSNGFQQUhzTU1BMU9jckJYRWpWNkxwTDRIakpCX2FrcXFtVWNHZGltcXZLeEtXOEFiY19IREFERy02QnRPX0QwMHRFSjN3RTU0QXFTdXVmdWJraF8xTE9zQ0JrMjFld2VEZTlEOFU3TFBfRjRLUWprV3lQV3hGalZKbFE",
-      "published_at": "2026-12-09T12:54:38Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "八炯統戰片驚爆「館長赴中賺1、2億」！臥底錄音曝光 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/a16cbfd5cb695d395822554cf0c67ee4e13b90ee9886bb08fd9e70d58d8cfa44/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fftvn.com.tw%2F20c2f2df237bb4fca41b9a3e7702b85b.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-10T07:34:19Z"
-    },
-    {
-      "title": "八炯統戰片曝「臥底錄音」！中間人稱館長赴中「爽賺1、2億」背後竟涉統一政策 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mX0RDNGxaZ0NrYXpnNUtIOGVRbnZ6MU05RHZZU0Z2WnltOHp5UXpxU25LZnJQTV9pY2xlRS10M3lEZ1JLMFF0SVZhV0RseGdGRzJQek5XekJxdms4U0tKcw",
-      "published_at": "2026-12-09T12:54:38Z",
-      "source": "民視新聞網",
-      "source_url": "https://www.ftvnews.com.tw",
-      "summary": "八炯統戰片曝「臥底錄音」！中間人稱館長赴中「爽賺1、2億」背後竟涉統一政策 民視新聞網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-10T07:34:18Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T01:05:12Z"
-    },
-    {
-      "title": "(影)《晶爆新頭殼》中共對台統戰「穿幫」削弱 他爆「虛應差事、拿錢做事」 | Newtalk - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jcHJ2b1VEVnozZUVMQUJ0Y1V1TkZvUC0ybDRvcE1NNFpYODNqZ1JkNjVnZEdldFlFZDJDQzN2QXdkRVkySFZCLUFwUjNOaTJnWldvNnZR",
-      "published_at": "2026-12-09T12:45:09Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "(影)《晶爆新頭殼》中共對台統戰「穿幫」削弱 他爆「虛應差事、拿錢做事」 | Newtalk LINE TODAY",
-      "thumbnail_url": "https://today-obs.line-scdn.net/0hZFHcugLbBWl1GhgXNQN6Pk1MCRhGfB9gV31JDlRNXg4LNkQ_GitWClFJWEVRLBJrVS5NWgBOWFxRLko_Gw/w1200",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "明道、吳克群成中國文聯「正式代表」 陸委會：勿當統戰樣板 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNjdWM1BMVlNZODdzbW9LTngtYzVVXzROWEluWHZrZG9WY3lHTE83Q1hJZW5CRWJudWhYaldXZXRIUWNfMDJuMUpKdE9rMnFXVjdaV1VpaEgzRWpCX0twS215bGNHSURKWlHSAW9BVV95cUxPX3poRk05UnNydHJmXzJCam5ieVZFN0N0dnQwZnFQNnBCbU03a0h0Z0EwejVoWUw4S2EtLXR3NGxTX0Fuaks2b3NKMlVkNDUzMmxpOEg3NFRpdGgyRDVJc0U0TlFTeWtRYUFBUjB0S3c",
-      "published_at": "2026-12-09T12:39:40Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "明道、吳克群成中國文聯「正式代表」 陸委會：勿當統戰樣板 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/09/5668128_1_1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "(影)《晶爆新頭殼》中共對台統戰「穿幫」削弱 他爆「虛應差事、拿錢做事」 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOeUlGcXJqaGhmYXdTU3cyWkd3eWp5WVB1UW9VWjZRYWF4OVhLbEc2RlVmWDdMbFJDbWJIb0w0RW9qOVJ2OXhBQTRsQ084dVpjektlamM0TjNkQnM",
-      "published_at": "2026-12-09T12:34:01Z",
-      "source": "Newtalk新聞",
-      "source_url": "https://newtalk.tw",
-      "summary": "(影)《晶爆新頭殼》中共對台統戰「穿幫」削弱 他爆「虛應差事、拿錢做事」 Newtalk新聞",
-      "thumbnail_url": "https://s.newtalk.tw/album/news/1077/6b1949f3503ce.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯統戰片拋震撼彈！ 中間人爆館長赴中賺一、兩億 稱涉中國國家政策 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNU3VYZDZUWTMwRDVscnZ3emVmNmIwazlFdXN6R2wtRDVvT1VjSnBobnJTZE15cVlGeUx5eHQ5VlBOYjJEMTFkNDV1Zl9WSldLdGdrNlprSndRWGltcU1KTFhnc2lZRXpPekFUbDJYaWsxYmhCa3NOZGlLeTZwbzNZQzNRZ2Z6OUFXTUlYYkNsSEJnODJhOHJ5MHNhNVlxNEZiVlUyQ2JpQnpjRV9ibFBjd1JEQURXZmZ0RnpFdWpsQzFSblhIZ09LZEc3OXd5VEtMTlJOYjVZVnhSMkpIdjFNbFhWVnItU1otYUhRV3ZvU01RejViYjA1dVBITkRCNXI5dmJtNEs1U2Vfanp4N1I4U3VpbElyRnZHR1RWZTBTNEozMlRqSFpXd2ZCbjY3UTNnMEtwcFhSLXJ4TC1fc1RRLVpLQmxwV1JpaXBIR0hTUS11MGVNZS0tM1M2dlRqSTZsZGR4VUtCVXBEM04zWFU5TXF6WWNKanFsZE1IaWM0Ml9UX1JnRUMzUkp1U0FURE0yMnlzeDhPZDFzSkhDZ3lOTkJFTkFuYktaY1p1VmhJQVp0c05LclVhS2loZlFtS2xQZWduSENxZ08xTWs",
-      "published_at": "2026-12-09T12:32:40Z",
-      "source": "Facebook",
-      "source_url": "https://www.facebook.com",
-      "summary": "八炯統戰片拋震撼彈！ 中間人爆館長赴中賺一、兩億 稱涉中國國家政策 Facebook",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T01:05:12Z"
-    },
-    {
-      "title": "八炯統戰片拋震撼彈！中間人爆館長赴中賺一、兩億 稱涉中國國家政策 - 自由娛樂",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zc01sSWhJTXMySlNTRTc1a1pRVl9kLUVKVnZlSlBqNks1YkVuYlBTZWgyeWY0ZmMzZDBLcFpITmk0YWF6MDg0UEVuazlTZmtwTWxoSVNncEwtSF9h0gFiQVVfeXFMTTBpLUZNaGw0NmxBeTltdXRISE5hLWtjX0hpblBqc0RWazlqQWQ2M0tLSjJZRk1TanhMZEpxcGdQMEs3Y2FwaXVRekUtVFg4OFhNcjlSaGszdktBMFFfc0EtdHc",
-      "published_at": "2026-12-09T12:15:59Z",
-      "source": "自由娛樂",
-      "source_url": "https://ent.ltn.com.tw",
-      "summary": "八炯統戰片拋震撼彈！中間人爆館長赴中賺一、兩億 稱涉中國國家政策 自由娛樂",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/09/5668195_1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
