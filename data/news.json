@@ -1,7 +1,24 @@
 {
   "status": "success",
-  "updated_at": "2026-12-16T23:29:35Z",
+  "updated_at": "2026-12-17T00:49:24Z",
   "data": [
+    {
+      "title": "直逼8兆台幣！美軍「哨兵」核彈重啟研發 成本暴增逾1倍",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5675174",
+      "published_at": "2026-12-16T23:46:54Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "美國國防部16日表示，美國空軍已批准經重整的「哨兵」（Sentinel）洲際彈道飛彈計畫，重新進入研發階段，最新總成本達1850億美元（約新台幣6兆1200億元），較2020年成…",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T00:49:24Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
     {
       "title": "赴中國拍藏服寫真遭轟文化挪用！台灣網紅深夜二度道歉「捐款無法抵銷傷害」",
       "url": "https://ent.ltn.com.tw/news/breakingnews/5675131",
@@ -9,7 +26,7 @@
       "source": "自由時報",
       "source_url": "",
       "summary": "〔娛樂頻道／綜合報導〕台灣網紅Ivan Chang與同為網紅的「豬豬」李寶珠日前赴中國雲南香格里拉旅遊，穿著藏族傳統服飾拍攝寫真及短影音，豈料卻引爆文化挪用與宗教尊重爭議，兩人先…",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/17/5675131_1.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
@@ -17,7 +34,8 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-16T23:29:35Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "建議教召折抵役期！鄭運鵬：政策不能鐵板一塊",
@@ -40,7 +58,7 @@
     {
       "title": "吉林統戰部長邱江違法紀受查 - 信報網站",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObnNLVzUxS2NnMGJOSi1EdlE0VDZlNWNIMlo1OHBjaHh6YWcyWlhadlJyRG5uc2tCMnowSE81WVV5czQwWlZVTzhoOTFQdDFaVGhPVnItS0lEQnpDa3dCd0d2ZWVBTzl2YmxSVkl6Ti1DRVI0dklUQXBSWEE1LTJKVXZ5Q09TVGx3ekw3SnA0UWlWdk5lQXhVazd5UlZxMjktdDJ2TFFWU1FIRDlaZFV2TUdUUFJuQ01WcU5OSXRXMTlLVE01WjBQeEJOR0ctX0pUcF9oRkJPN01Jc1dPalhoOXl5RFhzZGZ3MGNqWlZRS19fblRNamw5NGt6OE9EZw",
-      "published_at": "2026-12-16T18:27:35Z",
+      "published_at": "2026-12-16T18:28:45Z",
       "source": "信報網站",
       "source_url": "https://www.hkej.com",
       "summary": "吉林統戰部長邱江違法紀受查 信報網站",
@@ -52,7 +70,8 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T23:29:35Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 - Yahoo新聞",
@@ -70,7 +89,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "鄭麗文力拼2028政黨輪替 中國國台辦高調附和「共享統一偉業」 - 三立新聞",
@@ -88,7 +107,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 - 自由時報",
@@ -106,7 +125,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "從藝人赴陸到雙城論壇 國台辦批民進黨阻交流、再喊廢台獨黨綱 - 梅花新聞網",
@@ -124,7 +143,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - Yahoo新聞",
@@ -142,7 +161,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "自由開講》中國「同城生活圈」暗藏政治算計 金廈大橋豈能犧牲國家安全",
@@ -196,7 +215,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "甘肅會寧地震 國台辦：目前沒有台灣人傷亡",
@@ -231,7 +250,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:25Z"
     },
     {
       "title": "海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調",
@@ -266,7 +285,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:26Z"
     },
     {
       "title": "蔣萬安：兩岸軍機艦對峙減少 雙城和平對話共好會越多",
@@ -302,7 +321,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:26Z"
     },
     {
       "title": "吉林省委常委、統戰部長邱江涉嫌嚴重違紀違法 (12:23) - 20261216 - 兩岸 - 明報新聞網",
@@ -320,7 +339,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "last_enriched_at": "2026-12-17T00:49:26Z"
     },
     {
       "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
@@ -354,8 +373,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣各界高度關注中央經濟工作會議國台辦回應- 台海 - 大公文匯網",
@@ -3516,23 +3534,6 @@
       "is_primary_source": false,
       "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "我官員也不能赴中！北市府「遺憾」上海台辦遭禁 蔣萬安：只能接受 | 自由電子報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdTFoMy0zcnBGMmowNThWSjBGVUNhR1RjWUJvejhJNElWVmpJUWVQMXllQnAyenhMN0tKbllTQ1JGZUxhQlY5a1laRHlVUzZ4M08tYmZ3",
-      "published_at": "2026-12-09T11:25:26Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "我官員也不能赴中！北市府「遺憾」上海台辦遭禁 蔣萬安：只能接受 | 自由電子報 LINE TODAY",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
       "fetched_at": "2026-12-09T18:07:07Z",
       "classification_status": "依事件與公開來源規則分類"
     }
