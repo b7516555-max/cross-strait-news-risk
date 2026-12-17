@@ -153,7 +153,10 @@ class MetaParser(HTMLParser):
             if k=="dc.date" or (k in ("article:published_time","datepublished","date") and not self.published_at):self.published_at=a.get("content","")
         if tag.lower()=="img":
             src=a.get("src") or a.get("data-src") or ""
-            if src:self.imgs.append(src)
+            if src:
+                try:tiny=int(a.get("width") or 999)<=2 or int(a.get("height") or 999)<=2
+                except ValueError:tiny=False
+                if not tiny:self.imgs.append(src)
         if tag.lower()=="title":self.in_title=True
         if tag.lower()=="p": self.p=True; self.buf=[]
     def handle_data(self,d):
@@ -211,7 +214,7 @@ def page_meta(url):
         if not image or is_generic_image(image):
             for candidate in p.imgs:
                 absolute=urllib.parse.urljoin(final,candidate)
-                if not is_generic_image(absolute) and re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)",absolute,re.I):
+                if not is_generic_image(absolute) and not re.search(r"(?:1x1|pixel|tracking|beacon)",absolute,re.I) and re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)",absolute,re.I):
                     image=absolute;break
             else:
                 image=""
@@ -233,6 +236,13 @@ def parse_feed(body, source, media):
             if local(c.tag) in ("content","thumbnail","enclosure"):
                 candidate=c.attrib.get("url") or c.attrib.get("href","")
                 if candidate and (local(c.tag)!="content" or c.attrib.get("medium")=="image" or "image" in c.attrib.get("type","")):image=candidate;break
+        if not image:  # content:encoded / description 內嵌 <img>
+            for c in n.iter():
+                if local(c.tag) in ("encoded","description","summary","content"):
+                    for src in re.findall(r'<img[^>]+(?:src|data-src)=["\']([^"\']+)["\']',node_text(c) or "",re.I):
+                        src=html.unescape(src)
+                        if src.startswith("http") and not is_generic_image(src) and not re.search(r"(?:1x1|pixel|tracking|beacon)",src,re.I):image=src;break
+                    if image:break
         video=media=="video" or bool(vid) or "youtube.com/watch" in link
         if video and vid and not image:image="https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg"
         normalized=norm_url(link)
@@ -307,19 +317,22 @@ def fetch_mnd_daily():
         for link in links:
             absolute=urllib.parse.urljoin(listing,html.unescape(link))
             if absolute not in urls:urls.append(absolute)
-        for url in urls[:5]:
+        for url in urls[:15]:
             try:
                 page=fetch_url(url,timeout=8);parser=MetaParser();parser.feed(page)
                 text_parser=PlainTextParser();text_parser.feed(page)
                 title=re.sub(r"\s+"," ",html.unescape(parser.title)).strip()
                 text=re.sub(r"\s+"," "," ".join(text_parser.parts)).strip()
+                # 只取公告內文段：全文含導覽列「採購契約」等詞，會觸發排除規則誤擋官方日報。
+                seg=re.search(r"(一、日期：.*?)(?:更新日期|回列表)",text)
+                if seg:text=seg.group(1).strip()
                 row={"title":title,"summary":text,"url":url,"source":"中華民國空軍","published_at":parser.published_at or None}
                 observation=parse_military_observation(row)
                 if observation:records.append(observation)
             except Exception as exc:
                 error=type(exc).__name__
-        status="success" if records else ("parse_failed" if not urls else "no_new_items")
-        SOURCE_HEALTH.append({"source_id":"mnd-air-daily","source":"國防部／空軍每日空域動態","url":listing,"source_type":"official_html","is_primary_source":True,"last_checked_at":checked,"last_success_at":checked if records else SOURCE_LAST_SUCCESS.get("mnd-air-daily",""),"records_fetched":len(urls[:5]),"records_accepted":len(records),"records_rejected":max(0,len(urls[:5])-len(records)),"rejection_reason":"頁面未包含明確期間及活動數字" if urls and not records else "","coverage_notes":"僅收錄明載06時觀測期間及共機／共艦／公務船活動數字的官方日報。","status":status,**({"error":error} if error else {})})
+        status="success" if records else "parse_failed"  # 有清單卻解析不出日報是解析失敗，不可標無新項目掩蓋停更
+        SOURCE_HEALTH.append({"source_id":"mnd-air-daily","source":"國防部／空軍每日空域動態","url":listing,"source_type":"official_html","is_primary_source":True,"last_checked_at":checked,"last_success_at":checked if records else SOURCE_LAST_SUCCESS.get("mnd-air-daily",""),"records_fetched":len(urls[:15]),"records_accepted":len(records),"records_rejected":max(0,len(urls[:15])-len(records)),"rejection_reason":"頁面未包含明確期間及活動數字" if urls and not records else "","coverage_notes":"僅收錄明載06時觀測期間及共機／共艦／公務船活動數字的官方日報。","status":status,**({"error":error} if error else {})})
     except Exception as exc:
         error=type(exc).__name__
         status=source_failure_status(exc)
@@ -744,6 +757,9 @@ def parse_military_indicators(text):
     ),text)
     ships,e_ships=_military_number((r"共艦\s*"+digits+r"\s*(?:艘次|艘)",digits+r"\s*(?:艘次|艘)\s*共艦"),text)
     vessels,e_vessels=_military_number((digits+r"\s*艘\s*(?:公務船|公務艦|海警船)",r"(?:公務船|公務艦|海警船)\s*"+digits+r"\s*艘"),text)
+    if aircraft is None and "未偵獲共機" in text:  # 官方明載未偵獲＝0架次，非未知
+        aircraft,e_air=0,"未偵獲共機"
+        if median is None:median,e_median=0,"未偵獲共機"
     evidence={key:value for key,value in (("aircraft",e_air),("median_line_or_adiz",e_median),("ships",e_ships),("official_vessels",e_vessels)) if value}
     return {"aircraft":aircraft,"median_line_or_adiz":median,"ships":ships,"official_vessels":vessels},evidence
 
@@ -1415,7 +1431,12 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     period_start=parse_date(latest.get("period_start"));period_end=parse_date(latest.get("period_end"))
     tz=dt.timezone(dt.timedelta(hours=8))
     period=(period_start.astimezone(tz).strftime("%Y/%m/%d %H:%M") if period_start else "")+" – "+(period_end.astimezone(tz).strftime("%Y/%m/%d %H:%M") if period_end else "")
-    dashboard=(f'<div class="stat-grid"><div class="stat"><small>最新統計日期</small><strong>{esc(latest.get("observation_date") or "資料尚未取得")}</strong></div><div class="stat"><small>偵獲共機架次</small><strong>{esc(nums.get("aircraft") if nums.get("aircraft") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>逾越中線／相關空域架次</small><strong>{esc(nums.get("median_line_or_adiz") if nums.get("median_line_or_adiz") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>共艦艘次</small><strong>{esc(nums.get("ships") if nums.get("ships") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>公務船艘次</small><strong>{esc(nums.get("official_vessels") if nums.get("official_vessels") is not None else "資料尚未取得")}</strong></div></div><p>統計期間（台灣時間）：{esc(period or "尚無可驗證期間")}。來源：{esc(latest.get("source_name") or "尚未取得")}；驗證狀態：{esc(latest.get("verification_status") or "資料尚未取得")}。</p><p>主要活動空域：{esc("、".join(latest.get("activity_areas",[])) or "來源未明確列出")}。國軍應對：{esc(latest.get("response_summary", "來源未提供"))}</p>{f'<p><a href="{source_url}" target="_blank" rel="noopener noreferrer">查看統計原始來源 ↗</a> · ' if source_url else ''}<a href="data/military_daily.json">每日觀測資料 JSON ↗</a></p>')
+    stale_days=None
+    if latest.get("observation_date"):
+        try:stale_days=(dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()-dt.date.fromisoformat(str(latest["observation_date"]))).days
+        except ValueError:stale_days=None
+    delay_badge=f'<p class="data-delay" role="status">⚠ 資料延遲：最新統計距今 {stale_days} 天，官方公告尚未更新或擷取異常，請以原始來源為準。</p>' if stale_days is not None and stale_days>3 else ""
+    dashboard=(delay_badge+f'<div class="stat-grid"><div class="stat"><small>最新統計日期</small><strong>{esc(latest.get("observation_date") or "資料尚未取得")}</strong></div><div class="stat"><small>偵獲共機架次</small><strong>{esc(nums.get("aircraft") if nums.get("aircraft") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>逾越中線／相關空域架次</small><strong>{esc(nums.get("median_line_or_adiz") if nums.get("median_line_or_adiz") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>共艦艘次</small><strong>{esc(nums.get("ships") if nums.get("ships") is not None else "資料尚未取得")}</strong></div><div class="stat"><small>公務船艘次</small><strong>{esc(nums.get("official_vessels") if nums.get("official_vessels") is not None else "資料尚未取得")}</strong></div></div><p>統計期間（台灣時間）：{esc(period or "尚無可驗證期間")}。來源：{esc(latest.get("source_name") or "尚未取得")}；驗證狀態：{esc(latest.get("verification_status") or "資料尚未取得")}。</p><p>主要活動空域：{esc("、".join(latest.get("activity_areas",[])) or "來源未明確列出")}。國軍應對：{esc(latest.get("response_summary", "來源未提供"))}</p>{f'<p><a href="{source_url}" target="_blank" rel="noopener noreferrer">查看統計原始來源 ↗</a> · ' if source_url else ''}<a href="data/military_daily.json">每日觀測資料 JSON ↗</a></p>')
     s=replace_marker(s,"PLA_STATS",dashboard)
     hero_news_count=len(recent_public_items(news,7))
     hero_pla_count=(str(nums.get("aircraft")) if nums.get("aircraft") is not None else "—")+" / "+(str(nums.get("ships")) if nums.get("ships") is not None else "—")
@@ -1533,8 +1554,18 @@ def main():
     except Exception as exc:
         print("Observatory page generation failed; existing static pages remain:",type(exc).__name__,str(exc)[:180])
     cyber=load_json("cybersecurity.json")+load_json("information_operations.json")
+    # 共機每日數據過期（>3天）要在監控狀態反映，不可只看連線成功。
+    stale_sources=0
+    if military_daily:
+        latest_day=parse_date(str(military_daily[0].get("observation_date") or "")+"T12:00:00+08:00")
+        if latest_day:
+            stale_days=(now().astimezone(dt.timezone(dt.timedelta(hours=8))).date()-latest_day.astimezone(dt.timezone(dt.timedelta(hours=8))).date()).days
+            for row in SOURCE_HEALTH:
+                if row.get("source_id")=="mnd-air-daily":
+                    row["latest_observation_date"]=military_daily[0].get("observation_date");row["stale_days"]=stale_days
+                    if stale_days>3:row["stale"]=True;stale_sources+=1
     counts={status:sum(1 for row in SOURCE_HEALTH if row.get("status")==status) for status in ("success","no_new_items","connection_failed","parse_failed","service_stopped")}
-    source_status={"status":"success" if counts["success"] else ("not_yet_fetched" if not SOURCE_HEALTH else "partial_failure"),"updated_at":updated,"summary":{"checked":len(SOURCE_HEALTH),**counts,"error":counts["connection_failed"]+counts["parse_failed"]+counts["service_stopped"]},"data":SOURCE_HEALTH}
+    source_status={"status":"success" if counts["success"] else ("not_yet_fetched" if not SOURCE_HEALTH else "partial_failure"),"updated_at":updated,"summary":{"checked":len(SOURCE_HEALTH),"stale":stale_sources,**counts,"error":counts["connection_failed"]+counts["parse_failed"]+counts["service_stopped"]},"data":SOURCE_HEALTH}
     atomic_json(ROOT/"data"/"source_health.json",source_status)
     render_site(combined,pla,visits,cyber,factchecks,ranking,updated,military_daily);update_sitemap(updated)
     print("Feeds OK:",successful,"news:",len(combined),"PLA activity reports:",len(pla),"military observations:",len(military_daily),"visits:",len(visits),"cyber:",len(cyber),"factcheck:",len(factchecks),"ranking:",len(ranking),"national security:",len(national),"maritime:",len(maritime),"events:",len(unified))

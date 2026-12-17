@@ -322,7 +322,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 14px; }
 .section-head h2, .panel h2, .faq h2 { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.35; }
 .muted { color: var(--muted); font-size: 12px; }
-.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; margin: 16px 0; }
+.stat-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 11px; margin: 16px 0; }
+.data-delay{display:inline-block;background:#fef3c7;color:#92400e;border:1px solid #f59e0b;border-radius:4px;padding:4px 10px;font-weight:800;font-size:13px;margin:0 0 10px}
 .stat { padding: 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
 .stat small { display: block; color: var(--muted); font-size: 11px; }
 .stat strong { display: block; margin-top: 4px; color: var(--brand-deep); font-size: clamp(21px, 3vw, 31px); font-weight: 800; }
@@ -343,7 +344,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .bar-row { display: grid; grid-template-columns: minmax(130px, 190px) 1fr 72px; align-items: center; gap: 12px; width: 100%; padding: 0; border: 0; background: transparent; color: var(--ink); text-align: left; cursor: pointer; }
 .bar-name { font-weight: 700; }
 .bar-track { height: 22px; overflow: hidden; border-radius: 999px; background: var(--surface-2); }
-.bar-fill { display: block; height: 100%; min-width: 3px; border-radius: inherit; background: var(--party-color); transition: width .25s ease; }
+.bar-fill { display: block; height: 100%; min-width: 0; border-radius: inherit; background: var(--party-color); transition: width .25s ease; }
 .bar-count { color: var(--muted); font-size: 13px; text-align: right; }
 .bar-row[aria-pressed="true"] .bar-name { color: var(--brand); text-decoration: underline; text-decoration-thickness: 2px; }
 .party-list-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 20px; }
@@ -748,7 +749,7 @@ body{background:#f7f5f0}
 @media (prefers-reduced-motion:reduce){.lead-slide{transition:none}}
 .imagebox{position:relative}.imagebox a{display:block}
 .img-credit{position:absolute;right:6px;bottom:6px;background:rgba(17,17,17,.62);color:#fff;font-size:11px;font-weight:700;padding:1px 7px;border-radius:2px;pointer-events:none}
-.front-lead-img .img-credit{left:auto;right:12px;bottom:12px;background:rgba(17,17,17,.62)}
+.front-lead-img .img-credit{left:auto;right:12px;top:12px;bottom:auto;background:rgba(17,17,17,.62)}
 .front-thumb{position:relative;flex:none;display:block}
 .front-thumb .img-credit{right:4px;bottom:4px;font-size:10px}
 .frontpage{padding:26px 0 6px}
@@ -866,3 +867,13 @@ footer a{color:#fca5a5}
 @media(max-width:760px){.topin{grid-template-columns:minmax(0,1fr) auto}.brand{white-space:nowrap;min-width:0}.brand-copy strong{font-size:24px;letter-spacing:1px}.brand-copy small{font-size:10px;letter-spacing:1px;white-space:nowrap}.theme{padding:7px 9px;font-size:12px}}
 :root[data-theme="dark"] .eyebrow,:root[data-theme="dark"] .hero h1 span,:root[data-theme="dark"] .timeline-date,:root[data-theme="dark"] .check-group legend{color:#fca5a5}
 :root[data-theme="dark"] .filter[aria-pressed="true"],:root[data-theme="dark"] .ranking-filter.is-active{color:#fff}
+
+/* 2026-12-17 修復：0則無細線、網格未滿列平衡 */
+.bar-fill.is-zero{display:none;width:0!important}
+@media(min-width:761px){
+  .front-cards .front-card:last-child:nth-child(3n+2){grid-column:span 2}
+  .front-cards .front-card:last-child:nth-child(3n+1):not(:first-child){grid-column:1/-1}
+}
+@media(max-width:900px){.stat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stat-grid .stat:nth-child(4){grid-column:span 1}.stat-grid .stat:last-child:nth-child(3n+2){grid-column:span 2}}
+@media(max-width:560px){.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-grid .stat:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:760px){.front-lead-img{min-height:220px}}

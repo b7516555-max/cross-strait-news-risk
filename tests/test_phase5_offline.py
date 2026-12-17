@@ -70,10 +70,10 @@ class Phase5OfflineAcceptanceTests(unittest.TestCase):
         for page in (ROOT / "events").glob("*/index.html"):
             self.assertIn(base + page.parent.name + "/", locs)
         worker = (ROOT / "service-worker.js").read_text(encoding="utf-8")
-        self.assertIn('var CACHE="tw-resilience-v2.0-ticker-slow"', worker)
-        self.assertIn('./app.js?v=20261217-ticker-slow', worker)
+        self.assertIn('var CACHE="tw-resilience-v2.0-fix5"', worker)
+        self.assertIn('./app.js?v=20261217-fix5', worker)
         self.assertIn('fetch(new Request(e.request,{cache:"no-store"}))', worker)
-        self.assertIn('./style.css?v=20261217-ticker-slow', worker)
+        self.assertIn('./style.css?v=20261217-fix5', worker)
 
 
 if __name__ == "__main__":

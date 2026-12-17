@@ -310,8 +310,8 @@
       row.style.setProperty("--party-color", party.color);
       row.appendChild(el("span", "bar-name", party.label));
       var track = el("span", "bar-track");
-      var fill = el("span", "bar-fill");
-      fill.style.width = Math.max(count ? 3 : 0, 100 * count / max) + "%";
+      var fill = el("span", "bar-fill" + (count ? "" : " is-zero"));
+      fill.style.width = (count ? Math.max(3, 100 * count / max) : 0) + "%";
       track.appendChild(fill);
       row.appendChild(track);
       row.appendChild(el("span", "bar-count", count + " 則"));
@@ -381,6 +381,11 @@
     else {
       var indicators = latest;
       box.textContent = "";
+      var obsDate = new Date(String(latest.observation_date || "") + "T12:00:00+08:00");
+      if (!isNaN(obsDate.getTime())) {
+        var staleDays = Math.floor((Date.now() - obsDate.getTime()) / 86400000);
+        if (staleDays > 3) box.appendChild(el("p", "data-delay", "⚠ 資料延遲：最新統計距今 " + staleDays + " 天，官方公告尚未更新或擷取異常，請以原始來源為準。"));
+      }
       var grid = el("div", "stat-grid");
       [["最新統計日期", latest.observation_date || "資料尚未取得"], ["偵獲共機架次", indicators.aircraft == null ? "資料尚未取得" : indicators.aircraft], ["逾越中線／相關空域架次", indicators.median_line_or_adiz == null ? "資料尚未取得" : indicators.median_line_or_adiz], ["共艦艘次", indicators.ships == null ? "資料尚未取得" : indicators.ships], ["公務船艘次", indicators.official_vessels == null ? "資料尚未取得" : indicators.official_vessels]].forEach(function (pair) {
         var stat = el("div", "stat"); stat.appendChild(el("small", "", pair[0])); stat.appendChild(el("strong", "", String(pair[1]))); grid.appendChild(stat);
@@ -709,8 +714,9 @@
       node.dataset.state = "unknown";
       return;
     }
-    node.textContent = "來源狀態：成功 " + success + "、無新項目 " + empty + (errors ? "、連線／解析／服務異常 " + errors : "、異常 0") + "（共檢查 " + checked + " 項）";
-    node.dataset.state = errors ? (success ? "partial" : "error") : "success";
+    var stale = Number(summary.stale) || 0;
+    node.textContent = "來源狀態：成功 " + success + "、無新項目 " + empty + (errors ? "、連線／解析／服務異常 " + errors : "、異常 0") + (stale ? "、資料延遲 " + stale + " 項（共機每日數據過期）" : "") + "（共檢查 " + checked + " 項）";
+    node.dataset.state = (errors || stale) ? (success ? "partial" : "error") : "success";
   }
   function renderEventCards(targetId, rows, emptyText) {
     var host=document.getElementById(targetId);if(!host)return;host.textContent="";
@@ -866,7 +872,7 @@
     clone.setAttribute("aria-hidden", "true");
     Array.prototype.forEach.call(clone.querySelectorAll("a"), function (a) { a.tabIndex = -1; });
     move.appendChild(clone);
-    var seconds = Math.max(20, Math.round(seq.scrollWidth / (reduced ? 28 : 27)));
+    var seconds = Math.max(20, Math.round(seq.scrollWidth / 2.7));  // 約2.7px/秒（減少動態由CSS再放慢一倍）
     move.style.setProperty("--ticker-duration", seconds + "s");
     if (!ticker.dataset.marqueePause) {
       ticker.dataset.marqueePause = "1";
