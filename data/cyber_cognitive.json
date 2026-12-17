@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17T10:52:38Z",
+  "updated_at": "2026-12-17T16:43:04Z",
   "data": [
     {
       "title": "偽造美國學歷 醫師國考證書遭撤銷",
@@ -274,7 +274,7 @@
       "published_at": "2026-12-03T10:06:36Z",
       "source": "Techritual",
       "summary": "人工智能公司 Perplexity 披露遭遇自動駭客攻擊，未能成功入侵系統 Techritual",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://www.techritual.com/wp-content/uploads/2026/12/featured-608788.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T14:10:36Z",
