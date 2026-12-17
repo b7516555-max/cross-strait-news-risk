@@ -1,7 +1,426 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17T01:16:11Z",
+  "updated_at": "2026-12-17T01:27:07Z",
   "data": [
+    {
+      "id": "mil_202612152200",
+      "observation_date": "2026-12-16",
+      "period_start": "2026-12-14T22:00:00Z",
+      "period_end": "2026-12-15T22:00:00Z",
+      "aircraft": 2,
+      "ships": 7,
+      "official_vessels": 1,
+      "median_line_or_adiz": 2,
+      "activity_areas": [
+        "西南空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59467",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:15Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59467",
+          "evidence": "共機2架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59467",
+          "evidence": "進入西南空域計2架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59467",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59467",
+          "evidence": "公務船1艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612142200",
+      "observation_date": "2026-12-15",
+      "period_start": "2026-12-13T22:00:00Z",
+      "period_end": "2026-12-14T22:00:00Z",
+      "aircraft": 3,
+      "ships": 7,
+      "official_vessels": 1,
+      "median_line_or_adiz": null,
+      "activity_areas": [
+        "西南空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59465",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:17Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59465",
+          "evidence": "共機3架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59465",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59465",
+          "evidence": "公務船1艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612132200",
+      "observation_date": "2026-12-14",
+      "period_start": "2026-12-12T22:00:00Z",
+      "period_end": "2026-12-13T22:00:00Z",
+      "aircraft": 3,
+      "ships": 6,
+      "official_vessels": 1,
+      "median_line_or_adiz": 3,
+      "activity_areas": [
+        "北部空域",
+        "西南空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59461",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:18Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59461",
+          "evidence": "共機3架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59461",
+          "evidence": "進入北部及西南空域計3架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59461",
+          "evidence": "共艦6艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59461",
+          "evidence": "公務船1艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612122200",
+      "observation_date": "2026-12-13",
+      "period_start": "2026-12-11T22:00:00Z",
+      "period_end": "2026-12-12T22:00:00Z",
+      "aircraft": 0,
+      "ships": 7,
+      "official_vessels": 1,
+      "median_line_or_adiz": 0,
+      "activity_areas": [],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59459",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:19Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59459",
+          "evidence": "未偵獲共機"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59459",
+          "evidence": "未偵獲共機"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59459",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59459",
+          "evidence": "公務船1艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612112200",
+      "observation_date": "2026-12-12",
+      "period_start": "2026-12-10T22:00:00Z",
+      "period_end": "2026-12-11T22:00:00Z",
+      "aircraft": 0,
+      "ships": 7,
+      "official_vessels": 2,
+      "median_line_or_adiz": 0,
+      "activity_areas": [],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59457",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:20Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59457",
+          "evidence": "未偵獲共機"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59457",
+          "evidence": "未偵獲共機"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59457",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59457",
+          "evidence": "公務船2艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612102200",
+      "observation_date": "2026-12-11",
+      "period_start": "2026-12-09T22:00:00Z",
+      "period_end": "2026-12-10T22:00:00Z",
+      "aircraft": 2,
+      "ships": 6,
+      "official_vessels": 2,
+      "median_line_or_adiz": 2,
+      "activity_areas": [
+        "西南空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59455",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:21Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59455",
+          "evidence": "共機2架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59455",
+          "evidence": "進入西南及東南空域計2架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59455",
+          "evidence": "共艦6艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59455",
+          "evidence": "公務船2艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612092200",
+      "observation_date": "2026-12-10",
+      "period_start": "2026-12-08T22:00:00Z",
+      "period_end": "2026-12-09T22:00:00Z",
+      "aircraft": 0,
+      "ships": 7,
+      "official_vessels": 2,
+      "median_line_or_adiz": 0,
+      "activity_areas": [],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59453",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:22Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59453",
+          "evidence": "未偵獲共機"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59453",
+          "evidence": "未偵獲共機"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59453",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59453",
+          "evidence": "公務船2艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612082200",
+      "observation_date": "2026-12-09",
+      "period_start": "2026-12-07T22:00:00Z",
+      "period_end": "2026-12-08T22:00:00Z",
+      "aircraft": 8,
+      "ships": 7,
+      "official_vessels": 2,
+      "median_line_or_adiz": 8,
+      "activity_areas": [
+        "北部空域",
+        "西南空域",
+        "東部空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59451",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:23Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59451",
+          "evidence": "共機8架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59451",
+          "evidence": "進入北部、西南及東部空域8架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59451",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59451",
+          "evidence": "公務船2艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612072200",
+      "observation_date": "2026-12-08",
+      "period_start": "2026-12-06T22:00:00Z",
+      "period_end": "2026-12-07T22:00:00Z",
+      "aircraft": 3,
+      "ships": 7,
+      "official_vessels": 3,
+      "median_line_or_adiz": 1,
+      "activity_areas": [
+        "北部空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59449",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:24Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59449",
+          "evidence": "共機3架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59449",
+          "evidence": "進入北部空域1架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59449",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59449",
+          "evidence": "公務船3艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612062200",
+      "observation_date": "2026-12-07",
+      "period_start": "2026-12-05T22:00:00Z",
+      "period_end": "2026-12-06T22:00:00Z",
+      "aircraft": 3,
+      "ships": 6,
+      "official_vessels": 2,
+      "median_line_or_adiz": 2,
+      "activity_areas": [
+        "中線",
+        "北部空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59447",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:26Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59447",
+          "evidence": "共機3架次"
+        },
+        "median_line_or_adiz": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59447",
+          "evidence": "逾越中線進入北部空域計2架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59447",
+          "evidence": "共艦6艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59447",
+          "evidence": "公務船2艘"
+        }
+      },
+      "corrections": []
+    },
+    {
+      "id": "mil_202612052200",
+      "observation_date": "2026-12-06",
+      "period_start": "2026-12-04T22:00:00Z",
+      "period_end": "2026-12-05T22:00:00Z",
+      "aircraft": 2,
+      "ships": 7,
+      "official_vessels": 1,
+      "median_line_or_adiz": null,
+      "activity_areas": [
+        "北部空域"
+      ],
+      "response_summary": "任務機、岸置飛彈系統、嚴密監控與應處",
+      "source_name": "中華民國空軍",
+      "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59445",
+      "source_type": "official",
+      "verification_status": "官方原始公告",
+      "published_at": null,
+      "updated_at": "2026-12-17T01:27:27Z",
+      "field_sources": {
+        "aircraft": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59445",
+          "evidence": "共機2架次"
+        },
+        "ships": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59445",
+          "evidence": "共艦7艘"
+        },
+        "official_vessels": {
+          "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59445",
+          "evidence": "公務船1艘"
+        }
+      },
+      "corrections": []
+    },
     {
       "id": "mil_202612042200",
       "observation_date": "2026-12-05",
