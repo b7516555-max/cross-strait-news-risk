@@ -1486,10 +1486,344 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     if "<!-- GENERATED_JSONLD -->" in s:s=s.replace("<!-- GENERATED_JSONLD -->",ld)
     else:s=re.sub(r'<script id="generated-jsonld" type="application/ld\+json">.*?</script>',ld,s,count=1,flags=re.S)
     p.write_text(s,encoding="utf-8")
+    render_topic_pages(news,pla,visits,ranking,updated,military_daily)
+# ---------- SEO 主題靜態頁（pla-activity / politician-contacts / pretrip-risk / weekly） ----------
+OG_IMAGE = BASE + "assets/social-preview.svg?v=20261217-seo"
+TOPIC_NAV = [("首頁", ""), ("共機動態", "pla-activity/"), ("政黨接觸", "politician-contacts/"), ("赴中風險", "pretrip-risk/"), ("每週週報", "weekly/")]
+PRETRIP_GROUPS = [
+    ("一般旅遊", [("travel-official", "出發前查看主管機關最新旅遊與安全提醒"), ("travel-itinerary", "將行程、住宿與緊急聯絡方式告知可信任親友"), ("travel-insurance", "確認保險保障範圍、除外條款與求助流程")]),
+    ("商務行程", [("business-host", "確認邀請單位、會面對象、地址與聯絡窗口"), ("business-docs", "備妥必要文件，確認工作與行程安排"), ("business-contact", "預先約定報平安時間及失聯時的聯絡方式")]),
+    ("公職／交流行程", [("official-registration", "查看並評估是否使用官方動態登錄與提醒服務"), ("official-record", "確認主辦、接待及公開行程資訊，留存正式聯絡資料"), ("official-guidance", "行前向所屬機關或主辦單位確認最新規範")]),
+    ("電子設備與資料", [("device-backup", "備份重要資料，確認遺失或故障時可恢復"), ("device-minimize", "只攜帶行程所需設備與資料，妥善保管裝置"), ("device-security", "更新系統、設定螢幕鎖定並確認帳號復原方式")]),
+]
+
+def _tz8():
+    return dt.timezone(dt.timedelta(hours=8))
+
+def _fmt_day(value):
+    d = parse_date(value)
+    return d.astimezone(_tz8()).strftime("%Y/%m/%d") if d else str(value or "")
+
+def _breadcrumb(items):
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": name, "item": BASE + path}
+        for i, (name, path) in enumerate(items)]}
+
+def topic_shell(*, title, description, path, updated, body, graph, prefix="../"):
+    canonical = BASE + path
+    nav = "".join(
+        f'<a href="{prefix}{p}"{" class=\"on\"" if p == path else ""}>{esc(name)}</a>'
+        for name, p in TOPIC_NAV)
+    updated_tw = (parse_date(updated) or now()).astimezone(_tz8()).strftime("%Y/%m/%d %H:%M")
+    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
+    return f"""<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(description)}">
+  <meta name="author" content="紅色滲透資訊網">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#0B1219">
+  <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg?v=20261217-redesign">
+  <link rel="apple-touch-icon" href="{prefix}assets/logo.svg?v=20261217-redesign">
+  <link rel="manifest" href="{prefix}manifest.webmanifest">
+  <link rel="canonical" href="{esc(canonical)}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="紅色滲透資訊網">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(description)}">
+  <meta property="og:url" content="{esc(canonical)}">
+  <meta property="og:image" content="{OG_IMAGE}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(title)}">
+  <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:image" content="{OG_IMAGE}">
+  <script type="application/ld+json">{ld}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{prefix}style.css?v=20261217-seo">
+</head>
+<body>
+<a class="skip-link" href="#main-content">跳至主要內容</a>
+<header class="top"><div class="utility-bar"><div class="wrap utility-in"><span class="masthead-date">台灣時間 {updated_tw} 更新</span><span>台灣安全與中國影響力觀測</span></div></div>
+<div class="wrap topin"><a class="brand" href="{prefix}"><img class="brand-mark" src="{prefix}assets/logo.svg?v=20261217-redesign" alt="" width="44" height="44"><span class="brand-copy"><strong>紅色滲透資訊網</strong><small>台灣安全與中國影響力觀測</small><span class="brand-slogan">沒有統一，只有侵略</span></span></a>
+<nav class="top-nav" aria-label="主要導覽">{nav}</nav></div>
+<nav class="cat-nav wrap" aria-label="主題專頁導覽">{nav}</nav></header>
+<main id="main-content" class="wrap topic-page" tabindex="-1">
+{body}
+</main>
+<footer><div class="wrap footer"><div class="footer-slogan"><img src="{prefix}assets/logo.svg?v=20261217-redesign" alt="" width="44" height="44"><p>危邦不入，亂邦不居｜沒有統一，只有侵略</p></div>
+<p>免責聲明：資料由自動化程式彙整自公開新聞媒體與政府公開資訊，僅供資訊參考，不構成法律、旅遊或安全建議。發布時間、分類和統計可能存在誤差。</p>
+<nav class="footer-nav" aria-label="頁尾導覽">{nav}<a href="{prefix}transparency.html">資料透明</a><a href="{prefix}resilience.html">安全教育</a></nav>
+<span class="footer-link-note">台灣的安全與印太、美日歐民主社會緊密相連；本站以公開來源記錄中國影響力與灰色地帶侵略，守護台灣社會韌性。</span>
+<span class="site-credit">網站製作人：Ryan Shelby Huang</span></div></footer>
+<nav class="bottom-nav" aria-label="手機底部導覽"><a href="{prefix}">頭條</a><a href="{prefix}pla-activity/">動態</a><a href="{prefix}pretrip-risk/">查核</a><a href="{prefix}weekly/">週報</a></nav>
+</body>
+</html>
+"""
+
+def _write_page(rel_path, content):
+    target = ROOT / rel_path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(content, encoding="utf-8")
+
+def _pla_sums(rows):
+    def total(key):
+        vals = [r.get(key) for r in rows if isinstance(r.get(key), (int, float))]
+        return int(sum(vals)) if vals else None
+    return {k: total(k) for k in ("aircraft", "median_line_or_adiz", "ships", "official_vessels")}
+
+def _delta_text(current, previous, unit):
+    if current is None or previous is None:
+        return "前期資料不足，無法計算增減"
+    diff = current - previous
+    if diff > 0:
+        return f"較前期增加 {diff} {unit}"
+    if diff < 0:
+        return f"較前期減少 {abs(diff)} {unit}"
+    return "與前期相同"
+
+def _news_list(rows, limit=20):
+    items = []
+    for row in unique_public_items(rows)[:limit]:
+        when = front_time(row).strftime("%Y/%m/%d %H:%M")
+        brief = "" if summary_redundant(row.get("summary"), row.get("title"), row.get("source")) else f'<p>{esc(row.get("summary"))}</p>'
+        items.append(
+            f'<article class="digest-item"><p class="front-meta">{esc(row.get("category") or "公開報導")} · {esc(row.get("source") or "公開來源")} · <time datetime="{esc(row.get("published_at"))}">{when}</time></p>'
+            f'<h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3>{brief}</article>')
+    return "".join(items) or '<p class="empty">目前沒有可列出的公開報導；尚無資料不代表沒有相關事件。</p>'
+
+def render_topic_pages(news, pla, visits, ranking, updated, military_daily):
+    military_daily = sorted(military_daily or [], key=lambda r: r.get("observation_date") or "", reverse=True)
+    latest = military_daily[0] if military_daily else {}
+    try:
+        latest_day = dt.date.fromisoformat(str(latest.get("observation_date")))
+    except (TypeError, ValueError):
+        latest_day = now().astimezone(_tz8()).date()
+    stale_days = (now().astimezone(_tz8()).date() - latest_day).days
+    recent7 = [r for r in military_daily if r.get("observation_date") and latest_day - dt.timedelta(days=6) <= dt.date.fromisoformat(str(r["observation_date"])) <= latest_day]
+    prev7 = [r for r in military_daily if r.get("observation_date") and latest_day - dt.timedelta(days=13) <= dt.date.fromisoformat(str(r["observation_date"])) < latest_day - dt.timedelta(days=6)]
+    sums, prev_sums = _pla_sums(recent7), _pla_sums(prev7)
+    parties = party_counts(visits)
+    party_total = sum(p["count"] for p in parties)
+    party_dist = "、".join(f'{p["party"]} {p["count"]} 則' for p in parties if p["count"]) or "近 30 日尚無符合條件的公開接觸報導"
+
+    # --- 共機動態專頁 ---
+    delay = (f'<p class="data-delay" role="status">⚠ 資料延遲：最新統計距今 {stale_days} 天，官方公告尚未更新或擷取異常，請以原始來源為準。</p>'
+             if stale_days > 3 else "")
+    def _num(v):
+        return esc(v) if v is not None else "未提供"
+    history_rows = "".join(
+        f'<tr><td>{esc(r.get("observation_date"))}</td><td>{_num(r.get("aircraft"))}</td><td>{_num(r.get("median_line_or_adiz"))}</td>'
+        f'<td>{_num(r.get("ships"))}</td><td>{_num(r.get("official_vessels"))}</td>'
+        f'<td>{esc("、".join(r.get("activity_areas") or []) or "未明確列出")}</td>'
+        f'<td>{("<a href=\"" + esc(r.get("source_url")) + "\" target=\"_blank\" rel=\"noopener noreferrer\">原始公告 ↗</a>") if r.get("source_url") else "—"}</td></tr>'
+        for r in military_daily[:30])
+    pla_summary = (
+        f"最新統計日 {esc(latest.get('observation_date') or '尚未取得')}，偵獲共機 {_num(latest.get('aircraft'))} 架次、"
+        f"逾越中線／相關空域 {_num(latest.get('median_line_or_adiz'))} 架次、共艦 {_num(latest.get('ships'))} 艘次、公務船 {_num(latest.get('official_vessels'))} 艘次。"
+        f"近 7 日（{len(recent7)} 個統計日）共機合計 {_num(sums['aircraft'])} 架次，{_delta_text(sums['aircraft'], prev_sums['aircraft'], '架次')}；"
+        f"共艦合計 {_num(sums['ships'])} 艘次，{_delta_text(sums['ships'], prev_sums['ships'], '艘次')}。"
+        "數值以國防部／空軍公開公告的觀測期間為準，未知欄位維持「未提供」，不補零、不推估。")
+    pla_body = f"""
+<section class="topic-hero"><p class="eyebrow">PLA ACTIVITY · 台海動態</p>
+<h1>共機與共艦擾台每日紀錄與歷史統計</h1>
+<p class="topic-summary">{pla_summary}</p>{delay}
+<div class="stat-grid">
+<div class="stat"><small>最新統計日期</small><strong>{esc(latest.get('observation_date') or '尚未取得')}</strong></div>
+<div class="stat"><small>偵獲共機架次</small><strong>{_num(latest.get('aircraft'))}</strong></div>
+<div class="stat"><small>逾越中線／相關空域</small><strong>{_num(latest.get('median_line_or_adiz'))}</strong></div>
+<div class="stat"><small>共艦艘次</small><strong>{_num(latest.get('ships'))}</strong></div>
+<div class="stat"><small>公務船艘次</small><strong>{_num(latest.get('official_vessels'))}</strong></div>
+</div>
+<p>主要活動空域：{esc('、'.join(latest.get('activity_areas') or []) or '來源未明確列出')}。國軍應對：{esc(latest.get('response_summary') or '來源未提供')}。</p>
+<p>{f'<a href="{esc(latest.get("source_url"))}" target="_blank" rel="noopener noreferrer">查看最新原始公告 ↗</a> · ' if latest.get('source_url') else ''}<a href="../data/military_daily.json">每日觀測資料 JSON ↗</a> · <a href="../weekly/">每週週報</a></p></section>
+<section class="panel"><h2>歷史趨勢</h2>{pla_trend_markup(military_daily)}{pla_history_markup().replace(chr(34)+"data/pla_history.json",chr(34)+"../data/pla_history.json")}</section>
+<section class="panel"><h2>每日紀錄（近 30 個統計日）</h2>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>統計日</th><th>共機架次</th><th>逾中線／相關空域</th><th>共艦艘次</th><th>公務船艘次</th><th>主要活動空域</th><th>原始公告</th></tr></thead>
+<tbody>{history_rows or '<tr><td colspan="7">尚無每日紀錄。</td></tr>'}</tbody></table></div>
+<p class="method-note">判讀說明：單日架次受天候、演訓節奏與公告口徑影響，應以連續 7 日合計與逾中線比例觀察灰色地帶侵略強度，不要只看單日高低。</p></section>
+<section class="panel"><h2>相關公開報導</h2>{_news_list(pla, 15)}</section>
+"""
+    _write_page("pla-activity/index.html", topic_shell(
+        title="共機共艦擾台每日紀錄｜台灣台海動態統計｜紅色滲透資訊網",
+        description=f"台灣台海共機、共艦與公務船每日觀測紀錄與歷史趨勢。最新統計日 {latest.get('observation_date') or ''}，共機 {_num(latest.get('aircraft'))} 架次，附國防部原始公告連結。沒有統一，只有侵略。",
+        path="pla-activity/", updated=updated, body=pla_body,
+        graph=[
+            {"@type": "CollectionPage", "url": BASE + "pla-activity/", "name": "共機與共艦擾台每日紀錄與歷史統計", "description": pla_summary, "dateModified": updated, "inLanguage": "zh-Hant"},
+            {"@type": "Dataset", "name": "台海周邊共機與共艦每日觀測統計", "description": "以國防部公開觀測期間為主，保存共機、共艦、公務船及相關空域數值；未知數值維持空值。", "url": BASE + "pla-activity/", "dateModified": updated,
+             "distribution": {"@type": "DataDownload", "contentUrl": BASE + "data/military_daily.json", "encodingFormat": "application/json"}, "isAccessibleForFree": True},
+            _breadcrumb([("首頁", ""), ("共機動態", "pla-activity/")]),
+        ]))
+
+    # --- 政黨接觸專頁 ---
+    max_count = max([p["count"] for p in parties] + [1])
+    bars = "".join(
+        f'<div class="bar-row" style="--party-color:var(--brand)"><span class="bar-name">{esc(p["party"])}</span>'
+        f'<span class="bar-track"><span class="bar-fill" style="width:{max(3, round(100 * p["count"] / max_count)) if p["count"] else 0}%"></span></span>'
+        f'<span class="bar-count">{p["count"]} 則</span></div>' for p in parties)
+    ranking_html = "".join(politician_card_markup(item) for item in ranking) or '<p class="empty">近 30 日尚無符合條件的公開接觸報導。</p>'
+    event_sections = ""
+    for p in parties:
+        if not p["events"]:
+            continue
+        rows = "".join(
+            f'<article class="event-item"><div class="event-meta">{_fmt_day(e.get("date"))} · {esc(e.get("source"))} · {esc(e.get("itinerary_tag"))}</div>'
+            f'<h4>{esc(e.get("title"))}</h4>'
+            + ("" if summary_redundant(e.get("summary"), e.get("title"), e.get("source")) else f'<p>{esc(e.get("summary"))}</p>')
+            + f'<a href="{esc(e.get("url"))}" target="_blank" rel="noopener noreferrer">查看原始報導 ↗</a></article>'
+            for e in p["events"])
+        event_sections += f'<section class="panel"><h2>{esc(p["party"])}（{p["count"]} 則）</h2><div class="event-list">{rows}</div></section>'
+    party_summary = (
+        f"近 30 日去重後共收錄 {party_total} 則台灣政黨與政治人物公開對中接觸報導，分佈為：{party_dist}。"
+        "同一事件的多家報導以網址與標題相似度去重；同一報導涉及多個政黨時可能分別計數。"
+        "統計只反映本站已收錄的公開報導，不代表接觸事件總量，也不對個別接觸作法律評價，每則均附原始來源供查證。")
+    party_body = f"""
+<section class="topic-hero"><p class="eyebrow">POLITICAL CONTACTS · 台灣與中國交流</p>
+<h1>台灣各政黨與政治人物公開對中接觸統計</h1>
+<p class="topic-summary">{party_summary}</p>
+<div class="bar-chart">{bars}</div>
+<p><a href="../data/party_contact.json">政黨接觸統計 JSON ↗</a> · <a href="../data/politician_ranking.json">人物排行 JSON ↗</a> · <a href="../weekly/">每週週報</a></p></section>
+<section class="panel"><h2>政治人物公開接觸排行（近 30 日）</h2><div class="ranking-grid">{ranking_html}</div>
+<p class="method-note">判讀說明：關注指數由接觸報導次數、是否涉及官方層級會見與公職／政黨高層身分組成，公式公開於每張卡片的計分明細；指數高低反映公開曝光與層級，不等同違法或不當。</p></section>
+{event_sections}
+"""
+    _write_page("politician-contacts/index.html", topic_shell(
+        title="台灣政黨與政治人物對中接觸統計｜公開交流紀錄｜紅色滲透資訊網",
+        description=f"近 30 日去重統計台灣各政黨與政治人物公開對中接觸報導共 {party_total} 則：{party_dist}。附分類事件列表與原始來源。",
+        path="politician-contacts/", updated=updated, body=party_body,
+        graph=[
+            {"@type": "CollectionPage", "url": BASE + "politician-contacts/", "name": "台灣各政黨與政治人物公開對中接觸統計", "description": party_summary, "dateModified": updated, "inLanguage": "zh-Hant"},
+            {"@type": "Dataset", "name": "台灣各政黨與中國公開接觸報導統計", "description": "依公開報導整理政黨與中國公開接觸事件，去重後近 30 日統計。", "url": BASE + "politician-contacts/", "dateModified": updated,
+             "distribution": {"@type": "DataDownload", "contentUrl": BASE + "data/party_contact.json", "encodingFormat": "application/json"}, "isAccessibleForFree": True},
+            _breadcrumb([("首頁", ""), ("政黨接觸", "politician-contacts/")]),
+        ]))
+
+    # --- 赴中風險專頁 ---
+    risk_news = [r for r in news if r.get("category") == "旅遊與出差風險"]
+    checklist = "".join(
+        f'<fieldset class="check-group"><legend>{esc(group)}</legend>'
+        + "".join(f'<label><input type="checkbox" data-check="{esc(key)}">{esc(label)}</label>' for key, label in items)
+        + "</fieldset>" for group, items in PRETRIP_GROUPS)
+    faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in FAQ_ITEMS)
+    pretrip_summary = (
+        f"本站近 30 日收錄 {len(risk_news)} 則赴中旅遊與出差風險相關公開報導。"
+        "行前查核重點依序是：先確認主管機關最新旅遊警示與動態登錄，再把行程與失聯聯絡方式交給可信任親友，"
+        "最後做電子設備與資料最小化——只帶行程必要的裝置與資料、事前備份、確認帳號復原方式。"
+        "清單共 12 項，勾選狀態只存在你的瀏覽器。")
+    pretrip_body = f"""
+<section class="topic-hero"><p class="eyebrow">PRETRIP RISK · 赴中風險</p>
+<h1>赴中風險與行前查核指南</h1>
+<p class="checklist-quote">危邦不入，亂邦不居</p>
+<p class="topic-summary">{pretrip_summary}</p>
+<p><a class="button button-primary" href="https://hmtravel.mac.gov.tw/MHCP_WEB_C/" target="_blank" rel="noopener noreferrer">陸委會國人赴陸港澳動態登錄 ↗</a>
+<a class="button button-secondary" href="https://www.mac.gov.tw/cp.aspx?n=16F6C9D66219D903" target="_blank" rel="noopener noreferrer">陸委會官方赴中風險提醒 ↗</a></p></section>
+<section class="panel checklist" id="pretrip-checklist"><h2>赴中行前查核清單（12 項）</h2>
+<p class="muted">勾選狀態只儲存在目前瀏覽器。此清單為一般準備提醒，請以官方最新資訊為準。</p>
+<div class="checklist-grid">{checklist}</div>
+<p id="checklist-progress-text" role="status">已完成 0 / 12 項</p></section>
+<section class="panel faq"><h2>常見問題</h2>{faq_html}</section>
+<section class="panel"><h2>近期赴中風險公開報導</h2>{_news_list(risk_news, 15)}</section>
+<script>(function(){{var k="cross-strait-pretrip-checklist-v1",s={{}};try{{s=JSON.parse(localStorage.getItem(k)||"{{}}")}}catch(e){{}}var boxes=document.querySelectorAll("[data-check]");function paint(){{var done=0;boxes.forEach(function(b){{if(b.checked)done++}});document.getElementById("checklist-progress-text").textContent="已完成 "+done+" / "+boxes.length+" 項";}}boxes.forEach(function(b){{b.checked=!!s[b.dataset.check];b.addEventListener("change",function(){{s[b.dataset.check]=b.checked;try{{localStorage.setItem(k,JSON.stringify(s))}}catch(e){{}}paint();}});}});paint();}})();</script>
+"""
+    _write_page("pretrip-risk/index.html", topic_shell(
+        title="赴中風險與行前查核指南｜旅遊警示與12項清單｜紅色滲透資訊網",
+        description="赴中國旅遊、出差前必看：旅遊警示查核、動態登錄、手機與資料風險、12 項行前查核清單與常見問題。危邦不入，亂邦不居。",
+        path="pretrip-risk/", updated=updated, body=pretrip_body,
+        graph=[
+            {"@type": "CollectionPage", "url": BASE + "pretrip-risk/", "name": "赴中風險與行前查核指南", "description": pretrip_summary, "dateModified": updated, "inLanguage": "zh-Hant"},
+            {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ_ITEMS]},
+            _breadcrumb([("首頁", ""), ("赴中風險", "pretrip-risk/")]),
+        ]))
+
+    # --- 每週週報 ---
+    weeks = {}
+    for row in news:
+        d = parse_date(row.get("published_at"))
+        if not d:
+            continue
+        local = d.astimezone(_tz8()).date()
+        iso = local.isocalendar()
+        key = f"{iso[0]}-w{iso[1]:02d}"
+        monday = local - dt.timedelta(days=local.weekday())
+        weeks.setdefault(key, {"monday": monday, "news": []})["news"].append(row)
+    week_keys = sorted(weeks, reverse=True)[:12]
+    index_items = []
+    for key in week_keys:
+        monday = weeks[key]["monday"]
+        sunday = monday + dt.timedelta(days=6)
+        rows = weeks[key]["news"]
+        week_pla = [r for r in military_daily if r.get("observation_date") and monday <= dt.date.fromisoformat(str(r["observation_date"])) <= sunday]
+        wsums = _pla_sums(week_pla)
+        cats = {}
+        for r in rows:
+            cats[r.get("category") or "未分類"] = cats.get(r.get("category") or "未分類", 0) + 1
+        cat_text = "、".join(f"{c} {n} 則" for c, n in sorted(cats.items(), key=lambda kv: -kv[1]))
+        week_visits = [v for v in visits if (parse_date(v.get("published_at")) and monday <= parse_date(v.get("published_at")).astimezone(_tz8()).date() <= sunday)]
+        week_parties = party_counts(week_visits)
+        week_party_text = "、".join(f'{p["party"]} {p["count"]} 則' for p in week_parties if p["count"]) or "本週無符合條件的公開接觸報導"
+        summary = (
+            f"{monday.strftime('%Y/%m/%d')}–{sunday.strftime('%Y/%m/%d')} 本站收錄 {len(rows)} 則公開報導（{cat_text}）。"
+            f"台海動態方面，{len(week_pla)} 個統計日共機合計 {_num(wsums['aircraft'])} 架次、逾中線／相關空域 {_num(wsums['median_line_or_adiz'])} 架次、"
+            f"共艦合計 {_num(wsums['ships'])} 艘次。政黨公開對中接觸去重後分佈：{week_party_text}。"
+            "以下為本週收錄報導，統計僅反映本站已收錄公開資訊，每則附原始來源。")
+        title = f"每週台海安全與紅色滲透週報 {key}（{monday.strftime('%Y/%m/%d')}–{sunday.strftime('%Y/%m/%d')}）"
+        body = f"""
+<section class="topic-hero"><p class="eyebrow">WEEKLY · 每週週報</p>
+<h1>{esc(title)}</h1>
+<p class="topic-summary">{esc(summary)}</p>
+<div class="stat-grid">
+<div class="stat"><small>本週收錄報導</small><strong>{len(rows)} 則</strong></div>
+<div class="stat"><small>共機合計架次</small><strong>{_num(wsums['aircraft'])}</strong></div>
+<div class="stat"><small>共艦合計艘次</small><strong>{_num(wsums['ships'])}</strong></div>
+<div class="stat"><small>統計日數</small><strong>{len(week_pla)} 日</strong></div>
+</div>
+<p><a href="../">週報總覽</a> · <a href="../../pla-activity/">共機動態專頁</a> · <a href="../../politician-contacts/">政黨接觸專頁</a> · <a href="../../pretrip-risk/">赴中風險專頁</a></p></section>
+<section class="panel"><h2>本週收錄報導</h2>{_news_list(rows, 40)}</section>
+"""
+        _write_page(f"weekly/{key}/index.html", topic_shell(
+            title=f"{title}｜紅色滲透資訊網",
+            description=summary[:150],
+            path=f"weekly/{key}/", updated=updated, body=body, prefix="../../",
+            graph=[
+                {"@type": "CollectionPage", "url": BASE + f"weekly/{key}/", "name": title, "description": summary, "dateModified": updated, "inLanguage": "zh-Hant"},
+                _breadcrumb([("首頁", ""), ("每週週報", "weekly/"), (key, f"weekly/{key}/")]),
+            ]))
+        index_items.append(
+            f'<article class="digest-item"><p class="front-meta">{monday.strftime("%Y/%m/%d")}–{sunday.strftime("%Y/%m/%d")} · 收錄 {len(rows)} 則 · 共機合計 {_num(wsums["aircraft"])} 架次</p>'
+            f'<h3><a href="{key}/">{esc(title)}</a></h3><p>{esc(summary)}</p></article>')
+    weekly_index_summary = (
+        f"週報依 ISO 週次彙整本站收錄的台海安全與紅色滲透公開報導，目前存檔 {len(week_keys)} 期，"
+        f"最新一期為 {week_keys[0] if week_keys else '尚無'}。每期含原創數據摘要：收錄則數與分類分佈、共機共艦合計、政黨公開接觸去重分佈。")
+    _write_page("weekly/index.html", topic_shell(
+        title="每週台海安全與紅色滲透週報存檔｜紅色滲透資訊網",
+        description=weekly_index_summary,
+        path="weekly/", updated=updated,
+        body=f"""
+<section class="topic-hero"><p class="eyebrow">WEEKLY ARCHIVE · 每週週報</p>
+<h1>每週台海安全與紅色滲透週報</h1>
+<p class="topic-summary">{esc(weekly_index_summary)}</p></section>
+<section class="panel"><h2>週報存檔</h2>{''.join(index_items) or '<p class="empty">尚無週報存檔。</p>'}</section>
+""",
+        graph=[
+            {"@type": "CollectionPage", "url": BASE + "weekly/", "name": "每週台海安全與紅色滲透週報存檔", "description": weekly_index_summary, "dateModified": updated, "inLanguage": "zh-Hant"},
+            _breadcrumb([("首頁", ""), ("每週週報", "weekly/")]),
+        ]))
+    return week_keys
+
+
 def update_sitemap(updated):
     pages=["","transparency.html","economy.html","legal-warfare.html","cybersecurity.html","exchanges.html","international.html","knowledge.html","reports.html","resilience.html","preparedness.html","literacy.html","verify.html","travel-safety.html","topics.html"]
     pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/"events").glob("*/index.html")]
     pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/"reports").glob("*/*.html")]
+    for topic in ("pla-activity","politician-contacts","pretrip-risk","weekly"):
+        pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/topic).glob("**/index.html")]
     urls=[]
     for page in sorted(set(pages)):
         loc=BASE+(page[:-10] if page.endswith("/index.html") else page)
