@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17T02:40:49Z",
+  "updated_at": "2026-12-17T03:09:38Z",
   "data": [
+    {
+      "title": "自由開講》教召民怨一半是誤會、一半該補 但不該退回兩年一召",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5674959",
+      "published_at": "2026-12-17T03:00:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "網路上的6種抱怨，一半是誤會、一半是真問題 國防部宣布明年起教召改為連續4年、每年一次、每次14天之後，我把這幾天Threads和PTT上的抱怨看了一輪，大致有6種：召集地點離戶…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/16/phpUeX7DM.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T03:09:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T03:09:39Z"
+    },
+    {
+      "title": "我國向美採購AGM-154C「最新構型」飛彈 戰力大躍進但要117年交貨",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5675401",
+      "published_at": "2026-12-17T02:58:27Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "根據國防部本週最新送交立法院的軍售進度報告指出，配屬在F-16A/B型戰機性能提升案中的AGM-154C遠距遙攻精準彈藥，因為美方需要重啟產線並進行系統整合，交運期程延後...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/17/phpU06oMS.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-17T03:09:38Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-17T03:09:40Z"
+    },
     {
       "title": "川習會、雙城論壇落幕 中共昨11機艦擾台",
       "url": "https://news.ltn.com.tw/news/def/breakingnews/5675254",
@@ -328,7 +364,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
@@ -482,7 +518,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -759,7 +795,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -916,7 +952,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "示警！ 賴清德：中國藉宗教統戰滲透 24人遭中國關押 - 民視新聞網",
@@ -934,7 +970,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "教召116年起改為1年1次 選員方式、交通補助一次看",
@@ -1071,7 +1107,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "赴中不講話就沒事？賴清德喊「手機會被查」 籲宗教界留意統戰滲透 - TVBS新聞",
@@ -1653,7 +1689,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "民進黨示警中國身分證3風險 勿為眼前優惠犧牲安全自由",
@@ -1756,7 +1792,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -2333,7 +2369,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T02:40:50Z"
+      "last_enriched_at": "2026-12-17T03:09:40Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3499,41 +3535,6 @@
       "source_url": "https://ent.ltn.com.tw",
       "summary": "八炯統戰片拋震撼彈！中間人爆館長赴中賺一、兩億 稱涉中國國家政策 自由娛樂",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/09/5668195_1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "專訪邱垂正 之一》籲北京勿拿選舉當統戰成績 擬對港人定居增國安觀察期 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnUHlGbTJ3cEJvT042N3VNS2YxOE1yME41MUtEelZnVzdBVzVUTTlpVFh2bGlaSGx6aF9HR0hZWXU3WUdYWUtYQXFMX2lsbWxsZTlLcVl5Ml9Dcm5ySHJyMkpoTWJDYUxwNDhEMVR3",
-      "published_at": "2026-12-09T12:02:19Z",
-      "source": "中時新聞網",
-      "source_url": "https://www.chinatimes.com",
-      "summary": "專訪邱垂正 之一》籲北京勿拿選舉當統戰成績 擬對港人定居增國安觀察期 中時新聞網",
-      "thumbnail_url": "https://images.chinatimes.com/newsphoto/2026-12-09/1600/20261209002802.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-10T07:34:19Z"
-    },
-    {
-      "title": "涉及統戰？明道、吳克群出席大陸文聯大會陸委會：持續關注| 兩岸要聞| 兩岸 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wVnhkOTc4ekhqNHdnak9MR3hncklMUWh1OFltUlJ5S0RETFFUR1hiZzBtT3F6TlN1RnJzUDBUd1N5RG1YVl9VbWxZQ1ctOWNa",
-      "published_at": "2026-12-09T11:32:51Z",
-      "source": "UDN",
-      "source_url": "https://udn.com",
-      "summary": "涉及統戰？明道、吳克群出席大陸文聯大會陸委會：持續關注| 兩岸要聞| 兩岸 UDN",
-      "thumbnail_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35597214.jpg&M=1&s=Y&x=0&y=46&sw=1280&sh=853&exp=3600",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
