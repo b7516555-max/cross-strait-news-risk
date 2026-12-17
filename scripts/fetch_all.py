@@ -1595,7 +1595,7 @@ def topic_shell(*, title, description, path, updated, body, graph, prefix="../")
 <main id="main-content" class="wrap topic-page" tabindex="-1">
 {body}
 <div class="sponsor-slot" data-sponsor-slot="topic-bottom"></div>
-<aside class="support-strip" aria-label="支持平台運作"><h2>無中資、免費開放，靠讀者支持持續運作</h2><p>本站不接受中資與境外勢力資金，公開資訊免費開放查證。若你認同台灣安全資訊透明，歡迎支持平台持續運作，或與理念相近的台灣品牌直接合作。</p><div class="support-strip-actions"><a class="primary" href="{prefix}support/">支持平台運作</a><a class="secondary" href="{prefix}support/#ad-cooperation">廣告與合作洽詢</a></div></aside>
+<aside class="support-strip" aria-label="支持平台運作"><h2>無中資、免費開放，靠讀者支持持續運作</h2><p>本站不接受中資與境外勢力資金，公開資訊免費開放查證。若你認同台灣安全資訊透明，歡迎支持平台持續運作，或與理念相近的台灣品牌直接合作。資料抓取自動化、查核工具與進階功能需要實際營運資金，你的支持能讓觀測更完整、功能早一點上線。</p><div class="support-strip-actions"><a class="primary" href="{prefix}support/">支持平台運作</a><a class="secondary" href="{prefix}support/#ad-cooperation">廣告與合作洽詢</a></div></aside>
 </main>
 <script src="{prefix}config.js?v=20261217-paper" defer></script>
 <footer><div class="wrap footer"><div class="footer-slogan"><img src="{prefix}assets/logo.svg?v=20261217-redesign" alt="" width="44" height="44"><p>危邦不入，亂邦不居｜沒有統一，只有侵略</p></div>
