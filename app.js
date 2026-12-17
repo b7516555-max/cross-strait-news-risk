@@ -861,12 +861,12 @@
     move.appendChild(seq);
     ticker.appendChild(move);
     var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced || seq.scrollWidth <= ticker.clientWidth) return;
+    if (seq.scrollWidth <= ticker.clientWidth) return;
     var clone = seq.cloneNode(true);
     clone.setAttribute("aria-hidden", "true");
     Array.prototype.forEach.call(clone.querySelectorAll("a"), function (a) { a.tabIndex = -1; });
     move.appendChild(clone);
-    var seconds = Math.max(20, Math.round(seq.scrollWidth / 55));
+    var seconds = Math.max(20, Math.round(seq.scrollWidth / (reduced ? 28 : 55)));
     move.style.setProperty("--ticker-duration", seconds + "s");
     if (!ticker.dataset.marqueePause) {
       ticker.dataset.marqueePause = "1";
@@ -956,16 +956,16 @@
       function stopAuto() { if (timer) { clearInterval(timer); timer = null; } }
       function startAuto() {
         stopAuto();
-        if (reducedMotion || slides.length < 2) return;
-        timer = setInterval(function () { if (!paused && !document.hidden) show(current + 1); }, 5000);
+        if (slides.length < 2) return;
+        timer = setInterval(function () { if (!paused && !document.hidden) show(current + 1); }, reducedMotion ? 8000 : 5000);
       }
       prevBtn.addEventListener("click", function () { show(current - 1); startAuto(); });
       nextBtn.addEventListener("click", function () { show(current + 1); startAuto(); });
       dotBtns.forEach(function (d, i) { d.addEventListener("click", function () { show(i); startAuto(); }); });
       carousel.addEventListener("mouseenter", function () { paused = true; });
       carousel.addEventListener("mouseleave", function () { paused = false; });
-      carousel.addEventListener("focusin", function () { paused = true; });
-      carousel.addEventListener("focusout", function () { paused = false; });
+      carousel.addEventListener("focusin", function (e) { if (e.target.matches && e.target.matches(":focus-visible")) paused = true; });
+      carousel.addEventListener("focusout", function (e) { if (!carousel.contains(e.relatedTarget)) paused = false; });
       var touchX = null;
       carousel.addEventListener("touchstart", function (e) { paused = true; touchX = e.changedTouches[0].clientX; }, { passive: true });
       carousel.addEventListener("touchend", function (e) {

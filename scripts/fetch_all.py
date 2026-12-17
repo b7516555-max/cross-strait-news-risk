@@ -143,7 +143,7 @@ def clean_summary(s):
     return (s[:89].rstrip("，、；： 。") + "…") if len(s) > 90 else s
 
 class MetaParser(HTMLParser):
-    def __init__(self): super().__init__(); self.image=""; self.description=""; self.p=False; self.buf=[]; self.ps=[]; self.title=""; self.in_title=False; self.published_at=""
+    def __init__(self): super().__init__(); self.image=""; self.description=""; self.p=False; self.buf=[]; self.ps=[]; self.title=""; self.in_title=False; self.published_at=""; self.imgs=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag.lower()=="meta":
@@ -151,6 +151,9 @@ class MetaParser(HTMLParser):
             if k=="og:image" or (k=="twitter:image" and not self.image): self.image=a.get("content","")
             if k=="dc.description" or (k in ("og:description","description") and not self.description): self.description=a.get("content","")
             if k=="dc.date" or (k in ("article:published_time","datepublished","date") and not self.published_at):self.published_at=a.get("content","")
+        if tag.lower()=="img":
+            src=a.get("src") or a.get("data-src") or ""
+            if src:self.imgs.append(src)
         if tag.lower()=="title":self.in_title=True
         if tag.lower()=="p": self.p=True; self.buf=[]
     def handle_data(self,d):
@@ -178,6 +181,11 @@ def source_failure_status(exc):
     if isinstance(exc,(ET.ParseError,ValueError)):return "parse_failed"
     if isinstance(exc,urllib.error.HTTPError) and exc.code in (404,410):return "service_stopped"
     return "connection_failed"
+GENERIC_IMAGE_RE=re.compile(r"(?:default|logo|pic_fb|fb[_-]?share|share[_-]?img|og[_-]?default|placeholder|no[_-]?image|blank|spacer|icon|favicon|aaa\.png|line-ad|[_/-]ad[_/-]|banner)",re.I)
+def is_generic_image(url):
+    path=urllib.parse.urlparse(url or "").path
+    return "/plaact/img/" in path or bool(GENERIC_IMAGE_RE.search(path.rsplit("/",1)[-1]))
+
 def resolve_google_news(url):
     # Google News RSS 連結是轉址頁、沒有 og:image，先解碼回原文網址。
     if "news.google.com" not in url or "/articles/" not in url:return url
@@ -198,8 +206,15 @@ def page_meta(url):
     url=resolve_google_news(url)
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
     with urllib.request.urlopen(req,timeout=8) as r:
-        final=r.geturl();p=MetaParser();p.feed(r.read(350000).decode("utf-8","replace"))
+        final=r.geturl();p=MetaParser();p.feed(r.read(600000).decode("utf-8","replace"))
         image=urllib.parse.urljoin(final,p.image) if p.image else ""
+        if not image or is_generic_image(image):
+            for candidate in p.imgs:
+                absolute=urllib.parse.urljoin(final,candidate)
+                if not is_generic_image(absolute) and re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)",absolute,re.I):
+                    image=absolute;break
+            else:
+                image=""
         return image,p.description or (p.ps[0] if p.ps else "")
 
 def parse_feed(body, source, media):

@@ -726,9 +726,9 @@ body{background:#f7f5f0}
 .ticker-track{flex:1;min-width:0;overflow:hidden;white-space:nowrap;padding:8px 0}
 .ticker-move{display:flex;width:max-content;animation:ticker-scroll var(--ticker-duration,60s) linear infinite;will-change:transform}
 .ticker-seq{display:flex;gap:34px;padding-right:34px}
-.ticker-bar:hover .ticker-move,.ticker-bar:focus-within .ticker-move,.ticker-track.ticker-paused .ticker-move{animation-play-state:paused}
+.ticker-bar:hover .ticker-move,.ticker-bar:has(:focus-visible) .ticker-move,.ticker-track.ticker-paused .ticker-move{animation-play-state:paused}
 @keyframes ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.ticker-move{animation:none}.ticker-track{overflow-x:auto;scrollbar-width:none}}
+@media (prefers-reduced-motion:reduce){.ticker-move{animation-duration:calc(var(--ticker-duration,60s)*2)}}
 .ticker-item{color:#fff;text-decoration:none;font-weight:700;font-size:14px}
 .ticker-item time{opacity:.85;margin-right:8px;font-weight:800}
 .ticker-item:hover{text-decoration:underline}
