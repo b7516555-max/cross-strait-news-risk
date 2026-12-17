@@ -142,12 +142,18 @@
     article.appendChild(badges);
 
     var imageBox = el("div", "imagebox");
+    var imageLink = el("a"); imageLink.href = safeUrl(item.url) || "#"; imageLink.target = "_blank"; imageLink.rel = "noopener noreferrer";
+    imageLink.setAttribute("aria-label", "開啟原始報導：" + item.title);
     var image = el("img");
+    var isPlaceholder = !item.thumbnail_url || item.thumbnail_url.indexOf("news-placeholder") !== -1;
     image.src = safeUrl(item.thumbnail_url) || fallbackImage;
     image.alt = "";
     image.loading = "lazy";
-    image.onerror = function () { image.onerror = null; image.src = fallbackImage; };
-    imageBox.appendChild(image);
+    image.referrerPolicy = "no-referrer";
+    var credit = el("span", "img-credit", isPlaceholder ? "示意圖" : (item.source || ""));
+    image.onerror = function () { image.onerror = null; image.src = fallbackImage; credit.textContent = "示意圖"; };
+    imageLink.appendChild(image); imageLink.appendChild(credit);
+    imageBox.appendChild(imageLink);
     if (item.media_type === "video") {
       var match = (item.url || "").match(/(?:v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
       if (match) {
@@ -907,8 +913,10 @@
         var imgLink = frontLink(item, ""); imgLink.className = "front-lead-img";
         var img = el("img"); img.src = safeUrl(item.thumbnail_url) || fallbackImage; img.alt = "";
         img.loading = idx === 0 ? "eager" : "lazy";
-        img.onerror = function () { img.onerror = null; img.src = fallbackImage; };
-        imgLink.appendChild(img); imgLink.appendChild(el("span", "", slide.tag)); art.appendChild(imgLink);
+        img.referrerPolicy = "no-referrer";
+        var imgCredit = el("span", "img-credit", (!item.thumbnail_url || item.thumbnail_url.indexOf("news-placeholder") !== -1) ? "示意圖" : (item.source || ""));
+        img.onerror = function () { img.onerror = null; img.src = fallbackImage; imgCredit.textContent = "示意圖"; };
+        imgLink.appendChild(img); imgLink.appendChild(el("span", "", slide.tag)); imgLink.appendChild(imgCredit); art.appendChild(imgLink);
         art.appendChild(el("p", "front-kicker", slide.kicker));
         var h = el("h2", "front-lead-title"); h.appendChild(frontLink(item)); art.appendChild(h);
         appendSummary(art, item, "front-summary");
@@ -1035,9 +1043,14 @@
         catList.textContent = "";
         catRows.forEach(function (item) {
           var row = el("article", "front-row");
+          var thumbLink = frontLink(item, ""); thumbLink.className = "front-thumb";
+          thumbLink.setAttribute("aria-label", "開啟原始報導：" + item.title);
           var thumb = el("img"); thumb.src = safeUrl(item.thumbnail_url) || fallbackImage; thumb.alt = ""; thumb.loading = "lazy";
-          thumb.onerror = function () { thumb.onerror = null; thumb.src = fallbackImage; };
-          row.appendChild(thumb);
+          thumb.referrerPolicy = "no-referrer";
+          var thumbCredit = el("span", "img-credit", (!item.thumbnail_url || item.thumbnail_url.indexOf("news-placeholder") !== -1) ? "示意圖" : (item.source || ""));
+          thumb.onerror = function () { thumb.onerror = null; thumb.src = fallbackImage; thumbCredit.textContent = "示意圖"; };
+          thumbLink.appendChild(thumb); thumbLink.appendChild(thumbCredit);
+          row.appendChild(thumbLink);
           var body = el("div"); var h3 = el("h3"); h3.appendChild(frontLink(item)); body.appendChild(h3);
           body.appendChild(el("p", "front-meta", (item.source || "") + " · " + fmt(item.published_at).slice(5)));
           row.appendChild(body); catList.appendChild(row);

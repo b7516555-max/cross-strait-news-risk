@@ -148,7 +148,7 @@ class MetaParser(HTMLParser):
         a=dict(attrs)
         if tag.lower()=="meta":
             k=(a.get("property") or a.get("name") or "").lower()
-            if k=="og:image": self.image=a.get("content","")
+            if k=="og:image" or (k=="twitter:image" and not self.image): self.image=a.get("content","")
             if k=="dc.description" or (k in ("og:description","description") and not self.description): self.description=a.get("content","")
             if k=="dc.date" or (k in ("article:published_time","datepublished","date") and not self.published_at):self.published_at=a.get("content","")
         if tag.lower()=="title":self.in_title=True
@@ -178,10 +178,29 @@ def source_failure_status(exc):
     if isinstance(exc,(ET.ParseError,ValueError)):return "parse_failed"
     if isinstance(exc,urllib.error.HTTPError) and exc.code in (404,410):return "service_stopped"
     return "connection_failed"
+def resolve_google_news(url):
+    # Google News RSS 連結是轉址頁、沒有 og:image，先解碼回原文網址。
+    if "news.google.com" not in url or "/articles/" not in url:return url
+    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+    page=urllib.request.urlopen(req,timeout=8).read().decode("utf-8","replace")
+    sg=re.search(r'data-n-a-sg="([^"]+)"',page);ts=re.search(r'data-n-a-ts="([^"]+)"',page)
+    if not sg or not ts:return url
+    aid=url.split("/articles/")[1].split("?")[0]
+    inner=["garturlreq",[["X","X",["X","X"],None,None,1,1,"US:en",None,1,None,None,None,None,None,0,1],"X","X",1,[1,1,1],1,1,None,0,0,None,0],aid,int(ts.group(1)),sg.group(1)]
+    payload=[[["Fbv4je",json.dumps(inner),None,"generic"]]]
+    data=urllib.parse.urlencode({"f.req":json.dumps(payload)}).encode()
+    req2=urllib.request.Request("https://news.google.com/_/DotsSplashUi/data/batchexecute",data=data,headers={"User-Agent":"Mozilla/5.0","Content-Type":"application/x-www-form-urlencoded;charset=UTF-8"})
+    resp=urllib.request.urlopen(req2,timeout=8).read().decode("utf-8","replace")
+    m=re.search(r'garturlres\\",\\"(https?://[^"\\]+)',resp)
+    return m.group(1) if m else url
+
 def page_meta(url):
+    url=resolve_google_news(url)
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PublicNewsDigest/1.0)"})
     with urllib.request.urlopen(req,timeout=8) as r:
-        p=MetaParser();p.feed(r.read(350000).decode("utf-8","replace"));return p.image,p.description or (p.ps[0] if p.ps else "")
+        final=r.geturl();p=MetaParser();p.feed(r.read(350000).decode("utf-8","replace"))
+        image=urllib.parse.urljoin(final,p.image) if p.image else ""
+        return image,p.description or (p.ps[0] if p.ps else "")
 
 def parse_feed(body, source, media):
     root=ET.fromstring(body); rows=[]
@@ -903,7 +922,7 @@ def merge_records(old,new,successful):
         if d and d>=cutoff:
             x["thumbnail_url"]=x.get("thumbnail_url") or PLACEHOLDER
             last_enriched=parse_date(x.get("last_enriched_at"))
-            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)) and len(enrichment)<12:
+            if (not x.get("summary") or x["thumbnail_url"]==PLACEHOLDER) and (not last_enriched or now()-last_enriched>dt.timedelta(hours=24)) and len(enrichment)<200:
                 enrichment.append(x)
             category=classify(x.get("title","")+" "+x.get("summary",""))
             if category:
@@ -912,11 +931,13 @@ def merge_records(old,new,successful):
                 # 對既有30日資料撤除錯誤主題標籤，但保留原報導，避免資料來源修正造成歷史消失。
                 x["category"]="待分類公開報導";x["classification_status"]="未通過現行專題收錄條件；不作政治或國安歸因"
             rows.append(x)
+    enrichment.sort(key=lambda x:parse_date(x.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)
+    enrichment=enrichment[:40]
     def enrich(item):
         try:return item,page_meta(item["url"]),None
         except Exception as exc:return item,("", ""),exc
     if enrichment:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=min(4,len(enrichment))) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(8,len(enrichment))) as pool:
             for item,(image,description),_error in pool.map(enrich,enrichment):
                 if item["thumbnail_url"]==PLACEHOLDER and image:item["thumbnail_url"]=image
                 if not item.get("summary"):item["summary"]=clean_summary(description)
@@ -1207,7 +1228,7 @@ def card(x):
     video_id=re.search(r"(?:v=|youtu\.be/)([A-Za-z0-9_-]{11})",link) if video else None
     preview=f'<button class="video-preview" type="button" data-video="{video_id.group(1)}" aria-label="播放影音預覽">▶</button>' if video_id else ""
     summary="" if summary_redundant(x.get("summary"),x.get("title"),x.get("source")) else f'<p class="summary">{esc(x.get("summary"))}</p>'
-    return f'<article class="card" data-category="{esc(x.get("category"))}" data-search="{esc(x.get("title","")+" "+x.get("source", ""))}"><div class="badges"><span class="media-tag">{"影音" if video else "新聞"}</span><span class="tag category-tag">{esc(x.get("category"))}</span>{extra}</div><div class="imagebox"><img src="{esc(image)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';">{preview}</div><div class="body"><h3 class="title"><a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{esc(x.get("title"))}</a></h3>{summary}<div class="foot"><span>{esc(x.get("source"))}</span><time datetime="{esc(x.get("published_at"))}">{when}</time></div><a class="read" href="{esc(link)}" target="_blank" rel="noopener noreferrer">閱讀原始報導 ↗</a></div></article>'
+    return f'<article class="card" data-category="{esc(x.get("category"))}" data-search="{esc(x.get("title","")+" "+x.get("source", ""))}"><div class="badges"><span class="media-tag">{"影音" if video else "新聞"}</span><span class="tag category-tag">{esc(x.get("category"))}</span>{extra}</div><div class="imagebox"><a href="{esc(link)}" target="_blank" rel="noopener noreferrer" aria-label="開啟原始報導：{esc(x.get("title"))}"><img src="{esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';this.nextElementSibling.textContent=\'示意圖\';"><span class="img-credit">{"示意圖" if image==PLACEHOLDER else esc(x.get("source") or "")}</span></a>{preview}</div><div class="body"><h3 class="title"><a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{esc(x.get("title"))}</a></h3>{summary}<div class="foot"><span>{esc(x.get("source"))}</span><time datetime="{esc(x.get("published_at"))}">{when}</time></div><a class="read" href="{esc(link)}" target="_blank" rel="noopener noreferrer">閱讀原始報導 ↗</a></div></article>'
 def verdict_class(verdict):
     if verdict in ("錯誤","不實"):return "verdict-red"
     if verdict in ("部分錯誤","證據不足","查核中"):return "verdict-amber"
@@ -1357,7 +1378,7 @@ def front_category_markup(news):
     out=[]
     for row in rows:
         image=row.get("thumbnail_url") or PLACEHOLDER
-        out.append(f'<article class="front-row"><img src="{esc(image)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';"><div><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></div></article>')
+        out.append(f'<article class="front-row"><a class="front-thumb" href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer" aria-label="開啟原始報導：{esc(row.get("title"))}"><img src="{esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';this.nextElementSibling.textContent=\'示意圖\';"><span class="img-credit">{"示意圖" if image==PLACEHOLDER else esc(row.get("source") or "")}</span></a><div><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></div></article>')
     return "".join(out)
 
 def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=None):
