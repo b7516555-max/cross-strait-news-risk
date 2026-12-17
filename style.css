@@ -64,7 +64,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   outline: 3px solid #e5a52d;
   outline-offset: 3px;
 }
-.wrap { width: min(1180px, calc(100% - 36px)); margin-inline: auto; }
+.wrap { width: min(1760px, calc(100% - 48px)); margin-inline: auto; }
 .security-dashboard { margin: 28px auto; }
 .security-metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
 .security-metric { display:grid; gap:4px; min-height:120px; padding:16px; border:1px solid var(--line); border-radius:14px; background:var(--surface-2,var(--surface)); color:var(--ink); text-decoration:none; transition:transform .18s ease,border-color .18s ease; }
@@ -877,3 +877,146 @@ footer a{color:#fca5a5}
 @media(max-width:900px){.stat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stat-grid .stat:nth-child(4){grid-column:span 1}.stat-grid .stat:last-child:nth-child(3n+2){grid-column:span 2}}
 @media(max-width:560px){.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-grid .stat:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:760px){.front-lead-img{min-height:220px}}
+
+/* 2026-12-17：電腦版左右滿版＋快訊穩健化＋新 logo */
+@media(max-width:760px){.wrap{width:calc(100% - 24px)}}
+@media(min-width:1500px){
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .observatory-grid,.edu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .event-grid,.digest-grid,.factcheck-grid,.ranking-grid,.checklist-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.ticker-move{flex:none;width:max-content;min-width:max-content;animation:none}
+.ticker-move.is-animated{animation:ticker-scroll var(--ticker-duration,60s) linear infinite}
+.ticker-seq{flex:none;width:max-content;min-width:max-content;white-space:nowrap}
+.ticker-item{flex:none;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.ticker-move.is-animated{animation-duration:calc(var(--ticker-duration,60s)*2)}}
+.brand-mark{border-radius:10px;object-fit:cover}
+.site-brand img{border-radius:8px;object-fit:cover}
+
+/* 2026-12-17 改版：調查新聞媒體風（深海墨青＋玉山翠綠＋克制緋紅） */
+:root{
+  color-scheme:dark;
+  --bg:#0B1219;--surface:#0F2537;--surface-2:#122B40;--ink:#F4F6F8;--muted:#94A3B8;
+  --line:#1E293B;--brand:#10B981;--brand-deep:#0D6E4F;--brand-soft:#0E2A24;
+  --danger:#DC2626;--danger-bright:#EF4444;--blue:#64748B;--green:#10B981;--teal:#10B981;--gray:#94A3B8;
+  --shadow:none;--shadow-raised:none;
+  --callout-bg:#2A1418;--callout-ink:#FECACA;--callout-border:#7F1D1D;--callout-accent:#DC2626;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#F4F6F8;--surface:#FFFFFF;--surface-2:#E8EEF2;--ink:#0B1219;--muted:#475569;
+  --line:#CBD5E1;--brand:#0D6E4F;--brand-deep:#0F2537;--brand-soft:#E2F2EA;
+  --danger:#B91C1C;--blue:#64748B;--green:#0D6E4F;--teal:#0D6E4F;--gray:#64748B;
+  --callout-bg:#FDF0F0;--callout-ink:#5B1A1A;--callout-border:#E5B4B4;--callout-accent:#B91C1C;
+}
+body{background:var(--bg);color:var(--ink);line-height:1.7}
+h1,h2,h3,.brand,.front-lead-title,.pick-title,.front-card h3,.front-row h3,.card .title{font-family:"Noto Serif TC",serif}
+time,.front-meta,.stat strong,.strip-cell strong,.masthead-date,#utility-status,.bar-count,.front-data-card strong{font-family:"IBM Plex Mono","Noto Sans TC",monospace;font-variant-numeric:tabular-nums}
+*{border-radius:2px!important;box-shadow:none!important}
+.top{background:var(--bg);border-bottom:1px solid var(--line)}
+.utility-bar{border-bottom:1px solid var(--line);background:#0F2537;color:#94A3B8;font-size:12px}
+:root[data-theme="light"] .utility-bar{background:#0F2537;color:#CBD5E1}
+.utility-in{display:flex;justify-content:space-between;gap:16px;padding:5px 0;flex-wrap:wrap}
+.brand-copy strong{color:var(--ink)}
+.brand-copy small{color:var(--brand);letter-spacing:2px}
+.cat-nav{background:transparent;color:var(--ink);border-top:3px solid var(--brand-deep);border-bottom:1px solid var(--line)}
+.cat-nav a{color:var(--ink)} .cat-nav a.on,.cat-nav a:hover{color:var(--brand)}
+.ticker-bar{background:#0F2537;border-bottom:1px solid var(--line);color:#F4F6F8}
+.ticker-label{background:var(--danger);color:#fff}
+.ticker-item{color:#F4F6F8}
+.front-grid{grid-template-columns:65fr 35fr;gap:34px}
+@media(max-width:900px){.front-grid{grid-template-columns:1fr}}
+.front-lead-img{min-height:0;background:var(--surface)}
+.front-lead-img img{height:auto;aspect-ratio:16/9;opacity:1}
+.front-kicker{color:var(--danger)}
+.front-latest{background:transparent;border-top:3px solid var(--brand-deep);padding:14px 0 0}
+.front-latest h2{border-bottom:1px solid var(--line);color:var(--ink)}
+.front-latest li::before{content:none}
+.pick-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);list-style:none}
+.pick-bar{flex:none;width:3px;align-self:stretch;background:var(--brand)}
+.pick-bar.bar-threat{background:var(--danger)} .pick-bar.bar-brand{background:var(--brand)}
+.pick-cat{margin:0 0 3px;font-size:11px;font-weight:700;letter-spacing:1px;color:var(--muted)}
+.pick-title{margin:0;font-size:17px;line-height:1.5;font-weight:700}
+.pick-title a{color:var(--ink);text-decoration:none} .pick-title a:hover{text-decoration:underline}
+.front-data-strip{margin-top:18px;border:1px solid var(--line);padding:14px;background:var(--surface)}
+.strip-title{margin:0 0 10px;font-size:15px}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.strip-cell strong{display:block;font-size:26px;color:var(--danger)}
+.strip-cell span{font-size:11px;color:var(--muted)}
+.strip-note{margin:10px 0 0;font-size:12px;color:var(--muted);line-height:1.6}
+.card.text-only,.front-row.text-only{border-left:3px solid var(--brand)}
+.front-row.text-only{display:flex;gap:12px}
+.front-cards{border-top:3px solid var(--brand-deep)}
+.front-sec-title{border-bottom:1px solid var(--line);color:var(--ink)}
+.front-data-card{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.front-data-card span{color:var(--brand)} .front-data-card small{color:var(--muted)}
+.tag-red{background:var(--danger)} .tag-blue{background:#334155} .tag-green{background:var(--brand-deep)}
+footer{background:#0F2537;color:#CBD5E1;border-top:3px solid var(--brand-deep)}
+footer a{color:#6EE7B7}
+.dashboard,.panel,.faq{border-top:3px solid var(--brand-deep)}
+.hero{border-top:3px solid var(--brand-deep)}
+.defense-card,.stat{background:var(--surface);border:1px solid var(--line)}
+.site-header{background:var(--bg)}
+
+/* 2026-12-17 手機版專屬（<768px） */
+.mobile-icon-btn,.bottom-nav,.mobile-more{display:none}
+@media(max-width:767px){
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom));font-size:16px}
+  .utility-in{font-size:11px;gap:8px}
+  .topin{grid-template-columns:minmax(0,1fr) auto auto;min-height:56px;gap:6px}
+  .brand-copy strong{font-size:21px;letter-spacing:1px}
+  .brand-copy small{display:none}
+  .brand-mark{width:36px;height:36px;flex-basis:36px}
+  .top-nav{display:none}
+  body.nav-open .top-nav{display:flex;grid-column:1/-1;order:3;justify-content:flex-start;overflow-x:auto;padding:6px 0}
+  .theme{display:none}
+  .mobile-icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:20px;cursor:pointer}
+  .cat-nav{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .cat-nav::-webkit-scrollbar{display:none}
+  .cat-nav a{flex:none;padding:10px 2px;min-height:44px;display:inline-flex;align-items:center}
+  /* 快訊靜態單行，點擊展開 */
+  .ticker-move{animation:none!important;transform:none!important;width:100%}
+  .ticker-seq{width:100%;min-width:0}
+  .ticker-seq .ticker-item{display:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ticker-seq .ticker-item:first-child{display:block}
+  .ticker-seq[aria-hidden="true"]{display:none}
+  .ticker-bar.ticker-expanded .ticker-seq{flex-direction:column;gap:8px;width:100%}
+  .ticker-bar.ticker-expanded .ticker-seq .ticker-item{display:block;white-space:normal}
+  .ticker-in{min-height:40px}
+  .front-lead-title{font-size:30px}
+  .front-summary{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .pick-title{font-size:17px}
+  .strip-grid{grid-template-columns:repeat(4,1fr);gap:6px}
+  .strip-cell strong{font-size:22px}
+  /* 新聞列表緊湊：左文右圖 */
+  .grid{grid-template-columns:1fr;gap:0}
+  .card{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+  .card .badges{grid-column:1/-1}
+  .card .imagebox{order:2} .card .body{order:1;min-width:0}
+  .card .imagebox img{width:96px;height:72px;object-fit:cover;display:block}
+  .card.text-only{grid-template-columns:minmax(0,1fr)}
+  .card .title{font-size:17px;line-height:1.5}
+  .card .summary{display:none}
+  .front-row img{width:96px;height:72px}
+  .front-row h3{font-size:17px}
+  /* 長列表預設3則 */
+  section:not(.mobile-expanded) .grid .card:nth-child(n+4),
+  section:not(.mobile-expanded) .factcheck-grid>*:nth-child(n+4),
+  section:not(.mobile-expanded) .ranking-grid>*:nth-child(n+4){display:none}
+  .mobile-more{display:block;width:100%;min-height:44px;margin:14px 0;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer}
+  /* 政黨圖表 */
+  .bar-row{grid-template-columns:minmax(84px,110px) 1fr 52px;gap:8px;min-height:44px}
+  .bar-name{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* 清單輕量可勾選 */
+  .checklist-grid{grid-template-columns:1fr;gap:10px}
+  .check-group label{display:flex;gap:10px;align-items:center;min-height:44px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .check-group input[type="checkbox"]{width:22px;height:22px;flex:none;accent-color:var(--brand-deep)}
+  /* 底部導覽 */
+  .bottom-nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;
+    height:calc(58px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);
+    background:#0F2537;border-top:1px solid var(--line)}
+  .bottom-nav a{display:flex;align-items:center;justify-content:center;color:#F4F6F8;text-decoration:none;font-weight:700;font-size:14px;min-height:44px}
+  .bottom-nav a:active{color:#6EE7B7}
+  .front-meta,.pick-cat{font-size:12px}
+}
+@media(max-width:767px){.utility-bar .masthead-date{display:inline}}

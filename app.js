@@ -27,6 +27,7 @@
   var visibleLimit = 18;
   var pageSize = 18;
   var fallbackImage = "assets/news-placeholder.svg?v=20261202-2";
+  function hasRealImage(item) { return !!(item && item.thumbnail_url && item.thumbnail_url.indexOf("news-placeholder") === -1 && item.thumbnail_url.indexOf("placehold.co") === -1 && safeUrl(item.thumbnail_url)); }
   var parties = [
     { key: "中國國民黨", label: "中國國民黨", color: "var(--blue)" },
     { key: "台灣民眾黨", label: "台灣民眾黨", color: "var(--teal)" },
@@ -145,13 +146,13 @@
     var imageLink = el("a"); imageLink.href = safeUrl(item.url) || "#"; imageLink.target = "_blank"; imageLink.rel = "noopener noreferrer";
     imageLink.setAttribute("aria-label", "開啟原始報導：" + item.title);
     var image = el("img");
-    var isPlaceholder = !item.thumbnail_url || item.thumbnail_url.indexOf("news-placeholder") !== -1;
-    image.src = safeUrl(item.thumbnail_url) || fallbackImage;
+    var isPlaceholder = !hasRealImage(item);
+    image.src = safeUrl(item.thumbnail_url) || "";
     image.alt = "";
     image.loading = "lazy";
     image.referrerPolicy = "no-referrer";
-    var credit = el("span", "img-credit", isPlaceholder ? "示意圖" : (item.source || ""));
-    image.onerror = function () { image.onerror = null; image.src = fallbackImage; credit.textContent = "示意圖"; };
+    var credit = el("span", "img-credit", item.source || "");
+    image.onerror = function () { image.onerror = null; imageBox.remove(); article.classList.add("text-only"); };
     imageLink.appendChild(image); imageLink.appendChild(credit);
     imageBox.appendChild(imageLink);
     if (item.media_type === "video") {
@@ -173,7 +174,7 @@
         imageBox.appendChild(play);
       }
     }
-    article.appendChild(imageBox);
+    if (isPlaceholder) article.classList.add("text-only"); else article.appendChild(imageBox);
 
     var body = el("div", "body");
     var heading = el("h3", "title");
@@ -587,6 +588,37 @@
       return response.json();
     });
   }
+
+  function initMobile() {
+    var menuBtn = document.getElementById("mobile-menu");
+    var searchBtn = document.getElementById("mobile-search");
+    if (menuBtn) menuBtn.addEventListener("click", function () {
+      var open = document.body.classList.toggle("nav-open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    if (searchBtn) searchBtn.addEventListener("click", function () {
+      var target = document.getElementById("event-search") || document.getElementById("search");
+      if (target) target.scrollIntoView({ behavior: "smooth" });
+      var input = document.getElementById("search");
+      if (input) setTimeout(function () { input.focus(); }, 450);
+    });
+    var tickerBar = document.querySelector(".ticker-bar");
+    if (tickerBar) tickerBar.addEventListener("click", function (e) {
+      if (window.matchMedia("(max-width: 767px)").matches && !tickerBar.classList.contains("ticker-expanded")) {
+        e.preventDefault(); tickerBar.classList.add("ticker-expanded");
+      }
+    });
+    ["news-list", "pla-news", "visit-news", "cyber-news", "factcheck-news", "politician-ranking"].forEach(function (id) {
+      var section = document.getElementById(id);
+      if (!section || section.querySelector(".mobile-more")) return;
+      var btn = el("button", "mobile-more", "展開更多"); btn.type = "button";
+      btn.addEventListener("click", function () {
+        var expanded = section.classList.toggle("mobile-expanded");
+        btn.textContent = expanded ? "收合" : "展開更多";
+      });
+      section.appendChild(btn);
+    });
+  }
   function initChecklist() {
     var checks = document.querySelectorAll("[data-check]");
     var storageKey = "cross-strait-pretrip-checklist-v1";
@@ -651,6 +683,7 @@
       try { localStorage.setItem("news-theme", next); } catch (error) { /* 外觀仍可在本次瀏覽切換 */ }
     });
     initChecklist();
+    initMobile();
     var filters = document.getElementById("filters");
     if (filters) filters.addEventListener("click", function (event) {
       var button = event.target.closest("button[data-cat]");
@@ -717,6 +750,8 @@
     var stale = Number(summary.stale) || 0;
     node.textContent = "來源狀態：成功 " + success + "、無新項目 " + empty + (errors ? "、連線／解析／服務異常 " + errors : "、異常 0") + (stale ? "、資料延遲 " + stale + " 項（共機每日數據過期）" : "") + "（共檢查 " + checked + " 項）";
     node.dataset.state = (errors || stale) ? (success ? "partial" : "error") : "success";
+    var util = document.getElementById("utility-status");
+    if (util) util.textContent = "來源監控：成功 " + success + " · 異常 " + errors + (stale ? " · 資料延遲 " + stale : "");
   }
   function renderEventCards(targetId, rows, emptyText) {
     var host=document.getElementById(targetId);if(!host)return;host.textContent="";
@@ -866,14 +901,47 @@
     var move = el("div", "ticker-move");
     move.appendChild(seq);
     ticker.appendChild(move);
-    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (seq.scrollWidth <= ticker.clientWidth) return;
     var clone = seq.cloneNode(true);
     clone.setAttribute("aria-hidden", "true");
     Array.prototype.forEach.call(clone.querySelectorAll("a"), function (a) { a.tabIndex = -1; });
     move.appendChild(clone);
-    var seconds = Math.max(20, Math.round(seq.scrollWidth / 2.7));  // 約2.7px/秒（減少動態由CSS再放慢一倍）
-    move.style.setProperty("--ticker-duration", seconds + "s");
+    var token = (ticker._marqueeToken || 0) + 1;
+    ticker._marqueeToken = token;
+    var lastWidth = 0;
+    function measure() {
+      if (ticker._marqueeToken !== token || !move.isConnected) return;
+      var width = seq.getBoundingClientRect().width;
+      if (!width) return;
+      if (width <= ticker.clientWidth) {
+        clone.style.display = "none";
+        move.classList.remove("is-animated");
+        lastWidth = width;
+        return;
+      }
+      clone.style.display = "";
+      if (Math.abs(width - lastWidth) < 2 && move.classList.contains("is-animated")) return;
+      lastWidth = width;
+      var seconds = width / 2.7;  // 約2.7px/秒（減少動態由CSS再放慢一倍）
+      move.style.setProperty("--ticker-duration", seconds + "s");
+      move.classList.add("is-animated");
+    }
+    function schedule() {
+      requestAnimationFrame(function () { requestAnimationFrame(measure); });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+    }
+    schedule();
+    if (window.ResizeObserver && !ticker._marqueeObserver) {
+      var resizeTimer = null;
+      ticker._marqueeObserver = new ResizeObserver(function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () {
+          var current = ticker.querySelector(".ticker-move");
+          if (current && ticker._marqueeMeasure) ticker._marqueeMeasure();
+        }, 150);
+      });
+      ticker._marqueeObserver.observe(ticker);
+    }
+    ticker._marqueeMeasure = measure;
     if (!ticker.dataset.marqueePause) {
       ticker.dataset.marqueePause = "1";
       var pause = function () { ticker.classList.add("ticker-paused"); };
@@ -890,99 +958,28 @@
     var leadHost = document.getElementById("front-lead");
     if (!leadHost) return;
     var dateNode = document.getElementById("masthead-date");
-    if (dateNode) dateNode.textContent = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(new Date());
+    if (dateNode) {
+      var nowTw = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date());
+      dateNode.textContent = "台灣時間 " + nowTw + " 更新";
+    }
     var lead = (plaItems || []).filter(function (i) { return /共機|軍機|擾台|共艦/.test(i.title); })[0] || (plaItems || [])[0] || news[0];
     if (lead) {
-      var slides = [{ item: lead, tag: "共機動態 · 國防部公告", kicker: "頭條 · 共機動態" }];
-      var seenUrls = {}; seenUrls[lead.url] = true;
-      ["旅遊與出差風險", "統戰與政策動態", "兩岸公開交流", "經商與就業實況", "網路資安與事實查核"].forEach(function (cat) {
-        if (slides.length >= 5) return;
-        var row = news.filter(function (i) { return i.category === cat && !seenUrls[i.url]; })[0];
-        if (row) { seenUrls[row.url] = true; slides.push({ item: row, tag: cat, kicker: "重點新聞 · " + cat }); }
-      });
-      news.forEach(function (i) {
-        if (slides.length < 5 && !seenUrls[i.url]) { seenUrls[i.url] = true; slides.push({ item: i, tag: i.category || "重點新聞", kicker: "重點新聞 · " + (i.category || "") }); }
-      });
       leadHost.textContent = "";
-      var carousel = el("div", "lead-carousel");
-      carousel.setAttribute("role", "region");
-      carousel.setAttribute("aria-roledescription", "輪播");
-      carousel.setAttribute("aria-label", "重點新聞輪播");
-      var track = el("div", "lead-track");
-      slides.forEach(function (slide, idx) {
-        var item = slide.item;
-        var art = el("article", "front-lead lead-slide" + (idx === 0 ? " is-active" : ""));
-        art.setAttribute("role", "group");
-        art.setAttribute("aria-roledescription", "投影片");
-        art.setAttribute("aria-label", "第 " + (idx + 1) + " 張，共 " + slides.length + " 張");
-        if (idx !== 0) art.setAttribute("aria-hidden", "true");
-        var imgLink = frontLink(item, ""); imgLink.className = "front-lead-img";
-        var img = el("img"); img.src = safeUrl(item.thumbnail_url) || fallbackImage; img.alt = "";
-        img.loading = idx === 0 ? "eager" : "lazy";
-        img.referrerPolicy = "no-referrer";
-        var imgCredit = el("span", "img-credit", (!item.thumbnail_url || item.thumbnail_url.indexOf("news-placeholder") !== -1) ? "示意圖" : (item.source || ""));
-        img.onerror = function () { img.onerror = null; img.src = fallbackImage; imgCredit.textContent = "示意圖"; };
-        imgLink.appendChild(img); imgLink.appendChild(el("span", "", slide.tag)); imgLink.appendChild(imgCredit); art.appendChild(imgLink);
-        art.appendChild(el("p", "front-kicker", slide.kicker));
-        var h = el("h2", "front-lead-title"); h.appendChild(frontLink(item)); art.appendChild(h);
-        appendSummary(art, item, "front-summary");
-        var meta = el("p", "front-meta", (item.source || "公開來源") + " · " + fmt(item.published_at).slice(5) + " · ");
-        meta.appendChild(frontLink(item, "原始報導可查證 ↗")); art.appendChild(meta);
-        if (idx !== 0) Array.prototype.forEach.call(art.querySelectorAll("a"), function (a) { a.tabIndex = -1; });
-        track.appendChild(art);
-      });
-      carousel.appendChild(track);
-      var prevBtn = el("button", "lead-nav lead-prev", "‹"); prevBtn.type = "button"; prevBtn.setAttribute("aria-label", "上一則重點新聞");
-      var nextBtn = el("button", "lead-nav lead-next", "›"); nextBtn.type = "button"; nextBtn.setAttribute("aria-label", "下一則重點新聞");
-      var dots = el("div", "lead-dots");
-      var dotBtns = slides.map(function (_, idx) {
-        var d = el("button", "lead-dot" + (idx === 0 ? " is-active" : "")); d.type = "button";
-        d.setAttribute("aria-label", "切換到第 " + (idx + 1) + " 則重點新聞");
-        if (idx === 0) d.setAttribute("aria-current", "true");
-        dots.appendChild(d);
-        return d;
-      });
-      carousel.appendChild(prevBtn); carousel.appendChild(nextBtn); carousel.appendChild(dots);
-      leadHost.appendChild(carousel);
-      var current = 0, timer = null, paused = false;
-      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      function show(idx) {
-        current = (idx + slides.length) % slides.length;
-        Array.prototype.forEach.call(track.children, function (art, i) {
-          var active = i === current;
-          art.classList.toggle("is-active", active);
-          if (active) art.removeAttribute("aria-hidden"); else art.setAttribute("aria-hidden", "true");
-          Array.prototype.forEach.call(art.querySelectorAll("a"), function (a) { a.tabIndex = active ? 0 : -1; });
-        });
-        dotBtns.forEach(function (d, i) {
-          d.classList.toggle("is-active", i === current);
-          if (i === current) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current");
-        });
+      var art = el("article", "front-lead");
+      if (hasRealImage(lead)) {
+        var imgLink = frontLink(lead, ""); imgLink.className = "front-lead-img";
+        var img = el("img"); img.src = safeUrl(lead.thumbnail_url); img.alt = "";
+        img.loading = "eager"; img.referrerPolicy = "no-referrer";
+        var imgCredit = el("span", "img-credit", lead.source || "");
+        img.onerror = function () { img.onerror = null; imgLink.remove(); };
+        imgLink.appendChild(img); imgLink.appendChild(imgCredit); art.appendChild(imgLink);
       }
-      function stopAuto() { if (timer) { clearInterval(timer); timer = null; } }
-      function startAuto() {
-        stopAuto();
-        if (slides.length < 2) return;
-        timer = setInterval(function () { if (!paused && !document.hidden) show(current + 1); }, reducedMotion ? 8000 : 5000);
-      }
-      prevBtn.addEventListener("click", function () { show(current - 1); startAuto(); });
-      nextBtn.addEventListener("click", function () { show(current + 1); startAuto(); });
-      dotBtns.forEach(function (d, i) { d.addEventListener("click", function () { show(i); startAuto(); }); });
-      carousel.addEventListener("mouseenter", function () { paused = true; });
-      carousel.addEventListener("mouseleave", function () { paused = false; });
-      carousel.addEventListener("focusin", function (e) { if (e.target.matches && e.target.matches(":focus-visible")) paused = true; });
-      carousel.addEventListener("focusout", function (e) { if (!carousel.contains(e.relatedTarget)) paused = false; });
-      var touchX = null;
-      carousel.addEventListener("touchstart", function (e) { paused = true; touchX = e.changedTouches[0].clientX; }, { passive: true });
-      carousel.addEventListener("touchend", function (e) {
-        paused = false;
-        if (touchX === null) return;
-        var dx = e.changedTouches[0].clientX - touchX; touchX = null;
-        if (Math.abs(dx) > 40) { show(current + (dx < 0 ? 1 : -1)); startAuto(); }
-      }, { passive: true });
-      if (leadHost._carouselTimer) clearInterval(leadHost._carouselTimer);
-      startAuto();
-      leadHost._carouselTimer = timer;
+      art.appendChild(el("p", "front-kicker", "焦點頭條 · 台海動態"));
+      var h = el("h2", "front-lead-title"); h.appendChild(frontLink(lead)); art.appendChild(h);
+      appendSummary(art, lead, "front-summary");
+      var meta = el("p", "front-meta", (lead.source || "公開來源") + " · " + fmt(lead.published_at).slice(5) + " · ");
+      meta.appendChild(frontLink(lead, "原始報導可查證 ↗")); art.appendChild(meta);
+      leadHost.appendChild(art);
     }
     var ticker = document.getElementById("front-ticker");
     if (ticker && news.length) {
@@ -999,17 +996,41 @@
     if (latest && news.length) {
       latest.textContent = "";
       var todayKey = taipeiDayKey(new Date());
-      news.slice(0, 5).forEach(function (item) {
-        var li = el("li"); var d = new Date(item.published_at);
+      var picked = news.filter(function (i) { return !lead || i.url !== lead.url; }).slice(0, 4);
+      picked.forEach(function (item) {
+        var li = el("li", "pick-item");
+        li.appendChild(el("span", "pick-bar " + (/統戰|共機|滲透|威脅/.test(item.category || "") ? "bar-threat" : "bar-brand")));
+        var box = el("div", "pick-body");
+        box.appendChild(el("p", "pick-cat", (item.category || "重點新聞").replace("兩岸公開交流", "台灣與中國交流")));
+        var ph = el("h3", "pick-title"); ph.appendChild(frontLink(item)); box.appendChild(ph);
+        var d = new Date(item.published_at);
         var label = isNaN(d.getTime()) ? "" : (taipeiDayKey(d) === todayKey ? fmt(item.published_at).slice(11) : fmt(item.published_at, true).slice(5));
-        var time = el("time", "", label); time.dateTime = item.published_at || "";
-        li.appendChild(time); li.appendChild(frontLink(item)); latest.appendChild(li);
+        box.appendChild(el("p", "front-meta", (item.source || "公開來源") + " · " + label));
+        li.appendChild(box); latest.appendChild(li);
       });
+    }
+    var strip = document.getElementById("front-data-strip");
+    if (strip) {
+      var sRows = ((military && military.data) || []).slice().sort(function (a, b) { return String(b.period_end || "").localeCompare(String(a.period_end || "")); });
+      var sRow = sRows[0] || {};
+      strip.textContent = "";
+      strip.appendChild(el("h3", "strip-title", "今日台海動態"));
+      var sGrid = el("div", "strip-grid");
+      var weekCount = news.filter(function (i) { return Date.now() - new Date(i.published_at).getTime() < 7 * 86400000; }).length;
+      var staleDays = sRow.observation_date ? Math.floor((Date.now() - new Date(sRow.observation_date + "T00:00:00+08:00").getTime()) / 86400000) : 99;
+      [["共機架次", sRow.aircraft], ["共艦艘次", sRow.ships], ["近7日報導", weekCount], [staleDays > 3 ? "資料延遲" : "資料正常", staleDays > 3 ? staleDays + "天" : "●"]].forEach(function (spec) {
+        var cell = el("div", "strip-cell");
+        cell.appendChild(el("strong", "", spec[1] == null ? "—" : String(spec[1])));
+        cell.appendChild(el("span", "", spec[0]));
+        sGrid.appendChild(cell);
+      });
+      strip.appendChild(sGrid);
+      strip.appendChild(el("p", "strip-note", "統計日 " + (sRow.observation_date || "未提供") + " · 越中線／西南空域 " + (sRow.median_line_or_adiz == null ? "—" : sRow.median_line_or_adiz) + " · 公務船 " + (sRow.official_vessels == null ? "—" : sRow.official_vessels) + "。出處：國防部公開公告。架次變化反映中國軍事施壓節奏，須與海空域活動一併判讀。"));
     }
     var cards = document.getElementById("front-cards");
     if (cards) {
       cards.textContent = "";
-      [["赴中風險", "旅遊與出差風險", "tag-red"], ["兩岸交流", "兩岸公開交流", "tag-blue"], ["統戰政策", "統戰與政策動態", "tag-red"], ["政黨滲透", "台灣政黨與紅色滲透", "tag-blue"], ["經商就業", "經商與就業實況", "tag-green"]].forEach(function (spec) {
+      [["赴中風險", "旅遊與出差風險", "tag-red"], ["台灣與中國交流", "兩岸公開交流", "tag-blue"], ["統戰政策", "統戰與政策動態", "tag-red"], ["政黨滲透", "台灣政黨與紅色滲透", "tag-blue"], ["經商就業", "經商與就業實況", "tag-green"]].forEach(function (spec) {
         var row = news.filter(function (i) { return i.category === spec[1]; })[0];
         if (!row) return;
         var cardEl = el("article", "front-card");
@@ -1035,7 +1056,7 @@
       var weekly = news.filter(function (i) { return new Date(i.published_at).getTime() >= weekAgo; });
       dataGrid.textContent = "";
       [["#pla-title", "最新偵獲共機", (latestRow.aircraft == null ? "未提供" : latestRow.aircraft) + " 架次", "逾越中線／相關空域 " + (latestRow.median_line_or_adiz == null ? "未提供" : latestRow.median_line_or_adiz) + " · " + (latestRow.observation_date || "")],
-       ["#weekly-digest", "近 7 日收錄報導", weekly.length + " 則", "統戰政策、交流、經商等分類彙整"],
+       ["#weekly-digest", "近 7 日收錄報導", weekly.length + " 則", "統戰政策、台灣與中國交流、經商等分類彙整"],
        ["#pretrip-checklist", "赴中行前查核", "12 項清單", "點此開始勾選準備"]].forEach(function (spec) {
         var a = el("a", "front-data-card"); a.href = spec[0];
         a.appendChild(el("span", "", spec[1])); a.appendChild(el("strong", "", spec[2])); a.appendChild(el("small", "", spec[3]));
@@ -1051,12 +1072,17 @@
           var row = el("article", "front-row");
           var thumbLink = frontLink(item, ""); thumbLink.className = "front-thumb";
           thumbLink.setAttribute("aria-label", "開啟原始報導：" + item.title);
-          var thumb = el("img"); thumb.src = safeUrl(item.thumbnail_url) || fallbackImage; thumb.alt = ""; thumb.loading = "lazy";
-          thumb.referrerPolicy = "no-referrer";
-          var thumbCredit = el("span", "img-credit", (!item.thumbnail_url || item.thumbnail_url.indexOf("news-placeholder") !== -1) ? "示意圖" : (item.source || ""));
-          thumb.onerror = function () { thumb.onerror = null; thumb.src = fallbackImage; thumbCredit.textContent = "示意圖"; };
-          thumbLink.appendChild(thumb); thumbLink.appendChild(thumbCredit);
-          row.appendChild(thumbLink);
+          if (hasRealImage(item)) {
+            var thumb = el("img"); thumb.src = safeUrl(item.thumbnail_url); thumb.alt = ""; thumb.loading = "lazy";
+            thumb.referrerPolicy = "no-referrer";
+            var thumbCredit = el("span", "img-credit", item.source || "");
+            thumb.onerror = function () { thumb.onerror = null; thumbLink.remove(); row.classList.add("text-only"); };
+            thumbLink.appendChild(thumb); thumbLink.appendChild(thumbCredit);
+            row.appendChild(thumbLink);
+          } else {
+            row.classList.add("text-only");
+            row.appendChild(el("span", "pick-bar bar-threat"));
+          }
           var body = el("div"); var h3 = el("h3"); h3.appendChild(frontLink(item)); body.appendChild(h3);
           body.appendChild(el("p", "front-meta", (item.source || "") + " · " + fmt(item.published_at).slice(5)));
           row.appendChild(body); catList.appendChild(row);

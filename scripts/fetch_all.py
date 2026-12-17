@@ -1365,25 +1365,28 @@ def front_lead_markup(news,pla):
     if lead is None:return '<p class="empty">目前沒有可列出的頭條報導。</p>'
     when=front_time(lead).strftime("%m/%d %H:%M")
     summary="" if summary_redundant(lead.get("summary"),lead.get("title"),lead.get("source")) else f'<p class="front-summary">{esc(lead.get("summary"))}</p>'
-    image=lead.get("thumbnail_url") or PLACEHOLDER
-    return (f'<article class="front-lead"><a class="front-lead-img" href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer"><img src="{esc(image)}" alt="" loading="eager" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';"><span>共機動態 · 國防部公告</span></a>'
-      f'<p class="front-kicker">頭條 · 共機動態</p><h2 class="front-lead-title"><a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(lead.get("title"))}</a></h2>{summary}'
+    image=lead.get("thumbnail_url") or ""
+    img_html=f'<a class="front-lead-img" href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer"><img src="{esc(image)}" alt="" loading="eager" referrerpolicy="no-referrer" onerror="this.closest(\'.front-lead-img\').remove()"><span class="img-credit">{esc(lead.get("source") or "")}</span></a>' if image and "news-placeholder" not in image else ""
+    return (f'<article class="front-lead">{img_html}'
+      f'<p class="front-kicker">焦點頭條 · 台海動態</p><h2 class="front-lead-title"><a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(lead.get("title"))}</a></h2>{summary}'
       f'<p class="front-meta">{esc(lead.get("source") or "公開來源")} · {when} · <a href="{esc(lead.get("url"))}" target="_blank" rel="noopener noreferrer">原始公告可查證 ↗</a></p></article>')
 def front_ticker_markup(news):
     rows=unique_public_items(sorted(news,key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True))[:8]
     if not rows:return '<span class="ticker-item">目前沒有快訊。</span>'
     return "".join(f'<a class="ticker-item" href="{esc(r.get("url"))}" target="_blank" rel="noopener noreferrer"><time datetime="{esc(r.get("published_at"))}">{front_time(r).strftime("%H:%M")}</time>{esc(r.get("title"))}</a>' for r in rows)
 def front_latest_markup(news):
-    rows=unique_public_items(sorted(news,key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True))[:5]
+    rows=unique_public_items(sorted(news,key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True))[:4]
     if not rows:return '<li class="empty">目前沒有最新消息。</li>'
     out=[]
     for row in rows:
         d=front_time(row);today=now().astimezone(dt.timezone(dt.timedelta(hours=8))).date()
         label=d.strftime("%H:%M") if d.date()==today else d.strftime("%m/%d")
-        out.append(f'<li><time datetime="{esc(row.get("published_at"))}">{label}</time><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></li>')
+        cat=str(row.get("category") or "重點新聞").replace("兩岸公開交流","台灣與中國交流")
+        bar="bar-threat" if any(k in cat for k in ("統戰","共機","滲透","威脅")) else "bar-brand"
+        out.append(f'<li class="pick-item"><span class="pick-bar {bar}"></span><div class="pick-body"><p class="pick-cat">{esc(cat)}</p><h3 class="pick-title"><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "公開來源")} · {label}</p></div></li>')
     return "".join(out)
 def front_cards_markup(news,factchecks):
-    specs=[("赴中風險","旅遊與出差風險","tag-red"),("兩岸交流","兩岸公開交流","tag-blue"),("統戰政策","統戰與政策動態","tag-red"),("政黨滲透","台灣政黨與紅色滲透","tag-blue"),("經商就業","經商與就業實況","tag-green")]
+    specs=[("赴中風險","旅遊與出差風險","tag-red"),("台灣與中國交流","兩岸公開交流","tag-blue"),("統戰政策","統戰與政策動態","tag-red"),("政黨滲透","台灣政黨與紅色滲透","tag-blue"),("經商就業","經商與就業實況","tag-green")]
     out=[]
     for label,cat,cls in specs:
         row=next((r for r in news if r.get("category")==cat),None)
@@ -1408,8 +1411,9 @@ def front_category_markup(news):
     if not rows:return '<p class="empty">目前沒有統戰與政策動態報導。</p>'
     out=[]
     for row in rows:
-        image=row.get("thumbnail_url") or PLACEHOLDER
-        out.append(f'<article class="front-row"><a class="front-thumb" href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer" aria-label="開啟原始報導：{esc(row.get("title"))}"><img src="{esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'{PLACEHOLDER}\';this.nextElementSibling.textContent=\'示意圖\';"><span class="img-credit">{"示意圖" if image==PLACEHOLDER else esc(row.get("source") or "")}</span></a><div><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></div></article>')
+        image=row.get("thumbnail_url") or ""
+        thumb=f'<a class="front-thumb" href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer" aria-label="開啟原始報導：{esc(row.get("title"))}"><img src="{esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest(\'.front-thumb\').remove()"><span class="img-credit">{esc(row.get("source") or "")}</span></a>' if image and "news-placeholder" not in image else '<span class="pick-bar bar-threat"></span>'
+        out.append(f'<article class="front-row{" text-only" if not image or "news-placeholder" in image else ""}">{thumb}<div><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></div></article>')
     return "".join(out)
 
 def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=None):
@@ -1473,7 +1477,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     s=replace_marker(s,"FRONT_CATEGORY",front_category_markup(news))
     s=replace_marker(s,"FRESHNESS","資料更新時間："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
     schema={"@context":"https://schema.org","@graph":[
-        {"@type":"CollectionPage","url":BASE,"name":"紅色滲透資訊網｜台灣國家安全與社會韌性觀測平台","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
+        {"@type":"CollectionPage","url":BASE,"name":"紅色滲透資訊網｜台灣安全與中國影響力觀測","description":"整理赴中旅遊警示、中國海關與手機檢查風險、兩岸公開資訊及原始來源。","dateModified":updated,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":x["title"],"url":x["url"]} for i,x in enumerate(news[:30]+pla[:15]+visits[:15]+cyber[:15])]}},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":question,"acceptedAnswer":{"@type":"Answer","text":answer}} for question,answer in FAQ_ITEMS]},
         {"@type":"Dataset","name":"台海周邊共機與共艦每日觀測統計","description":"以國防部公開觀測期間為主，保存共機、共艦、公務船及相關空域數值、欄位來源與統計口徑；未知數值維持空值。","url":BASE+"#pla-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/military_daily.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
         {"@type":"Dataset","name":"台灣各政黨與中國公開接觸報導統計","description":"依公開報導整理政黨與中國公開接觸事件；同一報導涉及多黨時可能分別計數。","url":BASE+"#party-title","dateModified":updated,"distribution":{"@type":"DataDownload","contentUrl":BASE+"data/party_contact.json","encodingFormat":"application/json"},"isAccessibleForFree":True},
