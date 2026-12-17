@@ -1202,6 +1202,9 @@ footer a{color:#8FE3B8} .footer-slogan p{color:var(--dark-ink)}
 .support-card ul{margin:8px 0;padding-left:20px}
 .support-cta{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:9px 20px;background:var(--brand);color:#fff;font-weight:700;text-decoration:none}
 .support-cta:hover{background:#0B3D26;color:#fff}
+.support-cta-secondary{background:var(--surface);color:var(--brand);border:1px solid var(--brand)}
+.support-cta-secondary:hover{background:#E8F3EE;color:#0B3D26}
+.footer-contact a{color:inherit;text-decoration:underline}
 .support-cta.is-pending{background:var(--surface-2);color:var(--muted);cursor:default}
 .support-note{margin-top:12px;font-size:14px;color:var(--muted)}
 .independence{margin:24px 0;padding:22px 26px;background:var(--dark);border-left:4px solid var(--danger);color:var(--dark-ink)}

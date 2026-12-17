@@ -2,12 +2,14 @@
    未來填入連結時，只需編輯本檔下方常數，不必改其他檔案。 */
 (function () {
   "use strict";
-  /* 單次贊助連結（例如綠界／Buy Me a Coffee 頁面），未填留空字串 */
-  var SUPPORT_URL = "";
+  /* 主贊助頁（Ko-fi，免註冊／海外卡） */
+  var SUPPORT_URL = "https://ko-fi.com/taiwansecuritywatch";
+  /* PayPal 商業帳戶直接付款連結 */
+  var PAYPAL_SUPPORT_URL = "https://www.paypal.com/ncp/payment/YH9Y65X8U8HZU";
   /* 定期定額贊助連結，未填留空字串 */
   var MONTHLY_SUPPORT_URL = "";
-  /* 廣告與合作洽詢入口（表單或信箱連結），未填留空字串 */
-  var AD_INQUIRY_URL = "";
+  /* 廣告與合作洽詢信箱 */
+  var AD_INQUIRY_URL = "mailto:taiwansecuritywatch@gmail.com?subject=紅色滲透資訊網｜廣告與合作洽詢";
   /* 原生合作廣告版位：enabled 改 true 才會顯示；placement 可填
      "home-data"（首頁數據區下方）或 "topic-bottom"（專頁／週報底部）。
      圖片建議橫幅或 300x250 方形；連結強制加上贊助標籤與 sponsored 屬性。 */
@@ -23,13 +25,15 @@
   }
 
   /* 支持頁贊助卡：有連結才啟用按鈕，未填顯示建置中提示（無死連結） */
-  var links = { single: SUPPORT_URL, monthly: MONTHLY_SUPPORT_URL, inquiry: AD_INQUIRY_URL };
+  var links = { single: SUPPORT_URL, paypal: PAYPAL_SUPPORT_URL, monthly: MONTHLY_SUPPORT_URL, inquiry: AD_INQUIRY_URL };
   document.querySelectorAll("[data-support-link]").forEach(function (el) {
     var url = links[el.getAttribute("data-support-link")];
     if (url) {
       el.setAttribute("href", url);
-      el.setAttribute("target", "_blank");
-      el.setAttribute("rel", "noopener noreferrer");
+      if (url.indexOf("mailto:") !== 0) {
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      }
       el.classList.remove("is-pending");
     } else {
       el.removeAttribute("href");
