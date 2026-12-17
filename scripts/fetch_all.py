@@ -1510,6 +1510,22 @@ def main():
     military_daily=merge_military_daily(load_json("military_daily.json"),daily_candidates+official_daily)
     visits=merge_special_records(load_json(names[2]),visits_new)
     cyber=merge_special_records(load_json(names[3]),cyber_new)
+    # 專區舊列的佔位圖不會被新聞補抓覆蓋：先以同網址新聞圖回填，再補抓原文 og:image。
+    thumb_by_url={norm_url(x.get("url","")):x.get("thumbnail_url") for x in combined if x.get("thumbnail_url") and "news-placeholder" not in x["thumbnail_url"]}
+    need_image=[]
+    for rows in (pla,visits,cyber):
+        for row in rows:
+            if not row.get("thumbnail_url") or "news-placeholder" in str(row["thumbnail_url"]):
+                row["thumbnail_url"]=thumb_by_url.get(norm_url(row.get("url",""))) or PLACEHOLDER
+                if row["thumbnail_url"]==PLACEHOLDER and row.get("url"):need_image.append(row)
+    need_image=sorted({norm_url(r["url"]):r for r in need_image}.values(),key=lambda r:parse_date(r.get("published_at")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),reverse=True)[:30]
+    if need_image:
+        def _img(row):
+            try:return row,page_meta(row["url"])[0]
+            except Exception:return row,""
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(8,len(need_image))) as pool:
+            for row,image in pool.map(_img,need_image):
+                if image:row["thumbnail_url"]=image
     factcheck_new,factcheck_success=fetch_tfc_factchecks()
     if not factcheck_success or not factcheck_new:
         backup=fallback_factchecks(combined,cyber)
