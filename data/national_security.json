@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17T01:30:43Z",
+  "updated_at": "2026-12-17T01:39:25Z",
   "data": [
     {
       "id": "evt_1dcbe8b571ffd3d6",
@@ -25,17 +25,17 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T01:53:03Z",
-      "last_updated_at": "2026-12-17T01:31:16Z",
+      "last_updated_at": "2026-12-17T01:40:06Z",
       "corrections": []
     },
     {
       "id": "judicial-2026-natl-115-1",
-      "title": "司法院全球資訊網",
+      "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-臺灣高等法院臺南分院115年度國訴字第1號被告馬○○違反國家安全法等案件新聞稿",
       "category": "國安案件",
       "subcategory": "",
       "event_date": "2026-11-26T00:00:00Z",
       "published_at": null,
-      "summary": "Facebook ​ Instagram 本期包含：憲法法庭115年憲判字第8號判決、司法業務座談 謝代理院長期勉穩健運用智慧司法、大法官115年度學術研討會 聚焦「憲法韌性與權…",
+      "summary": "被告馬○○因違反國家安全法等案件，經檢察官提起公訴，本院於民國115年11月26日上午9時28分以115年度國訴字第1號宣示判決。爰將要旨說明如下： 壹、本院判決主文： 馬○○犯…",
       "sources": [
         {
           "name": "司法院／臺灣高等法院臺南分院",
@@ -49,7 +49,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-17T01:31:16Z",
+      "last_updated_at": "2026-12-17T01:40:06Z",
       "corrections": [],
       "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
       "source": "司法院／臺灣高等法院臺南分院",
@@ -132,7 +132,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-17T01:31:16Z",
+      "last_updated_at": "2026-12-17T01:40:06Z",
       "corrections": [],
       "related_event_ids": []
     },
@@ -164,7 +164,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T00:00:00Z",
-      "last_updated_at": "2026-12-17T01:31:16Z",
+      "last_updated_at": "2026-12-17T01:40:06Z",
       "corrections": [],
       "related_event_ids": []
     }
