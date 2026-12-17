@@ -1,8 +1,18 @@
-# 紅色滲透資訊網
+# 紅色滲透資訊網｜台灣安全與中國影響力觀測平台
 
-**台灣國家安全與社會韌性觀測平台**  
-*Taiwan Security & Resilience Observatory*  
-看見威脅・辨識資訊・守護民主
+**正式網站：https://b7516555-max.github.io/cross-strait-news-risk/**
+
+> 危邦不入，亂邦不居｜沒有統一，只有侵略
+
+台灣國家安全與社會韌性觀測平台（Taiwan Security & Resilience Observatory）：彙整共機與共艦擾台每日紀錄、台灣政黨與政治人物公開對中接觸統計、赴中風險與行前查核指南、每週台海安全週報與事實查核公開資訊，每筆附原始來源供查證。無中資、免費開放。
+
+- 共機動態專頁：https://b7516555-max.github.io/cross-strait-news-risk/pla-activity/
+- 政黨接觸統計：https://b7516555-max.github.io/cross-strait-news-risk/politician-contacts/
+- 赴中風險查核：https://b7516555-max.github.io/cross-strait-news-risk/pretrip-risk/
+- 每週週報：https://b7516555-max.github.io/cross-strait-news-risk/weekly/
+- RSS 訂閱：https://b7516555-max.github.io/cross-strait-news-risk/feed.xml
+- 支持平台：https://ko-fi.com/taiwansecuritywatch
+- 廣告與合作洽詢：taiwansecuritywatch@gmail.com
 
 GitHub Pages 靜態前端，搭配 GitHub Actions 每五分鐘更新公開資訊 RSS、JSON 資料、首頁預渲染內容及 sitemap。
 

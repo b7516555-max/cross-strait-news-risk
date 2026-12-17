@@ -1223,3 +1223,5 @@ footer a{color:#8FE3B8} .footer-slogan p{color:var(--dark-ink)}
 }
 
 .utility-bar .masthead-date,.utility-bar #utility-status{color:var(--dark-muted)}
+
+.ai-summary{grid-column:1/-1;font-size:16px;line-height:1.8;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand,#0F5132);padding:12px 16px;margin:0}

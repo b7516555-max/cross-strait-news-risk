@@ -87,19 +87,19 @@ POLITICIAN_DIRECTORY = [
 FAQ_ITEMS = [
     (
         "去中國或大陸旅遊、出差安全嗎？目前的旅遊警示燈號是什麼？",
-        "出發前應查核陸委會及外交部最新旅遊警示分級與適用對象，再搭配本站「赴中行前查核清單」及「近 7 日公開風險報導」評估行程。警示與建議可能更新，請以主管機關最新公告為準。",
+        "出發前應查核陸委會及外交部最新旅遊警示分級與適用對象，再搭配本站「赴中行前查核清單」及「近 7 日公開風險報導」評估行程。警示與建議可能更新，請以主管機關最新公告為準。資料來源：大陸委員會 https://www.mac.gov.tw/ 與外交部領事事務局 https://www.boca.gov.tw/ 。",
     ),
     (
         "遇到中國／大陸海關盤查、留置或檢查手機筆電該怎麼辦？",
-        "事前先備份重要資料，只攜帶行程必要的裝置與資料，並確認帳號復原方式及螢幕鎖定。現場保持冷靜，記錄詢問單位、時間與可用聯絡資訊；具體權利義務及處理方式，請依官方最新公告與個案情況確認。",
+        "事前先備份重要資料，只攜帶行程必要的裝置與資料，並確認帳號復原方式及螢幕鎖定。現場保持冷靜，記錄詢問單位、時間與可用聯絡資訊；具體權利義務及處理方式，請依官方最新公告與個案情況確認。資料來源：大陸委員會赴中風險提醒 https://www.mac.gov.tw/cp.aspx?n=16F6C9D66219D903 。",
     ),
     (
         "赴中或赴陸期間遇到緊急狀況或親友失聯可以聯絡誰？",
-        "出發前應於陸委會「國人赴陸港澳動態登錄系統」完成登錄，將完整行程與住宿資訊告知可信任親友，並備妥外交部及主管機關最新急難救助聯絡管道。遇到狀況時，依官方最新指引聯繫可提供協助的單位。",
+        "出發前應於陸委會「國人赴陸港澳動態登錄系統」完成登錄，將完整行程與住宿資訊告知可信任親友，並備妥外交部及主管機關最新急難救助聯絡管道。遇到狀況時，依官方最新指引聯繫可提供協助的單位。資料來源：陸委會國人赴陸港澳動態登錄系統 https://hmtravel.mac.gov.tw/MHCP_WEB_C/ 。",
     ),
     (
         "這個網站的共機擾台與政黨赴中統計資料從哪裡來？可信嗎？",
-        "資料來自公開 RSS 與政府公開發布資訊，例如國防部公開動態及國內主要媒體報導。自動化程式依網址去重並保留近 30 日紀錄；統計只反映本站已收錄的公開報導，不代表事件總量。每筆資料均附原始來源連結，建議開啟原文查證。",
+        "資料來自公開 RSS 與政府公開發布資訊，例如國防部公開動態及國內主要媒體報導。自動化程式依網址去重並保留近 30 日紀錄；統計只反映本站已收錄的公開報導，不代表事件總量。每筆資料均附原始來源連結，建議開啟原文查證。資料來源：國防部 https://www.mnd.gov.tw/ 與各原始報導媒體。",
     ),
 ]
 
@@ -1395,7 +1395,7 @@ def front_cards_markup(news,factchecks):
         row=factchecks[0]
         out.append(f'<article class="front-card"><span class="front-tag tag-green">事實查核</span><h3><a href="{esc(row.get("url"))}" target="_blank" rel="noopener noreferrer">{esc(row.get("title"))}</a></h3><p class="front-meta">{esc(row.get("source") or "")} · {front_time(row).strftime("%m/%d %H:%M")}</p></article>')
     return "".join(out) or '<p class="empty">目前沒有分類新聞。</p>'
-def front_data_markup(news,military_daily):
+def front_data_markup(news,military_daily,visits=None,updated=None):
     latest=sorted(military_daily or [],key=lambda r:r.get("period_end") or "",reverse=True)
     row=latest[0] if latest else {}
     aircraft=row.get("aircraft");cross=row.get("median_line_or_adiz")
@@ -1403,7 +1403,18 @@ def front_data_markup(news,military_daily):
     counts={}
     for item in weekly:counts[item.get("category","未分類")]=counts.get(item.get("category","未分類"),0)+1
     detail=" · ".join(f'{k.replace("與政策動態","政策").replace("公開交流","交流").replace("與就業實況","就業")} {v}' for k,v in list(counts.items())[:3])
-    return (f'<a class="front-data-card" href="#pla-title"><span>最新偵獲共機</span><strong>{esc(aircraft if aircraft is not None else "未提供")} <small>架次</small></strong><small>逾越中線／相關空域 {esc(cross if cross is not None else "未提供")} · {esc(row.get("observation_date") or "")}</small></a>'
+    upd=(parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d")
+    obs=str(row.get("observation_date") or "尚未取得").replace("-","/")
+    stale=""
+    try:
+        days=(dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()-dt.date.fromisoformat(str(row.get("observation_date")))).days
+        if days>3:stale=f"（資料延遲：最新統計日距今 {days} 天，請以國防部原始公告為準）"
+    except (TypeError,ValueError):pass
+    party_total=sum(x.get("count",0) for x in party_counts(visits or []))
+    conclusion=(f'<p class="ai-summary">截至 {upd}，本站近 30 日共收錄 {len(news)} 則台灣安全與中國影響力相關公開報導；'
+      f'依據國防部／空軍公開資料，最新統計日 {obs} 共偵獲共機 {esc(aircraft if aircraft is not None else "未提供")} 架次、共艦 {esc(row.get("ships") if row.get("ships") is not None else "未提供")} 艘次{stale}；'
+      f'近 30 日去重後台灣政黨與政治人物公開對中接觸報導共 {party_total} 則。統計僅反映本站已收錄公開資訊，每則均附原始來源供查證。</p>')
+    return (conclusion+f'<a class="front-data-card" href="#pla-title"><span>最新偵獲共機</span><strong>{esc(aircraft if aircraft is not None else "未提供")} <small>架次</small></strong><small>逾越中線／相關空域 {esc(cross if cross is not None else "未提供")} · {esc(row.get("observation_date") or "")}</small></a>'
       f'<a class="front-data-card" href="#weekly-digest"><span>近 7 日收錄報導</span><strong>{len(weekly)} <small>則</small></strong><small>{esc(detail)}</small></a>'
       '<a class="front-data-card" href="#pretrip-checklist"><span>赴中行前查核</span><strong>12 <small>項清單</small></strong><small>點此開始勾選準備</small></a>')
 def front_category_markup(news):
@@ -1473,7 +1484,7 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     s=replace_marker(s,"FRONT_LEAD",front_lead_markup(news,pla))
     s=replace_marker(s,"FRONT_LATEST",front_latest_markup(news))
     s=replace_marker(s,"FRONT_CARDS",front_cards_markup(news,factchecks))
-    s=replace_marker(s,"FRONT_DATA",front_data_markup(news,military_daily))
+    s=replace_marker(s,"FRONT_DATA",front_data_markup(news,military_daily,visits,updated))
     s=replace_marker(s,"FRONT_CATEGORY",front_category_markup(news))
     s=replace_marker(s,"FRESHNESS","資料更新時間："+esc((parse_date(updated) or now()).astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")))
     schema={"@context":"https://schema.org","@graph":[
@@ -1485,8 +1496,33 @@ def render_site(news,pla,visits,cyber,factchecks,ranking,updated,military_daily=
     ld='<script id="generated-jsonld" type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(",",":"))+'</script>'
     if "<!-- GENERATED_JSONLD -->" in s:s=s.replace("<!-- GENERATED_JSONLD -->",ld)
     else:s=re.sub(r'<script id="generated-jsonld" type="application/ld\+json">.*?</script>',ld,s,count=1,flags=re.S)
+    if 'rel="alternate" type="application/rss+xml"' not in s:
+        s=s.replace('<link rel="canonical" href="'+BASE+'">',
+          '<link rel="canonical" href="'+BASE+'">\n  <link rel="alternate" type="application/rss+xml" title="紅色滲透資訊網最新焦點與每週摘要" href="'+BASE+'feed.xml">',1)
     p.write_text(s,encoding="utf-8")
+    write_feed(news,updated)
     render_topic_pages(news,pla,visits,ranking,updated,military_daily)
+def write_feed(news,updated):
+    """產生 feed.xml RSS：最新焦點報導，供搜尋引擎與訂閱者讀取。"""
+    items=[]
+    for row in news[:30]:
+        pub=parse_date(row.get("published_at")) or parse_date(updated) or now()
+        desc=(row.get("summary") or row.get("title") or "")[:300]
+        items.append("<item><title>"+esc(row.get("title"))+"</title><link>"+esc(row.get("url"))+"</link>"
+          "<guid isPermaLink=\"false\">"+esc(row.get("url"))+"</guid>"
+          "<description>"+esc(desc)+"</description><category>"+esc(row.get("category") or "公開報導")+"</category>"
+          "<pubDate>"+email.utils.format_datetime(pub)+"</pubDate></item>")
+    weekly_item=("<item><title>每週台海安全與紅色滲透週報</title><link>"+BASE+"weekly/</link>"
+      "<guid isPermaLink=\"false\">"+BASE+"weekly/</guid>"
+      "<description>依 ISO 週次彙整收錄則數與分類分佈、共機共艦合計、政黨公開接觸去重分佈的每週摘要存檔。</description>"
+      "<pubDate>"+email.utils.format_datetime(parse_date(updated) or now())+"</pubDate></item>")
+    feed=('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+      "<title>紅色滲透資訊網｜台灣安全與中國影響力觀測</title><link>"+BASE+"</link>"
+      "<description>危邦不入，亂邦不居；沒有統一，只有侵略。彙整共機共艦動態、政黨公開對中接觸、赴中風險與事實查核公開資訊。</description>"
+      "<language>zh-Hant</language><lastBuildDate>"+email.utils.format_datetime(parse_date(updated) or now())+"</lastBuildDate>"
+      +weekly_item+"".join(items)+"</channel></rss>\n")
+    (ROOT/"feed.xml").write_text(feed,encoding="utf-8")
+
 # ---------- SEO 主題靜態頁（pla-activity / politician-contacts / pretrip-risk / weekly） ----------
 OG_IMAGE = BASE + "assets/social-preview.svg?v=20261217-seo"
 TOPIC_NAV = [("首頁", ""), ("共機動態", "pla-activity/"), ("政黨接觸", "politician-contacts/"), ("赴中風險", "pretrip-risk/"), ("每週週報", "weekly/")]
@@ -1530,6 +1566,7 @@ def topic_shell(*, title, description, path, updated, body, graph, prefix="../")
   <link rel="apple-touch-icon" href="{prefix}assets/logo.svg?v=20261217-redesign">
   <link rel="manifest" href="{prefix}manifest.webmanifest">
   <link rel="canonical" href="{esc(canonical)}">
+  <link rel="alternate" type="application/rss+xml" title="紅色滲透資訊網最新焦點與每週摘要" href="{BASE}feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:site_name" content="紅色滲透資訊網">
@@ -1615,7 +1652,7 @@ def render_topic_pages(news, pla, visits, ranking, updated, military_daily):
     sums, prev_sums = _pla_sums(recent7), _pla_sums(prev7)
     parties = party_counts(visits)
     party_total = sum(p["count"] for p in parties)
-    party_dist = "、".join(f'{p["party"]} {p["count"]} 則' for p in parties if p["count"]) or "近 30 日尚無符合條件的公開接觸報導"
+    party_dist = "、".join(f'{p["party"]} {p["count"]} 則' for p in parties)
 
     # --- 共機動態專頁 ---
     delay = (f'<p class="data-delay" role="status">⚠ 資料延遲：最新統計距今 {stale_days} 天，官方公告尚未更新或擷取異常，請以原始來源為準。</p>'
@@ -1629,7 +1666,8 @@ def render_topic_pages(news, pla, visits, ranking, updated, military_daily):
         f'<td>{("<a href=\"" + esc(r.get("source_url")) + "\" target=\"_blank\" rel=\"noopener noreferrer\">原始公告 ↗</a>") if r.get("source_url") else "—"}</td></tr>'
         for r in military_daily[:30])
     pla_summary = (
-        f"最新統計日 {esc(latest.get('observation_date') or '尚未取得')}，偵獲共機 {_num(latest.get('aircraft'))} 架次、"
+        f"截至 {esc(str(latest.get('observation_date') or '尚未取得').replace('-','/'))}，依據國防部／空軍公開資料，"
+        f"最新統計期間共偵獲共機 {_num(latest.get('aircraft'))} 架次、"
         f"逾越中線／相關空域 {_num(latest.get('median_line_or_adiz'))} 架次、共艦 {_num(latest.get('ships'))} 艘次、公務船 {_num(latest.get('official_vessels'))} 艘次。"
         f"近 7 日（{len(recent7)} 個統計日）共機合計 {_num(sums['aircraft'])} 架次，{_delta_text(sums['aircraft'], prev_sums['aircraft'], '架次')}；"
         f"共艦合計 {_num(sums['ships'])} 艘次，{_delta_text(sums['ships'], prev_sums['ships'], '艘次')}。"
@@ -1684,7 +1722,7 @@ def render_topic_pages(news, pla, visits, ranking, updated, military_daily):
             for e in p["events"])
         event_sections += f'<section class="panel"><h2>{esc(p["party"])}（{p["count"]} 則）</h2><div class="event-list">{rows}</div></section>'
     party_summary = (
-        f"近 30 日去重後共收錄 {party_total} 則台灣政黨與政治人物公開對中接觸報導，分佈為：{party_dist}。"
+        f"截至 {(parse_date(updated) or now()).astimezone(_tz8()).strftime('%Y/%m/%d')}，近 30 日去重後共收錄 {party_total} 則台灣政黨與政治人物公開對中接觸報導，分佈為：{party_dist}。"
         "同一事件的多家報導以網址與標題相似度去重；同一報導涉及多個政黨時可能分別計數。"
         "統計只反映本站已收錄的公開報導，不代表接觸事件總量，也不對個別接觸作法律評價，每則均附原始來源供查證。")
     party_body = f"""
@@ -1758,7 +1796,7 @@ def render_topic_pages(news, pla, visits, ranking, updated, military_daily):
         weeks.setdefault(key, {"monday": monday, "news": []})["news"].append(row)
     week_keys = sorted(weeks, reverse=True)[:12]
     index_items = []
-    for key in week_keys:
+    for idx, key in enumerate(week_keys):
         monday = weeks[key]["monday"]
         sunday = monday + dt.timedelta(days=6)
         rows = weeks[key]["news"]
@@ -1771,8 +1809,16 @@ def render_topic_pages(news, pla, visits, ranking, updated, military_daily):
         week_visits = [v for v in visits if (parse_date(v.get("published_at")) and monday <= parse_date(v.get("published_at")).astimezone(_tz8()).date() <= sunday)]
         week_parties = party_counts(week_visits)
         week_party_text = "、".join(f'{p["party"]} {p["count"]} 則' for p in week_parties if p["count"]) or "本週無符合條件的公開接觸報導"
+        prev_text = "上週存檔資料不足，無法對照增減。"
+        if idx + 1 < len(week_keys):
+            prev_key = week_keys[idx + 1]; prev_rows = weeks[prev_key]["news"]
+            prev_monday = weeks[prev_key]["monday"]; prev_sunday = prev_monday + dt.timedelta(days=6)
+            prev_pla = [r for r in military_daily if r.get("observation_date") and prev_monday <= dt.date.fromisoformat(str(r["observation_date"])) <= prev_sunday]
+            prev_sums = _pla_sums(prev_pla)
+            prev_text = (f"與上週（{prev_key}，收錄 {len(prev_rows)} 則、共機合計 {_num(prev_sums['aircraft'])} 架次）相比，"
+                         f"本週收錄{_delta_text(len(rows), len(prev_rows), '則')}、共機合計{_delta_text(wsums['aircraft'], prev_sums['aircraft'], '架次')}。")
         summary = (
-            f"{monday.strftime('%Y/%m/%d')}–{sunday.strftime('%Y/%m/%d')} 本站收錄 {len(rows)} 則公開報導（{cat_text}）。"
+            f"{monday.strftime('%Y/%m/%d')}–{sunday.strftime('%Y/%m/%d')} 本站收錄 {len(rows)} 則公開報導（{cat_text}）。{prev_text}"
             f"台海動態方面，{len(week_pla)} 個統計日共機合計 {_num(wsums['aircraft'])} 架次、逾中線／相關空域 {_num(wsums['median_line_or_adiz'])} 架次、"
             f"共艦合計 {_num(wsums['ships'])} 艘次。政黨公開對中接觸去重後分佈：{week_party_text}。"
             "以下為本週收錄報導，統計僅反映本站已收錄公開資訊，每則附原始來源。")
