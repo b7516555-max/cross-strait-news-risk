@@ -70,10 +70,14 @@ class Phase5OfflineAcceptanceTests(unittest.TestCase):
         for page in (ROOT / "events").glob("*/index.html"):
             self.assertIn(base + page.parent.name + "/", locs)
         worker = (ROOT / "service-worker.js").read_text(encoding="utf-8")
-        self.assertIn('var CACHE="tw-resilience-v2.0-fix5"', worker)
-        self.assertIn('./app.js?v=20261217-fix5', worker)
+        self.assertIn('var CACHE="tw-resilience-v2.0-swreload"', worker)
+        self.assertIn('./app.js?v=20261217-swreload', worker)
         self.assertIn('fetch(new Request(e.request,{cache:"no-store"}))', worker)
-        self.assertIn('./style.css?v=20261217-fix5', worker)
+        self.assertIn('./style.css?v=20261217-swreload', worker)
+        index = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('addEventListener("controllerchange"', index)
+        self.assertIn('sessionStorage.getItem("sw-reloaded")', index)
+        self.assertIn('reg.update()', index)
 
 
 if __name__ == "__main__":
