@@ -866,7 +866,7 @@
     clone.setAttribute("aria-hidden", "true");
     Array.prototype.forEach.call(clone.querySelectorAll("a"), function (a) { a.tabIndex = -1; });
     move.appendChild(clone);
-    var seconds = Math.max(20, Math.round(seq.scrollWidth / (reduced ? 28 : 55)));
+    var seconds = Math.max(20, Math.round(seq.scrollWidth / (reduced ? 28 : 27)));
     move.style.setProperty("--ticker-duration", seconds + "s");
     if (!ticker.dataset.marqueePause) {
       ticker.dataset.marqueePause = "1";
