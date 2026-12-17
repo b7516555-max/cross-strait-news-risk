@@ -1525,7 +1525,7 @@ def topic_shell(*, title, description, path, updated, body, graph, prefix="../")
   <meta name="description" content="{esc(description)}">
   <meta name="author" content="紅色滲透資訊網">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#0B1219">
+  <meta name="theme-color" content="#0F1E2E">
   <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg?v=20261217-redesign">
   <link rel="apple-touch-icon" href="{prefix}assets/logo.svg?v=20261217-redesign">
   <link rel="manifest" href="{prefix}manifest.webmanifest">
@@ -1547,17 +1547,20 @@ def topic_shell(*, title, description, path, updated, body, graph, prefix="../")
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{prefix}style.css?v=20261217-seo">
+  <link rel="stylesheet" href="{prefix}style.css?v=20261217-paper">
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳至主要內容</a>
 <header class="top"><div class="utility-bar"><div class="wrap utility-in"><span class="masthead-date">台灣時間 {updated_tw} 更新</span><span>台灣安全與中國影響力觀測</span></div></div>
 <div class="wrap topin"><a class="brand" href="{prefix}"><img class="brand-mark" src="{prefix}assets/logo.svg?v=20261217-redesign" alt="" width="44" height="44"><span class="brand-copy"><strong>紅色滲透資訊網</strong><small>台灣安全與中國影響力觀測</small><span class="brand-slogan">沒有統一，只有侵略</span></span></a>
-<nav class="top-nav" aria-label="主要導覽">{nav}</nav></div>
+<nav class="top-nav" aria-label="主要導覽">{nav}<a class="support-nav-link" href="{prefix}support/">支持我們</a></nav><a class="support-btn" href="{prefix}support/">支持我們</a></div>
 <nav class="cat-nav wrap" aria-label="主題專頁導覽">{nav}</nav></header>
 <main id="main-content" class="wrap topic-page" tabindex="-1">
 {body}
+<div class="sponsor-slot" data-sponsor-slot="topic-bottom"></div>
+<aside class="support-strip" aria-label="支持平台運作"><h2>無中資、免費開放，靠讀者支持持續運作</h2><p>本站不接受中資與境外勢力資金，公開資訊免費開放查證。若你認同台灣安全資訊透明，歡迎支持平台持續運作，或與理念相近的台灣品牌直接合作。</p><div class="support-strip-actions"><a class="primary" href="{prefix}support/">支持平台運作</a><a class="secondary" href="{prefix}support/#ad-cooperation">廣告與合作洽詢</a></div></aside>
 </main>
+<script src="{prefix}config.js?v=20261217-paper" defer></script>
 <footer><div class="wrap footer"><div class="footer-slogan"><img src="{prefix}assets/logo.svg?v=20261217-redesign" alt="" width="44" height="44"><p>危邦不入，亂邦不居｜沒有統一，只有侵略</p></div>
 <p>免責聲明：資料由自動化程式彙整自公開新聞媒體與政府公開資訊，僅供資訊參考，不構成法律、旅遊或安全建議。發布時間、分類和統計可能存在誤差。</p>
 <nav class="footer-nav" aria-label="頁尾導覽">{nav}<a href="{prefix}transparency.html">資料透明</a><a href="{prefix}resilience.html">安全教育</a></nav>
@@ -1822,7 +1825,7 @@ def update_sitemap(updated):
     pages=["","transparency.html","economy.html","legal-warfare.html","cybersecurity.html","exchanges.html","international.html","knowledge.html","reports.html","resilience.html","preparedness.html","literacy.html","verify.html","travel-safety.html","topics.html"]
     pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/"events").glob("*/index.html")]
     pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/"reports").glob("*/*.html")]
-    for topic in ("pla-activity","politician-contacts","pretrip-risk","weekly"):
+    for topic in ("pla-activity","politician-contacts","pretrip-risk","weekly","support"):
         pages += [str(path.relative_to(ROOT)).replace("\\","/") for path in (ROOT/topic).glob("**/index.html")]
     urls=[]
     for page in sorted(set(pages)):
