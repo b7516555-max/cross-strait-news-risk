@@ -1020,3 +1020,21 @@ footer a{color:#6EE7B7}
   .front-meta,.pick-cat{font-size:12px}
 }
 @media(max-width:767px){.utility-bar .masthead-date{display:inline}}
+
+/* Slogan＋鎖定深色主視覺 */
+.brand-slogan{display:block;font-family:"Noto Serif TC",serif;font-size:13px;font-weight:700;letter-spacing:.18em;color:#F4F6F8;margin-top:2px}
+.mobile-quote{display:none}
+.pull-quote{margin:30px 0 6px;padding:30px 34px;background:#0F2537;border-left:4px solid #DC2626}
+.pull-quote p{margin:0;font-family:"Noto Serif TC",serif;font-weight:700;font-size:27px;letter-spacing:.12em;line-height:1.6;color:#F4F6F8}
+.pull-quote .pull-quote-strong{color:#fff;font-size:29px}
+.checklist-quote{margin:6px 0 0;font-family:"Noto Serif TC",serif;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.footer-slogan{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.footer-slogan img{border-radius:8px}
+.footer-slogan p{margin:0;font-family:"Noto Serif TC",serif;font-weight:700;font-size:18px;letter-spacing:.12em;color:#F4F6F8}
+@media(max-width:767px){
+  .brand-slogan{display:none}
+  .mobile-quote{display:block;padding:12px 0 2px;font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;letter-spacing:.08em;color:#F4F6F8;text-align:center}
+  .pull-quote{padding:22px 20px}
+  .pull-quote p{font-size:20px}.pull-quote .pull-quote-strong{font-size:21px}
+  .footer-slogan p{font-size:15px}
+}

@@ -672,16 +672,8 @@
     window.addEventListener("online", updateOfflineNotice);
     window.addEventListener("offline", updateOfflineNotice);
     updateOfflineNotice();
-    try {
-      var savedTheme = localStorage.getItem("news-theme");
-      if (savedTheme === "dark" || savedTheme === "light") root.setAttribute("data-theme", savedTheme);
-    } catch (error) { /* 使用系統預設外觀 */ }
-    var theme = document.getElementById("theme");
-    if (theme) theme.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("news-theme", next); } catch (error) { /* 外觀仍可在本次瀏覽切換 */ }
-    });
+    try { localStorage.removeItem("news-theme"); } catch (error) { /* 忽略 */ }
+    root.removeAttribute("data-theme");
     initChecklist();
     initMobile();
     var filters = document.getElementById("filters");

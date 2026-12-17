@@ -1,17 +1,8 @@
 (function () {
   "use strict";
 
-  var themeButton = document.getElementById("theme");
-  var savedTheme = "";
-  try { savedTheme = localStorage.getItem("theme") || ""; } catch (ignore) {}
-  if (savedTheme === "dark" || savedTheme === "light") {
-    document.documentElement.setAttribute("data-theme", savedTheme);
-  }
-  themeButton.addEventListener("click", function () {
-    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (ignore) {}
-  });
+  try { localStorage.removeItem("theme"); } catch (ignore) {}
+  document.documentElement.removeAttribute("data-theme");
 
   function load(path) {
     return fetch(path + "?_t=" + Date.now(), { cache: "no-store" }).then(function (response) {
