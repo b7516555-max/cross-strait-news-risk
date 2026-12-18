@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-18T20:40:39Z",
+  "updated_at": "2026-12-18T23:54:22Z",
   "data": [
     {
       "title": "地中海三國聯合軍演 實兵演練反走私網絡｜中央社影音新聞",
@@ -18,7 +18,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:39Z"
+      "last_enriched_at": "2026-12-18T23:54:22Z"
     },
     {
       "title": "狂燒錢！俄侵烏軍費超支54％ 加劇財政赤字",
@@ -37,6 +37,24 @@
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-18T16:24:19Z"
+    },
+    {
+      "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOX3hvQnJ5djNuT21zX3lrOFV2ZnAyVEc3V3FlOFBCTDFvOUk4M3l3VWlVV2xXRG9lZXFnT1ZyamxQOVJCbDFJT1dOVDhvWU9jYkhjUGx1LXZacERBZ09XaU85TFNTYzIwZHRQSmxna1FaOVRfVHFwQUk3UTVuVG1SWXBiNVdSa2J6ZjQ1NWRXX0pGYU0tLUhxYmhOMkpfTjVGS2JLUjhDUjRpZmNib3ZxdHhFYU1NZzdxNE16b1N3aWVyRFJELWdvY011bFNhbXhZM1pwRFNSUDZfa24xR29pZTh1RzdfWGh1am1EdkktdE41MmU1d1FlRVQyWTRHeUNpRVNHSVNDeVNjWW82MFVmVlBrSHltQ28xNXJqMHFZbG5ONTE3VXRNNktWM0cxM1BPelZudGx2cUN2YWpqTG5LVlRjNU5qOUlMVnVjVUJEanJHSkZleVdyVjZqeWxxQ1g5NnNGTnpzZnpuMXBJMzNkQkhGTk85SlBJVld4YWw5bGhCYnZ6YzNTWktsRVVnYl9EUmRBWmwwdTFaTk1aX2xhT1BoS2F4Y2xfRjNj",
+      "published_at": "2026-12-18T12:30:24Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/9de24079f159ebffe2aa3dfd4771d993aad98550b0669d798a2fbb2b71ff014f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fca%2Fvigormedia_tw_168%2Fb4babf7498142608cf78858561199b55.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-18T23:54:22Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "宜陽軍艦火警上士殉職 賴總統要求查明原因檢討工安",
@@ -106,7 +124,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -177,7 +195,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -571,8 +589,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T20:40:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 - 自由時報",
@@ -624,7 +641,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T23:56:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - Yahoo新聞",
@@ -1002,7 +1019,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -1297,7 +1314,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -1348,8 +1365,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T16:24:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台積電員工免教召？國防部：國防工業人員有緩召機制",
@@ -1490,7 +1506,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "教召116年起改為1年1次 選員方式、交通補助一次看",
@@ -1644,7 +1660,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:40Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2174,8 +2190,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-14T01:53:03Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-15T12:58:07Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "習近平才抵美國！外媒爆川普政府為1事警告北京 恐升高赴中國旅遊警示 - UDN",
@@ -2381,7 +2396,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:41Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -2958,7 +2973,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T20:40:41Z"
+      "last_enriched_at": "2026-12-18T23:54:23Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3263,31 +3278,6 @@
       ]
     },
     {
-      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
-      "published_at": "2026-12-10T11:37:00Z",
-      "source": "風傳媒",
-      "source_url": "https://www.storm.mg",
-      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 風傳媒",
-      "thumbnail_url": "https://images.storm.mg/cloud/fe653382c819fba0b73d2b69308bd761a8e3dd4d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2270460%2F11D4uqHllxLanUfxRPp6FBsDTa5xrDaIDM9kW4ap.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "party_tags": [
-        "民主進步黨"
-      ],
-      "party_tag": "#民主進步黨",
-      "itinerary_tag": "#論壇交流",
-      "contact_types": [
-        "一般公開交流"
-      ]
-    },
-    {
       "title": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVFVc0N1d2V2ZVAwYVhnclljYWJkTGs2dGt0UjFqRXhWaHpPRWNJMTFjUTJMZ29RWllIa0diSDlFbVZpcEJCa1otWUFRQVotWVM1TnV3LTFrcWxDSzRBZ2hBMWRmd1JsS1HSAW9BVV95cUxQTlNJNXVFR2xJbUFlMy02TFJVRXZ6X3RCVURBYmJBaVY5Wm1MdnJxSkVkMVAwaEdSWjRkVEZ5RFNadko0WWlMQkRIdWFWekRodE1VbjlMZFVUXzVjZk1xZDhkdkd3Z0pUNEZJdFUwb0E",
       "published_at": "2026-12-10T11:32:06Z",
@@ -3475,6 +3465,31 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
+      "published_at": "2026-12-10T08:00:00Z",
+      "source": "風傳媒",
+      "source_url": "https://www.storm.mg",
+      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 風傳媒",
+      "thumbnail_url": "https://images.storm.mg/cloud/fe653382c819fba0b73d2b69308bd761a8e3dd4d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2270460%2F11D4uqHllxLanUfxRPp6FBsDTa5xrDaIDM9kW4ap.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-11T00:36:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "party_tags": [
+        "民主進步黨"
+      ],
+      "party_tag": "#民主進步黨",
+      "itinerary_tag": "#論壇交流",
+      "contact_types": [
+        "一般公開交流"
+      ]
+    },
+    {
       "title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態",
       "url": "https://news.ltn.com.tw/news/def/breakingnews/5668970",
       "published_at": "2026-12-10T07:07:01Z",
@@ -3501,23 +3516,6 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "last_enriched_at": "2026-12-11T00:36:40Z"
-    },
-    {
-      "title": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQS3hBZVNJM21MOE9kN0t5YUVxMnYyVlJxOTZRdXZEdFk4OUhUT3lKTWtZeFNiUzRubmR0T3NSZ3BJYTR2cHBlWnFQU1ljb3g2cmJvRVdhYjlHVC11TWl2WWtheWxRV0psd0xQakFjTTZ2RUVzbjJiaE1LQXg0RTZqUlpOS004T2k3Z3VRVW1adjM4WlY2NjZ3aDAwUEgtQ1NWZFhNRHZ4VjdQa1VyWHZUX010azJVN2M1MlVHRHRtWGcwM2h3LV82bWJWZUg5R1JDQzIweXRTOEFsMlZIby0wMTl2dElCZDNKTXdObDhVcy1MaHFvckdVWWFUY055Y0FOZTNuUVkwaS05R0RsNDVqNUJOVk5xWTB4R3BzMmJDSzJFMkZ3ZndrdkYtSjNuNWtSNjI0LXNhS29WQjRlaGRGYnpjdHItSzUtX01XRG1KVEo3WXdFZmJiVGtOcW9VYWhUU2N3T0RhM2xFWkwzUjBnTkhNTWVQNm9fSENRcjZzSXVCOFhwY1BZSXJSbG1Yck5IOHVyRXBHemVCeHh1",
-      "published_at": "2026-12-10T06:30:16Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/5f5a2c4e59089207f8abbc002c9230c082d22e5b9210e8d6b93acff90d7bae7f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2Fb493fcf7d1ec0ffa3e6e04d712c66c38.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-10T07:34:18Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
