@@ -1,0 +1,32 @@
+{
+  "period": {
+    "start": "2026-12-12",
+    "end": "2026-12-18"
+  },
+  "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
+  "event_count": 15,
+  "category_counts": {
+    "經濟措施": 6,
+    "事實查核": 3,
+    "兩岸交流": 2,
+    "軍事動態": 3,
+    "國安案件": 1
+  },
+  "event_ids": [
+    "evt_fb8d4d8f8a5bbbe1",
+    "evt_45ce2942b670ca84",
+    "evt_c546ff3c91aa4185",
+    "evt_0e74f5a562440eac",
+    "evt_eaa1f638b77c3ad8",
+    "evt_1dcef6145e09e111",
+    "evt_0cd4ea202148bc1e",
+    "evt_3d22f01fa50c2927",
+    "evt_59e73abb416fcb20",
+    "evt_5dca13bc5a26fc40",
+    "evt_b97a53e55754a9ce",
+    "evt_1dcbe8b571ffd3d6",
+    "evt_8d426c332714bde5",
+    "evt_2f9065d0e0a766d6",
+    "evt_f2f706a872b59bcf"
+  ]
+}

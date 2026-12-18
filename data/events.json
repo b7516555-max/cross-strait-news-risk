@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17T23:56:58Z",
+  "updated_at": "2026-12-18T03:58:07Z",
   "data": [
     {
       "id": "evt_fb8d4d8f8a5bbbe1",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -51,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -77,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -103,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -129,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -155,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -181,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -207,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -233,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -269,7 +269,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -321,390 +321,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T01:53:03Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
-      "id": "evt_2f9065d0e0a766d6",
-      "case_id": null,
-      "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-12T07:21:11Z",
-      "summary": "俄羅斯軍隊在入冬之際明顯加大了對烏克蘭的空中打擊力道，不僅大規模發射遠程巡弋飛彈，更派出大量高速噴射無人機進行飽和攻擊。根據烏克蘭國防部在12月10日發布的最新戰報，烏克...…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/def/breakingnews/5670907",
-          "published_at": "2026-12-12T07:21:11Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-12T07:52:46Z",
-      "last_updated_at": "2026-12-14T01:53:12Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_f2f706a872b59bcf",
-      "case_id": null,
-      "title": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 - 東森新聞",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-12T01:55:00Z",
-      "summary": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 東森新聞",
-      "sources": [
-        {
-          "name": "東森新聞",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1teHZyb3JiaHA4dVh2ZGhUT0JCaHI0S2ZvY2hsRVQtbjRmSEZoa1dJUndJY0RmR3N4bUs2b3dCT3hWaDE4bGczRkNNUllwZ0lNcVBXRUNQWQ",
-          "published_at": "2026-12-12T01:55:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-12T07:52:46Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_7452b8699135c8c8",
-      "case_id": null,
-      "title": "中共中央經濟會議關注內需 學者：共同富裕有助消費",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-11T11:13:46Z",
-      "summary": "（中央社記者張淑伶北京11日）部署明年經濟工作的中共中央經濟工作會議昨天閉幕，中國學者指出，從通報來看，中國經濟穩健成長，同時面臨多方面困難，擴大內需等政策會持續，「共同富裕」目…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612110244.aspx",
-          "published_at": "2026-12-11T11:13:46Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T15:44:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_161f46a9bc417369",
-      "case_id": null,
-      "title": "海基會人員赴陸屢遭拒 羅文嘉籲對等交流",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-11T09:21:11Z",
-      "summary": "（中央社記者廖文綺台北11日電）海基會秘書長羅文嘉今天表示，近2、3年海基會人員赴中國大陸僅3、4次。台商協會多次邀海基會人員參加活動對岸都未同意，海基會曾申請派副秘書長、主任秘…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612110201.aspx",
-          "published_at": "2026-12-11T09:21:11Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T15:44:58Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_98d1e45494923d4b",
-      "case_id": null,
-      "title": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 - LINE TODAY",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-11T08:51:57Z",
-      "summary": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54Z09VSWF5bmp1WTlGUy1aR1dhSkdvOUZrRU01eWFCY2pYN0J2MGwzRVdhNTh6UlMzN2FGV0Y0WXdBRkRKSXItX28wNWNjWnR2dVp5Sjln",
-          "published_at": "2026-12-11T08:51:57Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-13T10:10:19Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_9790b674196ee091",
-      "case_id": null,
-      "title": "社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-11T07:49:02Z",
-      "summary": "社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUxURUZYVVNsS1Rab19hckVoSnFfZ2Z4RnRSZ3VadC03VTlIM055eU1LMTJXQ0FuZ05ISzlsOWRpUk5YWERFSUYwdWFNVVppOHFqSWhkOHhWRE15eFozMTZEcktwZnItcVBudFVteUI0OXpwMVNHX1Z3WnE2RThqX2ZyWmJzc0ptS0RxcEFKNDhmN1prTDdkMDZ6bm9CU2lrczdoVmV3WFA0RUNjV0pR",
-          "published_at": "2026-12-11T07:48:28Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_7cfbcb5b3cae31a7",
-      "case_id": null,
-      "title": "中國大陸出口退稅新制上路 資誠籲台商重新檢視內外銷交易模式 - 資誠聯合會計師事務所PwC Taiwan",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-11T04:27:23Z",
-      "summary": "中國大陸出口退稅新制上路 資誠籲台商重新檢視內外銷交易模式 資誠聯合會計師事務所PwC Taiwan",
-      "sources": [
-        {
-          "name": "資誠聯合會計師事務所PwC Taiwan",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrUFk4YXVXaWlFWWs4MXE4em56Sk5teTNLam1kU0Nja1NST0RJSGVpeVJOdk8yUExLQUJueXluMm9oZE9pOThEX3BKVU9hV2VFUkFWWHl5Z1lxQ0dkVWR6TmY5WUJta2FrcWdHZ1pvRQ",
-          "published_at": "2026-12-11T04:27:23Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-12T07:52:46Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_255573386c9f2812",
-      "case_id": null,
-      "title": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 - 中時新聞網",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-10T20:10:00Z",
-      "summary": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZODlFSlhPRXhqSkFWbWlDbk5ZajRDVWY4c3FYbzZMWG1OUTdwcXRLZk5VU0w2aGZMczRTQl95UWowcC0yc1lkendWUmxSN0JQemZLamVsZGRPOG9tY3lHbHFoX3Itd0JxRDc4",
-          "published_at": "2026-12-10T20:10:00Z"
-        },
-        {
-          "name": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92VVk3dWwzaFl4OXcxQklpY0tDZm1fX3I4czZnSkV4dEpYek1DVE50YlAySmFTckVhWFF3M01nR255QjdubUJpanRDRkxHZGJyT09UbTFHd092R0Yxamo4",
-          "published_at": "2026-12-10T19:00:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T00:36:39Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_3509b3697a5a5bc1",
-      "case_id": null,
-      "title": "中央經濟工作會議重提「共同富裕」 分析：反映中國經濟困境",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-10T13:18:49Z",
-      "summary": "（中央社記者呂佳蓉台北10日電）中共中央經濟工作會議9至10日在北京舉行，會議照慣例部署明年經濟工作，並且重新提及「共同富裕」。分析指出，明年是中共21大，因此不意外通報內容強調…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612100346.aspx",
-          "published_at": "2026-12-10T13:18:49Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T00:36:39Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_bf5d8b1f09f3e88f",
-      "case_id": null,
-      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 - CMoney",
-      "category": "兩岸交流",
-      "subcategory": "#論壇交流",
-      "event_date": null,
-      "published_at": "2026-12-10T11:55:33Z",
-      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 CMoney",
-      "sources": [
-        {
-          "name": "風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
-          "published_at": "2026-12-10T11:37:00Z"
-        },
-        {
-          "name": "CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WV9tZzQ5c1ppQ3RNYVM3c0haTHJULV93VWN4cUFnVnVVSE5fRS1abW5xVzllMnY0ejl2T2xZb2Yxbm9IdjczWGlXLUlEQktUOTREREZOQmQ",
-          "published_at": "2026-12-10T11:55:33Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T00:36:39Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_09027f25c7b9d44b",
-      "case_id": null,
-      "title": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 - 自由時報",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-10T11:32:06Z",
-      "summary": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVFVc0N1d2V2ZVAwYVhnclljYWJkTGs2dGt0UjFqRXhWaHpPRWNJMTFjUTJMZ29RWllIa0diSDlFbVZpcEJCa1otWUFRQVotWVM1TnV3LTFrcWxDSzRBZ2hBMWRmd1JsS1HSAW9BVV95cUxQTlNJNXVFR2xJbUFlMy02TFJVRXZ6X3RCVURBYmJBaVY5Wm1MdnJxSkVkMVAwaEdSWjRkVEZ5RFNadko0WWlMQkRIdWFWekRodE1VbjlMZFVUXzVjZk1xZDhkdkd3Z0pUNEZJdFUwb0E",
-          "published_at": "2026-12-10T11:32:06Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T00:36:39Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b577d3b674cd9416",
-      "case_id": null,
-      "title": "陳玉珍會宋濤曝監督缺口！立委赴中該誰管，掀國安透明與權力分立兩難 - TNL The News Lens 關鍵評論網",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-10T08:49:00Z",
-      "summary": "陳玉珍會宋濤曝監督缺口！立委赴中該誰管，掀國安透明與權力分立兩難 TNL The News Lens 關鍵評論網",
-      "sources": [
-        {
-          "name": "TNL The News Lens 關鍵評論網",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3MkZRSEQxWUIxdWczRm1fT3I5SzB1VmlGSmF3N1RpS0l2dFlLaFpSeS1DdUVXVi1tTllxSUpBNU9BdG8xYm9PM1paVVJCOE02MUw1RA",
-          "published_at": "2026-12-10T08:49:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-11T00:36:39Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_2ab117b96cc9ddd7",
-      "case_id": null,
-      "title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-10T07:07:01Z",
-      "summary": "空軍首批MQ-9B「海上衛士」無人機在花蓮基地正式亮相，最吸睛的莫過於機鼻與機腹下方掛載的兩大偵蒐裝備！這套「一遠一近、一雷達一光學」的超強組合，不僅能在極遠距離完成廣域...…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/def/breakingnews/5668970",
-          "published_at": "2026-12-10T07:07:01Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-10T07:34:18Z",
-      "last_updated_at": "2026-12-14T01:53:12Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_1939b4f2b9d27720",
-      "case_id": null,
-      "title": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 - Yahoo新聞",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-10T06:30:16Z",
-      "summary": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQS3hBZVNJM21MOE9kN0t5YUVxMnYyVlJxOTZRdXZEdFk4OUhUT3lKTWtZeFNiUzRubmR0T3NSZ3BJYTR2cHBlWnFQU1ljb3g2cmJvRVdhYjlHVC11TWl2WWtheWxRV0psd0xQakFjTTZ2RUVzbjJiaE1LQXg0RTZqUlpOS004T2k3Z3VRVW1adjM4WlY2NjZ3aDAwUEgtQ1NWZFhNRHZ4VjdQa1VyWHZUX010azJVN2M1MlVHRHRtWGcwM2h3LV82bWJWZUg5R1JDQzIweXRTOEFsMlZIby0wMTl2dElCZDNKTXdObDhVcy1MaHFvckdVWWFUY055Y0FOZTNuUVkwaS05R0RsNDVqNUJOVk5xWTB4R3BzMmJDSzJFMkZ3ZndrdkYtSjNuNWtSNjI0LXNhS29WQjRlaGRGYnpjdHItSzUtX01XRG1KVEo3WXdFZmJiVGtOcW9VYWhUU2N3T0RhM2xFWkwzUjBnTkhNTWVQNm9fSENRcjZzSXVCOFhwY1BZSXJSbG1Yck5IOHVyRXBHemVCeHh1",
-          "published_at": "2026-12-10T06:30:16Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-10T07:34:18Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_00c51279eca41f78",
+      "id": "evt_8d426c332714bde5",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-10T01:10:13Z",
+      "published_at": "2026-12-13T01:16:43Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -831,6 +457,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vZGlIelNsRENiZE14WENRWlJ5Mm5QbEZMd1JiUEJrVVp4Qk00ek93YmpsZi1hcWxpZ3czZWxtQmowQ25QQzhXM2tGXzJ6MjVwM1E",
           "published_at": "2026-12-15T01:21:22Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pYmlhcTNaQkNzbWhRcy0zdVczSzJGY3dVU2ZYVm1IdXR4eDRvckRBelVRWnZ1UUJuQXFMWGhDaGU1bGhqWndkQWZrOGVJTFdxTUE",
+          "published_at": "2026-12-18T01:36:54Z"
         }
       ],
       "evidence_level": "C",
@@ -839,9 +470,383 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_2f9065d0e0a766d6",
+      "case_id": null,
+      "title": "俄軍入冬狂射巡弋飛彈與噴射無人機 烏軍11月攔截逾7500目標",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-12T07:21:11Z",
+      "summary": "俄羅斯軍隊在入冬之際明顯加大了對烏克蘭的空中打擊力道，不僅大規模發射遠程巡弋飛彈，更派出大量高速噴射無人機進行飽和攻擊。根據烏克蘭國防部在12月10日發布的最新戰報，烏克...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5670907",
+          "published_at": "2026-12-12T07:21:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-12T07:52:46Z",
+      "last_updated_at": "2026-12-14T01:53:12Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f2f706a872b59bcf",
+      "case_id": null,
+      "title": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 - 東森新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-12T01:55:00Z",
+      "summary": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 東森新聞",
+      "sources": [
+        {
+          "name": "東森新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1teHZyb3JiaHA4dVh2ZGhUT0JCaHI0S2ZvY2hsRVQtbjRmSEZoa1dJUndJY0RmR3N4bUs2b3dCT3hWaDE4bGczRkNNUllwZ0lNcVBXRUNQWQ",
+          "published_at": "2026-12-12T01:55:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-12T07:52:46Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7452b8699135c8c8",
+      "case_id": null,
+      "title": "中共中央經濟會議關注內需 學者：共同富裕有助消費",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T11:13:46Z",
+      "summary": "（中央社記者張淑伶北京11日）部署明年經濟工作的中共中央經濟工作會議昨天閉幕，中國學者指出，從通報來看，中國經濟穩健成長，同時面臨多方面困難，擴大內需等政策會持續，「共同富裕」目…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612110244.aspx",
+          "published_at": "2026-12-11T11:13:46Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T15:44:58Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_161f46a9bc417369",
+      "case_id": null,
+      "title": "海基會人員赴陸屢遭拒 羅文嘉籲對等交流",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T09:21:11Z",
+      "summary": "（中央社記者廖文綺台北11日電）海基會秘書長羅文嘉今天表示，近2、3年海基會人員赴中國大陸僅3、4次。台商協會多次邀海基會人員參加活動對岸都未同意，海基會曾申請派副秘書長、主任秘…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612110201.aspx",
+          "published_at": "2026-12-11T09:21:11Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T15:44:58Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_98d1e45494923d4b",
+      "case_id": null,
+      "title": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 - LINE TODAY",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T08:51:57Z",
+      "summary": "沈伯洋斗內破200萬遭轟！律師揭藍白底細：擋赴中報備1447次 | 民視新聞網 LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54Z09VSWF5bmp1WTlGUy1aR1dhSkdvOUZrRU01eWFCY2pYN0J2MGwzRVdhNTh6UlMzN2FGV0Y0WXdBRkRKSXItX28wNWNjWnR2dVp5Sjln",
+          "published_at": "2026-12-11T08:51:57Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-13T10:10:19Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9790b674196ee091",
+      "case_id": null,
+      "title": "社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T07:49:02Z",
+      "summary": "社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUxURUZYVVNsS1Rab19hckVoSnFfZ2Z4RnRSZ3VadC03VTlIM055eU1LMTJXQ0FuZ05ISzlsOWRpUk5YWERFSUYwdWFNVVppOHFqSWhkOHhWRE15eFozMTZEcktwZnItcVBudFVteUI0OXpwMVNHX1Z3WnE2RThqX2ZyWmJzc0ptS0RxcEFKNDhmN1prTDdkMDZ6bm9CU2lrczdoVmV3WFA0RUNjV0pR",
+          "published_at": "2026-12-11T07:48:28Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-15T12:58:06Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7cfbcb5b3cae31a7",
+      "case_id": null,
+      "title": "中國大陸出口退稅新制上路 資誠籲台商重新檢視內外銷交易模式 - 資誠聯合會計師事務所PwC Taiwan",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-11T04:27:23Z",
+      "summary": "中國大陸出口退稅新制上路 資誠籲台商重新檢視內外銷交易模式 資誠聯合會計師事務所PwC Taiwan",
+      "sources": [
+        {
+          "name": "資誠聯合會計師事務所PwC Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrUFk4YXVXaWlFWWs4MXE4em56Sk5teTNLam1kU0Nja1NST0RJSGVpeVJOdk8yUExLQUJueXluMm9oZE9pOThEX3BKVU9hV2VFUkFWWHl5Z1lxQ0dkVWR6TmY5WUJta2FrcWdHZ1pvRQ",
+          "published_at": "2026-12-11T04:27:23Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-12T07:52:46Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_255573386c9f2812",
+      "case_id": null,
+      "title": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T20:10:00Z",
+      "summary": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZODlFSlhPRXhqSkFWbWlDbk5ZajRDVWY4c3FYbzZMWG1OUTdwcXRLZk5VU0w2aGZMczRTQl95UWowcC0yc1lkendWUmxSN0JQemZLamVsZGRPOG9tY3lHbHFoX3Itd0JxRDc4",
+          "published_at": "2026-12-10T20:10:00Z"
+        },
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92VVk3dWwzaFl4OXcxQklpY0tDZm1fX3I4czZnSkV4dEpYek1DVE50YlAySmFTckVhWFF3M01nR255QjdubUJpanRDRkxHZGJyT09UbTFHd092R0Yxamo4",
+          "published_at": "2026-12-10T19:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_3509b3697a5a5bc1",
+      "case_id": null,
+      "title": "中央經濟工作會議重提「共同富裕」 分析：反映中國經濟困境",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T13:18:49Z",
+      "summary": "（中央社記者呂佳蓉台北10日電）中共中央經濟工作會議9至10日在北京舉行，會議照慣例部署明年經濟工作，並且重新提及「共同富裕」。分析指出，明年是中共21大，因此不意外通報內容強調…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612100346.aspx",
+          "published_at": "2026-12-10T13:18:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_bf5d8b1f09f3e88f",
+      "case_id": null,
+      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 - CMoney",
+      "category": "兩岸交流",
+      "subcategory": "#論壇交流",
+      "event_date": null,
+      "published_at": "2026-12-10T11:55:33Z",
+      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 CMoney",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTHc5ZEFxUlVZQ3Z2OVNXeGtQeFpWOTFKNXNfTnFKbGpuUG5qTERDdDBhRDR5MGJ2R1hwWWZJY2JZUHFKdVNOQW5Lck40dw",
+          "published_at": "2026-12-10T11:37:00Z"
+        },
+        {
+          "name": "CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WV9tZzQ5c1ppQ3RNYVM3c0haTHJULV93VWN4cUFnVnVVSE5fRS1abW5xVzllMnY0ejl2T2xZb2Yxbm9IdjczWGlXLUlEQktUOTREREZOQmQ",
+          "published_at": "2026-12-10T11:55:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_09027f25c7b9d44b",
+      "case_id": null,
+      "title": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 - 自由時報",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T11:32:06Z",
+      "summary": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVFVc0N1d2V2ZVAwYVhnclljYWJkTGs2dGt0UjFqRXhWaHpPRWNJMTFjUTJMZ29RWllIa0diSDlFbVZpcEJCa1otWUFRQVotWVM1TnV3LTFrcWxDSzRBZ2hBMWRmd1JsS1HSAW9BVV95cUxQTlNJNXVFR2xJbUFlMy02TFJVRXZ6X3RCVURBYmJBaVY5Wm1MdnJxSkVkMVAwaEdSWjRkVEZ5RFNadko0WWlMQkRIdWFWekRodE1VbjlMZFVUXzVjZk1xZDhkdkd3Z0pUNEZJdFUwb0E",
+          "published_at": "2026-12-10T11:32:06Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b577d3b674cd9416",
+      "case_id": null,
+      "title": "陳玉珍會宋濤曝監督缺口！立委赴中該誰管，掀國安透明與權力分立兩難 - TNL The News Lens 關鍵評論網",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T08:49:00Z",
+      "summary": "陳玉珍會宋濤曝監督缺口！立委赴中該誰管，掀國安透明與權力分立兩難 TNL The News Lens 關鍵評論網",
+      "sources": [
+        {
+          "name": "TNL The News Lens 關鍵評論網",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3MkZRSEQxWUIxdWczRm1fT3I5SzB1VmlGSmF3N1RpS0l2dFlLaFpSeS1DdUVXVi1tTllxSUpBNU9BdG8xYm9PM1paVVJCOE02MUw1RA",
+          "published_at": "2026-12-10T08:49:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-11T00:36:39Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2ab117b96cc9ddd7",
+      "case_id": null,
+      "title": "揭密空軍MQ-9B兩大偵蒐神器 360公里廣域掃描盯緊共艦動態",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T07:07:01Z",
+      "summary": "空軍首批MQ-9B「海上衛士」無人機在花蓮基地正式亮相，最吸睛的莫過於機鼻與機腹下方掛載的兩大偵蒐裝備！這套「一遠一近、一雷達一光學」的超強組合，不僅能在極遠距離完成廣域...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5668970",
+          "published_at": "2026-12-10T07:07:01Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-10T07:34:18Z",
+      "last_updated_at": "2026-12-14T01:53:12Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1939b4f2b9d27720",
+      "case_id": null,
+      "title": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-10T06:30:16Z",
+      "summary": "鄭麗文赴中見習近平還申請302萬台灣補助！范雲轟荒謬籲自行撤案 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQS3hBZVNJM21MOE9kN0t5YUVxMnYyVlJxOTZRdXZEdFk4OUhUT3lKTWtZeFNiUzRubmR0T3NSZ3BJYTR2cHBlWnFQU1ljb3g2cmJvRVdhYjlHVC11TWl2WWtheWxRV0psd0xQakFjTTZ2RUVzbjJiaE1LQXg0RTZqUlpOS004T2k3Z3VRVW1adjM4WlY2NjZ3aDAwUEgtQ1NWZFhNRHZ4VjdQa1VyWHZUX010azJVN2M1MlVHRHRtWGcwM2h3LV82bWJWZUg5R1JDQzIweXRTOEFsMlZIby0wMTl2dElCZDNKTXdObDhVcy1MaHFvckdVWWFUY055Y0FOZTNuUVkwaS05R0RsNDVqNUJOVk5xWTB4R3BzMmJDSzJFMkZ3ZndrdkYtSjNuNWtSNjI0LXNhS29WQjRlaGRGYnpjdHItSzUtX01XRG1KVEo3WXdFZmJiVGtOcW9VYWhUU2N3T0RhM2xFWkwzUjBnTkhNTWVQNm9fSENRcjZzSXVCOFhwY1BZSXJSbG1Yck5IOHVyRXBHemVCeHh1",
+          "published_at": "2026-12-10T06:30:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-10T07:34:18Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
+      "corrections": []
     },
     {
       "id": "evt_5aff24bae66e6b1c",
@@ -866,7 +871,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-10T07:34:18Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -5045,7 +5050,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -5085,7 +5090,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     },
     {
@@ -5117,7 +5122,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-17T23:57:32Z",
+      "last_updated_at": "2026-12-18T03:58:40Z",
       "corrections": []
     }
   ]
