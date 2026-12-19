@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T14:56:55Z",
+  "updated_at": "2026-12-19T18:59:32Z",
   "data": [
     {
       "title": "空軍學官：擾台共機「量減質變」 東部空域活動增",
@@ -17,8 +17,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T14:56:55Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:55Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "對古巴動武？ 美數週內派陸戰隊赴關達那摩灣軍演",
@@ -35,8 +34,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T14:56:55Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "睽違11年中國再爆MERS！新疆3確診1死 疾管署提升旅遊警示 - Yahoo新聞",
@@ -53,8 +51,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "空軍學官：擾台共機「量減質變」 東部空域活動增",
@@ -71,8 +68,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T14:56:55Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國再現MERS病例 3人確診1死 台灣升級旅遊警示 - 新唐人電視台",
@@ -106,8 +102,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國爆致命病毒！新疆3人確診MERS釀1死 疾管署急升旅遊警示 - 鏡新聞",
@@ -230,6 +225,24 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "台商背包來創業 崑山為台企建上市培育庫 - 中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LaWRaUHdFOEhHR0otcUFRYkJTOXFQVkpqeU1qSDBaQ2ZlOTByMDh5THdsVDJxckxhb1ZDbUxZZnhmY3dNNDY4RDhkVnhKd3pqQnpvRWhMb1FRM3RhcmtYVU5R",
+      "published_at": "2026-12-18T15:39:55Z",
+      "source": "中國評論新聞",
+      "source_url": "https://www.crntt.com",
+      "summary": "台商背包來創業 崑山為台企建上市培育庫 中國評論新聞",
+      "thumbnail_url": "https://res.crntt.com/pic/202612/8d31385334084e8085ba688362df9eca_wm1.jpg?size=large",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-19T18:59:32Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T18:59:33Z"
+    },
+    {
       "title": "地中海三國聯合軍演 實兵演練反走私網絡｜中央社影音新聞",
       "url": "https://www.youtube.com/shorts/AuvSSkAFAak",
       "published_at": "2026-12-18T14:41:57Z",
@@ -350,7 +363,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "last_enriched_at": "2026-12-19T18:59:33Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -402,8 +415,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T14:56:55Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "「罰再多我都願意」唱一場夠罰5到13次！嘴談理想、心算生意，矢板明夫拆穿統戰算盤 - 放言Fount Media",
@@ -441,6 +453,24 @@
       "last_enriched_at": "2026-12-18T03:58:09Z"
     },
     {
+      "title": "吳克群稱不怕挨罰、蔡康永卻遭封殺！矢板明夫曝中共統戰藝人兩手策略 | 民視新聞網 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13TVgwZGJVMDJKcmwzeWFJaXlXOE8zUy10ZFJGN3ktZmtockgtbmpjbkU2R3FlQXB6bUZlSV9NZl9wQ3hrZWpFUzdZamViY0FSc2t2M1ln",
+      "published_at": "2026-12-18T02:21:04Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "吳克群稱不怕挨罰、蔡康永卻遭封殺！矢板明夫曝中共統戰藝人兩手策略 | 民視新聞網 LINE TODAY",
+      "thumbnail_url": "https://today-obs.line-scdn.net/0h-w7TrBvHclgKLW8bkSENDzJ7fik5S2hRKBxqai4sLz0kATVaNR8hOy8pLnQuTTQHKk1uOC0sKD0jGjMGNQ/w1200",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T18:59:32Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T18:59:34Z"
+    },
+    {
       "title": "吳克群稱不怕挨罰、蔡康永卻遭封殺！矢板明夫曝中共統戰藝人兩手策略 - 民視新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Pa1JGdWFWS0gzcGp1N3Zkb1JwanJ6RENycmRaUXc4MWdiaGlUdWNMSVhreXZ6YXpwSlBQWkhqSkVFSXQ0bEI0UzlCUnYyRXNQVWdRbE1SMEM0VGdFMDh0Ug",
       "published_at": "2026-12-18T01:55:33Z",
@@ -456,7 +486,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:56Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -525,6 +555,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T16:43:04Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "吳克群涉統戰罰50萬太輕？ 陸委會：可連續處罰加重 | 太報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12ZHYxU0NWeEs3TjB4X3VIbnhsYnRxZmRsNVNYQ3Y4YVRCSVpYRWNQUTFMYkc4TUJpT1JMWWt6SzhTd0lGRVNkVHJhMXBMLUJDYUtsRFVn",
+      "published_at": "2026-12-17T10:20:26Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "吳克群涉統戰罰50萬太輕？ 陸委會：可連續處罰加重 | 太報 LINE TODAY",
+      "thumbnail_url": "https://today-obs.line-scdn.net/0hgALFCfTgOG5xPyUqyTpHOUlpNB9CWSJnU1oiWwBqZltcE3w8RA5rDV02ZUJUCipsUQxxXwM5Mg5VDX9rGg/w1200",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T18:59:32Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "高雄住都中心首件公辦都更案 逍遙園北側基地招商",
@@ -886,6 +934,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T20:40:39Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 | 自由電子報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rX1RibUg4U215N2VLYzc5MGlFT3lSa2hVY0MtRk5VQUxsVGtRTEFaeGJKV2RpdWU5TzFKcExTMk5mT1drR0hrN21LeGx6bHZfMWNmc3lB",
+      "published_at": "2026-12-16T07:13:20Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "海基會人員赴中遭拒 國台辦：未承認一中原則 | 自由電子報 LINE TODAY",
+      "thumbnail_url": "https://today-obs.line-scdn.net/0hMuaAa50iElpcOA8fbhxtDWRuHitvXghTflYKbio9RWtxFFIOMg5BOXFtSHYiX1EKfA5dPn0-Gz90DFIFZQ/w1200",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T18:59:32Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 - 自由時報",
@@ -1315,7 +1381,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:57Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -1610,7 +1676,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:57Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -1801,7 +1867,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T16:24:22Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "示警！ 賴清德：中國藉宗教統戰滲透 24人遭中國關押 - 民視新聞網",
@@ -1973,7 +2039,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:57Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2709,7 +2775,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:58Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -3277,7 +3343,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:58Z"
+      "last_enriched_at": "2026-12-19T18:59:34Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3416,75 +3482,6 @@
       "fetched_at": "2026-12-11T00:36:39Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-11T15:44:59Z"
-    },
-    {
-      "title": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZODlFSlhPRXhqSkFWbWlDbk5ZajRDVWY4c3FYbzZMWG1OUTdwcXRLZk5VU0w2aGZMczRTQl95UWowcC0yc1lkendWUmxSN0JQemZLamVsZGRPOG9tY3lHbHFoX3Itd0JxRDc4",
-      "published_at": "2026-12-10T20:10:00Z",
-      "source": "中時新聞網",
-      "source_url": "https://www.chinatimes.com",
-      "summary": "AI產業新局台商應整合兩岸與東南亞鏈- 全球財經- 工商時報 中時新聞網",
-      "thumbnail_url": "https://images.chinatimes.com/newsphoto/2026-12-11/1600/A10A00_P_05_01.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T01:05:11Z"
-    },
-    {
-      "title": "民進黨:慎防黑道代辦與中共統戰利誘陷阱 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZTNjREFHUnhpOWEzQUFZWWN4aTVEVDd4VXBxQ2hfeXJsdm9CRWlrNWdwSG0yQmZFbFJkT0IxY0V3VmRnOTZxcXNxeFU2eTY3S3UtWHB0S0dlZFhvbk1JbDlUSk1JY0YtWnVMTmRqbk50NGRTdlM2UUZicXNtUnA0OEpGS3gxYzR2YVVjMGZnd1hwazVIWnZPOHRSM091b0V2ZTJCd3M4d0NMdUJOYkYtLUV4ZC1VbmNRMHcyVVE0SjlGN2lDLTVNQ1JCZVVkTmQ5YVZGX29Hc0l2WHdvd29UcmI0NlRYSFR0T1FLSmNCekxIX0ZKUlItQ1Z6SFZJRVZ3d2ZyWDJYQi0zV0lFd2VSLTNQMy1qS096dDJ5VG9uRV9KRS15Ykd5ZEtpRUk",
-      "published_at": "2026-12-10T19:36:22Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "民進黨:慎防黑道代辦與中共統戰利誘陷阱 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/40895ccb01f160c0decf68055c0a9acbe266ff48b77ac089f824722cf69f2a69/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fidn.com.tw%2F298f97ab38273214e7eeffff05bff179.jpg_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "AI產業新局台商應整合兩岸與東南亞鏈- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92VVk3dWwzaFl4OXcxQklpY0tDZm1fX3I4czZnSkV4dEpYek1DVE50YlAySmFTckVhWFF3M01nR255QjdubUJpanRDRkxHZGJyT09UbTFHd092R0Yxamo4",
-      "published_at": "2026-12-10T19:00:00Z",
-      "source": "工商時報",
-      "source_url": "https://www.ctee.com.tw",
-      "summary": "AI產業新局台商應整合兩岸與東南亞鏈- 日報 工商時報",
-      "thumbnail_url": "https://images.ctee.com.tw/newsphoto/2026-12-11/1024/A10AA10_PictureItem_Clipping_05_3.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "辦中國身分證貸款免還？台女揭中共統戰陷阱 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BTlJHWFIwRUliX05SUXpUX3Y4ZWJ0a250aUhnM0lSU0U1MGZ0ZXAzZlVMNFJESVhNYWJzN3pMelZld1ZtU1RmTjBJbVMyaGxycmRaNEVsbjdQTDg2V0xybdIBZkFVX3lxTFBCeTVvdm1XZ0E5dWtEVFhudHB4bVlHb0V2Z2xVejRjNGV6dHJWZVRsUFFHWXU4ZlBxdnZhdXJVOWxheEUzRWZlNmlIb1I2bDhySnNBRFpfblNzVEpiTzgybm9CVzdaUQ",
-      "published_at": "2026-12-10T14:46:00Z",
-      "source": "大紀元",
-      "source_url": "https://www.epochtimes.com",
-      "summary": "辦中國身分證貸款免還？台女揭中共統戰陷阱 大紀元",
-      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2025/01/id14407438-736794-1080x720.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T14:56:55Z",
+  "updated_at": "2026-12-19T18:59:32Z",
   "data": [
     {
       "id": "evt_0e2204ccaa56844e",
@@ -25,7 +25,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_0ccc0ee175866982",
+      "case_id": null,
+      "title": "台商背包來創業 崑山為台企建上市培育庫 - 中國評論新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-18T15:39:55Z",
+      "summary": "台商背包來創業 崑山為台企建上市培育庫 中國評論新聞",
+      "sources": [
+        {
+          "name": "中國評論新聞",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LaWRaUHdFOEhHR0otcUFRYkJTOXFQVkpqeU1qSDBaQ2ZlOTByMDh5THdsVDJxckxhb1ZDbUxZZnhmY3dNNDY4RDhkVnhKd3pqQnpvRWhMb1FRM3RhcmtYVU5R",
+          "published_at": "2026-12-18T15:39:55Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-19T18:59:32Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -155,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -181,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -207,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -233,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -259,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T10:23:15Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -285,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -311,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -337,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -363,7 +389,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -399,7 +425,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -451,7 +477,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T01:53:03Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -600,7 +626,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -653,7 +679,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-12T07:52:46Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -679,7 +705,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-11T15:44:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -705,7 +731,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-11T15:44:58Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -731,7 +757,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-13T10:10:19Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -757,7 +783,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -783,7 +809,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-12T07:52:46Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -5180,7 +5206,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -5220,7 +5246,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     },
     {
@@ -5252,7 +5278,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-19T14:57:27Z",
+      "last_updated_at": "2026-12-19T19:00:12Z",
       "corrections": []
     }
   ]
