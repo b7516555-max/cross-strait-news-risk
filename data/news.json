@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T18:59:32Z",
+  "updated_at": "2026-12-19T21:57:31Z",
   "data": [
+    {
+      "title": "新疆爆MERS＋3例、1死 列旅遊警示一級 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YT3oybUpnZmFrY2hSTkx1LTFoZ3c1RkpaUUdDbFBjTTRDZVRGSGVEWVNBbHlTb1RpY0xWR1pUejhrZVBMZENvSzMyLUtpZWJsNkxUQXlvME5Qc2pTY0dHUnlIdnp0V1B0dEZR",
+      "published_at": "2026-12-19T20:10:00Z",
+      "source": "中時新聞網",
+      "source_url": "https://www.chinatimes.com",
+      "summary": "新疆爆MERS＋3例、1死 列旅遊警示一級 中時新聞網",
+      "thumbnail_url": "https://images.chinatimes.com/newsphoto/2026-12-20/656/B05A00_P_06_02.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T21:57:31Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T21:57:32Z"
+    },
     {
       "title": "空軍學官：擾台共機「量減質變」 東部空域活動增",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678097",
@@ -225,6 +243,24 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "年關將至欠薪潮蔓延 多地工人赴中鐵討薪 - 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ySE9vbXVwckJkV3ZpYmxDUDlmMWZQLVMxaVZEa0NpMkRDWXg5TjBrZzB5eDZ3WWpCU3pIbjVpbmpJOTMtQzRwNkg1UEVTZlVYU19GU3l5cVN5MEZLYUZXWGN30gFnQVVfeXFMUHFMU2UzRFM5MnI5T0pCN09SeXUwWEN1UHdyaHIyMnlIVVlhU1REWlNicWpaaTRCZ3hsRWxlQUFCN2hrOVJHOXMzcnBSbEg0TXZ3WFgxSmpoUUtVclFUdUstVG5PaFZIYw",
+      "published_at": "2026-12-19T00:36:00Z",
+      "source": "大紀元",
+      "source_url": "https://www.epochtimes.com",
+      "summary": "年關將至欠薪潮蔓延 多地工人赴中鐵討薪 大紀元",
+      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2026/12/id14910046-c99e31754e91dbc957241e916deb2ae4-e1797633129949.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-19T21:57:31Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T21:57:32Z"
+    },
+    {
       "title": "台商背包來創業 崑山為台企建上市培育庫 - 中國評論新聞",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LaWRaUHdFOEhHR0otcUFRYkJTOXFQVkpqeU1qSDBaQ2ZlOTByMDh5THdsVDJxckxhb1ZDbUxZZnhmY3dNNDY4RDhkVnhKd3pqQnpvRWhMb1FRM3RhcmtYVU5R",
       "published_at": "2026-12-18T15:39:55Z",
@@ -239,8 +275,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-19T18:59:32Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:33Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "地中海三國聯合軍演 實兵演練反走私網絡｜中央社影音新聞",
@@ -363,7 +398,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:33Z"
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -467,8 +502,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T18:59:32Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "吳克群稱不怕挨罰、蔡康永卻遭封殺！矢板明夫曝中共統戰藝人兩手策略 - 民視新聞網",
@@ -486,7 +520,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -571,8 +605,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T18:59:32Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "高雄住都中心首件公辦都更案 逍遙園北側基地招商",
@@ -1381,7 +1414,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -1676,7 +1709,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -1728,6 +1761,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "上海副市長盧山來了！被問「來統戰」反應曝- 政治新聞 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1FsUFUyQlMtT2QwemVSNnZ4d3pnRXUxNEhGejlkMlNadjhzOVMzV1pmNEgtR3Y4NjgxMkVydVJ0bUVLUFJkR0VRb3BwVmhiQWZtZGxBWDZYbGFpN1drbi05OHFjMmVMc2RUUXkxOTZtamd5MjhMQUxZQ3JHT3VyeTNwNHlSSjFaN1FvWQ",
+      "published_at": "2026-12-15T06:31:02Z",
+      "source": "PChome Online 新聞",
+      "source_url": "https://news.pchome.com.tw",
+      "summary": "上海副市長盧山來了！被問「來統戰」反應曝- 政治新聞 PChome Online 新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T21:57:31Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "台積電員工免教召？國防部：國防工業人員有緩召機制",
@@ -1782,6 +1833,24 @@
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-16T06:22:01Z"
+    },
+    {
+      "title": "總統出席宗教團體表揚大會 示警中國藉宗教統戰滲透 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGZ2F0SkdPeWZyeERXOEk1NmxWejdIS0dONVZjeDg2ZFI2UW40QVRJMWNNZlBhcl9EV1BPQ1NRcDFkelVxOF95em90dGU4aktwNjJiSWd2Tnh5d9IBX0FVX3lxTE1uUDhHYUtqWmhxN0duOGRXZnVUeHNzYlZSZFA1UUh0OG9uNVc3MWNiZkFCWVN2cEZGZlhiMXVsVDJRNXpoVklNdUFvbDEtNU8zUHprRFpvVnZTeE51VjFN",
+      "published_at": "2026-12-15T05:00:34Z",
+      "source": "經濟日報",
+      "source_url": "https://money.udn.com",
+      "summary": "總統出席宗教團體表揚大會 示警中國藉宗教統戰滲透 經濟日報",
+      "thumbnail_url": "https://money.udn.com/static/img/moneyudn.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T21:57:31Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "示警! 賴清德:中國藉宗教統戰滲透 24人遭中國關押 - Yahoo新聞",
@@ -2039,7 +2108,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "last_enriched_at": "2026-12-19T21:57:32Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2775,7 +2844,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "last_enriched_at": "2026-12-19T21:57:33Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -3343,7 +3412,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
+      "last_enriched_at": "2026-12-19T21:57:33Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3413,75 +3482,6 @@
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-19T14:56:58Z"
-    },
-    {
-      "title": "【吳克群不怕被罰！邱議瑩怒喊修法「撤銷國籍」 卓榮泰回應了】 邱議瑩認為，這顯然變成中國統戰樣板，我們還不能撤銷國籍嗎？ （#01J） - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiyAVBVV95cUxPcVYyX2dFVUZQdlF4TWF4RHZzT3hLQms3bG1GeVhOWWQtZEFBWTA0a2FLZDk0U3oxTExycURVOTZiOHI1N0lSOVFXQ1JPX1lEaVUtX1VyV00tXzZZZHdydlZVcUM5NG9OY19DMjRVZDFfb1dlQkhnWW1KN3VlUjJrVU5GWTdCd0ZsbW5Gci1Xck1meDBZVUlwc1VRbXRYM3phTTNLMTN6cUFfSEtxd0JmWENvQnFmMF9ubF9XaThWMkpadmNueThvLTEyN1hTSm8wX2U1RWgzMHNOMDZMRFAzdERza3BHeGhSd3lhTmp6cElBNXBMZkNMM2R1d0hRS0QyTGJCQXU3TE5uejV2S015aGJacWJpSlpqYzY1SDdPLXRWb1VJUjkwOER5RnM0b3ZEWFZncV8zbGxSem1YbGJYSzhaVENhOU1zMmF3anFDRFQwc0wwNnpEQkd1Z0wxYlZFeDJvaVdUM1ZGdU16WlJXWi12bGR4NHlVQmxRS2FNdllhQXEtOTRIeHFCVTZ2VmVGZ3czanRxbzc5RDlNS21TN2pRUDQ4MkZISDJfaktncklFSnNuQVdHRXFfTkZmUXdCcmp3MC1vS1lIc0ZBX3lDR0x2dDBmMTJwTkdqd29WTmxBb0VOYVRDUmthUDYyWUhaQ1B1bk5jekNRb0tIWEhLNEFKNWRGV0preFdFWG9CRjVlZjA2bmV6LXQ1RVZaSXVyd1BOS25nckdoSGV5Z1lHM0RjQ1MyMUFNS2xZUmE0M0RzOHBqM3hLZHBGU21WUlRLYlFkU1NuX1NJc19zU1hVbmVmVHVKczM5ZzctQ2NCeWhtZG1mMGxtWWZuVHU3RkpqcFhxcmVjdFFNOFJOQzZOOHlKSkFBRV82dm1yb002YksyeWNpWFp2YnJValBhaDlJVk40VU5TdzlRS0xjZTZHZlFVVU1DVVl6",
-      "published_at": "2026-12-11T03:18:01Z",
-      "source": "Facebook",
-      "source_url": "https://www.facebook.com",
-      "summary": "【吳克群不怕被罰！邱議瑩怒喊修法「撤銷國籍」 卓榮泰回應了】 邱議瑩認為，這顯然變成中國統戰樣板，我們還不能撤銷國籍嗎？ （#01J） Facebook",
-      "thumbnail_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.99422-6/936169039_1200197029132920_3425705127552736850_n.png?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=icKYZKJTtpMQ7kNvwFlMlMW&_nc_oc=AdrClySH4_QajWt54bj0WbP--vbEyR7nL5AVNcNQuro-chQIN14pHj_zZxv8DpQMqgnwrO5VdgSB3Qel7iANItN3&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=hUT5yyvCO7PmDk7ah405Jw&_nc_ss=7b30f&oh=00_AQWEkBAntmgUIk5izSOEuvBFrP1O6pbJZ096TrNatlI2Ww&oe=6B28F8B8",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSnZjeV9RX3RZNFUtSWhKYTEwdHFlZFN5ZUk3S2hrSDdlY0JuR0VwRTFrbmRfeXR3aWMtTWtrTGkzMlp3NWxSQ29mVGtfQUJwUlE",
-      "published_at": "2026-12-11T01:05:15Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "source_url": "https://www.mnd.gov.tw",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151211_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_182423.jpg",
-      "media_type": "news",
-      "source_id": "google-news-defense",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "military",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "王鴻薇認了丈夫是統戰高層？律師曬截圖 網憂：當立委有國安問題 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yWTVjbEV0ODhYRWx5S3pCY1VqTzJiRE9pT1Z0VExPMlo0a2RyTHJtYWJwZUpGbkhucVhoQnBwbWh0aDFudlowVdIBTEFVX3lxTFByMGVPc1BBOW9QSWVYc21UakYwcXRadndJWEFqRzlDN0F5UjRrQVE2SFRqMDdHcFh4Wm00a2xCRU93VGdRS09IMkJKdlo",
-      "published_at": "2026-12-11T00:25:00Z",
-      "source": "三立新聞",
-      "source_url": "https://www.setn.com",
-      "summary": "王鴻薇認了丈夫是統戰高層？律師曬截圖 網憂：當立委有國安問題 三立新聞",
-      "thumbnail_url": "https://attach.setn.com/newsimages/2026/11/30/5809369-PH.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "教召改一年一召！國防部重申：固定編組、連訓4年",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669598",
-      "published_at": "2026-12-11T00:14:05Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "國軍教召明年起改為一年一召、次數不變，引起在野黨立委批評。國防部今（11）日表示，後備戰力為國家整體防衛戰力重要一環，因應敵情威脅、戰爭型態轉變及新式武器裝備陸續換裝，國軍持續.…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/phpDNqkbK.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-11T15:44:59Z"
     }
   ]
 }
