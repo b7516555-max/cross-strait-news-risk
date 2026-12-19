@@ -1,7 +1,97 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T03:07:40Z",
+  "updated_at": "2026-12-19T09:04:20Z",
   "data": [
+    {
+      "title": "中國再現MERS病例 3人確診1死 台灣升級旅遊警示 - 新唐人電視台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95d2x2TmhFcE1LOEJCTExRdTAwbUhqV3pyaTQwcURaRm9lLTVvNjZ0Yk5yU19fTWhQZURYRG81bXl3VGt5NUE3QzloYjRkSUduTWZpdUkxNlR6UzZQM3dDZ9IBZkFVX3lxTE50Q3kxOGRCd3JRSmVzc01wVlhXRXRyTFVhWlZyQ2diYmYwS2t4N1E5cTQ4bmNYVXJoMFg5ZUpOY1U3dWhoa2FEeDNZOUtNMnJjNjFrb3VJRGwwRnZaLUJYc2g2Rm9Udw",
+      "published_at": "2026-12-19T06:49:28Z",
+      "source": "新唐人電視台",
+      "source_url": "https://www.ntdtv.com",
+      "summary": "中國再現MERS病例 3人確診1死 台灣升級旅遊警示 新唐人電視台",
+      "thumbnail_url": "https://i.ntdtv.com/assets/uploads/2026/12/id104160545-GettyImages-1403296470-1200x630.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:21Z"
+    },
+    {
+      "title": "中國爆致命病毒！新疆3人確診MERS釀1死 疾管署急升旅遊警示 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcURhUHhnTmtVaW1pMDFXTFJRbFYwWHRXVzJEdDE4YnhkMThmd0ZMRjVEa29ENTVvWDRaRGNBYXBwMkFNZVdtN2xUZGdEbV9UN0E",
+      "published_at": "2026-12-19T06:11:00Z",
+      "source": "鏡新聞",
+      "source_url": "https://www.mnews.tw",
+      "summary": "中國爆致命病毒！新疆3人確診MERS釀1死 疾管署急升旅遊警示 鏡新聞",
+      "thumbnail_url": "https://statics.mnews.tw/images/ae5f4454-3d05-4464-9400-9bcd540b1e73-w1600.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:21Z"
+    },
+    {
+      "title": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 - 東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zbGdHdWxIMnlJOXJKREFxNkZlWFl5UTYtYkE0ZDBTMDNOSXc4R1dKeU1ZN1pRZk00M1JzdlJsQ09XYnA3eHlqNzZaUERROFA3OEVJdQ",
+      "published_at": "2026-12-19T05:48:00Z",
+      "source": "東森新聞",
+      "source_url": "https://news.ebc.net.tw",
+      "summary": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 東森新聞",
+      "thumbnail_url": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/19/1797681734_46120.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:21Z"
+    },
+    {
+      "title": "中國11年來再現MERS釀1死！疾管署升旅遊警示 傳播途徑、症狀一次看 - 民報",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZDkzeUVEQnJ0dmx2UUh6V0ktM1hUM09JQWFmWUQtNUJERC1oeWNfWFBKNVBKMGJtcktwc2tYVTFHb0FIMFdENWFLbzVjTmE0YU50QTFTWksxM09pT2dOZw",
+      "published_at": "2026-12-19T04:40:36Z",
+      "source": "民報",
+      "source_url": "https://www.peoplenews.tw",
+      "summary": "中國11年來再現MERS釀1死！疾管署升旅遊警示 傳播途徑、症狀一次看 民報",
+      "thumbnail_url": "https://www.peoplenews.tw/wp-content/uploads/2026/12/edvGF2oAaCNy.webp",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:21Z"
+    },
+    {
+      "title": "中國新疆爆MERS疫情3人確診1死 疾管署升旅遊警示 - ETtoday健康雲",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TUThtMHRNcnViNVVSR0NDcjltMUk3QVJ2SlNPVjI4LW9TNU5fQjg2Q1ZscU9FODRsQ2VyR3d5eEk3TURCTm5IVGlYMUlMcmhv0gFPQVVfeXFMTzAzWjRXZnFSS2pqSktBak5kRVc4elIzQVFjZWxVVmZRdldlM1ZzR0NUZFdlQlpiYmZJUlVYWnpWb3dNM0xjazdRbWJwclpzaw",
+      "published_at": "2026-12-19T03:17:00Z",
+      "source": "ETtoday健康雲",
+      "source_url": "https://health.ettoday.net",
+      "summary": "中國新疆爆MERS疫情3人確診1死 疾管署升旅遊警示 ETtoday健康雲",
+      "thumbnail_url": "https://cdn2.ettoday.net/images/7374/e7374972.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:22Z"
+    },
     {
       "title": "錢不夠了? 俄削減裝甲、火砲及彈藥採購近6000億軍費",
       "url": "https://news.ltn.com.tw/news/def/breakingnews/5677606",
@@ -35,8 +125,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T03:07:40Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "北京稀土管制暫緩期開始倒數！中國經濟報復手段升級，台商恐陷美中法規夾擊 | 李忠謙 | VIP - 風傳媒",
@@ -53,8 +142,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-19T03:07:40Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "地中海三國聯合軍演 實兵演練反走私網絡｜中央社影音新聞",
@@ -177,7 +265,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -215,6 +303,24 @@
       "last_enriched_at": "2026-12-18T10:23:16Z"
     },
     {
+      "title": "「罰再多我都願意」唱一場夠罰5到13次！嘴談理想、心算生意，矢板明夫拆穿統戰算盤 - 放言Fount Media",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaNXluQV85aEt2bzluMmt5NEo5Q0s5ZUpqd3NIZmhKdGZEWlB0a3NHTFJEbzdwdjYzaXVhelRwNWNBVnpLRXE3V1JhN1RoVmNaWGc",
+      "published_at": "2026-12-18T04:11:35Z",
+      "source": "放言Fount Media",
+      "source_url": "https://www.fountmedia.io",
+      "summary": "「罰再多我都願意」唱一場夠罰5到13次！嘴談理想、心算生意，矢板明夫拆穿統戰算盤 放言Fount Media",
+      "thumbnail_url": "https://fountmedia.s3.ap-northeast-1.amazonaws.com/article/06/53/455653_5165.webp?v=1797566638",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:22Z"
+    },
+    {
       "title": "自由開講》從「台軍」到「台獨武裝」：北京想把台灣的自衛說成挑釁",
       "url": "https://talk.ltn.com.tw/article/breakingnews/5671797",
       "published_at": "2026-12-18T03:30:00Z",
@@ -248,7 +354,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -403,6 +509,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "吳克群涉統戰，李遠稱不責怪？ 文化部次長：陪伴創作者，但違法仍依法辦理| 政治焦點 - 太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsY3kxWWZ4Nm9qeFRPUUF6SllCUWVtTDNmcmMzN1p1RUUxMG1hVGgzRkwxUWtzOUx0eDF1ZmZCTmdXU2tCbENnQ2l2MDhOemRNRkxLZ2NCUWxCNjVP",
+      "published_at": "2026-12-17T06:21:11Z",
+      "source": "太報 TaiSounds",
+      "source_url": "https://www.taisounds.com",
+      "summary": "吳克群涉統戰，李遠稱不責怪？ 文化部次長：陪伴創作者，但違法仍依法辦理| 政治焦點 太報 TaiSounds",
+      "thumbnail_url": "https://cdn.taisounds.com/newsimages/img/2026/1217/802e21a5b51e4fb390706444e42e5e3e.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
@@ -694,7 +818,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T23:56:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T23:54:23Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - Yahoo新聞",
@@ -901,7 +1025,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T03:58:11Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
@@ -1072,7 +1196,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -1367,7 +1491,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -1489,8 +1613,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T03:07:40Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "總統出席宗教團體表揚大會 示警中國藉宗教統戰滲透",
@@ -1731,7 +1854,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:41Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2364,7 +2487,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T03:58:11Z"
+      "last_enriched_at": "2026-12-19T09:04:22Z"
     },
     {
       "title": "民進黨示警中國身分證3風險 勿為眼前優惠犧牲安全自由",
@@ -2467,7 +2590,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:42Z"
+      "last_enriched_at": "2026-12-19T09:04:23Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -2635,7 +2758,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:42Z"
+      "last_enriched_at": "2026-12-19T09:04:23Z"
     },
     {
       "title": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 - 東森新聞",
@@ -2844,7 +2967,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T03:58:11Z"
+      "last_enriched_at": "2026-12-19T09:04:23Z"
     },
     {
       "title": "綠委出手了！台藝人出席文聯掀統戰爭議 將提修法納「這機制」嚴懲 - Yahoo新聞",
@@ -3035,7 +3158,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T03:07:42Z"
+      "last_enriched_at": "2026-12-19T09:04:23Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3371,125 +3494,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-14T16:29:41Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWnZnRUFTTnk5Y2lESTUyNG9nT0JoUzFsYU96bkpKM0VHd1NVcGxWazE4MW1HVFc2LUpRdFpVZ3ZPSmVtOHM1R3FPdjNtTTQzemlNMTduREZRV3NzdDYxN0xIWjRXTk1BeUFFeGdR",
-      "published_at": "2026-12-10T11:12:50Z",
-      "source": "中時新聞網",
-      "source_url": "https://www.chinatimes.com",
-      "summary": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 中時新聞網",
-      "thumbnail_url": "https://images.chinatimes.com/newsphoto/2026-12-10/1600/20261210004492.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯再揭統戰「福建中間人」爆館長涉中國政策｜鏡週刊Ｘ鏡新聞- 鏡週刊Mirror Media - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ERzBTd25xcWw3NGxGNTFoeVRGUzRNTkhxTVo3WW5menJsdFE4ZVJ3Szc1Z2pwWVBrSUFwN1NiYkI5SmkwTlZBYjNaZ09sa0NfQjdnM1hYZXZyZjlvSExic0RnUFBKek41a0ozUA",
-      "published_at": "2026-12-10T11:03:00Z",
-      "source": "鏡週刊Mirror Media",
-      "source_url": "https://www.mirrormedia.mg",
-      "summary": "八炯再揭統戰「福建中間人」爆館長涉中國政策｜鏡週刊Ｘ鏡新聞- 鏡週刊Mirror Media 鏡週刊Mirror Media",
-      "thumbnail_url": "https://v3-statics.mirrormedia.mg/images/fa7088e0-bb03-4bc6-9d06-12894e5346cf-w1600.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "黑熊學院》貪「免還貸款」赴中辦證？ 台人臥底2年揭統戰黑幕 - 自由評論網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44QTdROU9uQ1IwYWthcHpEcGhlNk02YTlLVTY1a2lRRXNDeFV0RmhWUjNCZ2p2NXplRUN6cEtrek1vUVVkV2dQSDh3Z1hBU1dKQWNIaVludjV0S3B3SHNLQWJn0gFnQVVfeXFMUDBHUXpOR2JrX1c2Qk5IN3RobWF5aExFRzJDM0NGRktlM2JsUWhEalR6X3BXRGZJdzlRQ0g3Y0ZLbGZhemh2QXNlaElxVzBOZGFHZV91cVJSblZQdFdrUlZIckhjMi1RYw",
-      "published_at": "2026-12-10T11:00:00Z",
-      "source": "自由評論網",
-      "source_url": "https://talk.ltn.com.tw",
-      "summary": "黑熊學院》貪「免還貸款」赴中辦證？ 台人臥底2年揭統戰黑幕 自由評論網",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/10/php9KPyVL.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯再揭統戰 「福建中間人」爆館長涉中國政策｜#鏡新聞 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUkZzd3RVbUJJajhpb0xnanUwbDVhZUwtWjBwa2VELTZVSHphT1VTZlRleklCWDE2WWJyTVdSYVZVLWE4SW1LUzR4c1QzU19yTmJ2S3luT2NCV0NGZWhNdm1KNVJURTJkbUFhQ21jbGNLVE16Y0dPZjBjaDFWemJFVzZjaTBwbm9vX2h3ZTlKdXZnajdwd2FUUFFoRlFBeUxyaXpKTUdyZE5Jc092YzM0NjBIbW9vcnVqWW00WjloVEhKdmJfYXg2TGYtMVhHWlY2ZDd4Q1M5NDdKM2N1U3hYRVNaSHBEb2x6QURfTXo5NkdTMzVpN0FuZm9QMjN5YkIwYlZ4X2JvUlJEZVpkcnVieDFQeE14bjRhc1JaTGxBMzF0QkVPVTNQZHhwS3psbWdpS1hCcG9fUXRQNWVYc0tBbkhxSV83bVRmTzJZNXR0Zm9rbWtfT3NlV1JPMWtacjg",
-      "published_at": "2026-12-10T10:44:22Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "八炯再揭統戰 「福建中間人」爆館長涉中國政策｜#鏡新聞 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/5ee9bc8b700d868b33a5f069c9f2691355bfcbcaa65609a3235f069976bcad51/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmnews_tw_258%2Fac28a7d19bfbf88adb018b4be56ea991",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "國人能否組團赴陸旅遊？梁文傑說明禁團令限制 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tYmdER1pzX0RkNEhjOTExOWRjTFBYLUdkWkNEdWx2Zm5YeXkyX2dYOXlXZG9NeENuQndVNzdrbkdyS25LRVZlZUgtWm0tb0xJ0gFWQVVfeXFMT2p5RHlJb2xON3NhN2Vmc2VHVlo0Tk9IQnQ5b2ZqRXhnWVNqeHRYblYzT0hSbHZmUk1pWDhrZ1FzbTVCaVd0QlVwdW5jcUpVVE1vcGM2eEE",
-      "published_at": "2026-12-10T10:38:36Z",
-      "source": "udn",
-      "source_url": "https://udn.com",
-      "summary": "國人能否組團赴陸旅遊？梁文傑說明禁團令限制 udn",
-      "thumbnail_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35600755.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯再揭統戰 「福建中間人」爆館長涉中國政策 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwZUVPUGhyem0zSmx0LTcxTkFhVF9CSHFaUGQxaUhoaURMRW5WMUx1enZZbWlQa0w4MDl5eGc3bTVmZW5ZM18wZ1ljRUkyaDFIX1FMb05hVkk",
-      "published_at": "2026-12-10T10:28:00Z",
-      "source": "鏡新聞",
-      "source_url": "https://www.mnews.tw",
-      "summary": "八炯再揭統戰 「福建中間人」爆館長涉中國政策 鏡新聞",
-      "thumbnail_url": "https://statics.mnews.tw/images/ca90be24-fba4-4464-ba52-8e2d395120de-w1600.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "八炯揭中共統戰手法「赴中辦身分證貸款免還」 再揭「這些地區」介選嚴重 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNTjI3THVROUduRG9sZkRVTl9Zc253cHJwNHVfODF0b0FnTHJ6R2d1WWRlMVVSczhlX3RjcWR1dVRmZlY2UmpnbU5kWjA3T3M5VW95dVp1b0tzUHdZbmtwMFk0V0UtYnJZeV91N3RxVmVFZ0VFSGVUV01tQ2JxTkZ6THZFNVRiNEZ6VXRDNjF5RXRPdGZBY21MYjJEcUpRaEtXcHZROWt5Zm1PUDBuWnBqUUZQZWtTNGd3akJPaFZwY1ZEVlQ0RUFFVTJrcWQ1ZzczSGljT0pqR3NBalVyNVB5aHM5RG1BTWpKQlhDekhZMVV6QU8ycVZ6MUw5bnl2NXRBVGlFRjdZbDllakl2WnJBcmotTnVUQy1wR3dfeF9USEVGQXFWc1QxNGE5SVd6X3BydmxteFFZSXVVeS1NMEhKejc0SkZEX0E2SzFjYkQxNFNyd29HbV95WkE2MHJPWGo2c01XalpzSVY0VG1faDZNMElIZ0FIYkJnYmU3V1BkbkNvYWk3dG0zNW83eXpESVhYenlIRHZMR1h3YmNSX3o1UUEtNkVSRUJPVHMtaF9RTmR5Qzdm",
-      "published_at": "2026-12-10T10:04:47Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "八炯揭中共統戰手法「赴中辦身分證貸款免還」 再揭「這些地區」介選嚴重 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/298857a322c5991b8e27ba6f5d3a92b70d27d3fa0e5bfcb36ff9a0d111be3be1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fftvn.com.tw%2F9f2e86cfde5c917e9e708c6cdc883ee8.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
