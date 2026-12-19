@@ -1,7 +1,79 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T09:04:20Z",
+  "updated_at": "2026-12-19T14:56:55Z",
   "data": [
+    {
+      "title": "空軍學官：擾台共機「量減質變」 東部空域活動增",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678097",
+      "published_at": "2026-12-19T14:38:27Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "針對中共軍機今年在台海周邊活動情況，國防院學官陳冠豪空軍中校分析，擾台共機的日常總量下降，施壓集中在少數特定日期，聯合戰備警巡的編組日趨多元，在台灣東部空域活動也明顯增加，呈現「…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/phpCGC1mT.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T14:56:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T14:56:55Z"
+    },
+    {
+      "title": "對古巴動武？ 美數週內派陸戰隊赴關達那摩灣軍演",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5678146",
+      "published_at": "2026-12-19T14:20:18Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "在近日接連有關於美國可能對古巴採取軍事行動的報導之際，美國總統川普18日表示，他預期古巴情勢在未來兩年內將有戲劇性發展；另一方面，美國將在接下來幾週內，派陸戰隊到古巴關達那摩灣.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5678146_1_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T14:56:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T14:56:56Z"
+    },
+    {
+      "title": "睽違11年中國再爆MERS！新疆3確診1死 疾管署提升旅遊警示 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZXVrYnV1Zmd2dGFJSGdzXzJzR09NcFBwOWM4Zk5wTzQyWHVWZ2ExMFE0akVLYVRMR0NvYmJDZ0h0eG5EeEUwZTZVdkFieDY1Z1lJLW40LVBVTFlhMlpBbGtwUnM3UmxHc3dubktDUVF3dXdLaVpfR0oyakV3NXQ5VUZ1Vnl3dWFWMElhdVMwNUhLX1ZUTmdPcWh2VnZsU0c4dWtRS0ZtdXo1M1NldmxMTEIxWV96clE3NkRRUEZhVnNxdkROaUhsb0l0OHdwSExGV2U4WnYtdVAxNHhaSTluSW5WaFdPZHIzZU5LVUczYWpoNzRwMnYxVUllMkp4aXpIX1RBLTFWdXplOG9jbS0ycWtaR1dBQkR6ZXRMOU9MelpZcVczck9xamhQQmY3Zk9kMVItSmd6VVJEVFJBMzdqRjVEQkxBTDBvejk1NkhfS3dtaEhZVmROY1Mwb2s",
+      "published_at": "2026-12-19T12:27:09Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "睽違11年中國再爆MERS！新疆3確診1死 疾管署提升旅遊警示 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/ad7f2676d66350d122ff7a579b20a6968a9b045afc729b5ad49d3eeef44d0444/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fstormmediagroup.com%2Feddf92890bce56031e59133b8aad631b_up.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T14:56:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T14:56:56Z"
+    },
+    {
+      "title": "空軍學官：擾台共機「量減質變」 東部空域活動增",
+      "url": "https://www.cna.com.tw/news/aipl/202612190166.aspx",
+      "published_at": "2026-12-19T11:45:53Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者吳書緯台北19日電）針對中共軍機今年在台海周邊活動情況，國防院學官陳冠豪空軍中校分析，擾台共機的日常總量下降，施壓集中在少數特定日期，聯合戰備警巡的編組日趨多元，在台…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261219/1125x1625_wmkn_125710003092_0.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T14:56:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T14:56:56Z"
+    },
     {
       "title": "中國再現MERS病例 3人確診1死 台灣升級旅遊警示 - 新唐人電視台",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95d2x2TmhFcE1LOEJCTExRdTAwbUhqV3pyaTQwcURaRm9lLTVvNjZ0Yk5yU19fTWhQZURYRG81bXl3VGt5NUE3QzloYjRkSUduTWZpdUkxNlR6UzZQM3dDZ9IBZkFVX3lxTE50Q3kxOGRCd3JRSmVzc01wVlhXRXRyTFVhWlZyQ2diYmYwS2t4N1E5cTQ4bmNYVXJoMFg5ZUpOY1U3dWhoa2FEeDNZOUtNMnJjNjFrb3VJRGwwRnZaLUJYc2g2Rm9Udw",
@@ -17,8 +89,25 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T09:04:20Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "新疆爆發MERS疫情！3人確診1死 疾管署急升旅遊警示 | 生活 | CTWANT - CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGZUNvbTF6dm1PWHB5TUlGbVFlY2FUWUlRNnpxR3NReXhFRWgzLWp4dkJZLUFfOFV1ZlZyRUZQRkR3SEF6aC01Skt5cmVydDjSAVRBVV95cUxPWlp5VG1sbkRsQjRZNkxodGd3b2FwLXNLUlZkWmRJYnRhX09DTmY2cXdWUmZWb1pRVm12VjRnWnUwdXhMSHdIOWtscUViQTlnVlV6MlQ",
+      "published_at": "2026-12-19T06:21:15Z",
+      "source": "CTWANT",
+      "source_url": "https://www.ctwant.com",
+      "summary": "新疆爆發MERS疫情！3人確診1死 疾管署急升旅遊警示 | 生活 | CTWANT CTWANT",
+      "thumbnail_url": "https://static.ctwant.com/images/cover/43/512143/lg-ce56e081a4fecbb49142f590e99da9c9.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T14:56:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:21Z"
+      "last_enriched_at": "2026-12-19T14:56:56Z"
     },
     {
       "title": "中國爆致命病毒！新疆3人確診MERS釀1死 疾管署急升旅遊警示 - 鏡新聞",
@@ -35,8 +124,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:21Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 - 東森新聞",
@@ -53,8 +141,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:21Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國11年來再現MERS釀1死！疾管署升旅遊警示 傳播途徑、症狀一次看 - 民報",
@@ -71,8 +158,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:21Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國新疆爆MERS疫情3人確診1死 疾管署升旅遊警示 - ETtoday健康雲",
@@ -89,8 +175,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "錢不夠了? 俄削減裝甲、火砲及彈藥採購近6000億軍費",
@@ -265,7 +350,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "last_enriched_at": "2026-12-19T14:56:56Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -300,7 +385,25 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T10:23:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T10:23:16Z"
+      "last_enriched_at": "2026-12-19T14:56:56Z"
+    },
+    {
+      "title": "雙城論壇遭批統戰 陳以信反問：賴總統當年訪滬就沒軍事威脅？ - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PZExVczRSQkp6SHpQZV9rcXR0TUdfVk02em5heTN4dkN6XzRGdzhSMjYxWWF6WlRPaVhvbm5acW9Ra0l4X3ZDc1RVTjBBeExp0gFWQVVfeXFMTXFkTWo0QVQ1Y3ltXzk5aVRyZjB6VEdYZ21VXzN6TThnSXRqUHBSWXZFM3JvV1ZHaUF1SzUtTXNmcExfNWpkQnJsWWlzOUxEak91dXJMVGc",
+      "published_at": "2026-12-18T04:21:04Z",
+      "source": "UDN",
+      "source_url": "https://udn.com",
+      "summary": "雙城論壇遭批統戰 陳以信反問：賴總統當年訪滬就沒軍事威脅？ UDN",
+      "thumbnail_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/18/35624618.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-19T14:56:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T14:56:56Z"
     },
     {
       "title": "「罰再多我都願意」唱一場夠罰5到13次！嘴談理想、心算生意，矢板明夫拆穿統戰算盤 - 放言Fount Media",
@@ -317,8 +420,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "自由開講》從「台軍」到「台獨武裝」：北京想把台灣的自衛說成挑釁",
@@ -354,7 +456,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "last_enriched_at": "2026-12-19T14:56:56Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -494,6 +596,24 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "旅遊警示擋不住台港民眾往來白手套機構明年還擴大交流- 生活新聞 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlA4VnBnb3dUNEpqbUtMZDgxRnhuWGVVb0ZFQ2VqVnVsOV9CN2lKdFYwZk1SY2lyTVZDT012VElZT2o0Nk52aS04SkcxaWRaNmpzeUFjMzQ4QUREM0steG54dTdWZUV1cURWc1N1eDBObkRsSjJ6LXJaaFNuVUpTMGZQeWV2S1VF",
+      "published_at": "2026-12-17T07:38:00Z",
+      "source": "PChome Online 新聞",
+      "source_url": "https://news.pchome.com.tw",
+      "summary": "旅遊警示擋不住台港民眾往來白手套機構明年還擴大交流- 生活新聞 PChome Online 新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-19T14:56:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-19T14:56:57Z"
+    },
+    {
       "title": "國軍兵役改革恢復1年期義務役 青年民團盼重視學職涯銜接影響",
       "url": "https://news.pts.org.tw/article/840418",
       "published_at": "2026-12-17T06:33:54Z",
@@ -525,8 +645,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
@@ -595,7 +714,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T10:23:16Z"
+      "last_enriched_at": "2026-12-19T14:56:57Z"
     },
     {
       "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
@@ -1196,7 +1315,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "last_enriched_at": "2026-12-19T14:56:57Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -1421,7 +1540,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T10:23:17Z"
+      "last_enriched_at": "2026-12-19T14:56:57Z"
     },
     {
       "title": "賴清德出席宗教表揚大會 示警中國藉宗教統戰滲透 - Yahoo新聞",
@@ -1491,7 +1610,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "last_enriched_at": "2026-12-19T14:56:57Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -1854,7 +1973,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "last_enriched_at": "2026-12-19T14:56:57Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2590,7 +2709,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:23Z"
+      "last_enriched_at": "2026-12-19T14:56:58Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -2758,7 +2877,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:23Z"
+      "last_enriched_at": "2026-12-19T14:56:58Z"
     },
     {
       "title": "八炯爆館長赴中賺破億！昔合體沈伯洋揭收買內幕 網：還是跪了 - 東森新聞",
@@ -3158,7 +3277,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:23Z"
+      "last_enriched_at": "2026-12-19T14:56:58Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3227,7 +3346,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T10:23:17Z"
+      "last_enriched_at": "2026-12-19T14:56:58Z"
     },
     {
       "title": "【吳克群不怕被罰！邱議瑩怒喊修法「撤銷國籍」 卓榮泰回應了】 邱議瑩認為，這顯然變成中國統戰樣板，我們還不能撤銷國籍嗎？ （#01J） - Facebook",
@@ -3365,135 +3484,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-09T18:07:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "中央經濟工作會議重提「共同富裕」 分析：反映中國經濟困境",
-      "url": "https://www.cna.com.tw/news/acn/202612100346.aspx",
-      "published_at": "2026-12-10T13:18:49Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北10日電）中共中央經濟工作會議9至10日在北京舉行，會議照慣例部署明年經濟工作，並且重新提及「共同富裕」。分析指出，明年是中共21大，因此不意外通報內容強調…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261217/1280x959_990521559466.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-11T15:44:59Z"
-    },
-    {
-      "title": "反制統戰滲透 台政院：禁設境外敵對代理人 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BcC1faTQ0OTZ4dHRLU0JQOFFfLTVfTXRKejBFNm9xZ1BiQ29MdmhLd09vcW9UWUZIVFBxWExiTFFoLVZQZUtTT0pIZE1QenM5eHhMTHJaLUdkSDJjRUhEQTJn0gFnQVVfeXFMTnc0LWYtZENjbTRfM21SQVdCYmtOU0NsMUtYNFJLY3hrN3JqTDBMVnhJSUJ2X19DM2dhdXR2dmdicHR1WjhodFpDMm5iZmgxcWJ1bTlkbllDSlA3NDFVQ2ZUVmR6UkFOTQ",
-      "published_at": "2026-12-10T12:46:00Z",
-      "source": "大紀元",
-      "source_url": "https://www.epochtimes.com",
-      "summary": "反制統戰滲透 台政院：禁設境外敵對代理人 大紀元",
-      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2026/12/id14904589-890013-1200x800.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-11T15:44:59Z"
-    },
-    {
-      "title": "中共利誘辦證統戰 近2年132台灣人遭撤籍 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQaDRTOGtMVHZGV0N6WlBoeGl0V3VwVFJGWHN5NXhXc2ZPQ0FIeWdKUlFsUEF3M2xKMVl4bEc5WFFyYnBpUGdVcHQ0N3Y0MUZZV0tEakZzLUFWVXExY3FJY0JMT0k",
-      "published_at": "2026-12-10T12:28:52Z",
-      "source": "新唐人亞太電視台",
-      "source_url": "https://www.ntdtv.com.tw",
-      "summary": "中共利誘辦證統戰 近2年132台灣人遭撤籍 新唐人亞太電視台",
-      "thumbnail_url": "https://www.ntdtv.com.tw/public/uploads/assets/2026/12/10/2026-12-10-6b1a91f0a380c.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "圖解》禁團令退場？梁文傑證實：台灣人可透過旅行社赴大陸旅遊，國台辦也拋出重大善意| 楊騰凱 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ca1pvY3ZneVBYN3d0eEZWVm1OZXIzZlc5SmczdjJwcTIxTDM3TWIwZ29RaGtDb1dNSFNGZi0zSEY1VmJHOTBjcjgwR1lWQQ",
-      "published_at": "2026-12-10T11:57:00Z",
-      "source": "風傳媒",
-      "source_url": "https://www.storm.mg",
-      "summary": "圖解》禁團令退場？梁文傑證實：台灣人可透過旅行社赴大陸旅遊，國台辦也拋出重大善意| 楊騰凱 | 新聞 風傳媒",
-      "thumbnail_url": "https://images.storm.mg/cloud/541287305897cac62474f2db5ca65e12827f1d76.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2152744%2FrW4EddpWqua60evlPpJ07V3BOnc5aEVnMl1YMHwH.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WV9tZzQ5c1ppQ3RNYVM3c0haTHJULV93VWN4cUFnVnVVSE5fRS1abW5xVzllMnY0ejl2T2xZb2Yxbm9IdjczWGlXLUlEQktUOTREREZOQmQ",
-      "published_at": "2026-12-10T11:55:33Z",
-      "source": "CMoney",
-      "source_url": "https://www.cmoney.tw",
-      "summary": "圖解》梁文傑表態願意赴陸，兩岸春暖花開？陸委會核准上海團100人出席雙城論壇，創下賴清德任內最大規模| 楊騰凱 | 新聞 - 風傳媒 CMoney",
-      "thumbnail_url": "https://www.cmoney.tw/forum/download/images/og_image.png",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "party_tags": [
-        "民主進步黨"
-      ],
-      "party_tag": "#民主進步黨",
-      "itinerary_tag": "#論壇交流",
-      "contact_types": [
-        "一般公開交流"
-      ]
-    },
-    {
-      "title": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWVFVc0N1d2V2ZVAwYVhnclljYWJkTGs2dGt0UjFqRXhWaHpPRWNJMTFjUTJMZ29RWllIa0diSDlFbVZpcEJCa1otWUFRQVotWVM1TnV3LTFrcWxDSzRBZ2hBMWRmd1JsS1HSAW9BVV95cUxQTlNJNXVFR2xJbUFlMy02TFJVRXZ6X3RCVURBYmJBaVY5Wm1MdnJxSkVkMVAwaEdSWjRkVEZ5RFNadko0WWlMQkRIdWFWekRodE1VbjlMZFVUXzVjZk1xZDhkdkd3Z0pUNEZJdFUwb0E",
-      "published_at": "2026-12-10T11:32:06Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "八炯揭館長赴中賺一、兩億！ 昔合體沈伯洋揭「中共收買手法」 網酸：還是跪了 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/10/phpGRUjkV.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-11T00:36:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPeUpZcDVBMlJNNFdrOG1wM3ZxTktmdnFCN2ZRVDc3cU84OHVERHNSUjBqYzh6RFFMLUVQTzZTTXpfdmF0TjAzMlhLS2NMVnZDNHhvR0pLSVY2V3owUk1UeUxRUHY0WjVTRzRmanRzZ1VoRWkwY0NKeS1WX3dLbXQ0cl83MHp6Y2I0QUEweWRHSXBjTklqOE14dERCXzdUNF9ieVBNY2h0Y0g2Z1hqdnpDNDUyVEF4YkJYX0JjRmM3SmM5R2tuZWdUMmlBcEs1RHpqbmpxZko3ZDUtVDVEcUNWdmNha1o2aFBBMWxqR05jQ1ZFYkpicks3ZUxta0RFVUdndW5Va09fRmFaT2ozT0xCS1RjNlpOM19FaFVjbE9mVTdPa3FFRXRiUFNJQWVJdw",
-      "published_at": "2026-12-10T11:17:50Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "談兩岸宗教交流 劉世芳：對等尊嚴不要統戰 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/37ec2196eafff95d1db8bfeac66636790c6f172cfbf3bc77f610a486778ce797/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fchinatimes.com.tw%2F784bed23225356411d62d8ffbfc89425.jpg_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-14T16:29:41Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
