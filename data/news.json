@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T21:57:31Z",
+  "updated_at": "2026-12-20T00:30:18Z",
   "data": [
+    {
+      "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677287",
+      "published_at": "2026-12-19T23:00:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "國防部上週公告無人機採購標案下，帶動無人機概念股股價全面起飛，其中，雷虎（8033）上週漲幅高達17.89%，其次為亞航（2630）的13.4%，而長榮航太（2645）、...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/18/5677287_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-20T00:30:18Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-20T00:30:20Z"
+    },
     {
       "title": "新疆爆MERS＋3例、1死 列旅遊警示一級 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YT3oybUpnZmFrY2hSTkx1LTFoZ3c1RkpaUUdDbFBjTTRDZVRGSGVEWVNBbHlTb1RpY0xWR1pUejhrZVBMZENvSzMyLUtpZWJsNkxUQXlvME5Qc2pTY0dHUnlIdnp0V1B0dEZR",
@@ -17,8 +35,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T21:57:31Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:32Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "空軍學官：擾台共機「量減質變」 東部空域活動增",
@@ -296,6 +313,24 @@
       "last_enriched_at": "2026-12-19T03:07:41Z"
     },
     {
+      "title": "台商背包來創業 昆山為台企建上市培育庫 - 中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUZ3bmY1d2FWcjluMU1KcUJFTWphZ2RTTW5ZT1ZqeGIzWWpFZjc3UzJRNHR3WEJYMlVMcmhybUx0Nm4zM2ZEWXFsNUYxNXpyWGg3WDd0ZnRhd3hiU0pwZ1lCLTZNY1BaQ3gtUmFsZ2YxRWFoYTNQNTk3aUhqNW5tTExPN3RQdTA",
+      "published_at": "2026-12-18T14:32:15Z",
+      "source": "中國評論新聞",
+      "source_url": "https://hk.crntt.com",
+      "summary": "台商背包來創業 昆山為台企建上市培育庫 中國評論新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-20T00:30:18Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-20T00:30:20Z"
+    },
+    {
       "title": "狂燒錢！俄侵烏軍費超支54％ 加劇財政赤字",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5677392",
       "published_at": "2026-12-18T13:54:31Z",
@@ -398,7 +433,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:32Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -520,7 +555,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:32Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -1036,7 +1071,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T23:56:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T09:04:22Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - Yahoo新聞",
@@ -1414,7 +1449,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:32Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -1709,7 +1744,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:32Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -1954,7 +1989,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-18T23:54:23Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "教召116年起改為1年1次 選員方式、交通補助一次看",
@@ -2108,7 +2143,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:32Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2844,7 +2879,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:33Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
@@ -3412,7 +3447,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-12T07:52:46Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T21:57:33Z"
+      "last_enriched_at": "2026-12-20T00:30:20Z"
     },
     {
       "title": "王鴻薇丈夫遭爆任統戰組織分會長！本人回應卻「未正面否認」 律師曬截圖掀國安論戰 - Yahoo新聞",
@@ -3447,41 +3482,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-11T15:44:58Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "邱議瑩喊撤吳克群國籍 卓揆盼「強化國內演藝環境」防範文化統戰 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZNk5qbjVYaVFPUnUxenBUTkpTVmhISW9JbDlwLUhGV1dNemNMSlFtMU1Zb1g5YjFwdXpKX0xGWFRVdkNva3hBU1FDVFZkQVpWVHc",
-      "published_at": "2026-12-11T03:49:00Z",
-      "source": "鏡新聞",
-      "source_url": "https://www.mnews.tw",
-      "summary": "邱議瑩喊撤吳克群國籍 卓揆盼「強化國內演藝環境」防範文化統戰 鏡新聞",
-      "thumbnail_url": "https://statics.mnews.tw/images/967fda69-4134-41bf-96b6-f3d0a044493f-w1600.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-14T05:55:49Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "台灣藝人出席中國文聯大會 卓榮泰：絕不樂見參加統戰場合 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTkNkQ2Y2RmJWZ0RFVzlFd0NEYzlrTy1JZjVyUmpnQzhJazVCRktMSUlZMWlLZUxnVnVJdVoyLVBzUTRCUFBaX2lyNEFuWTNLVGUzQlpzeGI",
-      "published_at": "2026-12-11T03:29:10Z",
-      "source": "Rti 中央廣播電臺",
-      "source_url": "https://www.rti.org.tw",
-      "summary": "台灣藝人出席中國文聯大會 卓榮泰：絕不樂見參加統戰場合 Rti 中央廣播電臺",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T14:56:58Z"
     }
   ]
 }
