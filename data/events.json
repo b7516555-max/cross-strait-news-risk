@@ -1,7 +1,59 @@
 {
   "status": "success",
-  "updated_at": "2026-12-20T00:30:18Z",
+  "updated_at": "2026-12-20T05:32:29Z",
   "data": [
+    {
+      "id": "evt_291fe78708945f65",
+      "case_id": null,
+      "title": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 - Yahoo新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-20T05:27:16Z",
+      "summary": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxPMHdoQmRMU0pLcFBhSzVXc0NOUURid1JSbW9zZWFSU21zMWtfTnQtSTNzOTV1eldWbEdwS1NEYXozSW80LTh0eDJxTEE3MERfMDBkU1p5NGJtdTJrY25DazdXc1l2YmlVN2dldkc5aXVyM29OdFc3d3Fkb0NCWklFV3k2ZDE3bkpqZ3lCRG5DUlhvZ0hGNnlrSVZENmFCRUtlY05FT25CeG5zTzViZDZ3Z3BDTEJ4VEJJY2NYekMtZDBaZ1BrU3RCbHQ4T2xDSjJVVFdnS1BwQ1RCZ21NM1VieGx5M2kxTUNEZ180alJuMmphQWtvYkE2ektnUkdzaDA3Z09EZDNVWWhRdmRTVUt2WFgxeTc3STQtVnBTRkhoN0txQWwyX05uUXR4ZXQwN3Jhb3RHdHg3WFVjbDFxTHpfYndkZ3ZRT2Z1UEx2blRZallSUm1wNHpRa3k4aHJ2TmZKTm1TR1NXREZlSExKM0xtTnZENWdZdF9JcjZTc2hOczFULVlhYnpsUjNnRjJ2ejctak83OE1WVmp1VDRzTklzNG1uS2Q3YjZEWU9UYXY2VngwaW96UzZfc3ZaOU1nSEljNU9Teml3cGw0cFp3MG0zeURpZjNFcklfRXJoRVp1VW96d2FKaW55X2hjTUJCSEdPZ05MOWVpc2xfNVZHMXd5ckZvckpteWlGcy1VR0FTOTNkc05wRnc",
+          "published_at": "2026-12-20T05:27:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b1c2a6c2cb904c52",
+      "case_id": null,
+      "title": "吳克群赴中任代表早有警訊！沈伯洋3年前就揭統戰名單有他 - 自由娛樂",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-20T02:37:56Z",
+      "summary": "吳克群赴中任代表早有警訊！沈伯洋3年前就揭統戰名單有他 自由娛樂",
+      "sources": [
+        {
+          "name": "自由娛樂",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCalU3ZDZ1c1J3bmwtRS1VU1FBMGZnZkNOdVRKNndPbXpPWmlwQ1hQdlRXa1B5d3lubjlzT2Z5bjdiS1IzRFM5T2dKRU5XLVJYSnNSSUVCNWpxbk5v0gFiQVVfeXFMUDMtbEdlT3lqVGJfV3VjRjl4QVdnWHJOVnI0ZnhwRFJhVXlLQ0dpLXFoZjFKUXJwSFZyMFFJS1FnMGxMRVhEeTA5bnRxTzNyT3MtWjNCcHBPaXBNdUowcFQ2Rmc",
+          "published_at": "2026-12-20T02:37:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
     {
       "id": "evt_0e2204ccaa56844e",
       "case_id": null,
@@ -25,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -51,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -82,7 +134,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -108,7 +160,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_bf0e909926a182c5",
+      "case_id": null,
+      "title": "移工政策傳言動態 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "移工政策傳言動態 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN3lFY2pSZlZmYzk2ZTNkVnVGYi1lSFEtOWNwSlJlaFFGR3NBQ0tRYmtLRFplNUEwMG93NHlqbDZ4OFVTanlabFc3Z3dtb0VyWTFONngwN1VuYUI4UHg0YVJPaw",
+          "published_at": "2026-12-18T08:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -134,7 +212,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -160,7 +238,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d805fddb586e8a04",
+      "case_id": null,
+      "title": "台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-16T06:57:04Z",
+      "summary": "台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVc3RjdpSU45STZ0Q1J6b2dOdzNyczdycElfeUFQM0tZT2VPanR6a2lhekFDaHNGaFVZSlRzalBtNzFkVVFlbEppb0Y1eEE5QU52T0lYLW96MGUxWDJoclBlTzM3N0xwWS0tRmJKc1JoS0V6RVlYeURIN0JvbnBaZExiWUJQZGNicnFiZi1pcmNmQWpRSTFvejk5YWhkQQ",
+          "published_at": "2026-12-16T06:57:04Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -186,7 +290,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -212,7 +316,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -238,7 +342,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -264,7 +368,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -290,7 +394,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -316,7 +420,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T10:23:15Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -342,182 +446,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
-      "id": "evt_0cd4ea202148bc1e",
-      "case_id": null,
-      "title": "工商社論》中國—東協自貿區3.0上路台商的新考驗- 財經要聞- 工商時報 - 中時新聞網",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-14T20:10:00Z",
-      "summary": "工商社論》中國—東協自貿區3.0上路台商的新考驗- 財經要聞- 工商時報 中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50c0dJS1k4SWFFVENRdHptb1pVaUktUVdlLVlHVmtmcmVXVGZkanJFVjBITktDbHV3alV6WV9CSnBTWkdfM0l5blNqWjdKVVhKaDN0TkxmVUF4MDdHbTEya1FfVjQ2NTBuY2pZ",
-          "published_at": "2026-12-14T20:10:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_3d22f01fa50c2927",
-      "case_id": null,
-      "title": "中國—東協自貿區3.0上路台商的新考驗- 日報 - 工商時報",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-14T19:00:00Z",
-      "summary": "中國—東協自貿區3.0上路台商的新考驗- 日報 工商時報",
-      "sources": [
-        {
-          "name": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95Q0NHMU0zcWhHdnEyQWpaT1IxUEp0dGtuOTVVOGh3cVdSSmtSYzlMN3cwSmt1UjZoX2Y2YXBvQk5ZcmVIakJJWXFkYXphZDNMVGpPS1o3MWZxd2RndzJV",
-          "published_at": "2026-12-14T19:00:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_59e73abb416fcb20",
-      "case_id": null,
-      "title": "中共官方：2026年經濟成長估4.6% 2027年重政策連續",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-14T11:55:57Z",
-      "summary": "（中央社記者呂佳蓉台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612140256.aspx",
-          "published_at": "2026-12-14T11:55:57Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_5dca13bc5a26fc40",
-      "case_id": null,
-      "title": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 - 世界新聞網",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-14T09:49:01Z",
-      "summary": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10VkpDdHVfcGR0ODM3ekotREpkUm9NeFczdzRxeUgySjJVVEYxbS1IMF9MVURYOEQwZVVjSEFaNXlZcDFvWjVZeW5WbW1vNG0yX2g1cW5sb01IbEtlckplZVB30gFnQVVfeXFMTXZfbkZWd2dDX1lnQzNDVFVhdERyVjI1cTBsRWV6RTI0eUZWbmRpbS1BNExrV0tFdjEzU29TTThfVzlaQ2dQYzdUelE1Sk5OWW1PZnc4aVlfTUhtN2JnY01WMjV1U3gzYw",
-          "published_at": "2026-12-14T09:49:01Z"
-        },
-        {
-          "name": "UDN",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zYUMwNTI0M0h6MEZjaEttdm5kRkY4YUd5dVRVRVRZd2RXYl9Uc0FwOUZZWHZ6aDdlVWpadnQxb05aWktLSXZSamg4SVdFUzQtZ083alA5MTc",
-          "published_at": "2026-12-14T07:39:03Z"
-        },
-        {
-          "name": "UDN",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SNVVYM09zVXYyUFFTellGNGlVQ2xGLVNqeHVOZUwwZUFoM3RGZnNmVVRQYTFLVjBOWjBrVXJnM0FPQU1Tazd2OExZT2lnTXU1dU9V0gFYQVVfeXFMT1pjaXVWQkRjdDVHM2M4cThqTmZ6VUZGcV9KSlZUNHhCMl9kajUwWUNVRHRXanFPRHV1ZWd5UVhFZWZhSThxSzI1Wi1WdnJfZ1pZWTd0ODdDVA",
-          "published_at": "2026-12-14T07:39:03Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b97a53e55754a9ce",
-      "case_id": null,
-      "title": "中國3架次軍機擾台 進入我北部、西南空域",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-14T01:33:54Z",
-      "summary": "國防部今（14）日表示，自昨日上午6時至今日上午6時止，國軍偵獲共機3架次，其中3架次逾越中線進入我北部、西南空域。 國防部今日發布台海周邊海空域動態指出，一共偵獲3架...…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/def/breakingnews/5671946",
-          "published_at": "2026-12-14T01:33:54Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-14T01:53:03Z",
-      "last_updated_at": "2026-12-14T01:53:12Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_1dcbe8b571ffd3d6",
-      "case_id": null,
-      "title": "幕後》檢調查中國滿意高金素梅表現 統戰官令台灣共諜發展「魚刺」專案 | 林益民 | VIP - 風傳媒",
-      "category": "國安案件",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-14T00:20:00Z",
-      "summary": "幕後》檢調查中國滿意高金素梅表現 統戰官令台灣共諜發展「魚刺」專案 | 林益民 | VIP 風傳媒",
-      "sources": [
-        {
-          "name": "風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MRnZzTjcxU1RwLS1nVjRmVUk0QUJNVmE3SU1pU0RnaUo5WmZIUTJDMmREOUVfMnoxRjIyZUxua0J1LXlueHpQeUk0MGk3Zw",
-          "published_at": "2026-12-14T00:20:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-14T01:53:03Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_8d426c332714bde5",
+      "id": "evt_923d919c2aee166b",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-13T01:16:43Z",
+      "published_at": "2026-12-15T01:21:22Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -649,6 +587,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pYmlhcTNaQkNzbWhRcy0zdVczSzJGY3dVU2ZYVm1IdXR4eDRvckRBelVRWnZ1UUJuQXFMWGhDaGU1bGhqWndkQWZrOGVJTFdxTUE",
           "published_at": "2026-12-18T01:36:54Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1Z1NmbzdGTGdNSjlleWhxTHE4WVYwa3ZaaTZnS2hIeHlCbEE3bFVJcmVvcGRvMUxaaTBlRGx3OGprSUNwRW1aXzBWYXZwaW16Umc",
+          "published_at": "2026-12-20T01:24:51Z"
         }
       ],
       "evidence_level": "C",
@@ -657,9 +600,175 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_0cd4ea202148bc1e",
+      "case_id": null,
+      "title": "工商社論》中國—東協自貿區3.0上路台商的新考驗- 財經要聞- 工商時報 - 中時新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T20:10:00Z",
+      "summary": "工商社論》中國—東協自貿區3.0上路台商的新考驗- 財經要聞- 工商時報 中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50c0dJS1k4SWFFVENRdHptb1pVaUktUVdlLVlHVmtmcmVXVGZkanJFVjBITktDbHV3alV6WV9CSnBTWkdfM0l5blNqWjdKVVhKaDN0TkxmVUF4MDdHbTEya1FfVjQ2NTBuY2pZ",
+          "published_at": "2026-12-14T20:10:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-15T12:58:06Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_3d22f01fa50c2927",
+      "case_id": null,
+      "title": "中國—東協自貿區3.0上路台商的新考驗- 日報 - 工商時報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T19:00:00Z",
+      "summary": "中國—東協自貿區3.0上路台商的新考驗- 日報 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95Q0NHMU0zcWhHdnEyQWpaT1IxUEp0dGtuOTVVOGh3cVdSSmtSYzlMN3cwSmt1UjZoX2Y2YXBvQk5ZcmVIakJJWXFkYXphZDNMVGpPS1o3MWZxd2RndzJV",
+          "published_at": "2026-12-14T19:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-15T12:58:06Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_59e73abb416fcb20",
+      "case_id": null,
+      "title": "中共官方：2026年經濟成長估4.6% 2027年重政策連續",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T11:55:57Z",
+      "summary": "（中央社記者呂佳蓉台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612140256.aspx",
+          "published_at": "2026-12-14T11:55:57Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-14T16:29:41Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_5dca13bc5a26fc40",
+      "case_id": null,
+      "title": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 - 世界新聞網",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T09:49:01Z",
+      "summary": "雙城論壇16日登場 上海台商盼兩岸少一點政治、多交流 世界新聞網",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10VkpDdHVfcGR0ODM3ekotREpkUm9NeFczdzRxeUgySjJVVEYxbS1IMF9MVURYOEQwZVVjSEFaNXlZcDFvWjVZeW5WbW1vNG0yX2g1cW5sb01IbEtlckplZVB30gFnQVVfeXFMTXZfbkZWd2dDX1lnQzNDVFVhdERyVjI1cTBsRWV6RTI0eUZWbmRpbS1BNExrV0tFdjEzU29TTThfVzlaQ2dQYzdUelE1Sk5OWW1PZnc4aVlfTUhtN2JnY01WMjV1U3gzYw",
+          "published_at": "2026-12-14T09:49:01Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zYUMwNTI0M0h6MEZjaEttdm5kRkY4YUd5dVRVRVRZd2RXYl9Uc0FwOUZZWHZ6aDdlVWpadnQxb05aWktLSXZSamg4SVdFUzQtZ083alA5MTc",
+          "published_at": "2026-12-14T07:39:03Z"
+        },
+        {
+          "name": "UDN",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SNVVYM09zVXYyUFFTellGNGlVQ2xGLVNqeHVOZUwwZUFoM3RGZnNmVVRQYTFLVjBOWjBrVXJnM0FPQU1Tazd2OExZT2lnTXU1dU9V0gFYQVVfeXFMT1pjaXVWQkRjdDVHM2M4cThqTmZ6VUZGcV9KSlZUNHhCMl9kajUwWUNVRHRXanFPRHV1ZWd5UVhFZWZhSThxSzI1Wi1WdnJfZ1pZWTd0ODdDVA",
+          "published_at": "2026-12-14T07:39:03Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-14T16:29:41Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b97a53e55754a9ce",
+      "case_id": null,
+      "title": "中國3架次軍機擾台 進入我北部、西南空域",
+      "category": "軍事動態",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T01:33:54Z",
+      "summary": "國防部今（14）日表示，自昨日上午6時至今日上午6時止，國軍偵獲共機3架次，其中3架次逾越中線進入我北部、西南空域。 國防部今日發布台海周邊海空域動態指出，一共偵獲3架...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5671946",
+          "published_at": "2026-12-14T01:33:54Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-14T01:53:03Z",
+      "last_updated_at": "2026-12-14T01:53:12Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1dcbe8b571ffd3d6",
+      "case_id": null,
+      "title": "幕後》檢調查中國滿意高金素梅表現 統戰官令台灣共諜發展「魚刺」專案 | 林益民 | VIP - 風傳媒",
+      "category": "國安案件",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-14T00:20:00Z",
+      "summary": "幕後》檢調查中國滿意高金素梅表現 統戰官令台灣共諜發展「魚刺」專案 | 林益民 | VIP 風傳媒",
+      "sources": [
+        {
+          "name": "風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MRnZzTjcxU1RwLS1nVjRmVUk0QUJNVmE3SU1pU0RnaUo5WmZIUTJDMmREOUVfMnoxRjIyZUxua0J1LXlueHpQeUk0MGk3Zw",
+          "published_at": "2026-12-14T00:20:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-14T01:53:03Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
+      "corrections": []
     },
     {
       "id": "evt_2f9065d0e0a766d6",
@@ -710,7 +819,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-12T07:52:46Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -736,7 +845,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-11T15:44:58Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -5237,7 +5346,7 @@
       "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": [],
       "case_id": "115年度國訴字第1號",
       "judicial_history": [
@@ -5277,7 +5386,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     },
     {
@@ -5309,7 +5418,7 @@
       ],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-20T00:30:59Z",
+      "last_updated_at": "2026-12-20T05:33:08Z",
       "corrections": []
     }
   ]
