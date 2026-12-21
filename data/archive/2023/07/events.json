@@ -5,7 +5,7 @@
     {
       "id": "judicial-2023-natl-112-191",
       "case_id": "112年度訴字第191號",
-      "title": "司法院全球資訊網-查詢服務-司法新聞查詢-各法院新聞-高雄地方法院112年度訴字第191號共諜案件新聞稿",
+      "title": "司法院全球資訊網",
       "category": "國安案件",
       "subcategory": "",
       "event_date": "2023-07-21T00:00:00Z",
@@ -29,8 +29,8 @@
           "source": "臺灣高雄地方法院"
         }
       ],
-      "first_seen_at": "2026-12-20T23:05:42Z",
-      "last_updated_at": "2026-12-20T23:05:44Z",
+      "first_seen_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T01:59:33Z",
       "corrections": [],
       "related_event_ids": []
     }
