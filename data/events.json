@@ -1,7 +1,85 @@
 {
   "status": "success",
-  "updated_at": "2026-12-21T01:59:01Z",
+  "updated_at": "2026-12-21T08:34:52Z",
   "data": [
+    {
+      "id": "evt_277990244dc409d9",
+      "case_id": null,
+      "title": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 - 中央社 CNA",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T06:52:18Z",
+      "summary": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVzhPWGRKLVlMMGs4MGliSDRHdTF2c0tBa3ZqejVIMWxWZ0tVSGlLSkRNZXFSay1pZTB0MkNWcG0wa0xLSWduOXJENXIyOW10UXdzZFRLZWRwQQ",
+          "published_at": "2026-12-21T06:52:18Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T08:34:52Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_624071c214a3db16",
+      "case_id": null,
+      "title": "中國AI業獲利上半年飆漲下半年暴跌 德媒：官方投資不縮水",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T04:05:46Z",
+      "summary": "（中央社台北21日電）德國之聲中文網報導，儘管房地產市場低迷和消費疲軟拖累中國經濟，布局中國人工智慧（AI）的投資者今年初享有一波極為強勁的漲勢。但到下半年，中國AI企業與美國同…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612210074.aspx",
+          "published_at": "2026-12-21T04:05:46Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T08:34:52Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d900139493241daa",
+      "case_id": null,
+      "title": "中國商務部：2027年促消費 加速培育銀髮經濟、旅遊等產業",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T03:18:18Z",
+      "summary": "（中央社台北21日電）中共中央經濟工作會議日前確立明年中國經濟重點工作為「擴大內需」等，中國商務部昨天在黨組擴大會議中宣示，明年要推動消費「擴容提質」，優化「消費品以舊換新」政策…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612210061.aspx",
+          "published_at": "2026-12-21T03:18:18Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T08:34:52Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
+      "corrections": []
+    },
     {
       "id": "evt_97f954a364c7405e",
       "case_id": null,
@@ -30,7 +108,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -56,7 +134,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -73,6 +151,11 @@
           "name": "Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxPMHdoQmRMU0pLcFBhSzVXc0NOUURid1JSbW9zZWFSU21zMWtfTnQtSTNzOTV1eldWbEdwS1NEYXozSW80LTh0eDJxTEE3MERfMDBkU1p5NGJtdTJrY25DazdXc1l2YmlVN2dldkc5aXVyM29OdFc3d3Fkb0NCWklFV3k2ZDE3bkpqZ3lCRG5DUlhvZ0hGNnlrSVZENmFCRUtlY05FT25CeG5zTzViZDZ3Z3BDTEJ4VEJJY2NYekMtZDBaZ1BrU3RCbHQ4T2xDSjJVVFdnS1BwQ1RCZ21NM1VieGx5M2kxTUNEZ180alJuMmphQWtvYkE2ektnUkdzaDA3Z09EZDNVWWhRdmRTVUt2WFgxeTc3STQtVnBTRkhoN0txQWwyX05uUXR4ZXQwN3Jhb3RHdHg3WFVjbDFxTHpfYndkZ3ZRT2Z1UEx2blRZallSUm1wNHpRa3k4aHJ2TmZKTm1TR1NXREZlSExKM0xtTnZENWdZdF9JcjZTc2hOczFULVlhYnpsUjNnRjJ2ejctak83OE1WVmp1VDRzTklzNG1uS2Q3YjZEWU9UYXY2VngwaW96UzZfc3ZaOU1nSEljNU9Teml3cGw0cFp3MG0zeURpZjNFcklfRXJoRVp1VW96d2FKaW55X2hjTUJCSEdPZ05MOWVpc2xfNVZHMXd5ckZvckpteWlGcy1VR0FTOTNkc05wRnc",
           "published_at": "2026-12-20T05:27:16Z"
+        },
+        {
+          "name": "Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SjhlV1NuTFRKZEhxMXVxU0gtakJpcmdRUkpFbGhLQllDNTVDUF9fTWM5Smk4VzIyRU9YNEJKZnB5VWY3RkN1cVdBY0ljMDNSWEZPdjh4UTdtLUU",
+          "published_at": "2026-12-20T05:16:11Z"
         }
       ],
       "evidence_level": "C",
@@ -82,7 +165,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -108,7 +191,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -134,7 +217,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -160,7 +243,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -191,7 +274,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -217,7 +300,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -243,7 +326,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -269,7 +352,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -295,7 +378,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -321,7 +404,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -347,7 +430,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -373,7 +456,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -399,7 +482,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -425,7 +508,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -451,7 +534,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -477,7 +560,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T10:23:15Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -503,7 +586,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -672,7 +755,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -699,7 +782,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -725,7 +808,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -751,7 +834,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -787,7 +870,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -839,7 +922,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T01:53:03Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
+      "last_updated_at": "2026-12-21T08:35:27Z",
       "corrections": []
     },
     {
@@ -5395,102 +5478,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
       "last_updated_at": "2026-12-03T08:38:46Z",
-      "corrections": []
-    },
-    {
-      "id": "judicial-2026-natl-115-1",
-      "title": "司法院全球資訊網",
-      "category": "國安案件",
-      "subcategory": "",
-      "event_date": "2026-11-26T00:00:00Z",
-      "published_at": null,
-      "summary": "Facebook ​ Instagram 本期包含：憲法法庭115年憲判字第8號判決、司法業務座談 謝代理院長期勉穩健運用智慧司法、大法官115年度學術研討會 聚焦「憲法韌性與權…",
-      "sources": [
-        {
-          "name": "司法院／臺灣高等法院臺南分院",
-          "url": "https://www.judicial.gov.tw/tw/cp-1888-1656598-702cb-1.html",
-          "published_at": null
-        }
-      ],
-      "evidence_level": "A",
-      "verification_status": "官方頁面可讀；案件涵蓋度有限",
-      "attribution_status": "依原始機關公告記載",
-      "judicial_status": "一審判決；官方公告載明得上訴，非判決確定",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:52:47Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
-      "corrections": [],
-      "case_id": "115年度國訴字第1號",
-      "judicial_history": [
-        {
-          "date": "2026-11-26",
-          "status": "一審宣判；公告載明得上訴",
-          "source": "司法院／臺灣高等法院臺南分院"
-        }
-      ]
-    },
-    {
-      "id": "judicial-2023-natl-112-191",
-      "case_id": "112年度訴字第191號",
-      "title": "司法院全球資訊網",
-      "category": "國安案件",
-      "subcategory": "",
-      "event_date": "2023-07-21T00:00:00Z",
-      "published_at": null,
-      "summary": "臺灣高雄地方法院公告，112年度訴字第191號於2023年7月21日宣判。官方新聞稿分別列出有罪與無罪部分；此筆保留該一審公告摘要，不推定其後續審級或確定狀態，並以裁判原本為準。",
-      "sources": [
-        {
-          "name": "司法院／臺灣高雄地方法院",
-          "url": "https://www.judicial.gov.tw/tw/cp-1888-907577-e93c1-1.html",
-          "published_at": null
-        }
-      ],
-      "evidence_level": "A",
-      "verification_status": "官方頁面可讀；案件涵蓋度有限",
-      "attribution_status": "依原始機關公告記載",
-      "judicial_status": "一審公告：部分有罪、部分無罪；後續審級與確定狀態未核對",
-      "judicial_history": [
-        {
-          "date": "2023-07-21",
-          "status": "一審宣判；部分有罪、部分無罪",
-          "source": "臺灣高雄地方法院"
-        }
-      ],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T15:04:04Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
-      "corrections": []
-    },
-    {
-      "id": "judicial-2021-natl-109-772",
-      "case_id": "109年度訴字第772號",
-      "title": "司法院全球資訊網",
-      "category": "國安案件",
-      "subcategory": "",
-      "event_date": "2021-05-10T00:00:00Z",
-      "published_at": null,
-      "summary": "臺灣臺北地方法院公告，109年度訴字第772號於2021年5月10日宣判，新聞稿列出被告陳惟仁、林雍達部分違反修正前國家安全法等判決內容，並註明得上訴。此為一審公告摘要；後續審級…",
-      "sources": [
-        {
-          "name": "司法院／臺灣臺北地方法院",
-          "url": "https://www.judicial.gov.tw/tw/cp-1888-423623-f3371-1.html",
-          "published_at": null
-        }
-      ],
-      "evidence_level": "A",
-      "verification_status": "官方頁面可讀；案件涵蓋度有限",
-      "attribution_status": "依原始機關公告記載",
-      "judicial_status": "一審公告載明判決並得上訴；後續審級與確定狀態未核對",
-      "judicial_history": [
-        {
-          "date": "2021-05-10",
-          "status": "一審宣判；當時公告載明得上訴",
-          "source": "臺灣臺北地方法院"
-        }
-      ],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T15:11:26Z",
-      "last_updated_at": "2026-12-21T01:59:33Z",
       "corrections": []
     }
   ]

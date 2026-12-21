@@ -1,7 +1,79 @@
 {
   "status": "success",
-  "updated_at": "2026-12-21T01:59:01Z",
+  "updated_at": "2026-12-21T08:34:52Z",
   "data": [
+    {
+      "title": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVzhPWGRKLVlMMGs4MGliSDRHdTF2c0tBa3ZqejVIMWxWZ0tVSGlLSkRNZXFSay1pZTB0MkNWcG0wa0xLSWduOXJENXIyOW10UXdzZFRLZWRwQQ",
+      "published_at": "2026-12-21T06:52:18Z",
+      "source": "中央社 CNA",
+      "source_url": "https://www.cna.com.tw",
+      "summary": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 中央社 CNA",
+      "thumbnail_url": "https://www.cna.com.tw/business/assets/img/ogimg.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-21T08:34:52Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-21T08:34:52Z"
+    },
+    {
+      "title": "吳克群中國下跪惹爭議！神秘里長背景曝光 影帝張震也遭捲入統戰陰謀 - 娛樂星聞",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jSFNtZ1Y4MW55SUlod3o0a3JMaHZka0xTdC1wZmtER3VpQWVHSFhrZDlwVFZ4OGlMRjVRUmFqd3l0SVlIdjRFSTl30gFfQVVfeXFMTUVCM09mbkFmWGdUN1BKV2JTeVFzVHlxSU1QT19TaWh6djhqTkhMczQycmE0RUxxU1ltZ0V6eFlybncyOEVQb3E1YWZyVVFHU2h1NmZqMTQyUHFFVGlfSlE",
+      "published_at": "2026-12-21T04:24:15Z",
+      "source": "娛樂星聞",
+      "source_url": "https://star.setn.com",
+      "summary": "吳克群中國下跪惹爭議！神秘里長背景曝光 影帝張震也遭捲入統戰陰謀 娛樂星聞",
+      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/21/5833347-PH.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-21T08:34:52Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-21T08:34:52Z"
+    },
+    {
+      "title": "中國AI業獲利上半年飆漲下半年暴跌 德媒：官方投資不縮水",
+      "url": "https://www.cna.com.tw/news/acn/202612210074.aspx",
+      "published_at": "2026-12-21T04:05:46Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社台北21日電）德國之聲中文網報導，儘管房地產市場低迷和消費疲軟拖累中國經濟，布局中國人工智慧（AI）的投資者今年初享有一波極為強勁的漲勢。但到下半年，中國AI企業與美國同…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261221/800x600_815963418813.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-21T08:34:52Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-21T08:34:52Z"
+    },
+    {
+      "title": "中國商務部：2027年促消費 加速培育銀髮經濟、旅遊等產業",
+      "url": "https://www.cna.com.tw/news/acn/202612210061.aspx",
+      "published_at": "2026-12-21T03:18:18Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社台北21日電）中共中央經濟工作會議日前確立明年中國經濟重點工作為「擴大內需」等，中國商務部昨天在黨組擴大會議中宣示，明年要推動消費「擴容提質」，優化「消費品以舊換新」政策…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261221/800x600_815963418813.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-21T08:34:52Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-21T08:34:53Z"
+    },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OG5lcDRXa19BbV96bExac3BVVHVmM1o5QnI5S3dfdDB6UVVfTldhSnNfTVoxTDd6MlBCblBzY1lsV09sa094UmloeDdPWUZ4bmc",
@@ -9,7 +81,7 @@
       "source": "中華民國國防部- 全球資訊網",
       "source_url": "https://www.mnd.gov.tw",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151221_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_380894.jpg",
       "media_type": "news",
       "source_id": "google-news-defense",
       "source_type": "news_search",
@@ -18,7 +90,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-21T01:59:01Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:01Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "【沈伯洋3年前已透露！ 吳克群是中國統戰目標名單】 2023年就說了。 （#起啵） - Facebook",
@@ -38,6 +110,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 - 鏡報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NSGxRZHVGX2tSSjRUSmxSUTZsckhibzl6Sk93MTZaQ01nY3RERWw3ZUVMLWdlZ1BvOWh0Y2xNT0pXUXpTUnlWREFodVFzN0szbWJJ",
+      "published_at": "2026-12-20T21:51:32Z",
+      "source": "鏡報",
+      "source_url": "https://www.mirrordaily.news",
+      "summary": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 鏡報",
+      "thumbnail_url": "https://statics-prod.mirrordaily.news/images/861c9147-a087-476a-88a2-dd237ffa5244.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-20T16:04:13Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "2027年中國經濟成長 中國社科院副院長估4.5％至4.6％",
       "url": "https://ec.ltn.com.tw/article/breakingnews/5678767",
       "published_at": "2026-12-20T15:31:09Z",
@@ -51,23 +140,6 @@
       "is_primary_source": false,
       "source_category": "news",
       "category": "經商與就業實況",
-      "fetched_at": "2026-12-20T16:04:13Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 - 鏡報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NSGxRZHVGX2tSSjRUSmxSUTZsckhibzl6Sk93MTZaQ01nY3RERWw3ZUVMLWdlZ1BvOWh0Y2xNT0pXUXpTUnlWREFodVFzN0szbWJJ",
-      "published_at": "2026-12-20T14:14:57Z",
-      "source": "鏡報",
-      "source_url": "https://www.mirrordaily.news",
-      "summary": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 鏡報",
-      "thumbnail_url": "https://statics-prod.mirrordaily.news/images/861c9147-a087-476a-88a2-dd237ffa5244.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T16:04:13Z",
       "classification_status": "依事件與公開來源規則分類"
     },
@@ -120,8 +192,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-21T01:59:01Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "吳克群3年前早在統戰名單！沈伯洋曝「中共目標」鎖定：有用的笨蛋 - Yahoo新聞",
@@ -212,7 +283,7 @@
     {
       "title": "吳克群3年前就被中國列入統戰目標名單 沈伯洋曾示警「有用的笨蛋」 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNS0psN0pIYlUzNGFLMnI0eWtvdzJFN2xfLVNjRG9tbWJSX1JfeThJYzNET2plQ3ZqbXhvaU9qUkpNeXplSUY2TDNuMFJOWWVGZkpRM0pLcjEzT2Q5Q1JoZlZNQm1rU2J4TU1xR0I1aDQzREZ1aDczc2I4Z25Xc0NaR3BweTVkZVRHXzlfZnBRQ3VIU1huNGkwMkVBdEhDbHVTdUFoSFI2SUFfR3ktSEZhVmFSaEppOEhYdmkxcUVVTV9uVEo5TjhnT2pXazJoaUNxSER3SWdVX0pmT3ZMUjV1X0NsVElqUm9NcDhwazA2a19GM1F3YmhXUVFvRUd1cWkzZDFJd1YtMVZPbm12aVc2SXlPaURsbEVrUG5ZNmpMQnk3NjVEanNKd3kxTzhHamRCVHkxeXBKNmR6UUlFZXc1b1EzVGY0akFsbVlFTW5ENjRqQ3k3ZHRpcFlEcmdfSjBCRDRZRlhhN2dKZ1R3WDhUaXdKT09XNFBVSTByN2VyUU1XV1ZydEFUQWx2MGlzWXp4cmFVWDNBNE5tZjVTTEVXYmFPdDlET1k",
-      "published_at": "2026-12-20T07:19:00Z",
+      "published_at": "2026-12-20T07:28:39Z",
       "source": "Yahoo新聞",
       "source_url": "https://tw.news.yahoo.com",
       "summary": "吳克群3年前就被中國列入統戰目標名單 沈伯洋曾示警「有用的笨蛋」 Yahoo新聞",
@@ -261,6 +332,24 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 - Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SjhlV1NuTFRKZEhxMXVxU0gtakJpcmdRUkpFbGhLQllDNTVDUF9fTWM5Smk4VzIyRU9YNEJKZnB5VWY3RkN1cVdBY0ljMDNSWEZPdjh4UTdtLUU",
+      "published_at": "2026-12-20T05:16:11Z",
+      "source": "Newtalk新聞",
+      "source_url": "https://newtalk.tw",
+      "summary": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 Newtalk新聞",
+      "thumbnail_url": "https://s.newtalk.tw/album/news/1078/6b20db758ae05.PNG",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "兩岸公開交流",
+      "fetched_at": "2026-12-21T08:34:52Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-21T08:34:53Z"
+    },
+    {
       "title": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 - 鏡新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lVGRONWRtWmhldVVpWDBacXhHR041NUJQT3F0alBNRC1LbV9UOUlYaU8taHpmM2VlaUZvZXVXZjlaODJJZVl6YTF3R1BPRzhDVEE",
       "published_at": "2026-12-20T05:14:00Z",
@@ -276,6 +365,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZG5jNURnbTZTU2xSby1GZDQwNy00UkxsNnl4bkpmSWxxVFpUdGJyWVAxSkRpTmRmc1FabndGSE85QUs2NnJzaFYwRjJWYW5iMDd2TF9FeEQySXNDbzkwQmx3YWhfdw",
+      "published_at": "2026-12-20T05:14:00Z",
+      "source": "鏡週刊Mirror Media",
+      "source_url": "https://www.mirrormedia.mg",
+      "summary": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 鏡週刊Mirror Media",
+      "thumbnail_url": "https://statics.mnews.tw/images/cdbd8984-5df0-408b-8757-47a52c1905f2.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-21T08:34:52Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "沈伯洋早知道！3年前談「吳克群在統戰名單」 驚曝個性、接觸群眾全都寫 - Yahoo新聞",
@@ -397,7 +504,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -741,7 +848,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-20T05:32:30Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "台商背包來創業 昆山為台企建上市培育庫 - 中國評論新聞",
@@ -864,7 +971,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -1003,7 +1110,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -1278,7 +1385,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
@@ -1355,7 +1462,7 @@
       "source": "中華民國國防部- 全球資訊網",
       "source_url": "https://www.mnd.gov.tw",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151217_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_033055.jpg",
       "media_type": "news",
       "source_id": "google-news-defense",
       "source_type": "news_search",
@@ -1364,7 +1471,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-21T01:59:01Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "赴中國拍藏服寫真遭轟文化挪用！台灣網紅深夜二度道歉「捐款無法抵銷傷害」",
@@ -1932,7 +2039,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -2227,7 +2334,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -2625,7 +2732,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -3361,113 +3468,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-13T10:10:19Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T01:59:02Z"
-    },
-    {
-      "title": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83b0txZ0ZFc2w0MEhfRTVfY3FJNlR5MHdiNk5uSnBuekY3ZlF5c1hObmIyOEZoM0JkN042T3M1ckdlQ1Q2SjE0RXlPYzYyMXE1OTNjM1VYaG5DUzB0VDNTTjRB0gFnQVVfeXFMTjBYYVJsOFktSEhicEg4aHlYaDgzWEFsZi0xQ2JwSVB3ZVFMSzVEc3hBaXlRdk5IN0JQWWJrSjNvNjRoamxwOTk3aFIwd2xSMXpnam1TRkRRZmltbFlLRzd2RDFrdms0OA",
-      "published_at": "2026-12-12T22:27:00Z",
-      "source": "大紀元",
-      "source_url": "https://www.epochtimes.com",
-      "summary": "台人赴陸辦證貸款免還 分析指涉中共統戰布局 大紀元",
-      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2025/01/id14407438-736794-700x359.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-14T01:53:03Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T05:55:55Z"
-    },
-    {
-      "title": "【兩岸論壇】影視包裝統戰 慎防「中」認知作戰陷阱 - 青年日報",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZUTVZTkdObEQwSXVJVnBkTzlzd3FLTno5UmdqdzhTZ3RuaUZYNTUtMHlVMy1oX0VPeWh6Z0JNTDdaQ085NldWbllhMEFSUlBTTHF6QVFWckRsR2hnSVBPaXJKbmY3SWtXdENRZUZn",
-      "published_at": "2026-12-12T21:59:27Z",
-      "source": "青年日報",
-      "source_url": "https://www.ydn.com.tw",
-      "summary": "【兩岸論壇】影視包裝統戰 慎防「中」認知作戰陷阱 青年日報",
-      "thumbnail_url": "https://www.ydn.com.tw/tw/images/ydn_share.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-13T10:10:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-14T01:53:04Z"
-    },
-    {
-      "title": "痛批鄭麗文幹嘛說習近平的手很柔軟 林郁方：不想說妳三八",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671216",
-      "published_at": "2026-12-12T21:56:56Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "國民黨2026敗選，黨主席鄭麗文堅決不下台。前立委林郁方諷刺，鄭麗文打敗仗假裝自己打了勝仗嗎？他也批評鄭在兩岸政策做過頭跟台灣許多民意是違背的。林更痛斥，鄭麗文幹嘛去講中共中央.…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/5671216_1_1.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-13T10:10:19Z"
-    },
-    {
-      "title": "國防部：教召選員非隨機抽籤 依各部隊任務需求辦理",
-      "url": "https://news.pts.org.tw/article/839762",
-      "published_at": "2026-12-12T12:11:11Z",
-      "source": "公視新聞網",
-      "source_url": "",
-      "summary": "明（2027）年開始，後備軍人教育召集制度，將調整成連續4年、每年召訓1次，每次14天。國防部表示，新制是為了因應敵情威脅和強化戰力，依實戰化演訓經驗，逐年檢討精進。面對外界質疑…",
-      "thumbnail_url": "https://news-data.pts.org.tw/media/304726/conversions/Fav71h0fZByG916fpeTpuXB6UpFSqkFxhChMbwOe-og_jpg.jpg",
-      "media_type": "news",
-      "source_id": "pts-news-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-13T10:10:19Z"
-    },
-    {
-      "title": "自由開講》選後北京喊融合 地方選舉成統戰觀察 - 自由評論網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yTDZRd2J1TlRmenJFU0s0Z2MyalF6V0dRZkZCYnFPZllQVzFaOU9xX2ZfczIxVzhXcFdzY2xNR3ZlcEFIRXpLZElobEh3aU5pQk9uY1NBQUU3SlJFYnQ4TDhB0gFnQVVfeXFMTzhsOFlhWWZwQjE3MkVGNHg4TG5XdXFYVHNwU1QteExvalYxR1BPai1kcEh3R2VUX3hNY2d6aWl5dGZfZVlOanJYQU9CckZ1MWdSMmNkbUNkdXB0WVJHWmpleks5NmZnNA",
-      "published_at": "2026-12-12T11:00:00Z",
-      "source": "自由評論網",
-      "source_url": "https://talk.ltn.com.tw",
-      "summary": "自由開講》選後北京喊融合 地方選舉成統戰觀察 自由評論網",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/09/phpJSSIZQ.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "攻頂也統戰？內政部硬推「登頂」惹議！黃揚明酸：這句型根本源自中國 - 中天新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wM3BMWlFXMWJxMGEzU2h2cWcwclZFTVhhRG1abURSTnFzNXQwTERMU0p2X0hYNkloeC0wd1FpWWFpZ2ZVNndaT3VDS0YtZG9mM3ow",
-      "published_at": "2026-12-12T09:54:19Z",
-      "source": "中天新聞網",
-      "source_url": "https://ctinews.com",
-      "summary": "攻頂也統戰？內政部硬推「登頂」惹議！黃揚明酸：這句型根本源自中國 中天新聞網",
-      "thumbnail_url": "https://storage.ctinews.com/compression/files/default/cut-1797068355-9vuCLiI.JPG",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-12T23:27:06Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "last_enriched_at": "2026-12-21T08:34:53Z"
     }
   ]
 }
