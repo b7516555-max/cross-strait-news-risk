@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-22T00:30:16Z",
+  "updated_at": "2026-12-22T06:58:09Z",
   "data": [
     {
       "id": "evt_a3102e1b1ed6f220",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -51,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -77,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -103,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -129,7 +129,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f3a7e69e0a6c846c",
+      "case_id": null,
+      "title": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 - 鏡新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T01:21:00Z",
+      "summary": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 鏡新聞",
+      "sources": [
+        {
+          "name": "鏡新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZFlzUzRIQnVpZHR5TmlKWW45QTIzVUcyb1o4Q3Q1WU5LWUMyNlQzWUxGUzdvelF1bGdBUkV5eDhKa04zSUNxcVJCc0JHWDZ3T3g1ZEduUGQ",
+          "published_at": "2026-12-21T01:21:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-22T06:58:09Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -160,7 +186,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -186,7 +212,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -217,7 +243,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -243,7 +269,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -269,7 +295,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_32aa1d9a184e69ff",
+      "case_id": null,
+      "title": "欠薪潮蔓延 多地工人赴中鐵討薪 - 新唐人電視台",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-19T21:20:35Z",
+      "summary": "欠薪潮蔓延 多地工人赴中鐵討薪 新唐人電視台",
+      "sources": [
+        {
+          "name": "新唐人電視台",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11azc5Z3VWLV9SOFNha2E0dmFHRzh2TnJnQlVlTVNoOW5aZ1pCQmV0bmpBaWZGbWhjQjduM0k2VTN1SzU0NE1lYjZYQVQtWkxzYml4WnZzak5aNXJBY24tSNIBZkFVX3lxTE9Mb1ZuU0ZBUHlBMGNxZFhtZWdTRk53NVlKUTNMVndsZlp0aVFmeUlzNWJvVndyMHhtWXRsSFRiVkJtdEtGdHQ5ZkZ3ZEV6TUJWQXFkcXhKeE95OEpnU0c4Tm9HSHNLQQ",
+          "published_at": "2026-12-19T21:20:35Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-22T06:58:09Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -295,7 +347,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -321,7 +373,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -352,7 +404,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -378,7 +430,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -404,7 +456,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -430,7 +482,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -456,224 +508,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
-      "id": "evt_d805fddb586e8a04",
-      "case_id": null,
-      "title": "台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-16T06:57:04Z",
-      "summary": "台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVc3RjdpSU45STZ0Q1J6b2dOdzNyczdycElfeUFQM0tZT2VPanR6a2lhekFDaHNGaFVZSlRzalBtNzFkVVFlbEppb0Y1eEE5QU52T0lYLW96MGUxWDJoclBlTzM3N0xwWS0tRmJKc1JoS0V6RVlYeURIN0JvbnBaZExiWUJQZGNicnFiZi1pcmNmQWpRSTFvejk5YWhkQQ",
-          "published_at": "2026-12-16T06:57:04Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_fb8d4d8f8a5bbbe1",
-      "case_id": null,
-      "title": "海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-16T04:57:43Z",
-      "summary": "（中央社記者張淑伶北京16日電）海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國大陸國台辦發言人陳斌華今天則重提陸方立場，聲稱承認「體現一個中國原…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612160128.aspx",
-          "published_at": "2026-12-16T04:57:43Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_45ce2942b670ca84",
-      "case_id": null,
-      "title": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 - Yahoo新聞",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-16T04:06:58Z",
-      "summary": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNb3dZY2pyejUtZGVWNGVMeTdrNFgwQXBYV3gwbWR0THk5OGZGSm1KUVZsdFV3d0pZYm14dE5fV0dyNjFCYUNPbDg4akRXWjNJUUpGcVp4WkJZZHkzdUZHU3hzQ1FNUDlhWFh4cU8tOFlzQjhVdmxOWmN6c3BwbEROdDlaNFRSNDY4X1hFQUF1ZF83clpMYjNGZmZ6R21kNWlORXQ2QUNma1NldlA0S1QzLXhfTUhHSVMtMEFzZjk1SDAxUXhQYk5Jbi13REFYRjRNcHhGWHdjMXVmWTZydDlNY3BNcjN4TjRmMTFmb0JPSHdFY1pfXzg5MVV3cXJGMjFQT0F5RzBXUVdpT3dyTjBUWmVWMUl5akhIRFdFTXQwWHJyRVhnM252VWZqVmtrVllzOW9HRVFRSDBfb2hHX2k0X0lhcTl1bHNod0d2bkFRWlV0MmQwanRHWUIxclkxMk9TX1FkVHdzQXVuOHQ2OVczamp4X2RjSUJiOUVVZG9LS0FoTEdLRUR2N3l2YndQbjhtbFZ2R2EzcUg4c3VwazhqM3V1eS1hek13bjQzRllIMmNqd0dob2VrNm85Mi1Id1h3SUR3WjB3VHpmNlBHR2h3ZUF4ZldGLXp2RUpTSmlBM014UTZpVHZ3WWxWN3pCZm1NTy16REF4bnVSZW5CaGw0NkxIYk9XZ0dMZkE",
-          "published_at": "2026-12-16T04:06:58Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c546ff3c91aa4185",
-      "case_id": null,
-      "title": "【TVBS新聞】AI 深偽技術越來越逼真！你的臉、聲音都可能被冒用 專家教你辨真假 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-15T11:35:34Z",
-      "summary": "【TVBS新聞】AI 深偽技術越來越逼真！你的臉、聲音都可能被冒用 專家教你辨真假 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaHI4ZExLdFZaSVAxTWdiWDlBSWREd0pHRUFDbkgxVG1sc2VfM2JoLUNYQzdDTFdmV0JaWERKWkl0UU4xanFCUFV5VjRsQUk0bXZQLWotZ0QyT3dud1FhcEhiaXlMeERiczhBX0FB",
-          "published_at": "2026-12-15T11:35:34Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_0e74f5a562440eac",
-      "case_id": null,
-      "title": "【三立新聞・島嶼解方】還在防 AI 深偽？看似平凡的幾行文字，為何更容易讓人卸下心防 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-15T11:29:26Z",
-      "summary": "【三立新聞・島嶼解方】還在防 AI 深偽？看似平凡的幾行文字，為何更容易讓人卸下心防 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmNCaC1QbE84SXpwaXBxcV9UUXlDYXl5bkxBWTEyT1d1Qjl2YS0wbVRqb2RpWjhtWm5JT2QtRlgzNlV3MXBnd1BqYlNUblQ4SXJFWnhPMzFmeTRCeXBvZTRXMWVRVXlQX05CY3F0Zk50ckJXMm8tbE83MWhzRnZSd09aMkNodw",
-          "published_at": "2026-12-15T11:29:26Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_eaa1f638b77c3ad8",
-      "case_id": null,
-      "title": "【TBS NEWS DIG】社群媒體假訊息增八成、AI 偽造候選人照片流傳：台灣地方選舉登場 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-15T11:16:14Z",
-      "summary": "【TBS NEWS DIG】社群媒體假訊息增八成、AI 偽造候選人照片流傳：台灣地方選舉登場 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTdCM1JSTEtPVVo0M29uUWpZcWM4YThmcTFSLTVqNHZfdTljN1dzOURsbUxobndXWmVLTDVwM0FlQkFtSTE3d003bWZpUmhxS3JJelpZUjRDQjRjbGRNRHhnaHlYNWRzYlM3N2I1VnRTV2Eyc0E4Sm0xNC04Y3RYa3pNZTRpUkx2WVBiQQ",
-          "published_at": "2026-12-15T11:16:14Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_4cfd9defbb06ea8c",
-      "case_id": null,
-      "title": "【西日本新聞】台灣地方選、中國介入深刻：AI 讓候選人假訊息更巧妙，投票 28 日舉行 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-15T11:08:52Z",
-      "summary": "【西日本新聞】台灣地方選、中國介入深刻：AI 讓候選人假訊息更巧妙，投票 28 日舉行 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkpKQlN5SE1nOGR0elREeFQtUHBqUXR5MGlJS2ZaemZaNFBkbVBvZVVEdXN3SEhqcy1jMTJOTmZPa0FuLXY4Tk93cUJyYWwyRXExNjBCSUtFazdPU051RVoyTm5pYXV5WHI0UWI0N2Z6NUdhdzdZRV96VENyTnBYTEgzdGVMcVZpTHc",
-          "published_at": "2026-12-15T11:08:52Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-18T10:23:15Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_1dcef6145e09e111",
-      "case_id": null,
-      "title": "赴中不講話就沒事？賴清德喊「手機會被查」 籲宗教界留意統戰滲透 - TVBS新聞",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-15T03:08:00Z",
-      "summary": "赴中不講話就沒事？賴清德喊「手機會被查」 籲宗教界留意統戰滲透 TVBS新聞",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vbmhuMW9MTjFfYXJYX0dZZWlMOVRHTVIxV3NxLU8xTGJKRGtHLTJqVS1qaU94dUJITXdVT0tzVmFrZUpDSU9laWUzRnZUUHhmb0Fn",
-          "published_at": "2026-12-15T03:08:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_923d919c2aee166b",
+      "id": "evt_0817d83b288f66e8",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-15T01:21:22Z",
+      "published_at": "2026-12-17T01:10:37Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -825,6 +669,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9saTNkOUhWZFFmS2V0UTNWRFV2ZmUyVXhmQW1EZzZXVkExZjFXbDBSLUlCNUZFOHNkSWdSSXQ3ci1RcW1yM1d5WV9BQTY2VXN5Unc",
           "published_at": "2026-12-17T01:10:37Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoUC1tYXNFRjNtQktpWFh2VXUwYjZfdS1obFFDYkVJWUltWVlhX2pLMVkwaHZsM2FTbGlWdXBqeXBBN0RnUno4OVlQcks3dnA2cXc",
+          "published_at": "2026-12-22T01:13:01Z"
         }
       ],
       "evidence_level": "C",
@@ -833,9 +682,217 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_d805fddb586e8a04",
+      "case_id": null,
+      "title": "台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-16T06:57:04Z",
+      "summary": "台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVc3RjdpSU45STZ0Q1J6b2dOdzNyczdycElfeUFQM0tZT2VPanR6a2lhekFDaHNGaFVZSlRzalBtNzFkVVFlbEppb0Y1eEE5QU52T0lYLW96MGUxWDJoclBlTzM3N0xwWS0tRmJKc1JoS0V6RVlYeURIN0JvbnBaZExiWUJQZGNicnFiZi1pcmNmQWpRSTFvejk5YWhkQQ",
+          "published_at": "2026-12-16T06:57:04Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_fb8d4d8f8a5bbbe1",
+      "case_id": null,
+      "title": "海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-16T04:57:43Z",
+      "summary": "（中央社記者張淑伶北京16日電）海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國大陸國台辦發言人陳斌華今天則重提陸方立場，聲稱承認「體現一個中國原…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612160128.aspx",
+          "published_at": "2026-12-16T04:57:43Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-16T06:21:58Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_45ce2942b670ca84",
+      "case_id": null,
+      "title": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-16T04:06:58Z",
+      "summary": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNb3dZY2pyejUtZGVWNGVMeTdrNFgwQXBYV3gwbWR0THk5OGZGSm1KUVZsdFV3d0pZYm14dE5fV0dyNjFCYUNPbDg4akRXWjNJUUpGcVp4WkJZZHkzdUZHU3hzQ1FNUDlhWFh4cU8tOFlzQjhVdmxOWmN6c3BwbEROdDlaNFRSNDY4X1hFQUF1ZF83clpMYjNGZmZ6R21kNWlORXQ2QUNma1NldlA0S1QzLXhfTUhHSVMtMEFzZjk1SDAxUXhQYk5Jbi13REFYRjRNcHhGWHdjMXVmWTZydDlNY3BNcjN4TjRmMTFmb0JPSHdFY1pfXzg5MVV3cXJGMjFQT0F5RzBXUVdpT3dyTjBUWmVWMUl5akhIRFdFTXQwWHJyRVhnM252VWZqVmtrVllzOW9HRVFRSDBfb2hHX2k0X0lhcTl1bHNod0d2bkFRWlV0MmQwanRHWUIxclkxMk9TX1FkVHdzQXVuOHQ2OVczamp4X2RjSUJiOUVVZG9LS0FoTEdLRUR2N3l2YndQbjhtbFZ2R2EzcUg4c3VwazhqM3V1eS1hek13bjQzRllIMmNqd0dob2VrNm85Mi1Id1h3SUR3WjB3VHpmNlBHR2h3ZUF4ZldGLXp2RUpTSmlBM014UTZpVHZ3WWxWN3pCZm1NTy16REF4bnVSZW5CaGw0NkxIYk9XZ0dMZkE",
+          "published_at": "2026-12-16T04:06:58Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-16T06:21:58Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_c546ff3c91aa4185",
+      "case_id": null,
+      "title": "【TVBS新聞】AI 深偽技術越來越逼真！你的臉、聲音都可能被冒用 專家教你辨真假 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-15T11:35:34Z",
+      "summary": "【TVBS新聞】AI 深偽技術越來越逼真！你的臉、聲音都可能被冒用 專家教你辨真假 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaHI4ZExLdFZaSVAxTWdiWDlBSWREd0pHRUFDbkgxVG1sc2VfM2JoLUNYQzdDTFdmV0JaWERKWkl0UU4xanFCUFV5VjRsQUk0bXZQLWotZ0QyT3dud1FhcEhiaXlMeERiczhBX0FB",
+          "published_at": "2026-12-15T11:35:34Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-16T06:21:58Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_0e74f5a562440eac",
+      "case_id": null,
+      "title": "【三立新聞・島嶼解方】還在防 AI 深偽？看似平凡的幾行文字，為何更容易讓人卸下心防 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-15T11:29:26Z",
+      "summary": "【三立新聞・島嶼解方】還在防 AI 深偽？看似平凡的幾行文字，為何更容易讓人卸下心防 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmNCaC1QbE84SXpwaXBxcV9UUXlDYXl5bkxBWTEyT1d1Qjl2YS0wbVRqb2RpWjhtWm5JT2QtRlgzNlV3MXBnd1BqYlNUblQ4SXJFWnhPMzFmeTRCeXBvZTRXMWVRVXlQX05CY3F0Zk50ckJXMm8tbE83MWhzRnZSd09aMkNodw",
+          "published_at": "2026-12-15T11:29:26Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-16T06:21:58Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_eaa1f638b77c3ad8",
+      "case_id": null,
+      "title": "【TBS NEWS DIG】社群媒體假訊息增八成、AI 偽造候選人照片流傳：台灣地方選舉登場 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-15T11:16:14Z",
+      "summary": "【TBS NEWS DIG】社群媒體假訊息增八成、AI 偽造候選人照片流傳：台灣地方選舉登場 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTdCM1JSTEtPVVo0M29uUWpZcWM4YThmcTFSLTVqNHZfdTljN1dzOURsbUxobndXWmVLTDVwM0FlQkFtSTE3d003bWZpUmhxS3JJelpZUjRDQjRjbGRNRHhnaHlYNWRzYlM3N2I1VnRTV2Eyc0E4Sm0xNC04Y3RYa3pNZTRpUkx2WVBiQQ",
+          "published_at": "2026-12-15T11:16:14Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-16T06:21:58Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_4cfd9defbb06ea8c",
+      "case_id": null,
+      "title": "【西日本新聞】台灣地方選、中國介入深刻：AI 讓候選人假訊息更巧妙，投票 28 日舉行 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-15T11:08:52Z",
+      "summary": "【西日本新聞】台灣地方選、中國介入深刻：AI 讓候選人假訊息更巧妙，投票 28 日舉行 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkpKQlN5SE1nOGR0elREeFQtUHBqUXR5MGlJS2ZaemZaNFBkbVBvZVVEdXN3SEhqcy1jMTJOTmZPa0FuLXY4Tk93cUJyYWwyRXExNjBCSUtFazdPU051RVoyTm5pYXV5WHI0UWI0N2Z6NUdhdzdZRV96VENyTnBYTEgzdGVMcVZpTHc",
+          "published_at": "2026-12-15T11:08:52Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-18T10:23:15Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1dcef6145e09e111",
+      "case_id": null,
+      "title": "赴中不講話就沒事？賴清德喊「手機會被查」 籲宗教界留意統戰滲透 - TVBS新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-15T03:08:00Z",
+      "summary": "赴中不講話就沒事？賴清德喊「手機會被查」 籲宗教界留意統戰滲透 TVBS新聞",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vbmhuMW9MTjFfYXJYX0dZZWlMOVRHTVIxV3NxLU8xTGJKRGtHLTJqVS1qaU94dUJITXdVT0tzVmFrZUpDSU9laWUzRnZUUHhmb0Fn",
+          "published_at": "2026-12-15T03:08:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-15T12:58:06Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
+      "corrections": []
     },
     {
       "id": "evt_0cd4ea202148bc1e",
@@ -860,7 +917,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -886,7 +943,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-15T12:58:06Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -912,7 +969,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -948,7 +1005,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-14T16:29:41Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -974,7 +1031,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-22T00:30:57Z",
+      "last_updated_at": "2026-12-22T06:58:42Z",
       "corrections": []
     },
     {
@@ -5438,54 +5495,6 @@
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_44baa87c24e0cb48",
-      "title": "中共16機艦擾台 國軍適切應處",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T01:48:34Z",
-      "summary": "中國持續對台灣軍事施壓及灰色地帶襲擾，國防部今天（2日）公布最新台海周邊海、空域動態，自昨（1）日上午6時起至今天上午6時止，國軍共偵獲共機7架次、共艦8艘及公務船1艘，...…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/def/breakingnews/5660226",
-          "published_at": "2026-12-02T01:48:34Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-03T09:00:54Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_97cef3ef61ad4bfe",
-      "title": "陳玉珍選後急赴中 綠批鑽法律漏洞 - 自由時報",
-      "category": "兩岸交流",
-      "subcategory": "#交流行程",
-      "event_date": null,
-      "published_at": "2026-12-01T21:30:00Z",
-      "summary": "陳玉珍選後急赴中 綠批鑽法律漏洞 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kUG1NYXVHQVZzcHprbXF4M0R5U2g5WGFPekRRNmdfOVFRQnhEVk5vZHlXMmt2NlVOT2wwZUEya2lidVFhTHlGOThoNlJtb0V2WHFBYk9oNmJ3UWYyZDRDLdIBZkFVX3lxTFA4aFhtVFdsVzZsMEp2dmRwVFU4anNURFRFeHhhNTgxWFVCaGJuTGJaQUVsN0tLdUpKT0o2WDlOaWVQOWluRDFCZ01nUjI3TElTN1FMOHRXNTdaYk91R1MtclFPM0hIUQ",
-          "published_at": "2026-12-01T21:30:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T08:43:09Z",
       "corrections": []
     }
   ]
