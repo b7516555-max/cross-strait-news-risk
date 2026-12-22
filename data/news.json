@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-22T14:49:52Z",
+  "updated_at": "2026-12-22T20:36:16Z",
   "data": [
     {
       "title": "中國公債殖利率探底！市場憂陷入長期通縮 重演日本失落30年",
@@ -71,8 +71,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:54Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "11架次共機越中線配合共艦擾台 國軍嚴密監控應處",
@@ -107,8 +106,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國喊話打造金廈「同城生活圈」！陳培瑜：金門不是統戰試驗場 - Yahoo新聞",
@@ -230,7 +228,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T06:58:09Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:16Z"
     },
     {
       "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
@@ -504,8 +502,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "吳克群武漢雙膝下跪迎老兵骨灰 學者批：甘當統戰樣板別怪被酸「政治跪舔」 - Newtalk新聞",
@@ -574,6 +571,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T16:04:13Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQTE5UTmIwVnVHNkgzNkJ0UzIwQTJDd1VkdEZIU0pYdTRQVmcxUXV6Rzl2LWtMcWJ4Q1U4SUZWRG1Mc0hxYVdrV3MzQVRCYS1HbDVVY2s4NnNJSl9UdlNvbW5pUEoxdkQ0MXlsQVptYmkzTEZGZUlPcmp0Vl92LWZrb0dFZk9GakFmWEZ5UjZEcm9HdV95c0VkMEFmT1VzaTliQWsxYmdkYzZ4X3F5M0w0aHZXdFJ1WnFHV3Q3QWNBdVI3aHlNdmFfQS1hak1OVEgxdUFDV0R0NU5RbnpQaklnYTZLaGtjMDBYZEptZWdYQ1RCd2tWWDdJd3VUWTF1cUJwTzdOUGtxdXBxd3hSd2Y1QWY2cDBJWGNSZXJkNmZWSVcya0xzVDZFNG1kdHVfaDQxd1NULW1TYVFGbkxRbGhSd0d0UjJVaFA0eGNta2l3eUtYdzhOOFFha1hQZkttdFJBVEstWTR5M2ZxUkRSck9yLU9QaGVkTnJr",
+      "published_at": "2026-12-20T10:06:00Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/ec927f7e527e4540403218414459f450bf50902dcb9c0a1f5a1ddc0f4efbe2ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fmirrordaily_390%2F4a9fbae46c976ecc8f4642fcc0c8bf3b.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-22T20:36:16Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂",
@@ -884,7 +899,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -1038,8 +1053,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "新疆爆發MERS疫情！3人確診1死 疾管署急升旅遊警示 | 生活 | CTWANT - CTWANT",
@@ -1074,6 +1088,24 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T09:04:20Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPMUUzYXZ3WGowSDNzeXc2M3dQcWpkYjZmUkFmM3JYdGpObnJ5SmRfTXRuQXlSNC0xVm0xRlpKRzExUHFJREhvNlRsQ015WlBsXzhPWUNzZDR1c1dReGRSbEhGYkhFdUlYSjFUcHh4b19nYU1nTHJ1VkpNX0ZWNWk2WGg5eWR2aHZEYlJtcko1NjVUSWpZQmttVGJHSW9La1pKSFNpUGJqanRjWE94NTZSU21xN2JTa0FVZWwxcW1qN0kxV0FOVHpONFRPdmNoMW1fSTdWbDdWNGN5MGRNb3E3WVZLVm5naHhTbW1SUlpiUmlFUlhPMVR3b2N3RTR1OVVSb0hRM3Bxa25GUEpDbVE3TE9JckpMdjNlbTFDMkdoYkltMExTVWc",
+      "published_at": "2026-12-19T06:07:54Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/ec513be3cfa2f6e959a2519e559538ce527beebc53fdfcd4810a361af96b7353/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Febc.net.tw%2F9ed9a7ad5ed28359e886fbcc60a06d53.jpg_up.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-22T20:36:16Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 - 東森新聞",
@@ -1386,7 +1418,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -1421,7 +1453,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T10:23:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T18:10:25Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "移工政策傳言動態 - 台灣事實查核中心",
@@ -1543,7 +1575,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -1715,7 +1747,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T18:10:25Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "國軍兵役改革恢復1年期義務役 青年民團盼重視學職涯銜接影響",
@@ -1818,7 +1850,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T18:10:25Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
@@ -2163,7 +2195,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T00:30:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "吳克群等人出席中國文聯大會 李遠：明顯帶有統戰色彩 - 大紀元",
@@ -2318,7 +2350,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T18:10:25Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
@@ -2489,7 +2521,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -2714,7 +2746,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T18:10:25Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "賴清德出席宗教表揚大會 示警中國藉宗教統戰滲透 - Yahoo新聞",
@@ -2784,7 +2816,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -3182,7 +3214,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-22T20:36:17Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -3424,41 +3456,6 @@
       "fetched_at": "2026-12-14T16:29:41Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-15T12:58:07Z"
-    },
-    {
-      "title": "中共官方：2026年經濟成長估4.6% 2027年重政策連續",
-      "url": "https://www.cna.com.tw/news/acn/202612140256.aspx",
-      "published_at": "2026-12-14T11:55:57Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261217/1280x959_990521559466.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-14T16:29:41Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-15T12:58:07Z"
-    },
-    {
-      "title": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 - 海基會兩岸經貿網",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xMDFxYWhJZ1dVV0ZqM1UtSnd6dHhDeHhDenpLRFRnZ1pUX04yQkZTaFhwaXVFVWV3RzZ0RWk1OHR2cm82bWNiUGRJZDVfWGRqR3BiU2ZnOA",
-      "published_at": "2026-12-14T10:09:51Z",
-      "source": "海基會兩岸經貿網",
-      "source_url": "https://www.seftb.org",
-      "summary": "臺商赴中國大陸投資經營之新風險與因應對策及注意事項 海基會兩岸經貿網",
-      "thumbnail_url": "https://www.seftb.org/Public/Images/202608/93026082110295623d.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-11T15:44:58Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
