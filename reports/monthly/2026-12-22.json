@@ -6,14 +6,15 @@
   "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
   "event_count": 200,
   "category_counts": {
-    "經濟措施": 52,
-    "事實查核": 25,
+    "經濟措施": 53,
+    "事實查核": 24,
     "兩岸交流": 103,
     "軍事動態": 16,
     "國安案件": 1,
     "海域安全": 3
   },
   "event_ids": [
+    "evt_aab62b681a75d76b",
     "evt_a3102e1b1ed6f220",
     "evt_aa1658bd1bb970b0",
     "evt_277990244dc409d9",
@@ -212,7 +213,6 @@
     "evt_377a4c08188b3566",
     "evt_a65b8402f68a658d",
     "evt_e08c0fdd0ff0197a",
-    "evt_c8dabfc10e4a09ca",
-    "evt_ccd20549db246acc"
+    "evt_c8dabfc10e4a09ca"
   ]
 }
