@@ -1,7 +1,61 @@
 {
   "status": "success",
-  "updated_at": "2026-12-23T14:16:44Z",
+  "updated_at": "2026-12-23T19:59:40Z",
   "data": [
+    {
+      "title": "網逼施芊妘交出臥底統戰集團險遭性侵證據 八炯怒曬事發錄音檔",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682081",
+      "published_at": "2026-12-23T17:20:02Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "自述在中國代辦集團臥底2年的台灣化妝師施芊妘，日前和反共網紅「八炯」合作推出紀錄片，揭露台灣人赴中申辦中國身分證並「貸款免還」背後的統戰與債務控制黑幕，引發熱議。不料，施芊妘自揭…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/23/php1ZNoaH.png",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-23T19:59:40Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-23T19:59:40Z"
+    },
+    {
+      "title": "網逼施芊妘交出臥底統戰集團險遭性侵證據 八炯怒曬事發錄音檔 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42cGItOFBOTzMwQ1NxdVFXU2NMM055aGxHRVpfbHcxRlZmZ2VkRFc2VV9UYUs0VDJEQVhLTE9CUmhVcjFLSHdLbjFfd1pMT2NKR0U2Y3V0Y014b1B2eHVQQnRlRW9iaHk4QVHSAW9BVV95cUxPVkdobTg2R1hNQS1MNEc5SmJPZnNtWXZuN05OMXAzYVBkUXFHQzJNOVQ0X2s1NHJ4ZV9YU0hVMlNuLWpacHBhdW01TmttVHBpWmFTdjBTQURRd1E5bEtIUXNUUFp6Z1ZYRmJSbXhwbWc",
+      "published_at": "2026-12-23T17:20:02Z",
+      "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
+      "summary": "網逼施芊妘交出臥底統戰集團險遭性侵證據 八炯怒曬事發錄音檔 自由時報",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/23/php1ZNoaH.png",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-23T19:59:40Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-23T19:59:40Z"
+    },
+    {
+      "title": "國台辦聲稱中華民國已被取代 陸委會：不存在取代或繼承關係",
+      "url": "https://www.cna.com.tw/news/acn/202612230355.aspx",
+      "published_at": "2026-12-23T14:16:20Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者廖文綺台北23日電）港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天聲稱中華人民共和國政府自成立起就「取代中…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/400/20261223/1200x800_wmky_532158405093_202607110098000000.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-23T19:59:40Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-23T19:59:41Z"
+    },
     {
       "title": "韓國174個公共機構將遷往地方 央行員工走上街頭抗議",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5682058",
@@ -35,8 +89,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國放寬平潭免稅範圍 陸委會示警：誘吸台商資金人才 - 自由時報",
@@ -53,8 +106,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "持退伍軍人證赴中旅遊可享優待？陸委會：已有9人遭中共留置盤查 - Rti 中央廣播電臺",
@@ -81,7 +133,7 @@
       "source": "自由時報",
       "source_url": "https://news.ltn.com.tw",
       "summary": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 自由時報",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -90,7 +142,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "last_enriched_at": "2026-12-23T19:59:41Z"
     },
     {
       "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查",
@@ -107,8 +159,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查| 兩岸 - 中央社 CNA",
@@ -117,7 +168,7 @@
       "source": "中央社 CNA",
       "source_url": "https://www.cna.com.tw",
       "summary": "持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查| 兩岸 中央社 CNA",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261223/1323x694_675663475649.jpg",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -126,7 +177,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "last_enriched_at": "2026-12-23T19:59:41Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險",
@@ -143,8 +194,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "赴中旅遊亮「退伍令」享軍警票？陸委會示警：已有9退軍警遭留置| 要聞 - NOWnews今日新聞",
@@ -153,7 +203,7 @@
       "source": "NOWnews今日新聞",
       "source_url": "https://www.nownews.com",
       "summary": "赴中旅遊亮「退伍令」享軍警票？陸委會示警：已有9退軍警遭留置| 要聞 NOWnews今日新聞",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798021071364-076b952b3eab4421926be03a35af7548-1200x768.webp?unShow=false",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -162,7 +212,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "last_enriched_at": "2026-12-23T19:59:42Z"
     },
     {
       "title": "18架次共機越中線配合共艦戰備警巡 國軍嚴密監控",
@@ -179,8 +229,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "持退伍軍人證赴中有優待？陸委會：軍警和公務員應避免非必要旅行 - Yahoo新聞",
@@ -267,8 +316,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國軍高階將領異動 陸軍司令呂坤修接國防部軍備副部長",
@@ -705,8 +753,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T06:58:11Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "吳克群中國下跪惹爭議！神秘里長背景曝光 影帝張震也遭捲入統戰陰謀 - 娛樂星聞",
@@ -1098,8 +1145,7 @@
       "source_category": "news",
       "category": "兩岸公開交流",
       "fetched_at": "2026-12-21T08:34:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-21T08:34:53Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 - 鏡新聞",
@@ -1272,7 +1318,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-23T19:59:42Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -1684,7 +1730,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:55Z"
+      "last_enriched_at": "2026-12-23T19:59:42Z"
     },
     {
       "title": "台商背包來創業 昆山為台企建上市培育庫 - 中國評論新聞",
@@ -1947,7 +1993,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-23T19:59:42Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2910,7 +2956,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-23T19:59:42Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -3222,7 +3268,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-23T19:59:42Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -3414,59 +3460,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "教召補償機制待審議 國防部研議比照戰鬥加給",
-      "url": "https://www.cna.com.tw/news/aipl/202612150114.aspx",
-      "published_at": "2026-12-15T04:46:32Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者游凱翔台北15日電）國軍教召明年起調整為1年1次。國防部全動署副署長吳來益今天表示，為降低對民眾及企業影響，除既有公假、薪資照給及企業租稅優惠措施，正研議依召員受召單…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261215/1501x1124_786648206710.jpg",
-      "media_type": "news",
-      "source_id": "cna-politics-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-15T12:58:06Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "示警！ 賴清德：中國藉宗教統戰滲透24人遭中國關押－民視新聞- 民視新聞網 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qaGdQODd0b25OcVUwa1ViUEEyR2dRMTFTMmVaZlN4RzJCQUtWZk5YZjliOFRzd3pGUTRrRFdrQ05KaXJOMDZISkduMkNZdkZ4NjVZYnVYS1ZIOWlGZWp2NVRHRmJEOEU",
-      "published_at": "2026-12-15T04:35:00Z",
-      "source": "民視新聞網",
-      "source_url": "https://www.ftvnews.com.tw",
-      "summary": "示警！ 賴清德：中國藉宗教統戰滲透24人遭中國關押－民視新聞- 民視新聞網 民視新聞網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-15T12:58:06Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T00:44:14Z"
-    },
-    {
-      "title": "示警！ 賴清德：中國藉宗教統戰滲透 24人遭中國關押 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aVG5saWwtOVV4eWJQZldiMzFEYjlwNXpBZnhzVnYwV3U2S2F0TG02Y2ZXVDZCSldsQk8tVmJoSlI1NkFtdUxHUWxQQnVnbDM1dlNhMzJSSVdZQUxNbzJPTA",
-      "published_at": "2026-12-15T04:34:56Z",
-      "source": "民視新聞網",
-      "source_url": "https://www.ftvnews.com.tw",
-      "summary": "示警！ 賴清德：中國藉宗教統戰滲透 24人遭中國關押 民視新聞網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-15T12:58:06Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
     }
   ]
 }
