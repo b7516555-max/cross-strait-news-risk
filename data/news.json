@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-22T20:36:16Z",
+  "updated_at": "2026-12-23T00:44:13Z",
   "data": [
+    {
+      "title": "義大利駁斥援烏12架颱風戰機 軍援、民生資源拉鋸",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5681013",
+      "published_at": "2026-12-23T00:36:03Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "針對彭博（Bloomberg）報導，義大利將提供烏克蘭12架颱風戰機，義大利國防部22日傍晚嚴詞否認，並強調機密文件受到保護國家安全的特定法條約束，任何揭露機密資訊的行為都可能導…",
+      "thumbnail_url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-23T00:44:13Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-23T00:44:13Z"
+    },
     {
       "title": "中國公債殖利率探底！市場憂陷入長期通縮 重演日本失落30年",
       "url": "https://ec.ltn.com.tw/article/breakingnews/5680870",
@@ -249,21 +267,22 @@
       "last_enriched_at": "2026-12-21T18:10:24Z"
     },
     {
-      "title": "【沈伯洋3年前已透露！ 吳克群是中國統戰目標名單】 2023年就說了。 （#起啵） - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPc2hha2h2LTVUT0dtcU9MdVJjMW5mcDFQdnVEeEp6U0s3YTFXNFVCNmtrTmhYSUJyS3BsVFdCT0p0R1hmUmQ0YjVvMFBMV3hlNVFmOEU4ZmJ2SDdGdGtmRHdQeWd2YmlycThGbEM4NkpMTmI1NS04TE1HWGlNWFRreTJ3bzNxaFVuNEdLM1BQczA1TjZDWDdQb2hSR0Y2R2c5YU9YUFIzMnYtU3pBdnRSSTlmSUtCUVFGZlg3dk1VaVpfcUhpNzJNQkpXVG53eEhnaDBFdzNGYUFzWEY4eDNKRDJPYzdxdm1SRzM1M0FRc0VLMDg1ZUkwSlhNcGt0REhmdFlOVzBlTVRGWGY4RHh1U2Y3SkZaQUg4OU1INTVfcWpTZzFYRmhXUUlicXV6bXVNUV9NSC1wMHNLczBwR0JTX29XQmR5SGZMZzJZd0ZhVU9rZUsya0NtYWZKdTE2YnI2emVwY2tOM2JVaEUzNUd4aVJpeFpIX0hzVHY2NUFSXzBfeDlTX1ZOZFNtRzdTbTgxTE14NlVJLXZfNkhTcElHalBYMExDOTFkOUpn",
-      "published_at": "2026-12-21T10:26:37Z",
-      "source": "Facebook",
-      "source_url": "https://www.facebook.com",
-      "summary": "【沈伯洋3年前已透露！ 吳克群是中國統戰目標名單】 2023年就說了。 （#起啵） Facebook",
-      "thumbnail_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/938873418_1877532060056208_5324116679107064150_n.png?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=Uy5onSay7wsQ7kNvwHFBDvu&_nc_oc=AdqVkadEW0NGNPUVayZhdxOep8jbHLiVQ55DXCj6GPwjsG1rraDvcZNlV5pHfVfpDI0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=Hh_lF3hOaQzGjLTDCPsABg&_nc_ss=7b30f&oh=00_AQUdCy0M8WJE3U5lTj_ZDhSHrAj4lChg9W4bwPha2frqFQ&oe=6B2E453A",
+      "title": "記者編輯部| 【梅花專論】陸委會持續打壓雙城論壇是統戰恐懼症 - 梅花新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHTXJxRzFmTnlNN1JFYzZaUVhhT0NaMzNOd29MUUVzdEhPcy1sLWhKaDE2RU9KWTZBcHNSajBNSXVtTWFSQ2FyM042S0JxT3g3REJ1VGZyM0c",
+      "published_at": "2026-12-21T13:46:00Z",
+      "source": "梅花新聞網",
+      "source_url": "https://www.i-meihua.com",
+      "summary": "記者編輯部| 【梅花專論】陸委會持續打壓雙城論壇是統戰恐懼症 梅花新聞網",
+      "thumbnail_url": "https://www.i-meihua.com/FileUploads/ArticlePhoto/f1c0a4118a1a46ea8a7feab7a318ba3f.png?v=639335800506070000",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
       "is_primary_source": false,
       "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-20T23:05:10Z",
-      "classification_status": "依事件與公開來源規則分類"
+      "fetched_at": "2026-12-23T00:44:13Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "吳克群跪舔出中國要的統戰樣板 - ETtoday新聞雲",
@@ -437,6 +456,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "【沈伯洋3年前已透露！ 吳克群是中國統戰目標名單】 2023年就說了。 （#起啵） - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPc2hha2h2LTVUT0dtcU9MdVJjMW5mcDFQdnVEeEp6U0s3YTFXNFVCNmtrTmhYSUJyS3BsVFdCT0p0R1hmUmQ0YjVvMFBMV3hlNVFmOEU4ZmJ2SDdGdGtmRHdQeWd2YmlycThGbEM4NkpMTmI1NS04TE1HWGlNWFRreTJ3bzNxaFVuNEdLM1BQczA1TjZDWDdQb2hSR0Y2R2c5YU9YUFIzMnYtU3pBdnRSSTlmSUtCUVFGZlg3dk1VaVpfcUhpNzJNQkpXVG53eEhnaDBFdzNGYUFzWEY4eDNKRDJPYzdxdm1SRzM1M0FRc0VLMDg1ZUkwSlhNcGt0REhmdFlOVzBlTVRGWGY4RHh1U2Y3SkZaQUg4OU1INTVfcWpTZzFYRmhXUUlicXV6bXVNUV9NSC1wMHNLczBwR0JTX29XQmR5SGZMZzJZd0ZhVU9rZUsya0NtYWZKdTE2YnI2emVwY2tOM2JVaEUzNUd4aVJpeFpIX0hzVHY2NUFSXzBfeDlTX1ZOZFNtRzdTbTgxTE14NlVJLXZfNkhTcElHalBYMExDOTFkOUpn",
+      "published_at": "2026-12-20T22:30:02Z",
+      "source": "Facebook",
+      "source_url": "https://www.facebook.com",
+      "summary": "【沈伯洋3年前已透露！ 吳克群是中國統戰目標名單】 2023年就說了。 （#起啵） Facebook",
+      "thumbnail_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/938873418_1877532060056208_5324116679107064150_n.png?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=Uy5onSay7wsQ7kNvwHFBDvu&_nc_oc=AdqVkadEW0NGNPUVayZhdxOep8jbHLiVQ55DXCj6GPwjsG1rraDvcZNlV5pHfVfpDI0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=Hh_lF3hOaQzGjLTDCPsABg&_nc_ss=7b30f&oh=00_AQUdCy0M8WJE3U5lTj_ZDhSHrAj4lChg9W4bwPha2frqFQ&oe=6B2E453A",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-20T23:05:10Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 - 鏡報",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NSGxRZHVGX2tSSjRUSmxSUTZsckhibzl6Sk93MTZaQ01nY3RERWw3ZUVMLWdlZ1BvOWh0Y2xNT0pXUXpTUnlWREFodVFzN0szbWJJ",
       "published_at": "2026-12-20T21:51:32Z",
@@ -587,8 +623,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T20:36:16Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂",
@@ -899,7 +934,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -1104,8 +1139,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-22T20:36:16Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國新疆爆MERS首例死亡 疾管署升旅遊警示 - 東森新聞",
@@ -1418,7 +1452,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -1575,7 +1609,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2521,7 +2555,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
@@ -2885,7 +2919,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T21:57:31Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T00:30:18Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "台積電員工免教召？國防部：國防工業人員有緩召機制",
@@ -3042,7 +3076,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T00:30:18Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "示警！ 賴清德：中國藉宗教統戰滲透 24人遭中國關押 - 民視新聞網",
@@ -3214,7 +3248,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-23T00:44:14Z"
     },
     {
       "title": "情勢險峻！賴清德示警：中國藉宗教統戰滲透 - Yahoo新聞",
@@ -3420,42 +3454,6 @@
       "fetched_at": "2026-12-14T16:29:41Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-15T12:58:06Z"
-    },
-    {
-      "title": "俄軍證實 耶誕與新年假期將在烏克蘭停火",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5672762",
-      "published_at": "2026-12-14T14:21:35Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "俄羅斯軍方今天證實，耶誕節及新年假期期間將在烏克蘭停火。美國總統川普（Donald Trump）及克里姆林宮此前也已發出類似聲明。 法新社報導，俄羅斯國防部表示：「在這段期間，所…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/phpck8B93.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-14T16:29:41Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-17T01:05:11Z"
-    },
-    {
-      "title": "俄國宣布耶誕節對烏克蘭停火 跨年與東正教耶誕也休兵",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5672751",
-      "published_at": "2026-12-14T13:57:02Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "俄羅斯國防部今（14）日宣布，為了慶祝西方耶誕節，俄軍將在耶誕節期間停火，另外在跨年與東正教耶誕節期間，也會實施停火。 《路透》報導，俄羅斯國防部表示，耶誕節停火將從12月...…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/phpiVZ0sg.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-14T16:29:41Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-15T12:58:07Z"
     }
   ]
 }
