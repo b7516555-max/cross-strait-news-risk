@@ -7,20 +7,20 @@
   "event_count": 200,
   "category_counts": {
     "經濟措施": 57,
-    "事實查核": 31,
-    "兩岸交流": 93,
+    "事實查核": 32,
+    "兩岸交流": 92,
     "軍事動態": 15,
     "國安案件": 1,
     "海域安全": 3
   },
   "event_ids": [
     "evt_2803e2c537f9f024",
+    "evt_b1a8f63928a92793",
     "evt_98d674e83cc137ae",
     "evt_11e480410f58f103",
     "evt_7d9b793d5e1845b6",
     "evt_51944b2a120d8359",
     "evt_aab62b681a75d76b",
-    "evt_84dc3dd0785fcb84",
     "evt_b63016bd71775b8a",
     "evt_a3102e1b1ed6f220",
     "evt_6084c95bd2d02b53",
@@ -39,6 +39,7 @@
     "evt_9331d4306b8e548a",
     "evt_0ccc0ee175866982",
     "evt_170ed1f1bcda9ecd",
+    "evt_9226ef12e21eada3",
     "evt_a23e079c709e7916",
     "evt_518a7d58751c507d",
     "evt_75eceffff4ff1b10",
@@ -212,7 +213,6 @@
     "evt_5dc671e08659bc2f",
     "evt_be9cc3979e393ac5",
     "evt_0e089ba659900e9c",
-    "evt_67e79103a19b33b1",
-    "evt_18f827c70d9c3772"
+    "evt_67e79103a19b33b1"
   ]
 }

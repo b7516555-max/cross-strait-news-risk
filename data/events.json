@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-24T19:29:07Z",
+  "updated_at": "2026-12-24T23:41:39Z",
   "data": [
     {
       "id": "evt_2803e2c537f9f024",
@@ -25,7 +25,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b1a8f63928a92793",
+      "case_id": null,
+      "title": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T08:54:53Z",
+      "summary": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
+          "published_at": "2026-12-22T08:57:15Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T05:55:24Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -155,33 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_84dc3dd0785fcb84",
-      "case_id": null,
-      "title": "行政院尚未公布普發萬元登記時程及辦法，網傳圖卡並非官方資訊 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-22T08:57:15Z",
-      "summary": "行政院尚未公布普發萬元登記時程及辦法，網傳圖卡並非官方資訊 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
-          "published_at": "2026-12-22T08:57:15Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -207,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -233,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -259,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -285,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -311,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -337,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -363,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -389,7 +389,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -420,7 +420,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -446,7 +446,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -477,7 +477,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -503,7 +503,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -529,7 +529,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -555,7 +555,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -581,7 +581,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -607,7 +607,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -638,7 +638,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -664,7 +664,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9226ef12e21eada3",
+      "case_id": null,
+      "title": "家事移工與產業移工薪資制度不同 網路討論混淆哪些勞動規定？ - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-18T09:11:16Z",
+      "summary": "家事移工與產業移工薪資制度不同 網路討論混淆哪些勞動規定？ 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rX0tKTDc3N1Z1WHFMQUJnUW5GZ1NHbl8zUk9JWDZYLXByUkJMSFAzckwwVG9aQlJHWFhOYi1IQWczc1BhYWpuRV9uOWNqLWJWWkRmVFdYb2lxLTVCa09mWFVITTBsZ2ZfZTFTeFFsNUhWWURCQVpEWQ",
+          "published_at": "2026-12-18T09:11:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T23:41:39Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -853,7 +879,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -880,7 +906,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -906,7 +932,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -932,7 +958,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -958,7 +984,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -984,7 +1010,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -1010,7 +1036,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -1036,7 +1062,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-24T19:29:50Z",
+      "last_updated_at": "2026-12-24T23:42:15Z",
       "corrections": []
     },
     {
@@ -5501,30 +5527,6 @@
           "name": "Newtalk新聞",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qTGNmUUtGN29WdlN0VkNVaThFb2tBRVRIQU9FNFRUaVQxOEFfaVpPVGl3Yld0T3BWYURDa1BWSUpZd253Z1JTcVRMeWQ0NnJZMFlsTWVZYnFHWms",
           "published_at": "2026-12-02T05:34:46Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_18f827c70d9c3772",
-      "title": "「洋流」受年輕人追捧！國台辦嗆：阻擋不了「祖國統一」 - 自由時報",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T05:19:20Z",
-      "summary": "「洋流」受年輕人追捧！國台辦嗆：阻擋不了「祖國統一」 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DSnNwZHl0Mi1YNkFMWlliU0NMSDEtQzVmeGdVaWVNWm9VUzZ5cWl1aUtvX0JpUDlJdzUzZVRkajNNR1htM2NRb1VoNmZhR00zU3dEREUtSUJhaUFVUDc0S0Ezb2kycGMwWlHSAW9BVV95cUxQeUZhd0hhdlJUb2lVeHpKNHdaaHcwZ013RHRma1QtY1RrRTZJblp4OTIyeXRiT2lTY19sNUZMZmp2RUQ2MmZnMHpFQzBBZEhtNXJOTTBQc0dJeHg1Y1ZtWnUyajZ1N2hULTkydm5ickE",
-          "published_at": "2026-12-02T05:19:20Z"
         }
       ],
       "evidence_level": "C",

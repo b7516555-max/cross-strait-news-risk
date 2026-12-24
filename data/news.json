@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-24T19:29:07Z",
+  "updated_at": "2026-12-24T23:41:39Z",
   "data": [
     {
       "title": "中國醫院爆就醫潮是MERS？疾管署揭最新疫情數據 急升新疆旅遊警示 - Yahoo新聞",
@@ -17,8 +17,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T19:29:07Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:08Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "黃志偉接任空軍司令 顧立雄期勉持續推展鳳翔專案",
@@ -71,7 +70,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:08Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -88,8 +87,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:08Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台北遍布張凌赫看板算統戰？梁文傑態度曝光 | NOWNEWS今日新聞 - LINE TODAY",
@@ -161,6 +159,23 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
+      "published_at": "2026-12-24T08:54:53Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 台灣事實查核中心",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4465-1-1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-24T05:55:24Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjUzd3A1UENWbUVYUDlfeWU4a0czRjdMaFpDRmxocVRBLXJoV09yTkZFN2JTQ01tM2V3Wmg5bElFUjRKVE55c2VYXzVTYUdFZkpsV0VOLWF0SjlLSVBqVHdSb3Q5bU56Sl9aTGxKRm1XVXhOOWtxb0tXTjZPamJkb1Vpa0I3RERKX21KUU5LQ2NZc0dsOHdES3h1dEIxQ1pFNWNqR1VoejZUZENBcFE",
       "published_at": "2026-12-24T08:53:49Z",
@@ -193,7 +208,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:08Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - 鏡週刊Mirror Media",
@@ -210,8 +225,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "綠委提退役替代役自願納軍事訓練 顧立雄：牽涉法制複雜",
@@ -387,7 +401,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -405,7 +419,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -439,8 +453,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T19:29:07Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣退伍軍人到中國景區旅遊享優惠 陸委會：有9人被留置 - 鏡週刊Mirror Media",
@@ -649,7 +662,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -1018,23 +1031,6 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "行政院尚未公布普發萬元登記時程及辦法，網傳圖卡並非官方資訊 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
-      "published_at": "2026-12-22T08:57:15Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "行政院尚未公布普發萬元登記時程及辦法，網傳圖卡並非官方資訊 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4465-1-1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-24T05:55:24Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
       "title": "11架次共機越中線配合共艦擾台 國軍嚴密監控應處",
       "url": "https://www.cna.com.tw/news/aipl/202612220193.aspx",
       "published_at": "2026-12-22T08:32:34Z",
@@ -1208,6 +1204,24 @@
       "last_enriched_at": "2026-12-22T00:30:17Z"
     },
     {
+      "title": "蔡哲明》「統戰扣帽」 吳克群誰來舉證？ - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oUHMxVGVKUzdmNUc1eUx0XzI3ZVI2aU0yX1F1WmdoOTRCV1ZQMmJ0RkRaendtdHFEdU83U0ppZUZWOXNDTElhekg4Y2lYRDVaeFE",
+      "published_at": "2026-12-21T22:30:00Z",
+      "source": "蕃新聞",
+      "source_url": "https://n.yam.com",
+      "summary": "蔡哲明》「統戰扣帽」 吳克群誰來舉證？ 蕃新聞",
+      "thumbnail_url": "https://ni.yam.com/20261222/20261221024205776-5e437c2aca928407.webp",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-24T23:41:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T23:41:40Z"
+    },
+    {
       "title": "吳克群當統戰先鋒？撲馬神預言？ 爆炸頭回不去了？沈伯洋心理苦？【台灣最前線重點摘要】2026.12.21(4) - 民視新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56djNaUXQ4SzRMdTJnWTRKaUNPaUdmQThxTE1kOVZTaGd4S3NRbXB1VTZlM1JMQVNDRXFaTmJfbkduM3VDeTVHWlVHdVM0S0dIbU1OMkpyYWxyTS1sUElNNQ",
       "published_at": "2026-12-21T17:26:14Z",
@@ -1309,8 +1323,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T19:29:07Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "近日冷氣團報到導致降溫，但並非10年來最冷 - 台灣事實查核中心",
@@ -1961,7 +1974,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2373,7 +2386,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:42Z"
+      "last_enriched_at": "2026-12-24T23:41:40Z"
     },
     {
       "title": "台商背包來創業 昆山為台企建上市培育庫 - 中國評論新聞",
@@ -2480,6 +2493,24 @@
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-24T05:55:28Z"
+    },
+    {
+      "title": "家事移工與產業移工薪資制度不同 網路討論混淆哪些勞動規定？ - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rX0tKTDc3N1Z1WHFMQUJnUW5GZ1NHbl8zUk9JWDZYLXByUkJMSFAzckwwVG9aQlJHWFhOYi1IQWczc1BhYWpuRV9uOWNqLWJWWkRmVFdYb2lxLTVCa09mWFVITTBsZ2ZfZTFTeFFsNUhWWURCQVpEWQ",
+      "published_at": "2026-12-18T09:11:16Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "家事移工與產業移工薪資制度不同 網路討論混淆哪些勞動規定？ 台灣事實查核中心",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-24T23:41:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T23:41:41Z"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -2825,8 +2856,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T19:29:09Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國軍兵役改革恢復1年期義務役 青年民團盼重視學職涯銜接影響",
@@ -3137,6 +3167,41 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SjRhbHFfcE1CZHFSRXB5dy1lYzlTa2JobTVyT2IwckVzTFpTaGRhYjhDNUhzUWdaRHJycGpmREhwMzNBc1hLMDhFT1otVXF1Y3YwQWZVaUY2bXQtbXg4cXJPZXgxNGlGeHfSAW9BVV95cUxPVFBlOUItLTZ1TzBYdlhtanVmaHYxbHA0aWJYSDFBNkFPbGkxWmNoU1pnaFNRRlF4WE1kS1FhTVJ0MVFXMFhRQmtJUXFzODZFdGZscXNqUDZNeE53Z2NLTzlCb25QQ3MxaTZVUWgwcVk",
+      "published_at": "2026-12-16T08:00:00Z",
+      "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
+      "summary": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 自由時報",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674368_2_1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-political-visits",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "politicians",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-16T06:21:58Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BR2hfMjl0VW4teHZZcDV5VGxCaXpOejBQckdMdi1lLWh1eUl0YmVIV2tSRkk1NnUxVFZJRW1DeHprWjVHeWF5dW5qLUlKR1Q1ZWFpLXQzNno1OUdKbUt3dml30gFnQVVfeXFMUGlYV0N0Xzg3aG80cHZ6ODNaSlplbjJBUkpZc1JUS0xXbmpjUGZLbEdKeTMxb09KZ1BDVWpJSTJ0VURUaUR6aFBHaVBndFdZaWZISHNXcGpBaUtFb3E4aUpaTzUwRDJQRQ",
+      "published_at": "2026-12-16T08:00:00Z",
+      "source": "自由評論網",
+      "source_url": "https://talk.ltn.com.tw",
+      "summary": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 自由評論網",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/14/php65oZOC.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-24T23:41:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T23:41:41Z"
+    },
+    {
       "title": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 - 放言Fount Media",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Jd2FpbEtfUTBBdnR5bnUzWFlYc25mdEtIeGxKSDNLVVV1X2JPZ19oNVI4T2RQODBiOERjS2FwRVMxT29ieTdoRG1rTTI0WXFKMGc",
       "published_at": "2026-12-16T07:38:47Z",
@@ -3362,23 +3427,6 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SjRhbHFfcE1CZHFSRXB5dy1lYzlTa2JobTVyT2IwckVzTFpTaGRhYjhDNUhzUWdaRHJycGpmREhwMzNBc1hLMDhFT1otVXF1Y3YwQWZVaUY2bXQtbXg4cXJPZXgxNGlGeHfSAW9BVV95cUxPVFBlOUItLTZ1TzBYdlhtanVmaHYxbHA0aWJYSDFBNkFPbGkxWmNoU1pnaFNRRlF4WE1kS1FhTVJ0MVFXMFhRQmtJUXFzODZFdGZscXNqUDZNeE53Z2NLTzlCb25QQ3MxaTZVUWgwcVk",
-      "published_at": "2026-12-16T05:01:49Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674368_2_1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
       "title": "海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調",
       "url": "https://www.cna.com.tw/news/acn/202612160128.aspx",
       "published_at": "2026-12-16T04:57:43Z",
@@ -3406,59 +3454,6 @@
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "蔣萬安：兩岸軍機艦對峙減少 雙城和平對話共好會越多",
-      "url": "https://news.pts.org.tw/article/840262",
-      "published_at": "2026-12-16T04:55:18Z",
-      "source": "公視新聞網",
-      "source_url": "",
-      "summary": "台北上海雙城論壇今（16）日登場，主論壇由藝人陶晶瑩主持。而在兩岸城市交流的同時，共機艦擾台也不間斷，台北市長蔣萬安喊話，兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好就會越多。",
-      "thumbnail_url": "https://news-data.pts.org.tw/media/305047/conversions/nzyX3jDlmToOZh6FuzxdS6YvvHVmmnZ8N5zNaHzm-og_jpg.jpg",
-      "media_type": "news",
-      "source_id": "pts-news-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T17:26:04Z"
-    },
-    {
-      "title": "吉林省委常委、統戰部長邱江涉嫌嚴重違紀違法 (12:23) - 20261216 - 兩岸 - 明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNa1VoQUFaZTc5azd2enRMQkZYSHVjTzhHM3BxbER4bThUeVd3V2lWUXVKS2JZMUJGdDE2MTQ4eUtYcldHZlVxTDkxejQ4NWZVUnNCdHAzV3FMdE14V1Bma3V6NHpyak9iM3FUZUkwdzJLdGI5RjdTR3lXdW5fbVhDMGtRR0dfbjhBRkxUdTlMVXZNSV9panFhcTFZZmxkSV8yX1NEMVJQUk93cUY5UXRxdmlVX25XTEJkUkc2N0Q4UWV5VDZHbDdYLWcwYVJhWVBsdmx6eUdoV1JhSUJtaG9pSS1DMDhRdS1XQXUyQko3WEpGU3hRMVU4OUdkbElOa3lJUlgtN19EeWZYdXAweUx2R0JyNzFacmxJVEZtOWxKZ1J6RjRrSjVUTXAwQ05BaGF4cWliZzlmenFsUjVsQkhEYmtRRjJ6WFRGZDlGX0p1VXI3elJjMmwwdjdrU2tzT3ZWWDZIbUMxb2ItNTFkenNzQUpEOVM5d0w3OE1wc012R2s",
-      "published_at": "2026-12-16T04:23:41Z",
-      "source": "明報新聞網",
-      "source_url": "https://news.mingpao.com",
-      "summary": "吉林省委常委、統戰部長邱江涉嫌嚴重違紀違法 (12:23) - 20261216 - 兩岸 明報新聞網",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T00:05:39Z"
-    },
-    {
-      "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
-      "url": "https://www.cna.com.tw/news/acn/202612160112.aspx",
-      "published_at": "2026-12-16T04:15:08Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者張淑伶北京16日電）中國大陸國台辦發言人陳斌華今天說，廈門機場與金門機場多次溝通交流，建立了空中運行協調工作機制，就航空器日常緊急事件及其他可能影響運行安全事件，展開…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1350x900_wmky_0_C20261216000043.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
       "is_primary_source": false,
       "source_category": "news",
       "category": "統戰與政策動態",
