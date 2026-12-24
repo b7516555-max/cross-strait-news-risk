@@ -1,7 +1,85 @@
 {
   "status": "success",
-  "updated_at": "2026-12-24T05:55:24Z",
+  "updated_at": "2026-12-24T13:04:59Z",
   "data": [
+    {
+      "id": "evt_2803e2c537f9f024",
+      "case_id": null,
+      "title": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T09:00:49Z",
+      "summary": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNTExJanlqMVJkWjdmSlh2WEFRX2hGSkNNbFpEN29WZlpGeWo4QjZBOE5iT29rLVV5bzZwRXdMMmFYekc5VkVrc3l1T2JaZ0xpMWE2TzE4cG1vb0lGcERqc3owU3VXd2YzTHBnN09vOWo0MVBROEhtVXVReFdNR0FQaFM2T3gwQ2YyQzQ5Q3A0NVZaV1hibWV0aHlpdndhUFdFZkloeVkyN3N2TWVMLWozQUUwS2lpTTJRaXpSSldhTV8wWGdkN085aVZya3JlRzZ2eERGMVVtZmJEVi05WUN3MVpyLWdFUHRUWmRkbTFFUXJqTFg0Yk5JYlQxM2gxZVZud1pvSnp2VVZ3aXJ0Uk9HSl9fOW5mcHY3TzRGNnRfaFQ1N001empYOWdxeTZGWW1SNHJHUHpnSzRvSHdSQkRaeTF2Qy1BcHQtUGpqOGxxZ2daZ0diQ3VlX3llbjh1TVZsX1RndFVtWUdhNW00MGtNU1g5TVNTN21ncmV6MWhTUWtZS1BTQUh4cW9xZ2pWOU9Ed0R5RG9GOWRsOGVUMnBLWUdsZW9lM1RxVmRuNE5tWEJ2eWVFajR4Qk1zalJwN1ltZTIxVjlzcnNfdl8zWXc",
+          "published_at": "2026-12-24T09:00:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_98d674e83cc137ae",
+      "case_id": null,
+      "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T08:53:49Z",
+      "summary": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjUzd3A1UENWbUVYUDlfeWU4a0czRjdMaFpDRmxocVRBLXJoV09yTkZFN2JTQ01tM2V3Wmg5bElFUjRKVE55c2VYXzVTYUdFZkpsV0VOLWF0SjlLSVBqVHdSb3Q5bU56Sl9aTGxKRm1XVXhOOWtxb0tXTjZPamJkb1Vpa0I3RERKX21KUU5LQ2NZc0dsOHdES3h1dEIxQ1pFNWNqR1VoejZUZENBcFE",
+          "published_at": "2026-12-24T08:53:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_11e480410f58f103",
+      "case_id": null,
+      "title": "為中國發展組織 台商鄭明嘉判10年6月定讞 - Rti 中央廣播電臺",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T08:25:25Z",
+      "summary": "為中國發展組織 台商鄭明嘉判10年6月定讞 Rti 中央廣播電臺",
+      "sources": [
+        {
+          "name": "Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14ZFNuUUxUZVZwZWZqVlUxZzJ1YmdCMHloajkxMEd2MGxTOWxzcjlzREZScTdJNDl2MElySnNuVFI0SklVeXExdDhhWHcxTHlta3NrYms1S0Q",
+          "published_at": "2026-12-24T08:25:25Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
+      "corrections": []
+    },
     {
       "id": "evt_7d9b793d5e1845b6",
       "case_id": null,
@@ -25,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -51,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -77,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -103,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -129,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -155,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -181,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -207,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -233,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -259,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -285,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -316,7 +394,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -342,7 +420,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -373,7 +451,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -399,7 +477,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -425,7 +503,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -451,7 +529,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -477,7 +555,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -503,7 +581,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -534,7 +612,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -560,7 +638,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -749,7 +827,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -776,7 +854,85 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_75eceffff4ff1b10",
+      "case_id": null,
+      "title": "AI 時代如何防假訊息？TFC 八週年論壇媒體報導彙整 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-17T07:27:05Z",
+      "summary": "AI 時代如何防假訊息？TFC 八週年論壇媒體報導彙整 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VHZXb3J0dVFIN3lhLUpXTUhfczl5Qm1FS3RIQl9KQm12bXJvZC1vWTRmX1N6UGxyelRRUkc1bW5BM3VlUWF1UnNOX2wweU56ZWVvYVIzUlc1b3ZVaGhqTzlHLWkteHp0akVoOUZLRTRkY0REenJv",
+          "published_at": "2026-12-17T07:27:05Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d25078f9e5e1e89e",
+      "case_id": null,
+      "title": "【我語你之間】EP.1 在這個時代，你該擁有的超能力：ft. 陳柏樺談假訊息與批判思考 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-17T06:44:26Z",
+      "summary": "【我語你之間】EP.1 在這個時代，你該擁有的超能力：ft. 陳柏樺談假訊息與批判思考 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDJfcjJXb1prQXIxbkJYY2NDZlF4MmczVzFXcnAzeFdJYkxKT1FFVkdETF9LazNJTGl3N2Q5Z2xNV25pTFpnVzREOVlMMEdHTFhBTTFrdUZ3SXozZTVIazZXR0ZpaGx6Sk8tbmJRdnFvNTdYbGcyUjFJLVJaa0YtTmVvOF8",
+          "published_at": "2026-12-17T06:44:26Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_e205911d4f0c6dc2",
+      "case_id": null,
+      "title": "【AI walk of life】事實查核記者 1+2：從闢謠現場到 AI 時代的假訊息防線 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-17T05:54:12Z",
+      "summary": "【AI walk of life】事實查核記者 1+2：從闢謠現場到 AI 時代的假訊息防線 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HNG0wdzBGeFZXcUdlbkRudXE5c1VWbTk1ekhaZGg5clpjNFVGeXpHX0ZYeWxDaVpBSW0zQkoxUVJTaF96TThhVWEtRDB6Q0tia3VIeHlyX21YNjFOX0xHRzdqRTZ1aGJVME9SNUhR",
+          "published_at": "2026-12-17T05:54:12Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -802,7 +958,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -828,7 +984,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -854,7 +1010,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -880,7 +1036,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -906,7 +1062,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -932,7 +1088,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T06:35:26Z",
-      "last_updated_at": "2026-12-24T05:56:04Z",
+      "last_updated_at": "2026-12-24T13:05:41Z",
       "corrections": []
     },
     {
@@ -5377,150 +5533,6 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_e68cd5d92f3e4e07",
-      "title": "沈伯洋遭國台辦點名「外部勢力棋子」！朱鳳蓮再批台積電赴美：民進黨跪美賣台 - 梅花新聞網",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T05:18:00Z",
-      "summary": "沈伯洋遭國台辦點名「外部勢力棋子」！朱鳳蓮再批台積電赴美：民進黨跪美賣台 梅花新聞網",
-      "sources": [
-        {
-          "name": "梅花新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOXJUTUFWUHpNbklRWDdIMC01cEdTUkVpNFQyc1VjVFpubkIzZDVKUEhhQk5wZEFpNVJCU2FVbXZhNEtrMzFoLUxhcnNlZFVRQl9nYmVYZzY",
-          "published_at": "2026-12-02T05:18:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_95d2dd8a77c4f785",
-      "title": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 - Yahoo新聞",
-      "category": "兩岸交流",
-      "subcategory": "#官方會見",
-      "event_date": null,
-      "published_at": "2026-12-02T05:14:38Z",
-      "summary": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNUnE5TG1Rb2tSZjlrSHhadjhXdlUxWmxwYXgyaGxkTVVtYXo4SGRBeXZoOXNoTWk5VC1GQW5zX1FSMnFvQjgyNlFYS2pHRGo1ay1ZdF9fTWUyS1ZOajlteGVIUUVpaDVDa3BGdkRxNm8xSHZOTDRrSHQxYUhUNzVaakY4N3R3MUtsZnFTUUFuaXhRM21yamw1VW01cDFaM2JNRzhZNnpYVmpyNXdEcVFQQWdFLUt3bnItSEc1TE9nS3FzX2Eyc1NHLVBDVWgtcHZ5ZUdzMXJCd0N1SDVLNFZzRkp5c1B3dlpNRXlXZXpKOW1hS2FYek1pOFRnUVBmZ2tYeWpCRFJENHVranZKRzh5YklsZno1S1BVTjFjSVMzdjdkYnU3WEFON3VVdEhlNlN0Sk5qZ3pFdmJQOURfbXpscHN1TEVzSWFfMGxNa1ZyRXhMTk9oYVJGSDFOM1BYdkVCRDhweWVBMkNfVVBWRHdCZ1lJYnZpSXhmMkVCU2o4YUZPMm8",
-          "published_at": "2026-12-02T05:14:38Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_8f4d29949782d87b",
-      "title": "兩岸航班航線減少 國台辦稱做好2027春節加班機準備",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T05:05:21Z",
-      "summary": "（中央社記者張淑伶北京2日電）當前兩岸航班未完全恢復，每週執飛航班比起2020年前僅約1/3強。中國大陸國台辦發言人朱鳳蓮今天表示，對於明年春節加班機規劃，陸方積極做好準備工作。",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612020138.aspx",
-          "published_at": "2026-12-02T05:05:21Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_8a8260e55338784a",
-      "title": "台陸委會指大陸以「交朋友推動統戰」圖消除台灣「主體性」 國台辦︰污蔑抹黑 - i-CABLE",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T04:41:42Z",
-      "summary": "台陸委會指大陸以「交朋友推動統戰」圖消除台灣「主體性」 國台辦︰污蔑抹黑 i-CABLE",
-      "sources": [
-        {
-          "name": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxON3RtRmlfQ2t1U2NfSnpobko5UFk5MFBtYVRkeHN1cFRrOTAyZ2dmVVlSM3hLMkVrUWROT052QVNLbUZwUlUtSC05cTN2YlFrUThKbndrcXdMVHNMQnotR282cEF0a2ZfblA2ZmQzalJ6Uk84Nng2blZzRXlyX3VVOXpCU3ZlY2J0WVhkaTItVmxHWlFqdnhHY0hlNTFyWl9PRE5hUFg5cF9JMWhhNlZDWk1fdUxncWhYbUhDd2M4MHU3UDFMQjRnQWFNbmNZalJBd3FORFlTOF9lTElONFJSQ1NmXzZybTdWVm1qeUtRMkpGV1piYmVJdjZ5NHktc2VSTlVOS2oydVBYZUFSRWRFaHZXRllTN0hBeVNEN1d4S05sUGRac2NRbENfM2NmTXZYZUNWaXJQZllJMUJEU0RENHZCWDFFYm0tUDYtN09EeHlaQlRHS3JPRjJERHQ2aWNlY2c0SENZU2hFUmkyUHBHZi14LXpJaTRUMUJyYmlINzhrZnE4M2tJczNaMnJCTVV0UEczaWRNeGw0bXM",
-          "published_at": "2026-12-02T04:41:42Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_5831151c741cecee",
-      "title": "九合一選後兩岸交流受關注 國台辦重申九二共識 - 美麗島電子報",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T04:20:19Z",
-      "summary": "九合一選後兩岸交流受關注 國台辦重申九二共識 美麗島電子報",
-      "sources": [
-        {
-          "name": "美麗島電子報",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16b0tNQU5lQUV1UFYweTZJSV9haWZ4SWh6RzFiSXBnVkpNcWJiZDNLU0pHem9kVWUxdXNoWi1EZXVqQmp1VTlYRkdNRFhEd1RoNUE",
-          "published_at": "2026-12-02T04:20:19Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_fe05f9d83dd85f18",
-      "title": "歡迎民進黨縣市長赴中？國台辦「開1條件」稱願意 - 自由時報",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T04:14:53Z",
-      "summary": "歡迎民進黨縣市長赴中？國台辦「開1條件」稱願意 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zbW5MdjEwSFRWWTdXclZFMTdzLXRfN0xFblNZT0N5YVJCTzVxZ1d6OEtVT3NWSUtJMXU1WXhKYWdxSjFBdjFqdHc3Zm5nZHRCNnl6eHlfNEVmN3gtQ0pldGZmV1g0R1ZsMnfSAW9BVV95cUxOWl9ady1SaDdoZVJtMzJHQV9FVEhSaF8ya0xwakdTM1VMODkxcXhoNDNTUWU1d3NCZE1zWXJNVGVkY19sSUM0M0U3YTJhcmhJcERqOGtrS09GY28zc1U5SkU3OExKR0FGXzg4SFRGQkU",
-          "published_at": "2026-12-02T04:14:53Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T09:10:40Z",
       "corrections": []
     }

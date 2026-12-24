@@ -6,14 +6,17 @@
   "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
   "event_count": 200,
   "category_counts": {
-    "經濟措施": 55,
-    "事實查核": 27,
-    "兩岸交流": 99,
+    "經濟措施": 57,
+    "事實查核": 31,
+    "兩岸交流": 93,
     "軍事動態": 15,
     "國安案件": 1,
     "海域安全": 3
   },
   "event_ids": [
+    "evt_2803e2c537f9f024",
+    "evt_98d674e83cc137ae",
+    "evt_11e480410f58f103",
     "evt_7d9b793d5e1845b6",
     "evt_51944b2a120d8359",
     "evt_aab62b681a75d76b",
@@ -37,6 +40,9 @@
     "evt_170ed1f1bcda9ecd",
     "evt_a23e079c709e7916",
     "evt_518a7d58751c507d",
+    "evt_75eceffff4ff1b10",
+    "evt_d25078f9e5e1e89e",
+    "evt_e205911d4f0c6dc2",
     "evt_6d1635b27bfe2745",
     "evt_d805fddb586e8a04",
     "evt_fb8d4d8f8a5bbbe1",
@@ -207,12 +213,6 @@
     "evt_be9cc3979e393ac5",
     "evt_0e089ba659900e9c",
     "evt_67e79103a19b33b1",
-    "evt_18f827c70d9c3772",
-    "evt_e68cd5d92f3e4e07",
-    "evt_95d2dd8a77c4f785",
-    "evt_8f4d29949782d87b",
-    "evt_8a8260e55338784a",
-    "evt_5831151c741cecee",
-    "evt_fe05f9d83dd85f18"
+    "evt_18f827c70d9c3772"
   ]
 }
