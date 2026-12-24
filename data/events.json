@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-24T00:05:37Z",
+  "updated_at": "2026-12-24T05:55:24Z",
   "data": [
+    {
+      "id": "evt_7d9b793d5e1845b6",
+      "case_id": null,
+      "title": "海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T04:56:09Z",
+      "summary": "（中央社記者呂佳蓉台北24日電）海基會董事長蘇嘉全、秘書長羅文嘉21日在日本大阪與台日專家學者、大陸台商，以及亞洲與全球各地的台商代表交流，探討地緣政治變化對兩岸經貿、全球供應鏈…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612240115.aspx",
+          "published_at": "2026-12-24T04:56:09Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T05:55:24Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
+      "corrections": []
+    },
     {
       "id": "evt_51944b2a120d8359",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -51,7 +77,59 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_84dc3dd0785fcb84",
+      "case_id": null,
+      "title": "行政院尚未公布普發萬元登記時程及辦法，網傳圖卡並非官方資訊 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-22T08:57:15Z",
+      "summary": "行政院尚未公布普發萬元登記時程及辦法，網傳圖卡並非官方資訊 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
+          "published_at": "2026-12-22T08:57:15Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T05:55:24Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b63016bd71775b8a",
+      "case_id": null,
+      "title": "移工政策傳言動態 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-22T08:00:00Z",
+      "summary": "移工政策傳言動態 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN3lFY2pSZlZmYzk2ZTNkVnVGYi1lSFEtOWNwSlJlaFFGR3NBQ0tRYmtLRFplNUEwMG93NHlqbDZ4OFVTanlabFc3Z3dtb0VyWTFONngwN1VuYUI4UHg0YVJPaw",
+          "published_at": "2026-12-18T08:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -77,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -103,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -129,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -155,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -181,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -207,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -238,7 +316,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -264,7 +342,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -295,7 +373,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -321,7 +399,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -347,7 +425,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -373,7 +451,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -399,7 +477,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -425,7 +503,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -456,7 +534,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -482,94 +560,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
-      "id": "evt_bf0e909926a182c5",
-      "case_id": null,
-      "title": "移工政策傳言動態 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-18T08:00:00Z",
-      "summary": "移工政策傳言動態 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN3lFY2pSZlZmYzk2ZTNkVnVGYi1lSFEtOWNwSlJlaFFGR3NBQ0tRYmtLRFplNUEwMG93NHlqbDZ4OFVTanlabFc3Z3dtb0VyWTFONngwN1VuYUI4UHg0YVJPaw",
-          "published_at": "2026-12-18T08:00:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_518a7d58751c507d",
-      "case_id": null,
-      "title": "網傳「13家銀行存款盜轉」事件，受害者都曾下載惡意程式或點擊不明廣告 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-17T10:30:52Z",
-      "summary": "網傳「13家銀行存款盜轉」事件，受害者都曾下載惡意程式或點擊不明 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHg2d3BjMmM2Y25NdGNrcE1aTzA2eEZNR1MzcURoMHNLdUUwalFNZklvRE5xb2ZweTV6MkE5cnpTOTQ0Z0NGc0hHQTVVV0R5MVF0d1RvVjRtSXp4d0FsdjRHQTdZT2xCLV93dlhWeTdYMklBUzEwT0d5QXh0VnV2RmNwWGV4UmNsU2MySFl0Sk9PUFhOVmxoWlhvWWhNWDYzUjI3S1AyNnpFQm1RNlBqMFNEaUxEQmM",
-          "published_at": "2026-12-17T10:33:04Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_6d1635b27bfe2745",
-      "case_id": null,
-      "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-17T05:46:03Z",
-      "summary": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEpVR0RFeWJydEQ1YU9RQUNPS0MzSkVYU1hnRFF5VzVhVjNua0FiWHhjNTFjWlk4MXRRNEY1MFRLZlYydFNLaUxGLTV2aFk2Y1ZQOW95d0tMWXJBUFIzcFMzRjdBN19CSHk1Y3VQUDVobWNWbndtc2ZQQVRMOEgtYzNxdkJVeWx0bVJNWWFB",
-          "published_at": "2026-12-17T05:46:03Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_0817d83b288f66e8",
+      "id": "evt_a23e079c709e7916",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-17T01:10:37Z",
+      "published_at": "2026-12-18T01:36:54Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -736,6 +736,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2OFAtWHJrcTFhY2FFcTBBcHo5VUZPbndocVJ5MkJSNUJ5LXhFZVU5TEVRcWMwZUtzX3NLZVp1NUpHcGgyOHpQNkZvS2pMN2VfT2c",
           "published_at": "2026-12-16T01:10:34Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11aGxFOEM1SEFVQUd3cm9IdVJKRjBwUmhJWEZQdUhJcVJiVE5ZNGI5cFYxbjJveEs2VDk4a3M1ZFJxeFlTVVRzbS15ZGtUaGw0SFE",
+          "published_at": "2026-12-24T01:28:34Z"
         }
       ],
       "evidence_level": "C",
@@ -744,9 +749,61 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_518a7d58751c507d",
+      "case_id": null,
+      "title": "網傳「13家銀行存款盜轉」事件，受害者都曾下載惡意程式或點擊不明廣告 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-17T10:30:52Z",
+      "summary": "網傳「13家銀行存款盜轉」事件，受害者都曾下載惡意程式或點擊不明 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHg2d3BjMmM2Y25NdGNrcE1aTzA2eEZNR1MzcURoMHNLdUUwalFNZklvRE5xb2ZweTV6MkE5cnpTOTQ0Z0NGc0hHQTVVV0R5MVF0d1RvVjRtSXp4d0FsdjRHQTdZT2xCLV93dlhWeTdYMklBUzEwT0d5QXh0VnV2RmNwWGV4UmNsU2MySFl0Sk9PUFhOVmxoWlhvWWhNWDYzUjI3S1AyNnpFQm1RNlBqMFNEaUxEQmM",
+          "published_at": "2026-12-17T10:33:04Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-18T16:24:17Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_6d1635b27bfe2745",
+      "case_id": null,
+      "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-17T05:46:03Z",
+      "summary": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEpVR0RFeWJydEQ1YU9RQUNPS0MzSkVYU1hnRFF5VzVhVjNua0FiWHhjNTFjWlk4MXRRNEY1MFRLZlYydFNLaUxGLTV2aFk2Y1ZQOW95d0tMWXJBUFIzcFMzRjdBN19CSHk1Y3VQUDVobWNWbndtc2ZQQVRMOEgtYzNxdkJVeWx0bVJNWWFB",
+          "published_at": "2026-12-17T05:46:03Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-18T16:24:17Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
+      "corrections": []
     },
     {
       "id": "evt_d805fddb586e8a04",
@@ -771,7 +828,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -797,7 +854,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -823,7 +880,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_038ca907e06b146d",
+      "case_id": null,
+      "title": "【Wazaiii】假資訊與 AI 生成內容氾濫：社群時代的真相危機——專訪台灣事實查核中心 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-16T03:33:22Z",
+      "summary": "【Wazaiii】假資訊與 AI 生成內容氾濫：社群時代的真相危機——專訪台灣事實查核中心 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92OF8ta2RIRzRZbTBjZm1md011dXI5dV9qWjQwakgydzhhMG9Ma2dKV1U3ekxsQTk5ZERjRUt2VkFXbnJRbzhIaHUwTEp1Tno1ZmZGMEhDcHRqbXA3YzJ3ZUE0Yk00RWNXNXlGWWVPZw",
+          "published_at": "2026-12-16T03:33:22Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T05:55:24Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -849,7 +932,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T06:35:26Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -875,7 +958,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-16T06:21:58Z",
-      "last_updated_at": "2026-12-24T00:06:12Z",
+      "last_updated_at": "2026-12-24T05:56:04Z",
       "corrections": []
     },
     {
@@ -5438,78 +5521,6 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_8a79f3b3785d0305",
-      "title": "九合一藍綠版圖變 國台辦重彈縣市經貿交流需政治基礎舊調",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T04:13:25Z",
-      "summary": "（中央社記者張淑伶台北2日電）台灣九合一選舉剛落幕，中國海關總署日前公布新增一批台灣釋迦包裝廠及果園。對於選後「由藍轉綠」縣市的農產品輸陸是否會受影響，國台辦方面今天重提「九二共…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612020112.aspx",
-          "published_at": "2026-12-02T04:13:25Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_377a4c08188b3566",
-      "title": "招攬里民赴陸落地招待 台灣人民共產黨陳震宙遭羈押禁見 - Yahoo新聞",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T03:23:52Z",
-      "summary": "招攬里民赴陸落地招待 台灣人民共產黨陳震宙遭羈押禁見 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQRTJpdW1Dc19YVWlySHhHZjVJTTFPZk5vd3ZsRDduTlBwWUxvOS1wMU0xYnNLWlhKQ0w1d21RTFotMXVCTFBPTVFSUTM5cDRQRklDTjk0b28wek1zVDVOMkpkT3VFamVuUzE3aElObFRIWHhvQnJoWlBrM1A5am9RNVNJTXEtVTRpd0JtZFlHMXNMRXZ4NzFtLVJDRkg5TkRVNzdZWEswU0NtSTFFaVJHM0RtLXlYZ2ltNmV4cERQS0xnaUFkYkJPaG0zdlNVd2k0ZTJTdV9qQnlpb3Q4TEdLRHU2UkY4UWtGOEp0NmQwZVpHejRpX1RFUk93Uk55R1ZSMVZLd3BtLVowX2tsLW01OFU5NmtxNnRvRm91cFBSY2pGRDZhQ09aNkNhcUhSUkRvZk8xbTFqYlNHTFdyOUdMZ2s1N3dQWTBBX0NSNlQzeXpUbFNuelk5bVRDTlFVVFZWT1RiY0Q3TGZlWXA2SThmb1RxX3FDbE1iWHpDb1lnb1A",
-          "published_at": "2026-12-02T03:23:52Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_a65b8402f68a658d",
-      "title": "2026兩岸企業家峰會8日廈門登場",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T03:23:33Z",
-      "summary": "（中央社記者張淑伶北京2日電）中國大陸國台辦發言人朱鳳蓮今天在例行記者會上表示，2026兩岸企業家峰會年會將於12月8日至9日在福建省廈門舉辦，主題是「共進產業數字（數位）化，塑…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612020088.aspx",
-          "published_at": "2026-12-02T03:23:33Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
       "last_updated_at": "2026-12-03T09:10:40Z",
       "corrections": []
     }
