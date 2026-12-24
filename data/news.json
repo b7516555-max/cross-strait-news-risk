@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-24T13:04:59Z",
+  "updated_at": "2026-12-24T19:29:07Z",
   "data": [
+    {
+      "title": "中國醫院爆就醫潮是MERS？疾管署揭最新疫情數據 急升新疆旅遊警示 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNMTZrOXZoUnlqXzExYkdERFU1Q0ZKWmY5SWlQbFdicUNJUmFyeFFhTENCanBfTEpnbk9tUXUyTVQwYVI3djZ1YXJzSGdWSXZUUEh5VERQZ0RSY1NUWXdQb2VLSDlBQy1yMmlVbDkwbEtKQnkxcmlPNm1VbGlsX21ReFp0QnViekhYZjJQMGlBM0RVbkxfZndEdGsxQVZnR1BpOXZ0d3F0RkN5ZGxmMXdBRXJIdkpUNTd3aVZkb0NWb3R4eDlSdWJzWU9YOGQzcDQzS1hQWjBtX0ljR1NZcnZxM0NlLS1KbS1PQ1YtZlFRdUhQUmVJSVNONUJNNjVRXzZHWHlvVTFWc19YZU9PcHFMOFRGUFdfcjJJXzN2cE1KM2IteGZ5bmoxMG5ONTk0WU9tdWQ5NWtTSW50SUlPWjlIUjNNWTE2NG5vQmt4M2dBTzRFdXFDTGxxV2t2YklKYy00X3BScG9iUXZCMHg2S0NzWUpUazJBNWt0ejBhOXZGN0U4NUZzNGNuY3EtQktEVzZNN045cm5URVNPLVFDWTFn",
+      "published_at": "2026-12-24T14:52:56Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "中國醫院爆就醫潮是MERS？疾管署揭最新疫情數據 急升新疆旅遊警示 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/8d4e699afc67016f0f89a7de1204b3c7fef12ea087f479196725137f830f45f0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fstormmediagroup.com%2F5b3ffbdc47c35e9a363773a2d311308e_up.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-24T19:29:07Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T19:29:08Z"
+    },
     {
       "title": "黃志偉接任空軍司令 顧立雄期勉持續推展鳳翔專案",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683125",
@@ -35,8 +53,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:04:59Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "跨海為張凌赫慶生涉統戰？梁文傑：粉絲經濟的一環 - Rti 中央廣播電臺",
@@ -54,16 +71,16 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:04:59Z"
+      "last_enriched_at": "2026-12-24T19:29:08Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EYU4tUnRSWGdaeXdacTFNVktGN0JIa2dqdl9xbmhPSUcwOXdEMnhReWRFaGdKUXQ4QV9RaWtnREg1OTUxcVZGUTlUMU4tN24yYVo0LWNR",
-      "published_at": "2026-12-24T10:34:34Z",
+      "published_at": "2026-12-24T11:14:21Z",
       "source": "LINE TODAY",
       "source_url": "https://today.line.me",
       "summary": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 LINE TODAY",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://today-obs.line-scdn.net/0hyDbpxJehJmtfCTsgpelZPGdfKhpsbzxifW88WChbf1pyJWltZmd1CCkIfUciajI8f25hXX8MK1x7MGBtZg/w1200",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -72,12 +89,12 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:04:59Z"
+      "last_enriched_at": "2026-12-24T19:29:08Z"
     },
     {
       "title": "台北遍布張凌赫看板算統戰？梁文傑態度曝光 | NOWNEWS今日新聞 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xTmczbHZZTHNWSWdYeG1Jc0dRbTI0TTAxRWkzRi14dTg2RjMxbVNQdjBxQjk2YXlYNExCaDVfRDRsUDFITzRJZWhPRWtKVUR4a1ZWQVJ3",
-      "published_at": "2026-12-24T10:28:22Z",
+      "published_at": "2026-12-24T11:08:22Z",
       "source": "LINE TODAY",
       "source_url": "https://today.line.me",
       "summary": "台北遍布張凌赫看板算統戰？梁文傑態度曝光 | NOWNEWS今日新聞 LINE TODAY",
@@ -89,8 +106,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:00Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "教召明年改為每年1召 國防部提補貼高鐵等5補償措施",
@@ -125,8 +141,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:00Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 - Yahoo新聞",
@@ -143,8 +158,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:00Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
@@ -161,8 +175,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:01Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "為中國發展組織 台商鄭明嘉判10年6月定讞 - Rti 中央廣播電臺",
@@ -180,7 +193,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:01Z"
+      "last_enriched_at": "2026-12-24T19:29:08Z"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - 鏡週刊Mirror Media",
@@ -189,7 +202,7 @@
       "source": "鏡週刊Mirror Media",
       "source_url": "https://www.mirrormedia.mg",
       "summary": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 鏡週刊Mirror Media",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://v3-statics.mirrormedia.mg/images/664ed9fe-3ba7-447a-ae8f-dee2178e0797-w1600.jpg",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -198,7 +211,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:01Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "綠委提退役替代役自願納軍事訓練 顧立雄：牽涉法制複雜",
@@ -374,7 +387,25 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:01Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
+    },
+    {
+      "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qYUZXQkRET1JxZ2ttdDg5OVJQMXQxVVNZemdBTkRYVjN6X0YwbEd1c1lZejRvMmM0TjdSTGV1VVJ1OUVfcGRZclBjbWNKWHhudV9qakFfWW1pcHNnNFRHWg",
+      "published_at": "2026-12-24T01:38:11Z",
+      "source": "民視新聞網",
+      "source_url": "https://www.ftvnews.com.tw",
+      "summary": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 民視新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-24T19:29:07Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -392,6 +423,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "台灣退伍軍人到中國景區旅遊享優惠陸委會：有9人被留置| 鏡新聞 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHZIbi1tdU1Db1B2d2dxeUZBMjVrV0pGbUd0RnFDcEVudXJzSGY4aHhfMWZldkx3LVpYaV9zb1hXdGpBY1E3U214SnZ0ZWdxaFAzRFpHVXY4QmxOWm9OTk5QTzZqRTk0UWYyUV9fWFN3VXRpOUpJX2RfSUV2ejM2N3NlMA",
+      "published_at": "2026-12-24T00:54:39Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "台灣退伍軍人到中國景區旅遊享優惠陸委會：有9人被留置| 鏡新聞 LINE TODAY",
+      "thumbnail_url": "https://today-obs.line-scdn.net/0htK9jzOBdK2QEEzYvZvtUMzxFJxU3dTFtJiYxUXUUJVchP2Q2anV4B3FEJ0ghcWswJHA0ACYQfFJ5Im9hPA/w1200",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-24T19:29:07Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "台灣退伍軍人到中國景區旅遊享優惠 陸委會：有9人被留置 - 鏡週刊Mirror Media",
@@ -600,7 +649,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:01Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -1069,8 +1118,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:01Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "跟廈門共用機場？綠委：金門需要的是發展，不是中國統戰布局 - 三立新聞",
@@ -1245,6 +1293,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-21T18:10:23Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "【2026/12/14-2026/12/20】闢謠TOP10 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oNjNtVEFXdktOOXJqVHRmdzZmNUZFYlJHekVwRXJqRDZvcGx1bWlvT2s2X2w5RVFPUndhbnFWR0plTjNhN0dKWkRiU3JfaTI2NXh2OTlVaVpXeF9IOERF",
+      "published_at": "2026-12-21T08:34:56Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "【2026/12/14-2026/12/20】闢謠TOP10 台灣事實查核中心",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/157943_1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-24T19:29:07Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "近日冷氣團報到導致降溫，但並非10年來最冷 - 台灣事實查核中心",
@@ -1895,7 +1961,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:02Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2325,7 +2391,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-20T00:30:18Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "狂燒錢！俄侵烏軍費超支54％ 加劇財政赤字",
@@ -2742,8 +2808,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:02Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "【我語你之間】EP.1 在這個時代，你該擁有的超能力：ft. 陳柏樺談假訊息與批判思考 - 台灣事實查核中心",
@@ -2752,7 +2817,7 @@
       "source": "台灣事實查核中心",
       "source_url": "https://tfc-taiwan.org.tw",
       "summary": "【我語你之間】EP.1 在這個時代，你該擁有的超能力：ft. 陳柏樺談假訊息與批判思考 台灣事實查核中心",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/wo-yu-ni-zhi-jian-ep1-cover.jpg",
       "media_type": "news",
       "source_id": "google-news-tfc",
       "source_type": "news_search",
@@ -2761,7 +2826,7 @@
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:02Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "國軍兵役改革恢復1年期義務役 青年民團盼重視學職涯銜接影響",
@@ -2812,8 +2877,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T13:05:03Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
@@ -3174,7 +3238,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T23:56:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - Yahoo新聞",
@@ -3244,7 +3308,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T00:30:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:46Z"
+      "last_enriched_at": "2026-12-24T19:29:09Z"
     },
     {
       "title": "吳克群等人出席中國文聯大會 李遠：明顯帶有統戰色彩 - 大紀元",
@@ -3399,74 +3463,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNb3dZY2pyejUtZGVWNGVMeTdrNFgwQXBYV3gwbWR0THk5OGZGSm1KUVZsdFV3d0pZYm14dE5fV0dyNjFCYUNPbDg4akRXWjNJUUpGcVp4WkJZZHkzdUZHU3hzQ1FNUDlhWFh4cU8tOFlzQjhVdmxOWmN6c3BwbEROdDlaNFRSNDY4X1hFQUF1ZF83clpMYjNGZmZ6R21kNWlORXQ2QUNma1NldlA0S1QzLXhfTUhHSVMtMEFzZjk1SDAxUXhQYk5Jbi13REFYRjRNcHhGWHdjMXVmWTZydDlNY3BNcjN4TjRmMTFmb0JPSHdFY1pfXzg5MVV3cXJGMjFQT0F5RzBXUVdpT3dyTjBUWmVWMUl5akhIRFdFTXQwWHJyRVhnM252VWZqVmtrVllzOW9HRVFRSDBfb2hHX2k0X0lhcTl1bHNod0d2bkFRWlV0MmQwanRHWUIxclkxMk9TX1FkVHdzQXVuOHQ2OVczamp4X2RjSUJiOUVVZG9LS0FoTEdLRUR2N3l2YndQbjhtbFZ2R2EzcUg4c3VwazhqM3V1eS1hek13bjQzRllIMmNqd0dob2VrNm85Mi1Id1h3SUR3WjB3VHpmNlBHR2h3ZUF4ZldGLXp2RUpTSmlBM014UTZpVHZ3WWxWN3pCZm1NTy16REF4bnVSZW5CaGw0NkxIYk9XZ0dMZkE",
-      "published_at": "2026-12-16T04:06:58Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "北京觀察》中國連3年寬鬆、降準降息要來了！台商判讀大陸市場復甦，別只看官方撒錢數字 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/bbbb00b75f0941c097e2edc8ebcc451ee2d82142aa68811f3dabd32ca8391fbc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fstormmediagroup.com%2F5222c2a75b0bc2d0f3a44017b0be47f8_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "【Wazaiii】假資訊與 AI 生成內容氾濫：社群時代的真相危機——專訪台灣事實查核中心 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92OF8ta2RIRzRZbTBjZm1md011dXI5dV9qWjQwakgydzhhMG9Ma2dKV1U3ekxsQTk5ZERjRUt2VkFXbnJRbzhIaHUwTEp1Tno1ZmZGMEhDcHRqbXA3YzJ3ZUE0Yk00RWNXNXlGWWVPZw",
-      "published_at": "2026-12-16T03:33:22Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "【Wazaiii】假資訊與 AI 生成內容氾濫：社群時代的真相危機——專訪台灣事實查核中心 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/wazaiii-taiwan-fact-check-interview.jpg",
-      "media_type": "news",
-      "source_id": "google-news-misinformation",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-24T05:55:24Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "【看雜誌】虛假訊息無孔不入 台灣事實查核中心：忍、想、查、問、戳 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQM3ZCS3BzU19obVc0d2NjTk5PREc0VXdXaFZnWE5mcnlVOVdVWDJwMWNCN0RBdkFjcUZvQzVWaHVuQlVJdXd1TS16M1M2Q1RWOEhfMHVBTjYtWXVSM09XaVlLUEtkaTZ1WFVB",
-      "published_at": "2026-12-16T03:17:20Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "【看雜誌】虛假訊息無孔不入 台灣事實查核中心：忍、想、查、問、戳 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/watchinese-fake-news-5-tips.jpg",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-23T06:35:26Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "台灣各界高度關注中央經濟工作會議國台辦回應- 台海 - 大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfeVhraE5ZNDJfaHBCQk9IQnBaRzZCbGpySG1CbXlrbDdWYjB0S0R3NC1tOWlHSGRzTlN0SE0tOTQ3TzlyRWMxMjdLemFpa01pTnVTS3NDTVljWXFVR2M3RU52d3hDU25yQVRqWld3MVA",
-      "published_at": "2026-12-16T02:45:00Z",
-      "source": "大公文匯網",
-      "source_url": "https://www.tkww.hk",
-      "summary": "台灣各界高度關注中央經濟工作會議國台辦回應- 台海 大公文匯網",
-      "thumbnail_url": "https://dw-media.tkww.hk/dams/product/image/202612/16/6b21f4b2e4b08bfc2106e5ea1.jpg?x-oss-process=image/quality,Q_100/resize,w_1200,limit_0",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
