@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-23T19:59:40Z",
+  "updated_at": "2026-12-24T00:05:37Z",
   "data": [
+    {
+      "title": "統戰臥底紀錄片施芊妘倒下！送急診救治 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BanVXWFdzYUpEY3N5YmkzM1pLM2FMUmJ1V1RITVNNc2s1VHluNVVuemNUUU5MVnlWMEpTTTBIVTZTWnZWYkZ5R2p0SFk2WjVRUlJ6eEhTZGd5QjYt",
+      "published_at": "2026-12-23T23:44:00Z",
+      "source": "鏡週刊Mirror Media",
+      "source_url": "https://www.mirrormedia.mg",
+      "summary": "統戰臥底紀錄片施芊妘倒下！送急診救治 鏡週刊Mirror Media",
+      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/24/5836650-PH.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-24T00:05:37Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T00:05:38Z"
+    },
+    {
+      "title": "自由開講》從前後十六字方針看中共統戰",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5679226",
+      "published_at": "2026-12-23T23:30:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "20世紀40年代初，毛澤東、周恩來先後為中共地下黨制定的「十六字方針」：蔭蔽精幹、長期埋伏、積蓄力量、以待時機，成為北平地下黨組織開展工作的基本遵循。「以待時機」是中共情報與隱蔽…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/21/phpG6msJO.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-24T00:05:37Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-24T00:05:38Z"
+    },
     {
       "title": "網逼施芊妘交出臥底統戰集團險遭性侵證據 八炯怒曬事發錄音檔",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682081",
@@ -35,8 +71,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-23T19:59:40Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:40Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國台辦聲稱中華民國已被取代 陸委會：不存在取代或繼承關係",
@@ -53,8 +88,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-23T19:59:40Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "韓國174個公共機構將遷往地方 央行員工走上街頭抗議",
@@ -124,7 +158,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T14:16:45Z"
+      "last_enriched_at": "2026-12-24T00:05:38Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -141,8 +175,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查",
@@ -176,8 +209,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險",
@@ -211,8 +243,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:42Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "18架次共機越中線配合共艦戰備警巡 國軍嚴密監控",
@@ -633,7 +664,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T06:58:09Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T06:35:27Z"
+      "last_enriched_at": "2026-12-24T00:05:38Z"
     },
     {
       "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
@@ -1318,7 +1349,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:42Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -1871,7 +1902,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T10:23:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "移工政策傳言動態 - 台灣事實查核中心",
@@ -1993,7 +2024,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:42Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2165,7 +2196,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "國軍兵役改革恢復1年期義務役 青年民團盼重視學職涯銜接影響",
@@ -2268,7 +2299,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
@@ -2768,7 +2799,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制",
@@ -2956,7 +2987,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T06:21:58Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:42Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -3198,7 +3229,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T20:36:17Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "賴清德出席宗教表揚大會 示警中國藉宗教統戰滲透 - Yahoo新聞",
@@ -3268,7 +3299,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T19:59:42Z"
+      "last_enriched_at": "2026-12-24T00:05:39Z"
     },
     {
       "title": "上海副市長盧山來了！被問「來統戰」反應曝 - Yahoo新聞",
@@ -3425,40 +3456,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-19T03:07:40Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "總統出席宗教團體表揚大會 示警中國藉宗教統戰滲透",
-      "url": "https://www.cna.com.tw/news/aipl/202612150116.aspx",
-      "published_at": "2026-12-15T04:51:36Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者張已亷高雄15日電）總統賴清德、內政部長劉世芳及高雄市長陳其邁等人，於今天到高雄出席宗教團體表揚大會。賴總統提醒，中國藉宗教進行統戰滲透，近3年有24人因宗教遭關押…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261217/1280x959_990521559466.jpg",
-      "media_type": "news",
-      "source_id": "cna-politics-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-15T12:58:06Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "總統出席宗教團體表揚大會示警中國藉宗教統戰滲透| 政治 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QR2N3Uk1tc29Ka01lS2Z5TC04eWdhV1hMNk5xbHFaLUcxSEpVWEkyekRwYU1rTGx2Uk5wVHJTSFl3UHMtQ2gweGhEYlh1RUJIamJPQUxGTXNYQUYzTkdv",
-      "published_at": "2026-12-15T04:51:00Z",
-      "source": "中央社 CNA",
-      "source_url": "https://www.cna.com.tw",
-      "summary": "總統出席宗教團體表揚大會示警中國藉宗教統戰滲透| 政治 中央社 CNA",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261217/1280x959_990521559466.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-15T12:58:06Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
