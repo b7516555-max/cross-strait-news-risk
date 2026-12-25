@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-25T10:54:21Z",
+  "updated_at": "2026-12-25T17:27:36Z",
   "data": [
+    {
+      "title": "美國防部發布新網路戰略 納入民間參與、考量AI及鎖定中國",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5684107",
+      "published_at": "2026-12-25T15:54:03Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "美國國防部在耶誕夜公布新版網路戰略，主張對外國敵手採取更主動應對。其中重點包括讓民間企業直接參與網路軍事任務、擴大運用人工智慧（AI）及將中國列為首要疑慮來源。 印度「第一郵報」…",
+      "thumbnail_url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-25T17:27:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T17:27:39Z"
+    },
+    {
+      "title": "德國專家：與中國經濟脫鉤的陣痛 有利於歐洲正視依賴問題",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5684089",
+      "published_at": "2026-12-25T14:31:14Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "德國復興信貸銀行（KfW）首席經濟師舒馬赫（Dirk Schumacher）在接受報業聯盟《德國編輯部網路》（RND）訪問表示，歐洲應當動用懲罰性關稅等更強硬手段，來抵禦...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/25/5684089_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-25T17:27:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T17:27:39Z"
+    },
     {
       "title": "顧立雄赴七聯隊視導F-16V新機飛返進度 慰勉接裝辛勞",
       "url": "https://www.cna.com.tw/news/aipl/202612250195.aspx",
@@ -17,8 +53,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台商吸收政院退休科長替中共發展組織 分判10年半、5年定讞 - 大紀元",
@@ -35,8 +70,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "自由開講》吳克群任中國文聯代表 釐清統戰與交流界線 - 自由評論網",
@@ -53,8 +87,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "人民日報App續刊文 批「經濟寒冬論」是「流感病毒」削弱信心",
@@ -71,8 +104,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中共公務船台海活動增 國防院學官：由低頻轉高強度",
@@ -89,8 +121,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -212,7 +243,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-25T17:27:39Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -247,6 +278,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "粉絲砸錢應援算統戰？台北遍布「張凌赫看板」 梁文傑最新態度曝| 要聞 - NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02S3RueVltSUxfVTdadWZobG54X0Nib0JSS2hTNkdmTnp2ZDFxVElCYUR5LWd4dV90SURoVjVQVjAwLTVtNnR0MHhIa1A",
+      "published_at": "2026-12-24T10:19:58Z",
+      "source": "NOWnews今日新聞",
+      "source_url": "https://www.nownews.com",
+      "summary": "粉絲砸錢應援算統戰？台北遍布「張凌赫看板」 梁文傑最新態度曝| 要聞 NOWnews今日新聞",
+      "thumbnail_url": "https://media.nownews.com/nn_media/thumbnail/2026/11/1794286946114-e6d7842d084145b6b947c25870641653-1200x685.webp?unShow=false",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-25T17:27:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T17:27:39Z"
     },
     {
       "title": "教召明年改為每年1召 國防部提補貼高鐵等5補償措施",
@@ -353,6 +402,24 @@
       "last_enriched_at": "2026-12-25T10:54:22Z"
     },
     {
+      "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54c0NOZFpmUUdtcGtIekJFZnpQeFNNS0NxeXpQd1Etc2NCeEVCZ1ZTOXlYeG1XWDVPelhjNjNhRVNCeUpXREhVRDVKUTRLd0I5TGxNNFMzV1ljeGRHZTEw",
+      "published_at": "2026-12-24T07:23:00Z",
+      "source": "中央社 CNA",
+      "source_url": "https://www.cna.com.tw",
+      "summary": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 中央社 CNA",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261224/1200x900_wmky_765265970175_202501100032000000.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-25T17:27:36Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T17:27:39Z"
+    },
+    {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNa3VsczRZc0hjMnpSblljRVhGaW1yanBWU3V1d05rS296dmdyYndlMlpBMkpPcGc2eThuaXdRRDdCVFgxUm9sZjJtQjNQU05RUFRYRW9XN3BXMEMzdUY0NlBIaGtkSjBTMDZObi03YzF3XzFrUjYyWlotZWxCYXJRdDFaRmF2d0ZTTm9Sb2pmc21ZNGF3cXZXeHVhclNGQnRoUnNmLVhydzRmMEhrUnd1Wk5LZ3dwV3Y1M00xcHl6QzRGbGU5c1h6TUYwcEZKbEpUc29tb05EbDZqZDRPX01xYTVQZ0VpamNSc1c0QzI3MDJ0cUZnV2NUNEJfS2t2cUsxYmx2VTBJc3hLckVUQ1g0UGlYLWVPTUx6cGZZcWFqZ18zR2J5UU1rekVTdGZCcVlzZi1PWnpJcFV4ZFNFVFBra2toUjNrNFhya29zU3FzWlgwcTdJRTFhOVo2Y0xLNkdGX0RaRG9xdDlqV09vOXJyRF9vSXBxTGxfMEEyT1czbWg3OGZtWTA0c2RLYVhoZEdzY0NFeU4zeUlUX280ekJ0ZVNITTdyY1FhSzBTclVodmZNMnFRMmg4TW85c1dSMzR2Wnc",
       "published_at": "2026-12-24T06:34:46Z",
@@ -367,8 +434,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - 鏡週刊Mirror Media",
@@ -561,7 +627,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-25T17:27:39Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -579,7 +645,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-25T17:27:39Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -822,7 +888,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-25T17:27:39Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -2169,7 +2235,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:23Z"
+      "last_enriched_at": "2026-12-25T17:27:39Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -3392,75 +3458,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T23:41:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "拒中共假交流真統戰 台灣基進黨率團抗議 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ac1VBal9lRkR1UDFUcFlETXNCOGRMSmlkSloyd3NhVXRYYkJrdXVzcnMySWFEa2FTQ2FLNk9ONmVMLW9nZVZzMl81UGlJaHZqRm5Mc1BqS2xOSFg1ZXlsd0RR0gFnQVVfeXFMTXA0V0dlZWEwbEJCVTBmN2RhSlRsMk5WNnNIcWFTS2h3RmJGY1hBOFJMbmNBM3l0RVZua3I5NnlMeGJOXy11czRaRm5IaWdyekRxZG50WWlBY1d5aHBsRk5ueUxHSnhOTQ",
-      "published_at": "2026-12-16T08:00:00Z",
-      "source": "大紀元",
-      "source_url": "https://www.epochtimes.com",
-      "summary": "拒中共假交流真統戰 台灣基進黨率團抗議 大紀元",
-      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2026/04/id14743759-842719-1080x720.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-25T03:23:33Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 - 放言Fount Media",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Jd2FpbEtfUTBBdnR5bnUzWFlYc25mdEtIeGxKSDNLVVV1X2JPZ19oNVI4T2RQODBiOERjS2FwRVMxT29ieTdoRG1rTTI0WXFKMGc",
-      "published_at": "2026-12-16T07:38:47Z",
-      "source": "放言Fount Media",
-      "source_url": "https://www.fountmedia.io",
-      "summary": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 放言Fount Media",
-      "thumbnail_url": "https://fountmedia.s3.ap-northeast-1.amazonaws.com/article/09/10/454910_8699.webp?v=1797406487",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-18T20:40:39Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 | 自由電子報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rX1RibUg4U215N2VLYzc5MGlFT3lSa2hVY0MtRk5VQUxsVGtRTEFaeGJKV2RpdWU5TzFKcExTMk5mT1drR0hrN21LeGx6bHZfMWNmc3lB",
-      "published_at": "2026-12-16T07:13:20Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "海基會人員赴中遭拒 國台辦：未承認一中原則 | 自由電子報 LINE TODAY",
-      "thumbnail_url": "https://today-obs.line-scdn.net/0hMuaAa50iElpcOA8fbhxtDWRuHitvXghTflYKbio9RWtxFFIOMg5BOXFtSHYiX1EKfA5dPn0-Gz90DFIFZQ/w1200",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-19T18:59:32Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-19T18:59:34Z"
-    },
-    {
-      "title": "海基會人員赴中遭拒 國台辦：未承認一中原則 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdXhXR1lIMDVobzVZVTRuQkhzdnczdUFEQXRERzBpSHBqTGExMkEzUjFLSU5TUmQ2OHEtNVNPcHloMF9rTTlWN3NIS2hOZjJTNDJSNlhzSDEtbzFYdlV2U1hiR2xHc294aEHSAW9BVV95cUxPVHQwVURKUDNCb29VYVZOVjBJZXhlcjJTbkpfbG5PNHRPVEcwNEItZUFnRURXT0E0VzVjUzFmZWZ3MHFzN2ZJb2lLcXlaYXhwSm83aVhWM0VCUV9YOVVjX3J3cGR2WTAtZUVDdnpNM3M",
-      "published_at": "2026-12-16T07:04:09Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "海基會人員赴中遭拒 國台辦：未承認一中原則 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674530_1_1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]

@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-25T10:54:21Z",
+  "updated_at": "2026-12-25T17:27:36Z",
   "data": [
+    {
+      "id": "evt_296ffeae570ffca8",
+      "case_id": null,
+      "title": "德國專家：與中國經濟脫鉤的陣痛 有利於歐洲正視依賴問題",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-25T14:31:14Z",
+      "summary": "德國復興信貸銀行（KfW）首席經濟師舒馬赫（Dirk Schumacher）在接受報業聯盟《德國編輯部網路》（RND）訪問表示，歐洲應當動用懲罰性關稅等更強硬手段，來抵禦...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5684089",
+          "published_at": "2026-12-25T14:31:14Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-25T17:27:36Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
+      "corrections": []
+    },
     {
       "id": "evt_e7e5594b078b7176",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -155,7 +181,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_87dd214b85f5deed",
+      "case_id": null,
+      "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T07:23:00Z",
+      "summary": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54c0NOZFpmUUdtcGtIekJFZnpQeFNNS0NxeXpQd1Etc2NCeEVCZ1ZTOXlYeG1XWDVPelhjNjNhRVNCeUpXREhVRDVKUTRLd0I5TGxNNFMzV1ljeGRHZTEw",
+          "published_at": "2026-12-24T07:23:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-25T17:27:36Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -181,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -207,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -233,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -259,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -285,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -311,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -337,7 +389,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -363,7 +415,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -389,7 +441,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -415,7 +467,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -441,7 +493,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -472,7 +524,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -498,7 +550,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -529,7 +581,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -555,7 +607,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -581,7 +633,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -607,7 +659,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -801,7 +853,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -828,7 +880,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -854,7 +906,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -885,7 +937,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -911,7 +963,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -937,7 +989,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T23:41:39Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -963,7 +1015,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -989,7 +1041,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -1015,7 +1067,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -1041,7 +1093,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -1067,7 +1119,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-25T10:55:08Z",
+      "last_updated_at": "2026-12-25T17:28:23Z",
       "corrections": []
     },
     {
@@ -5498,54 +5550,6 @@
       "last_updated_at": "2026-12-03T15:11:31Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_5dc671e08659bc2f",
-      "title": "陳玉珍當選縣長後急奔中國沈榮欽：獲得國台辦的認可才能得到台商的捐款| 政治 - Newtalk新聞",
-      "category": "兩岸交流",
-      "subcategory": "#官方會見",
-      "event_date": null,
-      "published_at": "2026-12-02T06:22:39Z",
-      "summary": "陳玉珍當選縣長後急奔中國沈榮欽：獲得國台辦的認可才能得到台商的捐款| 政治 Newtalk新聞",
-      "sources": [
-        {
-          "name": "Newtalk新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94QkNRQ1VnVE9jNS12WWJxVU0yQ2FsVU1Ka0tOT2lkWjNkaGF6V3dKVm1tXzZuVnpUWGM0MXU4THhDUG1qT3U3cXBLMWk4R1JmMVVraXN0cjBLd0E",
-          "published_at": "2026-12-02T06:22:39Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_be9cc3979e393ac5",
-      "title": "國台辦記者會聚焦九合一選舉 陸方稱國共交流仍重要",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T05:52:56Z",
-      "summary": "（中央社記者張淑伶北京2日電）台灣九合一地方選舉結束，藍綠執政版圖出現消長，相關議題成為今天中國大陸國台辦記者會焦點。國台辦發言人朱鳳蓮重申陸方立場，並稱與國民黨及相關縣市的交往…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612020153.aspx",
-          "published_at": "2026-12-02T05:52:56Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-02T07:03:57Z",
-      "last_updated_at": "2026-12-03T09:10:40Z",
-      "corrections": []
     }
   ]
 }
