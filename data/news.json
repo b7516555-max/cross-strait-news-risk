@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-24T23:41:39Z",
+  "updated_at": "2026-12-25T03:23:32Z",
   "data": [
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81cDFkazUtVG9MY1FwVGhfRFdFYWhMUERJWEJSVW1Jb1dtdnBBYnQxdUFOM1VvYWZLTWdIRG13TGtSQTFTbkVKZVp4bTV2NlhlSVE",
+      "published_at": "2026-12-25T01:11:47Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151225_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_060526.jpg",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-25T03:23:33Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T03:23:34Z"
+    },
+    {
+      "title": "自由廣場》美嚴鎖晶片 國台辦還想拐台商？ - 自由評論網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YWTBRUTJyRy15b2NSa3dkVy1yRGxZeGtjeG1MaXA2amRDQWtJcE5tcHBCdzRFX19PYUM2c1lYSW05cjJIelVEWUNwX25vUlI4ZjBmWExzby3SAV5BVV95cUxNc0RnSzNlSHNVS1M4QXNydV9FRkNDRTNkMDhlWko1S3RVWHNjR2FaTDF4QXNnNnZveEtkSHB2bFl0OE9MemlMQjA1MXVRdG5EcWN6QVNXUlFaazhGRkd3",
+      "published_at": "2026-12-24T21:30:00Z",
+      "source": "自由評論網",
+      "source_url": "https://talk.ltn.com.tw",
+      "summary": "自由廣場》美嚴鎖晶片 國台辦還想拐台商？ 自由評論網",
+      "thumbnail_url": "https://talk.ltn.com.tw/assets/images/img_bg.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-25T03:23:33Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T03:23:34Z"
+    },
     {
       "title": "中國醫院爆就醫潮是MERS？疾管署揭最新疫情數據 急升新疆旅遊警示 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNMTZrOXZoUnlqXzExYkdERFU1Q0ZKWmY5SWlQbFdicUNJUmFyeFFhTENCanBfTEpnbk9tUXUyTVQwYVI3djZ1YXJzSGdWSXZUUEh5VERQZ0RSY1NUWXdQb2VLSDlBQy1yMmlVbDkwbEtKQnkxcmlPNm1VbGlsX21ReFp0QnViekhYZjJQMGlBM0RVbkxfZndEdGsxQVZnR1BpOXZ0d3F0RkN5ZGxmMXdBRXJIdkpUNTd3aVZkb0NWb3R4eDlSdWJzWU9YOGQzcDQzS1hQWjBtX0ljR1NZcnZxM0NlLS1KbS1PQ1YtZlFRdUhQUmVJSVNONUJNNjVRXzZHWHlvVTFWc19YZU9PcHFMOFRGUFdfcjJJXzN2cE1KM2IteGZ5bmoxMG5ONTk0WU9tdWQ5NWtTSW50SUlPWjlIUjNNWTE2NG5vQmt4M2dBTzRFdXFDTGxxV2t2YklKYy00X3BScG9iUXZCMHg2S0NzWUpUazJBNWt0ejBhOXZGN0U4NUZzNGNuY3EtQktEVzZNN045cm5URVNPLVFDWTFn",
@@ -70,7 +106,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -208,7 +244,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - 鏡週刊Mirror Media",
@@ -401,7 +437,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -419,7 +455,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -662,7 +698,25 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
+    },
+    {
+      "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xWHpzZXh0QXdRZnFweDhVelVqRGNRYXhFZWNTN0c4dVRxSW0zWk01NWJLaU1wQVhoRjkzdHFxOXpfNU40YXNRaTcwRmVPYkVqcW9jSU5rdFM",
+      "published_at": "2026-12-23T11:44:42Z",
+      "source": "Rti 中央廣播電臺",
+      "source_url": "https://www.rti.org.tw",
+      "summary": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 Rti 中央廣播電臺",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-25T03:23:33Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -1218,8 +1272,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T23:41:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "吳克群當統戰先鋒？撲馬神預言？ 爆炸頭回不去了？沈伯洋心理苦？【台灣最前線重點摘要】2026.12.21(4) - 民視新聞網",
@@ -1237,7 +1290,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T06:58:09Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T00:05:38Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
@@ -1974,7 +2027,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2509,8 +2562,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-24T23:41:39Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:41Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣的民主自由值多少錢？從「統一後33條建議」看中國對台統戰的新論述 - 銳傳媒",
@@ -2545,7 +2597,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T10:23:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T00:05:39Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "雙城論壇遭批統戰 陳以信反問：賴總統當年訪滬就沒軍事威脅？ - UDN",
@@ -2650,7 +2702,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T00:05:39Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2822,7 +2874,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T00:05:39Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "AI 時代如何防假訊息？TFC 八週年論壇媒體報導彙整 - 台灣事實查核中心",
@@ -2976,7 +3028,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T00:05:39Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
@@ -3198,8 +3250,25 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T23:41:39Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "拒中共假交流真統戰 台灣基進黨率團抗議 - 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ac1VBal9lRkR1UDFUcFlETXNCOGRMSmlkSloyd3NhVXRYYkJrdXVzcnMySWFEa2FTQ2FLNk9ONmVMLW9nZVZzMl81UGlJaHZqRm5Mc1BqS2xOSFg1ZXlsd0RR0gFnQVVfeXFMTXA0V0dlZWEwbEJCVTBmN2RhSlRsMk5WNnNIcWFTS2h3RmJGY1hBOFJMbmNBM3l0RVZua3I5NnlMeGJOXy11czRaRm5IaWdyekRxZG50WWlBY1d5aHBsRk5ueUxHSnhOTQ",
+      "published_at": "2026-12-16T08:00:00Z",
+      "source": "大紀元",
+      "source_url": "https://www.epochtimes.com",
+      "summary": "拒中共假交流真統戰 台灣基進黨率團抗議 大紀元",
+      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2026/04/id14743759-842719-1080x720.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:41Z"
+      "last_enriched_at": "2026-12-25T03:23:34Z"
     },
     {
       "title": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 - 放言Fount Media",
@@ -3383,74 +3452,6 @@
       "source_url": "https://www.epochtimes.com",
       "summary": "吳克群等人出席中國文聯大會 李遠：明顯帶有統戰色彩 大紀元",
       "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2026/12/id14908270-890996-1200x800.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群等人出席中國文聯大會 李遠：明顯帶有統戰色彩 - 大紀元新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GR1paaTk2VXQ0SkhtTmpEem00ckNCdFdwNFNtOWVEUTRpN1hpdk5UcUJ5SW1rWWJDNl94ZGIwTERoMjFTVDdCc0FRcVltV1I3OG5KTG14aTRaSkpzUERLZlFB",
-      "published_at": "2026-12-16T05:21:00Z",
-      "source": "大紀元新聞網",
-      "source_url": "https://www.epochtimes.com",
-      "summary": "吳克群等人出席中國文聯大會 李遠：明顯帶有統戰色彩 大紀元新聞網",
-      "thumbnail_url": "https://i.epochtimes.com/assets/uploads/2026/12/id14908270-890996-1200x800.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "甘肅會寧地震 國台辦：目前沒有台灣人傷亡",
-      "url": "https://www.cna.com.tw/news/acn/202612160130.aspx",
-      "published_at": "2026-12-16T05:04:47Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者張淑伶北京16日電）中國甘肅省白銀市會寧縣14日清晨發生規模5.8地震，至少已造成62人死亡，147人受傷。中國大陸國台辦發言人陳斌華今天說，截至目前災區沒有台籍民眾…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261217/1280x959_990521559466.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調",
-      "url": "https://www.cna.com.tw/news/acn/202612160128.aspx",
-      "published_at": "2026-12-16T04:57:43Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者張淑伶北京16日電）海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國大陸國台辦發言人陳斌華今天則重提陸方立場，聲稱承認「體現一個中國原…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1350x900_wmky_0_C20261216000063.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "海基會人員赴陸屢遭拒國台辦搬出「九二共識」舊調| 兩岸 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96clZNWTBGaDFwd3RMa2N2eUVZTWx3Z3ZrY1RzTWZIWWZvMVlKVzNYS2hZT0NnRzJMclp6Z0Z1UmYwMlR1dDRBQUxnU0tzT3ZPTGJkbmI4MUpSSDNVeWc",
-      "published_at": "2026-12-16T04:57:00Z",
-      "source": "中央社 CNA",
-      "source_url": "https://www.cna.com.tw",
-      "summary": "海基會人員赴陸屢遭拒國台辦搬出「九二共識」舊調| 兩岸 中央社 CNA",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1350x900_wmky_0_C20261216000063.jpg",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
