@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-25T22:03:34Z",
+  "updated_at": "2026-12-26T02:13:02Z",
   "data": [
+    {
+      "title": "急尋！新北77歲翁遊宜蘭仁山植物園走失 親友懸賞、網友助搜",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684197",
+      "published_at": "2026-12-26T01:48:15Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "新北市77歲許姓老翁與家人赴宜蘭旅遊，下榻冬山鄉某民宿，24日下午5點多，在仁山植物園周邊散步失聯，家人發現老翁因過晚餐未歸，當晚11點半向警方報案；親友昨天發文懸賞，許多網友.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/26/5684197_1_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-26T02:13:03Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T02:13:04Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01N0s4eUxxeFNpSmZfWGF0bUo0ZGtVNjctUDJ6a2N3NWo5X0VhdXBHVTZqazRJQWEzeGpCRVg4MzNEZnhxZVV4bFV6eXo3c2RXMVE",
+      "published_at": "2026-12-26T01:22:17Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151226_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_164502.jpg",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-26T02:13:03Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T02:13:05Z"
+    },
     {
       "title": "美國防部發布新網路戰略 納入民間參與、考量AI及鎖定中國",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5684107",
@@ -188,8 +224,25 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-25T10:54:21Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "中國醫院爆就醫潮是MERS？疾管署揭最新疫情數據 急升新疆旅遊警示 | 黃天如 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zUnpwWGw0UHRvajBpY1JwR040YTlUREJuOGhrN1dmdU9sa2k0WWxlTEowc2poOXVIVjBGdzNQNzdRN3VWYmtJeG5GUG9xUQ",
+      "published_at": "2026-12-24T12:52:00Z",
+      "source": "風傳媒",
+      "source_url": "https://www.storm.mg",
+      "summary": "中國醫院爆就醫潮是MERS？疾管署揭最新疫情數據 急升新疆旅遊警示 | 黃天如 | 新聞 風傳媒",
+      "thumbnail_url": "https://images.storm.mg/cloud/4eeb6d092d0eea6a42ed652e296d615626878b7b.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2279352%2F8tbe1zgpA1yXlVPRizSHJkKXAt8TB195HkGTFQgF.jpg&g=fp&h=900&resize=fill&w=1600&x=0.5&y=0.375&zoom=1&format=jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-26T02:13:03Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-26T02:13:05Z"
     },
     {
       "title": "黃志偉接任空軍司令 顧立雄期勉持續推展鳳翔專案",
@@ -242,7 +295,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T22:03:34Z"
+      "last_enriched_at": "2026-12-26T02:13:05Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -642,7 +695,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T22:03:39Z"
+      "last_enriched_at": "2026-12-26T02:13:05Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -885,7 +938,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T22:03:39Z"
+      "last_enriched_at": "2026-12-26T02:13:05Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -2232,7 +2285,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T22:03:39Z"
+      "last_enriched_at": "2026-12-26T02:13:05Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2644,7 +2697,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-24T23:41:40Z"
+      "last_enriched_at": "2026-12-26T02:13:05Z"
     },
     {
       "title": "台商背包來創業 昆山為台企建上市培育庫 - 中國評論新聞",
@@ -3404,57 +3457,6 @@
       "source_category": "politicians",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aGxhVjM1cTFKUkdOaXhMeGRUSWlOZFFsR0xWSzZJMGVjVldCMzlpUndRbk45MU12QV9weWhjTDNXM192X3FjRjJzU2p4c3M",
-      "published_at": "2026-12-16T08:00:00Z",
-      "source": "公視新聞",
-      "source_url": "https://news.pts.org.tw",
-      "summary": "吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為 公視新聞",
-      "thumbnail_url": "https://news-data.pts.org.tw/media/305053/conversions/uNJazuoQzRVGnQdtx5uwHyKfDlD5FRkScxeql7Ap-og_jpg.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SjRhbHFfcE1CZHFSRXB5dy1lYzlTa2JobTVyT2IwckVzTFpTaGRhYjhDNUhzUWdaRHJycGpmREhwMzNBc1hLMDhFT1otVXF1Y3YwQWZVaUY2bXQtbXg4cXJPZXgxNGlGeHfSAW9BVV95cUxPVFBlOUItLTZ1TzBYdlhtanVmaHYxbHA0aWJYSDFBNkFPbGkxWmNoU1pnaFNRRlF4WE1kS1FhTVJ0MVFXMFhRQmtJUXFzODZFdGZscXNqUDZNeE53Z2NLTzlCb25QQ3MxaTZVUWgwcVk",
-      "published_at": "2026-12-16T08:00:00Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "鄭麗文要拚2028政黨輪替 國台辦獻策談「祖國統一」 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674368_2_1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T06:21:58Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 - 自由評論網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BR2hfMjl0VW4teHZZcDV5VGxCaXpOejBQckdMdi1lLWh1eUl0YmVIV2tSRkk1NnUxVFZJRW1DeHprWjVHeWF5dW5qLUlKR1Q1ZWFpLXQzNno1OUdKbUt3dml30gFnQVVfeXFMUGlYV0N0Xzg3aG80cHZ6ODNaSlplbjJBUkpZc1JUS0xXbmpjUGZLbEdKeTMxb09KZ1BDVWpJSTJ0VURUaUR6aFBHaVBndFdZaWZISHNXcGpBaUtFb3E4aUpaTzUwRDJQRQ",
-      "published_at": "2026-12-16T08:00:00Z",
-      "source": "自由評論網",
-      "source_url": "https://talk.ltn.com.tw",
-      "summary": "自由開講》中國六大詐騙套路 揭穿對台統戰貸款 自由評論網",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/14/php65oZOC.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-24T23:41:39Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
