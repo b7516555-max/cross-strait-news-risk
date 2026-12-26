@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-26T02:13:02Z",
+  "updated_at": "2026-12-26T08:40:09Z",
   "data": [
+    {
+      "title": "中國經濟體感溫差大 學者：關鍵在民眾收入就業",
+      "url": "https://www.cna.com.tw/news/acn/202612260040.aspx",
+      "published_at": "2026-12-26T03:46:21Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者李雅雯上海26日電）中國出口成績強勁、內需市場表現疲弱，民眾對於經濟大環境體感溫差大，消費意願偏低。學者認為，關鍵在於民眾對於收入、就業的穩定預期才是提振消費的基礎條…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/1477x1108_wmky_855059850198_202604020018000000.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-26T08:40:09Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T08:40:10Z"
+    },
     {
       "title": "急尋！新北77歲翁遊宜蘭仁山植物園走失 親友懸賞、網友助搜",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5684197",
@@ -35,8 +53,7 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-26T02:13:03Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美國防部發布新網路戰略 納入民間參與、考量AI及鎖定中國",
@@ -241,8 +258,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-26T02:13:03Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "黃志偉接任空軍司令 顧立雄期勉持續推展鳳翔專案",
@@ -295,7 +311,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "last_enriched_at": "2026-12-26T08:40:10Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -695,7 +711,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "last_enriched_at": "2026-12-26T08:40:10Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -938,7 +954,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "last_enriched_at": "2026-12-26T08:40:10Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -1530,7 +1546,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T06:58:09Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T03:23:34Z"
+      "last_enriched_at": "2026-12-26T08:40:10Z"
     },
     {
       "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
@@ -2285,7 +2301,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "last_enriched_at": "2026-12-26T08:40:11Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2855,7 +2871,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T10:23:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T03:23:34Z"
+      "last_enriched_at": "2026-12-26T08:40:11Z"
     },
     {
       "title": "雙城論壇遭批統戰 陳以信反問：賴總統當年訪滬就沒軍事威脅？ - UDN",
@@ -2960,7 +2976,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T03:23:34Z"
+      "last_enriched_at": "2026-12-26T08:40:11Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -3100,6 +3116,23 @@
       "last_enriched_at": "2026-12-17T10:20:01Z"
     },
     {
+      "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEpVR0RFeWJydEQ1YU9RQUNPS0MzSkVYU1hnRFF5VzVhVjNua0FiWHhjNTFjWlk4MXRRNEY1MFRLZlYydFNLaUxGLTV2aFk2Y1ZQOW95d0tMWXJBUFIzcFMzRjdBN19CSHk1Y3VQUDVobWNWbndtc2ZQQVRMOEgtYzNxdkJVeWx0bVJNWWFB",
+      "published_at": "2026-12-17T08:00:00Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 台灣事實查核中心",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4457-1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-tfc",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2026-12-18T16:24:17Z",
+      "classification_status": "依事件與公開來源規則分類"
+    },
+    {
       "title": "旅遊警示擋不住台港民眾往來 白手套機構明年還擴大交流 - 梅花新聞網",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iUWVhc044ZllnQmhaYlZOUHpjY2xneG5WN1Npd2syYTNxYnVsV05EZWtqalpCUWFhVzRCM2xmRy1DNkphLXAwZ0ZLbFh2TnpKQXhhbUtSXzg",
       "published_at": "2026-12-17T07:38:00Z",
@@ -3132,7 +3165,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T03:23:34Z"
+      "last_enriched_at": "2026-12-26T08:40:11Z"
     },
     {
       "title": "AI 時代如何防假訊息？TFC 八週年論壇媒體報導彙整 - 台灣事實查核中心",
@@ -3220,23 +3253,6 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEpVR0RFeWJydEQ1YU9RQUNPS0MzSkVYU1hnRFF5VzVhVjNua0FiWHhjNTFjWlk4MXRRNEY1MFRLZlYydFNLaUxGLTV2aFk2Y1ZQOW95d0tMWXJBUFIzcFMzRjdBN19CSHk1Y3VQUDVobWNWbndtc2ZQQVRMOEgtYzNxdkJVeWx0bVJNWWFB",
-      "published_at": "2026-12-17T05:46:03Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4457-1.jpg",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-18T16:24:17Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
       "title": "吳克群赴中國文聯惹統戰爭議！李遠不責怪 文化部：先以「陪伴」角度提醒可能擔負責任 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQd1hpTmlwSUJkRE5uRTZNMi1CQkVjNmxMZ1Vpd1kyTlBkNUZEWTlNWWdKaXZCN2RvWGtlV1NDdjdLR2xuWGJ0RkxKZEdnMVhoYWtDM1plOEx4UEtvakgwOElJMTEzWnVEODBrellrNWZDM21IeUVRc1gyVjJaQnc1NW9IYTJ2bG5lYkNLeDl5UHVyLXpHSEpvSzgya0F3YUVIOFc2NXh1YVFNbHhaMWlJRDU2Q2ttVGlmQlN3b1lkWDhuVmc5cU40RDJINWhtbDBPOFVsTXBIVTNMaWI4ZlhBNG1PcGFiTmdQME9ka3JhVlcyb3JjM3gwRFVpRi1YdXYydWFYal95cHY2eFBRc0IwM05ZNE5NZmxFcmNyZjBHOUNSeE5Gb05kX2lfRkxsOC14S3NmRW15TlBvczFzVkdtaVlKRW9WTDZESVktZUZaMFE0UERpYjVjS3AwbW8wSmRZQ1U1aU9CSlRxZktQY1haWFlxMWpCbEJjX1VLWkpuWWZZYUFyN3hYdGtYMlFybnVQ",
       "published_at": "2026-12-17T05:23:42Z",
@@ -3286,7 +3302,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T03:23:34Z"
+      "last_enriched_at": "2026-12-26T08:40:11Z"
     },
     {
       "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
@@ -3438,23 +3454,6 @@
       "source_type": "news_search",
       "is_primary_source": false,
       "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "鄭麗文力拼2028政黨輪替 中國國台辦高調附和「共享統一偉業」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PZDJMSHhBUl8wNGRRT0VEMW1DSzRJRG5tU3Z2bl9aTEVCN3EyQW55VS16Ml9kUDVTaC1VY2VGQktGYndocVVQTtIBTEFVX3lxTE9HUjNWSXE5S05pWV9IcXlyc2dlbE5JWVVERHhCMUx2WXkzMXd1dXdUd0VBSk04aVMydGxFdU1LazJIczNLUlNCakpVbkE",
-      "published_at": "2026-12-16T08:00:00Z",
-      "source": "三立新聞",
-      "source_url": "https://www.setn.com",
-      "summary": "鄭麗文力拼2028政黨輪替 中國國台辦高調附和「共享統一偉業」 三立新聞",
-      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/08/5817904-PH.jpg",
-      "media_type": "news",
-      "source_id": "google-news-political-visits",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "politicians",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類"

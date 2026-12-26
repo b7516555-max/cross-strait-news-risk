@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-26T02:13:02Z",
+  "updated_at": "2026-12-26T08:40:09Z",
   "data": [
+    {
+      "id": "evt_486a2622627b10fb",
+      "case_id": null,
+      "title": "中國經濟體感溫差大 學者：關鍵在民眾收入就業",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-26T03:46:21Z",
+      "summary": "（中央社記者李雅雯上海26日電）中國出口成績強勁、內需市場表現疲弱，民眾對於經濟大環境體感溫差大，消費意願偏低。學者認為，關鍵在於民眾對於收入、就業的穩定預期才是提振消費的基礎條…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612260040.aspx",
+          "published_at": "2026-12-26T03:46:21Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-26T08:40:09Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
+      "corrections": []
+    },
     {
       "id": "evt_296ffeae570ffca8",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -155,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -181,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -207,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -233,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -259,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -285,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -311,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -337,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -363,7 +389,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -389,7 +415,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -415,7 +441,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -441,7 +467,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -467,7 +493,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -493,7 +519,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -692,7 +718,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -724,7 +750,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -750,7 +776,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-26T02:13:52Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -781,7 +807,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -807,7 +833,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -833,7 +859,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -859,7 +885,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -885,7 +911,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -911,7 +937,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -942,7 +968,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -968,7 +994,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -994,7 +1020,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T23:41:39Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -1020,7 +1046,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_6d1635b27bfe2745",
+      "case_id": null,
+      "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-17T08:00:00Z",
+      "summary": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEpVR0RFeWJydEQ1YU9RQUNPS0MzSkVYU1hnRFF5VzVhVjNua0FiWHhjNTFjWlk4MXRRNEY1MFRLZlYydFNLaUxGLTV2aFk2Y1ZQOW95d0tMWXJBUFIzcFMzRjdBN19CSHk1Y3VQUDVobWNWbndtc2ZQQVRMOEgtYzNxdkJVeWx0bVJNWWFB",
+          "published_at": "2026-12-17T05:46:03Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-18T16:24:17Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -1046,7 +1098,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -1072,7 +1124,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -1098,33 +1150,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_6d1635b27bfe2745",
-      "case_id": null,
-      "title": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-17T05:46:03Z",
-      "summary": "詐騙訊息偽冒「蝦皮偵測到帳戶異常」行騙 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEpVR0RFeWJydEQ1YU9RQUNPS0MzSkVYU1hnRFF5VzVhVjNua0FiWHhjNTFjWlk4MXRRNEY1MFRLZlYydFNLaUxGLTV2aFk2Y1ZQOW95d0tMWXJBUFIzcFMzRjdBN19CSHk1Y3VQUDVobWNWbndtc2ZQQVRMOEgtYzNxdkJVeWx0bVJNWWFB",
-          "published_at": "2026-12-17T05:46:03Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-26T02:13:53Z",
+      "last_updated_at": "2026-12-26T08:40:50Z",
       "corrections": []
     },
     {
@@ -5530,31 +5556,6 @@
       "first_seen_at": "2026-12-03T06:38:33Z",
       "last_updated_at": "2026-12-03T15:56:21Z",
       "corrections": []
-    },
-    {
-      "id": "evt_c6d5973f3e1273ef",
-      "title": "自由開講》陳玉珍選後赴中會宋濤 看中共對金門的政治操作力 - 自由評論網",
-      "category": "兩岸交流",
-      "subcategory": "#交流行程",
-      "event_date": null,
-      "published_at": "2026-12-02T09:30:00Z",
-      "summary": "自由開講》陳玉珍選後赴中會宋濤 看中共對金門的政治操作力 自由評論網",
-      "sources": [
-        {
-          "name": "自由評論網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAybHdjc0lVMWR6YXlWMnhsZ3lBR2Q1NHdMODlLSURfdTlJczVrTTg1UEE4UU9GVXVVQ1dYVUlOUnRjQkIyRThmSjlPcWxSN0VSaW5UdW9HVEFHOEpJRHJOXzNn0gFnQVVfeXFMUDN1dmtva05HMGVfVHhudjlLNnFhZGpWMHMzLXAxSXZzWHl6aklXNTlYQ2JXNDY1RE5aOW5RSFo2QXlucV9LRzAyNXRjQU03U2ozVEZpb3hEZlQ3OTBTOXBQel94emhHdw",
-          "published_at": "2026-12-02T09:30:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T15:11:31Z",
-      "corrections": [],
-      "judicial_history": []
     }
   ]
 }
