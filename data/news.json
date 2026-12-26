@@ -1,7 +1,97 @@
 {
   "status": "success",
-  "updated_at": "2026-12-26T08:40:09Z",
+  "updated_at": "2026-12-26T15:16:14Z",
   "data": [
+    {
+      "title": "涉招待選民赴中！國民黨翁語含在押仍高票當選 續押3個月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684699",
+      "published_at": "2026-12-26T15:01:48Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "高票當選，卻連就職典禮都去不了！國民黨台南市議員當選人翁語含涉招待選民到中國旅遊，與鄭姓助理被收押起訴，台南地方法院今天裁定兩人延續羈押3個月，並禁止接見、通信。 ​檢方指...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/26/phpGR3sBA.png",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-26T15:16:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T15:16:15Z"
+    },
+    {
+      "title": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 - 放言Fount Media",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Z2h0cnZ1VlZnN05qN200TzJ4UksxMG9kTGZoTDcwZ1U5cFh0NXZOQ1FVaG9vcUNmaUJYa04ydnJvOS1XdkRqNGxYY3dqYUdnSUE",
+      "published_at": "2026-12-26T13:36:23Z",
+      "source": "放言Fount Media",
+      "source_url": "https://www.fountmedia.io",
+      "summary": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 放言Fount Media",
+      "thumbnail_url": "https://fountmedia.s3.ap-northeast-1.amazonaws.com/article/05/02/458502_8646.webp?v=1798291538",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-26T15:16:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T15:16:15Z"
+    },
+    {
+      "title": "台南市議員當選人翁語含涉賄起訴移審 地院裁定羈押",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684661",
+      "published_at": "2026-12-26T13:00:07Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，南檢10月聲押翁語含及鄭姓助理獲准，今天起訴移審，台南地院裁定羈押3月及禁止接見通信，可抗告。 台南地檢署1…",
+      "thumbnail_url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-26T15:16:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T15:16:15Z"
+    },
+    {
+      "title": "國防院分析共機擾台量減質變 進東部空域架次增37%",
+      "url": "https://news.pts.org.tw/article/841782",
+      "published_at": "2026-12-26T12:02:59Z",
+      "source": "公視新聞網",
+      "source_url": "",
+      "summary": "共軍擾台型態出現變化，國防院分析，今（2026）年中國公務船擾台數量是去（2025）年同期的3.4倍，共機擾台架次雖然減少48%，不過進入東部空域的架次增加37%，呈現量減質變趨…",
+      "thumbnail_url": "https://news-data.pts.org.tw/media/306098/conversions/n44aa56v7EOKcKDxYQfqZmGG501oa1i336KFIjzW-og_jpg.jpg",
+      "media_type": "news",
+      "source_id": "pts-news-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-26T15:16:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T15:16:15Z"
+    },
+    {
+      "title": "國防部精進中共軍事部署預警 研議AI輔助情資分析",
+      "url": "https://www.cna.com.tw/news/aipl/202612260149.aspx",
+      "published_at": "2026-12-26T11:40:21Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者吳書緯台北26日電）針對中國未預告大規模海上部署兵力，以及模糊演訓和實際軍事行動界線，壓縮台灣預警及應處時間，國防部指出，國軍持續強化情資整合及預警能力等作為，並研議…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/1200x800_wmky_36577081989_202512300064000000.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-26T15:16:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T15:16:15Z"
+    },
     {
       "title": "中國經濟體感溫差大 學者：關鍵在民眾收入就業",
       "url": "https://www.cna.com.tw/news/acn/202612260040.aspx",
@@ -17,8 +107,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-26T08:40:09Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:10Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "急尋！新北77歲翁遊宜蘭仁山植物園走失 親友懸賞、網友助搜",
@@ -311,7 +400,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:10Z"
+      "last_enriched_at": "2026-12-26T15:16:15Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -466,7 +555,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-26T15:16:15Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -571,6 +660,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "海基會大阪辦經貿論壇串聯全球台商與台日學者探討地緣政治風險- 兩岸 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sVFVIT255TGtNR0lPek5rS2Nid3VodThoVmFyZ0dhX3hJdDl6a2tSQkY0TUdaWTQ4RHp4QjhvMlBPTDZqNkZZeEluQ3duLWMtdjlXME5tZHZRZUZvZGNV",
+      "published_at": "2026-12-24T05:22:00Z",
+      "source": "工商時報",
+      "source_url": "https://www.ctee.com.tw",
+      "summary": "海基會大阪辦經貿論壇串聯全球台商與台日學者探討地緣政治風險- 兩岸 工商時報",
+      "thumbnail_url": "https://images.ctee.com.tw/newsphoto/2026-12-24/1024/20261224701367.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-26T15:16:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T15:16:15Z"
     },
     {
       "title": "海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流",
@@ -711,7 +818,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:10Z"
+      "last_enriched_at": "2026-12-26T15:16:15Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -954,7 +1061,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:10Z"
+      "last_enriched_at": "2026-12-26T15:16:15Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -972,7 +1079,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
+      "last_enriched_at": "2026-12-26T15:16:15Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -2301,7 +2408,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:11Z"
+      "last_enriched_at": "2026-12-26T15:16:17Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2819,7 +2926,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:23Z"
+      "last_enriched_at": "2026-12-26T15:16:17Z"
     },
     {
       "title": "家事移工與產業移工薪資制度不同 網路討論混淆哪些勞動規定？ - 台灣事實查核中心",
@@ -3353,109 +3460,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-17T03:09:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "川習會、雙城論壇落幕 中共昨11機艦擾台",
-      "url": "https://news.ltn.com.tw/news/def/breakingnews/5675254",
-      "published_at": "2026-12-17T01:15:36Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "今年第4次「川習會」及台北上海雙城論壇雙雙落幕，國防部今（17）日公布中共解放軍台海周邊海、空域動態，自昨天（16日）上午6時至今天上午6時止，國軍共偵獲共機3架次、共艦...…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/17/5675254_1.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-17T01:27:07Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9saTNkOUhWZFFmS2V0UTNWRFV2ZmUyVXhmQW1EZzZXVkExZjFXbDBSLUlCNUZFOHNkSWdSSXQ3ci1RcW1yM1d5WV9BQTY2VXN5Unc",
-      "published_at": "2026-12-17T01:10:37Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "source_url": "https://www.mnd.gov.tw",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151217_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_033055.jpg",
-      "media_type": "news",
-      "source_id": "google-news-defense",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "military",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-21T01:59:01Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "赴中國拍藏服寫真遭轟文化挪用！台灣網紅深夜二度道歉「捐款無法抵銷傷害」",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5675131",
-      "published_at": "2026-12-16T23:17:59Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "〔娛樂頻道／綜合報導〕台灣網紅Ivan Chang與同為網紅的「豬豬」李寶珠日前赴中國雲南香格里拉旅遊，穿著藏族傳統服飾拍攝寫真及短影音，豈料卻引爆文化挪用與宗教尊重爭議，兩人先…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/17/5675131_1.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-16T23:29:35Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "建議教召折抵役期！鄭運鵬：政策不能鐵板一塊",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675058",
-      "published_at": "2026-12-16T22:32:00Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "首次上稿 12-16 23:08更新時間 12-17 06:32 國防部明年起教育召集改為1年1訓、每次14天，並維持上限4次，引發正反討論。對此，前立委鄭運鵬有7點建議，認為.…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpQ7djxN.png",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T17:26:03Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-16T23:29:36Z"
-    },
-    {
-      "title": "吉林統戰部長邱江違法紀受查 - 信報網站",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObnNLVzUxS2NnMGJOSi1EdlE0VDZlNWNIMlo1OHBjaHh6YWcyWlhadlJyRG5uc2tCMnowSE81WVV5czQwWlZVTzhoOTFQdDFaVGhPVnItS0lEQnpDa3dCd0d2ZWVBTzl2YmxSVkl6Ti1DRVI0dklUQXBSWEE1LTJKVXZ5Q09TVGx3ekw3SnA0UWlWdk5lQXhVazd5UlZxMjktdDJ2TFFWU1FIRDlaZFV2TUdUUFJuQ01WcU5OSXRXMTlLVE01WjBQeEJOR0ctX0pUcF9oRkJPN01Jc1dPalhoOXl5RFhzZGZ3MGNqWlZRS19fblRNamw5NGt6OE9EZw",
-      "published_at": "2026-12-16T18:28:45Z",
-      "source": "信報網站",
-      "source_url": "https://www.hkej.com",
-      "summary": "吉林統戰部長邱江違法紀受查 信報網站",
-      "thumbnail_url": "https://static.hkej.com/hkej/images/2026/12/17/4594372_167af12c79e00401f24eb09559719a20.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T23:29:35Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxOTWs0ckxKa3JDRW1Dc25aRUc4b1k2N01EWkhuNGFaNUxNT29mNVVhVkUweDBRODlQdFZVVUJZLXVzV0ZOSXdkSDRkWW5YSnNCdVF5WnI1Rl9RaV8ybVpPUm9pT3pBZEhaX0l6cUU2d3JlbExZU2NJeE5hMWlVaG9VNGtCQTFoZ1pUVl9Dek5naDN6dUo2NEZQQUdmTUdNSUlNWVhnVFJMNFJEdTZocXVmdGRwMl9XdjVoSDdyb0FzdTVZbVZtTk1GRjljRHU5NU1tMFJucWJOcmFHLUFlQVRLdFpyTVRib0R6eHZGZkFaTnJfblQxazVNQkZVdWlqcmprdHQ1Z1JJeElPUV9hUDQ5TFAzWXNxUXNMLTBFbkdYeXNGMUY1NnJ2RW1KNWZKaFU0YTN1SnE1b2xNVlV1WWV1S2Q5RjFLRGpSc042bWw0X2xHVE9tMDNsQnRVOWFkZ2l4VUktbXluYjJYc1NYRW84cmpJMVBjOUxRVFExSVY3ZjFTWDZWZk13Nk1PMWFqQ1czSC0tNUdGcXhQWmRwQVpQMHhYRmNid2lwMmRDVTFiUk41cUQ1UC1sT3hkZnJKWlBWU19sUmRtTzNuajRkMVhCbDNOT3MtUG9SSTh3NDVFUEJHTFdoMXZIZHBjR2ZFbWQ1NU5JaGlCWnVYYWFRMHVNbUlsMS1RaVRtZ0d6eFdXdV9HelVlR0RLbGkxTzc3MGIxa2JGUEhsSG52VjVvLWN2UXkzU1VxTEo1bllYR004ODc4TEp2eENUVVFPWVR3UjlTOHdSQTBQdGF0cGlLN01lbU9tSDZCWHdPNVpFRmpsYmVkR0k",
-      "published_at": "2026-12-16T08:08:23Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "吳克群赴中國文代會高喊「為人民寫詩」 文化部長李遠直指統戰：不要利用台灣的自由民主傷害台灣人的感情 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/35cd2ab8b22c2472ca71fdf4c3bc8177e26dae1ff66a8ea6f015ab3720bbd97f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fpl%2Ffountmedia_io_269%2F9acdecdbe85a201a44a390b55544a73a_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-16T17:26:03Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]
