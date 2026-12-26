@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2026-12-26T19:26:47Z",
+  "updated_at": "2026-12-26T22:55:55Z",
   "data": [
+    {
+      "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1783766",
+      "published_at": "2026-12-26T21:30:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "〔記者方瑋立／台北報導〕立法院外交及國防委員會本月中完成一一六年度國防部主管預算審查，無人機相關項目是在野黨立委刪凍重點。據統計，國軍無人機及反無人機預算已決議減列一八〇〇萬元…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/27/52.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-26T22:55:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T22:55:56Z"
+    },
     {
       "title": "涉招待選民赴中！國民黨翁語含在押仍高票當選 續押3個月",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5684699",
@@ -396,7 +414,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T19:26:47Z"
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -569,6 +587,24 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-25T17:27:36Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "臥底中國2年揭統戰手法！施芊妘突送急診 八炯：付出超乎想像的代價 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQUTVXUTBIVUlLbDF5bGZWTTQ5TWxfekVKU2t4MlpQZURKY2VfRVBpeUNZRWhUWDBnTmpvcE4wdzAwRFktRFlFeGdsMFZpNlhEQTFTekN1NW5GTG8tZk5zb042NVhDTVVxYlJqa0FfcVRvczRBbFE5dm1kaW1vUmRUZWdmcnJoSlhVQTZjNWo4ekVicnhoNnRhQTMzZnQxSnVHbFN6ZGtfTTZ0LVVXb2xKWkwzcnZDTGZWd25QdEE2VmgyaEk3LU1vXzhmWGp4ZHdMQ3ZqeU9IVndzdFJFSkd4Z0FxRVc4RWFueGoyRnJqUlBQakItZFBCcXM2VlllWTlKTTIxdENGb3pJb1F3S2hzNkZYSWVDZVFyQmxtTE04UXlJRmh5N1h5RjVvWU5RYjFLXzM0Z0NkY1M2UllDTklQd21RbUMxM1QzTzgwYU5LVFktb2FEbEpkMWdzWWNpTjAybGJNMXNkSTh3b2xxVXZMcVNPY2lXWGdTRnFNMlIwS19zek5lclAyOGUxMGM5bWs5ZVNSS3RqdmRCbVBlMlNvOS1SYkVRLU5Q",
+      "published_at": "2026-12-24T06:48:26Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "臥底中國2年揭統戰手法！施芊妘突送急診 八炯：付出超乎想像的代價 Yahoo新聞",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-26T22:55:55Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - Yahoo新聞",
@@ -814,7 +850,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T22:03:39Z"
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -832,7 +868,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T19:26:48Z"
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -1075,7 +1111,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T19:26:48Z"
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -1093,7 +1129,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T19:26:48Z"
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -2421,7 +2457,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T19:26:49Z"
+      "last_enriched_at": "2026-12-26T22:55:56Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2851,7 +2887,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-20T00:30:18Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T22:03:39Z"
+      "last_enriched_at": "2026-12-26T22:55:57Z"
     },
     {
       "title": "狂燒錢！俄侵烏軍費超支54％ 加劇財政赤字",
@@ -3423,40 +3459,6 @@
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-26T08:40:11Z"
-    },
-    {
-      "title": "港澳國安管控持續擴張 專家示警台灣慎防交流被轉為政治控制",
-      "url": "https://www.cna.com.tw/news/acn/202612170084.aspx",
-      "published_at": "2026-12-17T03:29:56Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者呂佳蓉台北17日電）港澳國安法制持續擴張，社會管控與法律風險日益升高。專家示警，北京也企圖透過強化統戰吸納、經濟依賴與法律威嚇等，試圖約束台灣人民的政治選擇與公共活動…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261217/1200x900_wmky_0_C20261217000118.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-17T10:19:59Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "自由開講》教召民怨一半是誤會、一半該補 但不該退回兩年一召",
-      "url": "https://talk.ltn.com.tw/article/breakingnews/5674959",
-      "published_at": "2026-12-17T03:00:00Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "網路上的6種抱怨，一半是誤會、一半是真問題 國防部宣布明年起教召改為連續4年、每年一次、每次14天之後，我把這幾天Threads和PTT上的抱怨看了一輪，大致有6種：召集地點離戶…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/16/phpUeX7DM.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-17T03:09:38Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
