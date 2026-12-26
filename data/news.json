@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-26T15:16:14Z",
+  "updated_at": "2026-12-26T19:26:47Z",
   "data": [
     {
       "title": "涉招待選民赴中！國民黨翁語含在押仍高票當選 續押3個月",
@@ -17,8 +17,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-26T15:16:14Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 - 放言Fount Media",
@@ -35,8 +34,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-26T15:16:14Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台南市議員當選人翁語含涉賄起訴移審 地院裁定羈押",
@@ -71,8 +69,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-26T15:16:14Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國防部精進中共軍事部署預警 研議AI輔助情資分析",
@@ -89,8 +86,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-26T15:16:14Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國經濟體感溫差大 學者：關鍵在民眾收入就業",
@@ -400,7 +396,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "last_enriched_at": "2026-12-26T19:26:47Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -590,6 +586,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-25T10:54:21Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kbUE0TE45WTd0OFZBS3RzOWhEalRNVWQtS243cl9RQ1VFdGVtYjdWYlgybGZVbUd3MlQwWkh5aHJrV2ZDSnR6Z1dVQkVNX3gzcVB5UHBFUQ",
+      "published_at": "2026-12-24T06:20:00Z",
+      "source": "鏡新聞",
+      "source_url": "https://www.mnews.tw",
+      "summary": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 鏡新聞",
+      "thumbnail_url": "https://statics.mnews.tw/images/63dcfc96-0421-4b83-ac18-af86182e7b67-w1600.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-26T19:26:47Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-26T19:26:48Z"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - 鏡週刊Mirror Media",
@@ -818,7 +832,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "last_enriched_at": "2026-12-26T19:26:48Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -1061,7 +1075,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "last_enriched_at": "2026-12-26T19:26:48Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -1079,7 +1093,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:15Z"
+      "last_enriched_at": "2026-12-26T19:26:48Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -1355,8 +1369,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-23T06:35:26Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T06:35:27Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "義大利駁斥援烏12架颱風戰機 軍援、民生資源拉鋸",
@@ -2408,7 +2421,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T15:16:17Z"
+      "last_enriched_at": "2026-12-26T19:26:49Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -3436,23 +3449,6 @@
       "source_url": "",
       "summary": "網路上的6種抱怨，一半是誤會、一半是真問題 國防部宣布明年起教召改為連續4年、每年一次、每次14天之後，我把這幾天Threads和PTT上的抱怨看了一輪，大致有6種：召集地點離戶…",
       "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/16/phpUeX7DM.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-17T03:09:38Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "我國向美採購AGM-154C「最新構型」飛彈 戰力大躍進但要117年交貨",
-      "url": "https://news.ltn.com.tw/news/def/breakingnews/5675401",
-      "published_at": "2026-12-17T02:58:27Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "根據國防部本週最新送交立法院的軍售進度報告指出，配屬在F-16A/B型戰機性能提升案中的AGM-154C遠距遙攻精準彈藥，因為美方需要重啟產線並進行系統整合，交運期程延後...…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/17/phpU06oMS.jpg",
       "media_type": "news",
       "source_id": "ltn-all-rss",
       "source_type": "rss",
