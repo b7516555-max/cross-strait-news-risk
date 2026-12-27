@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-26T22:55:55Z",
+  "updated_at": "2026-12-27T02:11:21Z",
   "data": [
+    {
+      "title": "昨日無共機擾台 5艘次共艦在台海周邊活動",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5684816",
+      "published_at": "2026-12-27T01:51:05Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "國防部今（27）日表示，自昨日上午6時至今日上午6時止，偵獲5艘次共艦持續在台海周邊活動。 國防部今日發布台海周邊海空域動態指出，一共偵獲5艘次中共軍艦、3艘次中共公務船，...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2026/12/27/5684816_1.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-27T02:11:21Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-27T02:11:22Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51WFhmMnhpMWhGOTZvVTJmcGtxTEIwRGNkUmxVZlhJRUd2SHp5d1hRc3FNenVsN0I4ZnN2Si12Q2hQYlhGOUZHM2ZVb1U5bFFoTnc",
+      "published_at": "2026-12-27T01:04:43Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-27T02:11:21Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-27T02:11:22Z"
+    },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
       "url": "https://news.ltn.com.tw/news/politics/paper/1783766",
@@ -414,7 +450,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T22:55:56Z"
+      "last_enriched_at": "2026-12-27T02:11:22Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -604,7 +640,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-26T22:55:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T22:55:56Z"
+      "last_enriched_at": "2026-12-27T02:11:22Z"
     },
     {
       "title": "臥底中國2年！施芊妘揭統戰黑幕「身心崩潰送急診」 八炯不捨：代價超乎想像 - Yahoo新聞",
@@ -1111,7 +1147,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T22:55:56Z"
+      "last_enriched_at": "2026-12-27T02:11:22Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -1129,7 +1165,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T22:55:56Z"
+      "last_enriched_at": "2026-12-27T02:11:22Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -2457,7 +2493,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T22:55:56Z"
+      "last_enriched_at": "2026-12-27T02:11:22Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -3424,41 +3460,6 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "赴陸團旅缺乏主導權 台灣旅行社面臨與中國業者競爭壓力 | 中央廣播電臺 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZamZSVTlBZ2pQWlBISjliOVF0aGpneE5ibWxxeHExcWFsU3dRb2tWNmdkc2NEZmhtQmQ5ZDgySWRpTEQzQmxzTXMzb0hMWjJWTlBoNWpB",
-      "published_at": "2026-12-17T04:00:17Z",
-      "source": "LINE TODAY",
-      "source_url": "https://today.line.me",
-      "summary": "赴陸團旅缺乏主導權 台灣旅行社面臨與中國業者競爭壓力 | 中央廣播電臺 LINE TODAY",
-      "thumbnail_url": "https://today-obs.line-scdn.net/0hEt-HCkSgGlsQMQcfeNJlDChnFiojVwBSMl4FOj0wQWo_HQpfeAVJODAwRXdtVVwNMFcCODcxFmI6UlpfLA/w1200",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-18T16:24:17Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "赴陸團旅缺乏主導權 台灣旅行社面臨與中國業者競爭壓力 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZG1aRkx6bm5TeXZscU93UmxnU2tRUGRodC1yazNONFpzY3dBMC12enFVOWZrbTZQN3o5dGhRaVhGUXhYUElSZXROanIwTXVHZ3d4alBnTHc",
-      "published_at": "2026-12-17T03:43:10Z",
-      "source": "Rti 中央廣播電臺",
-      "source_url": "https://www.rti.org.tw",
-      "summary": "赴陸團旅缺乏主導權 台灣旅行社面臨與中國業者競爭壓力 Rti 中央廣播電臺",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-17T10:19:59Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:11Z"
     }
   ]
 }
