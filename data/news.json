@@ -1,7 +1,61 @@
 {
   "status": "success",
-  "updated_at": "2026-12-27T02:11:21Z",
+  "updated_at": "2026-12-27T08:48:25Z",
   "data": [
+    {
+      "title": "藍營台南市議員慘了！涉招攬選民赴中旅遊 檢方將提選舉無效之訴 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQY2xmdV9yZkpHOUxSYk5LTjhBMmlocHl0NTlneVFoa21FMWRRYXVvV0J1eVhuenl0c2VncGs0QUFJMzR4a19EMnNMQkJJZmdSeDZHZ2hXUk1GY3JZZ2xkcF9iOUhNWWV1Tk5XLVpDODJXV2NVN25YMGlSZm5wQkZIS003emk3T08zeXcyV2hoYmJWSkVhYnJreG9HbHVobENVakp2N3l3X3dqZ3NjUWVhTkk1WDFpMklGZHJDY0FwRUs4TV9VVUhnbGRGODlfMkFzcGVIRmxIQ0gwMWR4aEQ3NzZnVERGYjNNOTlRN0hFVjNJNkRPRXlmN0t1NlZ6S2lfaE5TQ29rMm5mQU1yUm85ZnZYVDg2SVJxYW55ZzNPVFFqRlVxdWhKRFJLbjNUeTlWY2xyYnptbHdmN2tDWVhnM2ZtNnpwalJtbGg5LWhvbExDbldjZnROWHdNYWQ0cFJtOW1BM0RrMTNTdzRrTVp0Y21EWnlLR0UwQ0R2eUEtNHV4ckxPaTVsN25tZlc4b0Vybi1uZEIyNmxNQktDTUJBSEJyWlFrQQ",
+      "published_at": "2026-12-27T06:25:56Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "藍營台南市議員慘了！涉招攬選民赴中旅遊 檢方將提選舉無效之訴 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/0c68829cf949eae240eb364e5119f904e298292aa0dc2c923463589cae741515/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fftvn.com.tw%2F55a5bbfc794fa1e2e0b45608c8f7e801.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-27T08:48:25Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-27T08:48:26Z"
+    },
+    {
+      "title": "國軍演訓代號「聯勇」116年走入歷史 測考回歸建制兵力、訓期縮短",
+      "url": "https://www.cna.com.tw/news/aipl/202612270088.aspx",
+      "published_at": "2026-12-27T05:36:54Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北27日電）國軍代號「聯勇」的「三軍聯合火力實彈測考」將走入歷史。知情人士透露，明年元旦起更名「聯合兵種戰術暨實彈測考」，除進訓週期由6週縮短為4週，兵力編組…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261227/1200x900_357233825927.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-27T08:48:25Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-27T08:48:26Z"
+    },
+    {
+      "title": "翁語含涉揪團低價赴中旅遊賄選 南檢提當選無效之訴 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HUHI4SlA2UW9RaFZFWGdldF9SejB3ZGVqaE9EU0xhM1JyY1M0TWdBTnF4U25TRWlzTkRLQlFULTdxWWc3R2pZSGhJaFpIY2t3T0FrUmg1dF9Qcm1BQ3N6ZTdKWDVsdGZN0gFuQVVfeXFMTklHcGZ2LXNlZ3NvdXVnTlBlSnZhQThoZENQWHZralZxUWdrS1dvelJ6bEtQa0RpQzNzSlZWS0gtNEt2MVBKVV93dkRjejVqR1JWRDd3emt5MmpsZ2RMNTEyX1ZjN1FBZGdBV1BKdEE",
+      "published_at": "2026-12-27T04:05:24Z",
+      "source": "自由時報",
+      "source_url": "https://news.ltn.com.tw",
+      "summary": "翁語含涉揪團低價赴中旅遊賄選 南檢提當選無效之訴 自由時報",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/27/5684941_2_1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-27T08:48:25Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-27T08:48:27Z"
+    },
     {
       "title": "昨日無共機擾台 5艘次共艦在台海周邊活動",
       "url": "https://news.ltn.com.tw/news/def/breakingnews/5684816",
@@ -36,7 +90,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-27T02:11:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-27T02:11:22Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
@@ -450,7 +504,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-27T02:11:22Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -1147,7 +1201,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-27T02:11:22Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -1738,7 +1792,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-22T06:58:09Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:10Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
@@ -2493,7 +2547,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T05:32:29Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-27T02:11:22Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "熱門族群》無人載具標案釋出 概念股全面起飛",
@@ -2905,7 +2959,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T16:24:17Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T02:13:05Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "台商背包來創業 昆山為台企建上市培育庫 - 中國評論新聞",
@@ -3063,7 +3117,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T10:23:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:11Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "雙城論壇遭批統戰 陳以信反問：賴總統當年訪滬就沒軍事威脅？ - UDN",
@@ -3168,7 +3222,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-18T03:58:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:11Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -3357,7 +3411,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-19T14:56:55Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-26T08:40:11Z"
+      "last_enriched_at": "2026-12-27T08:48:27Z"
     },
     {
       "title": "AI 時代如何防假訊息？TFC 八週年論壇媒體報導彙整 - 台灣事實查核中心",
@@ -3407,57 +3461,6 @@
       "is_primary_source": false,
       "source_category": "news",
       "category": "統戰與政策動態",
-      "fetched_at": "2026-12-17T10:19:59Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群涉統戰，李遠稱不責怪？ 文化部次長：陪伴創作者，但違法仍依法辦理| 政治焦點 - 太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsY3kxWWZ4Nm9qeFRPUUF6SllCUWVtTDNmcmMzN1p1RUUxMG1hVGgzRkwxUWtzOUx0eDF1ZmZCTmdXU2tCbENnQ2l2MDhOemRNRkxLZ2NCUWxCNjVP",
-      "published_at": "2026-12-17T06:21:11Z",
-      "source": "太報 TaiSounds",
-      "source_url": "https://www.taisounds.com",
-      "summary": "吳克群涉統戰，李遠稱不責怪？ 文化部次長：陪伴創作者，但違法仍依法辦理| 政治焦點 太報 TaiSounds",
-      "thumbnail_url": "https://cdn.taisounds.com/newsimages/img/2026/1217/802e21a5b51e4fb390706444e42e5e3e.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-19T09:04:20Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "【AI walk of life】事實查核記者 1+2：從闢謠現場到 AI 時代的假訊息防線 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HNG0wdzBGeFZXcUdlbkRudXE5c1VWbTk1ekhaZGg5clpjNFVGeXpHX0ZYeWxDaVpBSW0zQkoxUVJTaF96TThhVWEtRDB6Q0tia3VIeHlyX21YNjFOX0xHRzdqRTZ1aGJVME9SNUhR",
-      "published_at": "2026-12-17T05:54:12Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "【AI walk of life】事實查核記者 1+2：從闢謠現場到 AI 時代的假訊息防線 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/cover.jpg",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群赴中國文聯惹統戰爭議！李遠不責怪 文化部：先以「陪伴」角度提醒可能擔負責任 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQd1hpTmlwSUJkRE5uRTZNMi1CQkVjNmxMZ1Vpd1kyTlBkNUZEWTlNWWdKaXZCN2RvWGtlV1NDdjdLR2xuWGJ0RkxKZEdnMVhoYWtDM1plOEx4UEtvakgwOElJMTEzWnVEODBrellrNWZDM21IeUVRc1gyVjJaQnc1NW9IYTJ2bG5lYkNLeDl5UHVyLXpHSEpvSzgya0F3YUVIOFc2NXh1YVFNbHhaMWlJRDU2Q2ttVGlmQlN3b1lkWDhuVmc5cU40RDJINWhtbDBPOFVsTXBIVTNMaWI4ZlhBNG1PcGFiTmdQME9ka3JhVlcyb3JjM3gwRFVpRi1YdXYydWFYal95cHY2eFBRc0IwM05ZNE5NZmxFcmNyZjBHOUNSeE5Gb05kX2lfRkxsOC14S3NmRW15TlBvczFzVkdtaVlKRW9WTDZESVktZUZaMFE0UERpYjVjS3AwbW8wSmRZQ1U1aU9CSlRxZktQY1haWFlxMWpCbEJjX1VLWkpuWWZZYUFyN3hYdGtYMlFybnVQ",
-      "published_at": "2026-12-17T05:23:42Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "吳克群赴中國文聯惹統戰爭議！李遠不責怪 文化部：先以「陪伴」角度提醒可能擔負責任 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/b83bff75f922cda9a7a699fdaaec13ec432af0c04941270dec718d3a1833959c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fftnn_com_tw_939%2F7ea1a344ca4490f8a7894efd860bd3a4.png_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
       "fetched_at": "2026-12-17T10:19:59Z",
       "classification_status": "依事件與公開來源規則分類"
     }
