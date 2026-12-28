@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-27T23:44:43Z",
+  "updated_at": "2026-12-28T03:23:16Z",
   "data": [
     {
       "id": "evt_df5774310bcb09ac",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -51,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -77,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -103,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -129,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -155,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -181,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -207,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -233,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -259,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -285,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -311,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -337,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -363,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -389,198 +389,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
-      "id": "evt_a3102e1b1ed6f220",
-      "case_id": null,
-      "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T15:47:55Z",
-      "summary": "近年中國經濟下行，房地產暴雷、地方財政吃緊、失業率飆升、拖薪欠薪狀況頻傳，被壓榨的基層申訴無門，網上又因言論審查無法宣洩不滿，導致每隔一段時間就發生報復社會的極端事件。談論中國社…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679734",
-          "published_at": "2026-12-21T15:47:55Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_6084c95bd2d02b53",
-      "case_id": null,
-      "title": "【2026/12/14-2026/12/20】闢謠TOP10 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T08:34:56Z",
-      "summary": "【2026/12/14-2026/12/20】闢謠TOP10 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oNjNtVEFXdktOOXJqVHRmdzZmNUZFYlJHekVwRXJqRDZvcGx1bWlvT2s2X2w5RVFPUndhbnFWR0plTjNhN0dKWkRiU3JfaTI2NXh2OTlVaVpXeF9IOERF",
-          "published_at": "2026-12-14T08:00:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_aa1658bd1bb970b0",
-      "case_id": null,
-      "title": "近日冷氣團報到導致降溫，但並非10年來最冷 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T07:36:49Z",
-      "summary": "近日冷氣團報到導致降溫，但並非10年來最冷 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDBwMFhsd1c1dzlJMjF4eW01M05XSGtiNm5VZk1TdU9uOWpYTVd2ZTJFNTg1S2t6eFh3YkZ4X0hxWGFkWGFGV2hsUmxNWXZjazNBLVVZczRFemJXLXAwWkR0aXoxZW8yNzRzNWFHd0xUQ0E2VHB3Qk1pYnUycDNSOFkxRFNucDZGOVYw",
-          "published_at": "2026-12-21T07:36:49Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_277990244dc409d9",
-      "case_id": null,
-      "title": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 - 中央社 CNA",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T06:52:18Z",
-      "summary": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 中央社 CNA",
-      "sources": [
-        {
-          "name": "中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVzhPWGRKLVlMMGs4MGliSDRHdTF2c0tBa3ZqejVIMWxWZ0tVSGlLSkRNZXFSay1pZTB0MkNWcG0wa0xLSWduOXJENXIyOW10UXdzZFRLZWRwQQ",
-          "published_at": "2026-12-21T06:52:18Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_624071c214a3db16",
-      "case_id": null,
-      "title": "中國AI業獲利上半年飆漲下半年暴跌 德媒：官方投資不縮水",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T04:05:46Z",
-      "summary": "（中央社台北21日電）德國之聲中文網報導，儘管房地產市場低迷和消費疲軟拖累中國經濟，布局中國人工智慧（AI）的投資者今年初享有一波極為強勁的漲勢。但到下半年，中國AI企業與美國同…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612210074.aspx",
-          "published_at": "2026-12-21T04:05:46Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_d900139493241daa",
-      "case_id": null,
-      "title": "中國商務部：2027年促消費 加速培育銀髮經濟、旅遊等產業",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T03:18:18Z",
-      "summary": "（中央社台北21日電）中共中央經濟工作會議日前確立明年中國經濟重點工作為「擴大內需」等，中國商務部昨天在黨組擴大會議中宣示，明年要推動消費「擴容提質」，優化「消費品以舊換新」政策…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612210061.aspx",
-          "published_at": "2026-12-21T03:18:18Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_f3a7e69e0a6c846c",
-      "case_id": null,
-      "title": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 - 鏡新聞",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-21T01:21:00Z",
-      "summary": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 鏡新聞",
-      "sources": [
-        {
-          "name": "鏡新聞",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZFlzUzRIQnVpZHR5TmlKWW45QTIzVUcyb1o4Q3Q1WU5LWUMyNlQzWUxGUzdvelF1bGdBUkV5eDhKa04zSUNxcVJCc0JHWDZ3T3g1ZEduUGQ",
-          "published_at": "2026-12-21T01:21:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_3f9cdad9d75f7279",
+      "id": "evt_810b2d3882137e28",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-21T01:01:57Z",
+      "published_at": "2026-12-22T01:13:01Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -767,6 +585,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51WFhmMnhpMWhGOTZvVTJmcGtxTEIwRGNkUmxVZlhJRUd2SHp5d1hRc3FNenVsN0I4ZnN2Si12Q2hQYlhGOUZHM2ZVb1U5bFFoTnc",
           "published_at": "2026-12-27T01:04:43Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IaDhJYUpLNkZIS2NXN2pRMDB1cklsb3R1NFNQLTRiNmV5amRkbnk2aC13Mlp5ZzdKaDFacE5WcDh3bVk0VWI4Z3lTRDF3RmpxckE",
+          "published_at": "2026-12-28T01:12:21Z"
         }
       ],
       "evidence_level": "C",
@@ -775,9 +598,191 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_a3102e1b1ed6f220",
+      "case_id": null,
+      "title": "中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T15:47:55Z",
+      "summary": "近年中國經濟下行，房地產暴雷、地方財政吃緊、失業率飆升、拖薪欠薪狀況頻傳，被壓榨的基層申訴無門，網上又因言論審查無法宣洩不滿，導致每隔一段時間就發生報復社會的極端事件。談論中國社…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679734",
+          "published_at": "2026-12-21T15:47:55Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T18:10:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_6084c95bd2d02b53",
+      "case_id": null,
+      "title": "【2026/12/14-2026/12/20】闢謠TOP10 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T08:34:56Z",
+      "summary": "【2026/12/14-2026/12/20】闢謠TOP10 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oNjNtVEFXdktOOXJqVHRmdzZmNUZFYlJHekVwRXJqRDZvcGx1bWlvT2s2X2w5RVFPUndhbnFWR0plTjNhN0dKWkRiU3JfaTI2NXh2OTlVaVpXeF9IOERF",
+          "published_at": "2026-12-14T08:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T18:10:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_aa1658bd1bb970b0",
+      "case_id": null,
+      "title": "近日冷氣團報到導致降溫，但並非10年來最冷 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T07:36:49Z",
+      "summary": "近日冷氣團報到導致降溫，但並非10年來最冷 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDBwMFhsd1c1dzlJMjF4eW01M05XSGtiNm5VZk1TdU9uOWpYTVd2ZTJFNTg1S2t6eFh3YkZ4X0hxWGFkWGFGV2hsUmxNWXZjazNBLVVZczRFemJXLXAwWkR0aXoxZW8yNzRzNWFHd0xUQ0E2VHB3Qk1pYnUycDNSOFkxRFNucDZGOVYw",
+          "published_at": "2026-12-21T07:36:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T18:10:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_277990244dc409d9",
+      "case_id": null,
+      "title": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 - 中央社 CNA",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T06:52:18Z",
+      "summary": "中國大陸註冊資本新制倒數 台商減資與資金布局成焦點 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVzhPWGRKLVlMMGs4MGliSDRHdTF2c0tBa3ZqejVIMWxWZ0tVSGlLSkRNZXFSay1pZTB0MkNWcG0wa0xLSWduOXJENXIyOW10UXdzZFRLZWRwQQ",
+          "published_at": "2026-12-21T06:52:18Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T08:34:52Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_624071c214a3db16",
+      "case_id": null,
+      "title": "中國AI業獲利上半年飆漲下半年暴跌 德媒：官方投資不縮水",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T04:05:46Z",
+      "summary": "（中央社台北21日電）德國之聲中文網報導，儘管房地產市場低迷和消費疲軟拖累中國經濟，布局中國人工智慧（AI）的投資者今年初享有一波極為強勁的漲勢。但到下半年，中國AI企業與美國同…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612210074.aspx",
+          "published_at": "2026-12-21T04:05:46Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T08:34:52Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_d900139493241daa",
+      "case_id": null,
+      "title": "中國商務部：2027年促消費 加速培育銀髮經濟、旅遊等產業",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T03:18:18Z",
+      "summary": "（中央社台北21日電）中共中央經濟工作會議日前確立明年中國經濟重點工作為「擴大內需」等，中國商務部昨天在黨組擴大會議中宣示，明年要推動消費「擴容提質」，優化「消費品以舊換新」政策…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612210061.aspx",
+          "published_at": "2026-12-21T03:18:18Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-21T08:34:52Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_f3a7e69e0a6c846c",
+      "case_id": null,
+      "title": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 - 鏡新聞",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T01:21:00Z",
+      "summary": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 鏡新聞",
+      "sources": [
+        {
+          "name": "鏡新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZFlzUzRIQnVpZHR5TmlKWW45QTIzVUcyb1o4Q3Q1WU5LWUMyNlQzWUxGUzdvelF1bGdBUkV5eDhKa04zSUNxcVJCc0JHWDZ3T3g1ZEduUGQ",
+          "published_at": "2026-12-21T01:21:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-22T06:58:09Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
+      "corrections": []
     },
     {
       "id": "evt_97f954a364c7405e",
@@ -807,7 +812,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -833,7 +838,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -864,7 +869,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -890,7 +895,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -916,7 +921,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -942,7 +947,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -968,7 +973,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T03:07:40Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -994,7 +999,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T21:57:31Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -1025,7 +1030,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-19T18:59:32Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -1051,7 +1056,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-18T16:24:17Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
@@ -1077,7 +1082,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T23:41:39Z",
-      "last_updated_at": "2026-12-27T23:45:23Z",
+      "last_updated_at": "2026-12-28T03:24:15Z",
       "corrections": []
     },
     {
