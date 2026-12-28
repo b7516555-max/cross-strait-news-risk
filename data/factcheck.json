@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-28T03:23:16Z",
+  "updated_at": "2026-12-28T11:59:20Z",
   "data": [
     {
       "title": "AI假總統、無人機警報、新聞馬拉松 直擊空襲下的烏克蘭韌性",
@@ -364,16 +364,6 @@
       "published_at": "2026-11-30T16:00:00Z",
       "url": "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
       "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg"
-    },
-    {
-      "title": "【聚焦選務爭議】公投票要自己開口才有？ 公投票和選舉票應一次發給，選務人員無須主動問",
-      "verdict": "",
-      "claim": "選務人員在投票所直接稱，若未要投公投票的直接到特定地點排隊就好，質疑是引導民眾不領票",
-      "explanation": "11月28日九合一選舉投票日，除了要投縣市長、縣市議員、里長等選舉票外，還有一張公投票。根據查核中心監測，28日一早，多個縣市民眾陸續在Threads、Facebook等平台，宣稱領公投票時，選務人員沒有主動詢問是否要領公投票，導致民眾錯過公投票投票；也有人反映選務人員主動詢問要不要領公投票，質疑本來就應該發、為何還要",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-11-28T11:22:59Z",
-      "url": "https://tfc-taiwan.org.tw/referendum-ballot-election-voting-procedure-fact-check/",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/11/156989-7-2.jpg"
     }
   ]
 }
