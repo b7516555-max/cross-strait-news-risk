@@ -1,33 +1,7 @@
 {
   "status": "success",
-  "updated_at": "2026-12-28T22:11:30Z",
+  "updated_at": "2026-12-29T04:13:01Z",
   "data": [
-    {
-      "id": "evt_52e02f142a02c1db",
-      "case_id": null,
-      "title": "【2026/12/21-2026/12/27】闢謠TOP10 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-28T11:04:23Z",
-      "summary": "【2026/12/21-2026/12/27】闢謠TOP10 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrUjJ5b2RpX25BdFBKNTR6bG9rdnY0UWo5ZmozZ3J1eHBfUzdCX3R3ZmhEYmREVWt4dUNDSWd5YXAya09jN1EzZnVKSHVZSm0tVTdTcklOZVN4eXN2Xzcw",
-          "published_at": "2026-12-28T11:04:23Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-28T11:59:20Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
-      "corrections": []
-    },
     {
       "id": "evt_df5774310bcb09ac",
       "case_id": null,
@@ -51,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -77,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -103,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -129,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -155,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -181,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -207,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -233,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -259,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -285,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -311,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -337,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -363,68 +337,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
-      "id": "evt_aab62b681a75d76b",
-      "case_id": null,
-      "title": "中國公債殖利率探底！市場憂陷入長期通縮 重演日本失落30年",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-22T13:57:16Z",
-      "summary": "《CNBC》報導，中國公債殖利率持續下跌，給這個世界第二大經濟體發出了一個不祥的信號，外界擔憂中國經濟可能重演日本1990年代的長期通縮。 中國10年期公債殖利率已跌...…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680870",
-          "published_at": "2026-12-22T13:57:16Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b63016bd71775b8a",
-      "case_id": null,
-      "title": "移工政策傳言動態 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-22T08:00:00Z",
-      "summary": "移工政策傳言動態 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN3lFY2pSZlZmYzk2ZTNkVnVGYi1lSFEtOWNwSlJlaFFGR3NBQ0tRYmtLRFplNUEwMG93NHlqbDZ4OFVTanlabFc3Z3dtb0VyWTFONngwN1VuYUI4UHg0YVJPaw",
-          "published_at": "2026-12-18T08:00:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_810b2d3882137e28",
+      "id": "evt_6e6eee4de4478a2c",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-22T01:13:01Z",
+      "published_at": "2026-12-23T01:33:42Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -616,6 +538,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IaDhJYUpLNkZIS2NXN2pRMDB1cklsb3R1NFNQLTRiNmV5amRkbnk2aC13Mlp5ZzdKaDFacE5WcDh3bVk0VWI4Z3lTRDF3RmpxckE",
           "published_at": "2026-12-28T01:12:21Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTmVhSS03VkdzNXFjLUtYNjlSc2VqSlcwZWFwMmVaeVBsQ0FBcFI4RFdYaTlOWTlIc3Z5X01iTVhRYzVUMDNHYzJwb0RvNGIyYlE",
+          "published_at": "2026-12-29T01:14:43Z"
         }
       ],
       "evidence_level": "C",
@@ -624,9 +551,61 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_aab62b681a75d76b",
+      "case_id": null,
+      "title": "中國公債殖利率探底！市場憂陷入長期通縮 重演日本失落30年",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-22T13:57:16Z",
+      "summary": "《CNBC》報導，中國公債殖利率持續下跌，給這個世界第二大經濟體發出了一個不祥的信號，外界擔憂中國經濟可能重演日本1990年代的長期通縮。 中國10年期公債殖利率已跌...…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680870",
+          "published_at": "2026-12-22T13:57:16Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-22T14:49:52Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b63016bd71775b8a",
+      "case_id": null,
+      "title": "移工政策傳言動態 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-22T08:00:00Z",
+      "summary": "移工政策傳言動態 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN3lFY2pSZlZmYzk2ZTNkVnVGYi1lSFEtOWNwSlJlaFFGR3NBQ0tRYmtLRFplNUEwMG93NHlqbDZ4OFVTanlabFc3Z3dtb0VyWTFONngwN1VuYUI4UHg0YVJPaw",
+          "published_at": "2026-12-18T08:00:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-20T05:32:29Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
+      "corrections": []
     },
     {
       "id": "evt_a3102e1b1ed6f220",
@@ -651,7 +630,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -677,7 +656,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_007c03d384b91c09",
+      "case_id": null,
+      "title": "【2026/12/21-2026/12/27】闢謠TOP10 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-21T08:00:00Z",
+      "summary": "【2026/12/21-2026/12/27】闢謠TOP10 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrUjJ5b2RpX25BdFBKNTR6bG9rdnY0UWo5ZmozZ3J1eHBfUzdCX3R3ZmhEYmREVWt4dUNDSWd5YXAya09jN1EzZnVKSHVZSm0tVTdTcklOZVN4eXN2Xzcw",
+          "published_at": "2026-12-28T11:04:23Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-28T11:59:20Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -703,7 +708,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -729,7 +734,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -755,7 +760,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -781,7 +786,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -807,7 +812,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -838,7 +843,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -864,7 +869,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -895,7 +900,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -921,7 +926,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -947,7 +952,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
@@ -973,7 +978,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-28T22:12:13Z",
+      "last_updated_at": "2026-12-29T04:13:41Z",
       "corrections": []
     },
     {
