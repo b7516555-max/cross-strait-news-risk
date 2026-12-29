@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-29T04:13:01Z",
+  "updated_at": "2026-12-29T12:34:12Z",
   "data": [
+    {
+      "id": "evt_e9e20b703b4ec21c",
+      "case_id": null,
+      "title": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-28T10:21:21Z",
+      "summary": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRWN3E1WF9SbEJKRkV5aDBwNFZjZk1SMFVER01QUDVkWWhNb25RV3JDTTluX3RQWXA2TDJlNUdPQVZMTTZOMjFRMDVqTTZhMHdSd0FKaTFhQzJqM1Y1Y3V6TXVDcUE0Xy01ZEVHZEx2OXJFVGswb3dOWVFSZHU5TE03N00yOEhGdFVIYWFhbTlEOXhpRF9ubHY5TEJVN2s",
+          "published_at": "2026-12-28T10:21:21Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-29T12:34:12Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
+      "corrections": []
+    },
     {
       "id": "evt_df5774310bcb09ac",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -155,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -181,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -207,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -233,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -259,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -285,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -311,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -337,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -551,7 +577,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -578,7 +604,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -604,7 +630,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -630,7 +656,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -656,7 +682,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -682,7 +708,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-28T11:59:20Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -708,7 +734,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -734,7 +760,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -760,7 +786,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -786,7 +812,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -812,7 +838,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -843,7 +869,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -869,7 +895,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -900,7 +926,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -926,7 +952,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T00:30:16Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -952,7 +978,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -978,7 +1004,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-29T04:13:41Z",
+      "last_updated_at": "2026-12-29T12:34:51Z",
       "corrections": []
     },
     {
@@ -5541,30 +5567,6 @@
           "name": "www.hkcna.hk",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZmlfMkdfUl93aG52RjdPVXV1UUNNNFlPdEZidGVLdFJJalhiSWZWeG1leG1CaGFHbnJpU2F3a2syZWZvWi02RU5rMW00QkxjOEcwSG42Y2dvSzVzaVZ5UVdXVjV4U1F6aGwyb3Nibw",
           "published_at": "2026-12-02T12:46:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_9b009b35892aac2f",
-      "title": "陸談金廈大橋、翔安機場 陸委會：無跨境建設規劃",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T12:34:47Z",
-      "summary": "（中央社台北2日電）中國大陸國台辦說金廈大橋及廈門翔安機場將便利廈門、金門兩地民眾交通。陸委會今天表示，兩岸公共工程建設涉及國家安全與政府公權力行使，非中方可片面決定；為確保國家…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612020315.aspx",
-          "published_at": "2026-12-02T12:34:47Z"
         }
       ],
       "evidence_level": "C",
