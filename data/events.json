@@ -1,7 +1,59 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T01:25:42Z",
+  "updated_at": "2026-12-30T08:13:20Z",
   "data": [
+    {
+      "id": "evt_80a3574c2c176547",
+      "case_id": null,
+      "title": "台灣漁船失火 國台辦指陸漁船救助6名船員安全脫困",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-30T05:35:33Z",
+      "summary": "（中央社記者張淑伶北京30日電）海巡署勤指中心24日通報，台灣漁船「金協益168」24日凌晨在台灣東北方海面失火。中國大陸國台辦發言人朱鳳蓮今天說，經陸籍漁船「閩獅漁07096」…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612300116.aspx",
+          "published_at": "2026-12-30T05:35:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T08:13:20Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_50e0e13c78725300",
+      "case_id": null,
+      "title": "想想論壇觀測中國經濟 延遲危機卻喪失自我修復力",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-30T05:14:20Z",
+      "summary": "（中央社記者葉素萍、溫貴香台北30日電）前總統蔡英文創辦的想想論壇今天發布「2026中國觀測報告」指出，中國透過不斷將資源集中化、國有化與指令化，延遲金融危機發生並壓抑社會不滿的…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612300111.aspx",
+          "published_at": "2026-12-30T05:14:20Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T08:13:20Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
     {
       "id": "evt_9f1f3f17aaf6936f",
       "case_id": null,
@@ -25,7 +77,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_564be068f69dbe80",
+      "case_id": null,
+      "title": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T22:28:58Z",
+      "summary": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQSVZnTkFOTnZkdElaR0lzTVJhVWN1Vi1TRG1ZSDNJVlgwZDZveDF4V3JrVElULTktYmtyUjZVeGlTQjRSSWxteWJkNk1hQTdKWmQ2eDNyWWRtM20tTjhwWThPNHBkNGdkZEpWeEp1d2Z1TDlmaDhkN0tlWkQ3cHpKcnlqTWhPWkxXRHNGOGh4Vk1KS2czbTZJeUZZU2VVNVVGRzY4NjJrQnktbEJteGwweENSM0tNWnkwNjNsd0xnSXpVT0Q1bzBNRmstNjBhMEVISDgzTHdiT3k0WTdISHNzczZEOWlnUGRCY2ZMMmxXcG5WV05FeThOeUdTY0hKWENmR3hUbFlmb0hqOFI0Z29kTmFvdFB1TkNwSVJrWncwYURDcml3OVByOFk4WFhiSHZEbnVRcjlXcV9iWjVkb1ZjWTBaUDEzUkVCbmpsdEZWNFBuRXNENU50X2ZhdWJiOC16OVZzd1hwaWhweVAwNW5mX0NlSHpxc1BqQzlUOGpjUWFlVGNYb1BvaGk0RWNOM1NncDMzVVpidGtHNEZmeTVPNkNvYlNqU2lzZ2J5aGZsb01jVzFNYXBpVkZFYktqRVk",
+          "published_at": "2026-12-29T22:28:58Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T08:13:20Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -51,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -77,7 +155,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1853f1873a506654",
+      "case_id": null,
+      "title": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 - 鏡週刊Mirror Media",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T22:28:56Z",
+      "summary": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxWTVjam5ISUJuQkpDbXU2Y1BWSXRNZW5DaG1mbVRLVVF4WEFlZzR2V0JSTGxPbU1zbWNmMUZHZTNuQVhhNHZDeExuMk9FbEIzRHF3SWMtXy1oTVU",
+          "published_at": "2026-12-29T22:28:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T08:13:20Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -103,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -129,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -155,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-29T12:34:12Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -181,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -207,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -233,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -259,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -285,224 +389,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
-      "id": "evt_2803e2c537f9f024",
-      "case_id": null,
-      "title": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 - Yahoo新聞",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T09:00:49Z",
-      "summary": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNTExJanlqMVJkWjdmSlh2WEFRX2hGSkNNbFpEN29WZlpGeWo4QjZBOE5iT29rLVV5bzZwRXdMMmFYekc5VkVrc3l1T2JaZ0xpMWE2TzE4cG1vb0lGcERqc3owU3VXd2YzTHBnN09vOWo0MVBROEhtVXVReFdNR0FQaFM2T3gwQ2YyQzQ5Q3A0NVZaV1hibWV0aHlpdndhUFdFZkloeVkyN3N2TWVMLWozQUUwS2lpTTJRaXpSSldhTV8wWGdkN085aVZya3JlRzZ2eERGMVVtZmJEVi05WUN3MVpyLWdFUHRUWmRkbTFFUXJqTFg0Yk5JYlQxM2gxZVZud1pvSnp2VVZ3aXJ0Uk9HSl9fOW5mcHY3TzRGNnRfaFQ1N001empYOWdxeTZGWW1SNHJHUHpnSzRvSHdSQkRaeTF2Qy1BcHQtUGpqOGxxZ2daZ0diQ3VlX3llbjh1TVZsX1RndFVtWUdhNW00MGtNU1g5TVNTN21ncmV6MWhTUWtZS1BTQUh4cW9xZ2pWOU9Ed0R5RG9GOWRsOGVUMnBLWUdsZW9lM1RxVmRuNE5tWEJ2eWVFajR4Qk1zalJwN1ltZTIxVjlzcnNfdl8zWXc",
-          "published_at": "2026-12-24T09:00:49Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_b1a8f63928a92793",
-      "case_id": null,
-      "title": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T08:54:53Z",
-      "summary": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
-          "published_at": "2026-12-22T08:57:15Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_98d674e83cc137ae",
-      "case_id": null,
-      "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T08:53:49Z",
-      "summary": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjUzd3A1UENWbUVYUDlfeWU4a0czRjdMaFpDRmxocVRBLXJoV09yTkZFN2JTQ01tM2V3Wmg5bElFUjRKVE55c2VYXzVTYUdFZkpsV0VOLWF0SjlLSVBqVHdSb3Q5bU56Sl9aTGxKRm1XVXhOOWtxb0tXTjZPamJkb1Vpa0I3RERKX21KUU5LQ2NZc0dsOHdES3h1dEIxQ1pFNWNqR1VoejZUZENBcFE",
-          "published_at": "2026-12-24T08:53:49Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_11e480410f58f103",
-      "case_id": null,
-      "title": "為中國發展組織 台商鄭明嘉判10年6月定讞 - Rti 中央廣播電臺",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T08:25:25Z",
-      "summary": "為中國發展組織 台商鄭明嘉判10年6月定讞 Rti 中央廣播電臺",
-      "sources": [
-        {
-          "name": "Rti 中央廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14ZFNuUUxUZVZwZWZqVlUxZzJ1YmdCMHloajkxMEd2MGxTOWxzcjlzREZScTdJNDl2MElySnNuVFI0SklVeXExdDhhWHcxTHlta3NrYms1S0Q",
-          "published_at": "2026-12-24T08:25:25Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_87dd214b85f5deed",
-      "case_id": null,
-      "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T07:23:00Z",
-      "summary": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 中央社 CNA",
-      "sources": [
-        {
-          "name": "中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54c0NOZFpmUUdtcGtIekJFZnpQeFNNS0NxeXpQd1Etc2NCeEVCZ1ZTOXlYeG1XWDVPelhjNjNhRVNCeUpXREhVRDVKUTRLd0I5TGxNNFMzV1ljeGRHZTEw",
-          "published_at": "2026-12-24T07:23:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_0edb26a7cdfda19c",
-      "case_id": null,
-      "title": "海基會大阪辦經貿論壇串聯全球台商與台日學者探討地緣政治風險- 兩岸 - 工商時報",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T05:22:00Z",
-      "summary": "海基會大阪辦經貿論壇串聯全球台商與台日學者探討地緣政治風險- 兩岸 工商時報",
-      "sources": [
-        {
-          "name": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sVFVIT255TGtNR0lPek5rS2Nid3VodThoVmFyZ0dhX3hJdDl6a2tSQkY0TUdaWTQ4RHp4QjhvMlBPTDZqNkZZeEluQ3duLWMtdjlXME5tZHZRZUZvZGNV",
-          "published_at": "2026-12-24T05:22:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_7d9b793d5e1845b6",
-      "case_id": null,
-      "title": "海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-24T04:56:09Z",
-      "summary": "（中央社記者呂佳蓉台北24日電）海基會董事長蘇嘉全、秘書長羅文嘉21日在日本大阪與台日專家學者、大陸台商，以及亞洲與全球各地的台商代表交流，探討地緣政治變化對兩岸經貿、全球供應鏈…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612240115.aspx",
-          "published_at": "2026-12-24T04:56:09Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_51944b2a120d8359",
-      "case_id": null,
-      "title": "中國放寬平潭免稅範圍 陸委會示警：誘吸台商資金人才 - 自由時報",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-23T12:05:12Z",
-      "summary": "中國放寬平潭免稅範圍 陸委會示警：誘吸台商資金人才 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTeHFZVEdQN2ZsRUE0YXNUOV9YT3EwbXZHOWprWUJqM2FLdmRfVEdZR1NiTTZoTkVrQ040MUh1bm1Sa1RYQjk0Q2NqM19vRXVVWkpzZGNFM25Hd2VYeTJiSzk2b3VJSkx3UHfSAW9BVV95cUxQU3JENnlrWlUzM1JPZVZVMWtSTnIzOUkydmdoOTBadWRuR1lwQzNSSkw0NHprWjEzMEVDaTJUcVZlXzR4LUl2RkxQRXY1UHQ3dENOa3hzTmhaQnlKZHc3bjRsSUhuRkZXZFVCSTdDMmc",
-          "published_at": "2026-12-23T12:05:12Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_6e6eee4de4478a2c",
+      "id": "evt_6279b69e87f6752e",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-23T01:33:42Z",
+      "published_at": "2026-12-25T01:11:47Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -699,6 +595,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTmVhSS03VkdzNXFjLUtYNjlSc2VqSlcwZWFwMmVaeVBsQ0FBcFI4RFdYaTlOWTlIc3Z5X01iTVhRYzVUMDNHYzJwb0RvNGIyYlE",
           "published_at": "2026-12-29T01:14:43Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wQWF3S1VZcXllUGZXOENQTk1scnA5a0dfQTMwRXJrcGJJSGJEWElwbUpEaEduMnU5QUw0amU0MENTWUdhSmpERVFPUnlZNU5iRkE",
+          "published_at": "2026-12-30T01:31:47Z"
         }
       ],
       "evidence_level": "C",
@@ -707,9 +608,217 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_2803e2c537f9f024",
+      "case_id": null,
+      "title": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T09:00:49Z",
+      "summary": "台商鄭明嘉、退休行政院官員胡鵬年為中國發展組織 各判10年6月、5年定讞 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNTExJanlqMVJkWjdmSlh2WEFRX2hGSkNNbFpEN29WZlpGeWo4QjZBOE5iT29rLVV5bzZwRXdMMmFYekc5VkVrc3l1T2JaZ0xpMWE2TzE4cG1vb0lGcERqc3owU3VXd2YzTHBnN09vOWo0MVBROEhtVXVReFdNR0FQaFM2T3gwQ2YyQzQ5Q3A0NVZaV1hibWV0aHlpdndhUFdFZkloeVkyN3N2TWVMLWozQUUwS2lpTTJRaXpSSldhTV8wWGdkN085aVZya3JlRzZ2eERGMVVtZmJEVi05WUN3MVpyLWdFUHRUWmRkbTFFUXJqTFg0Yk5JYlQxM2gxZVZud1pvSnp2VVZ3aXJ0Uk9HSl9fOW5mcHY3TzRGNnRfaFQ1N001empYOWdxeTZGWW1SNHJHUHpnSzRvSHdSQkRaeTF2Qy1BcHQtUGpqOGxxZ2daZ0diQ3VlX3llbjh1TVZsX1RndFVtWUdhNW00MGtNU1g5TVNTN21ncmV6MWhTUWtZS1BTQUh4cW9xZ2pWOU9Ed0R5RG9GOWRsOGVUMnBLWUdsZW9lM1RxVmRuNE5tWEJ2eWVFajR4Qk1zalJwN1ltZTIxVjlzcnNfdl8zWXc",
+          "published_at": "2026-12-24T09:00:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_b1a8f63928a92793",
+      "case_id": null,
+      "title": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T08:54:53Z",
+      "summary": "普發萬元將於明年1月20日登記，網傳圖卡早於官方發布資訊 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJkSUtDOGN1Q0NVcGtKZUswQWhsSGtINm1oMl9EX19VTXhRSGs1TGN1QmxBWHJ6T2FhSmU5UjExSGFheWtZYXVWdFB1Wm8xYXI1QTA0RVhkQktFWFJ6TFNMVms3M3V6YWEzeVVhQVpEcjN3RzRndHpUZXBzOVlDQW56b1lOY1lTOUE4aU9SU3g5NUs5LTltaXowOFIzeFZ4",
+          "published_at": "2026-12-22T08:57:15Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T05:55:24Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_98d674e83cc137ae",
+      "case_id": null,
+      "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T08:53:49Z",
+      "summary": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjUzd3A1UENWbUVYUDlfeWU4a0czRjdMaFpDRmxocVRBLXJoV09yTkZFN2JTQ01tM2V3Wmg5bElFUjRKVE55c2VYXzVTYUdFZkpsV0VOLWF0SjlLSVBqVHdSb3Q5bU56Sl9aTGxKRm1XVXhOOWtxb0tXTjZPamJkb1Vpa0I3RERKX21KUU5LQ2NZc0dsOHdES3h1dEIxQ1pFNWNqR1VoejZUZENBcFE",
+          "published_at": "2026-12-24T08:53:49Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_11e480410f58f103",
+      "case_id": null,
+      "title": "為中國發展組織 台商鄭明嘉判10年6月定讞 - Rti 中央廣播電臺",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T08:25:25Z",
+      "summary": "為中國發展組織 台商鄭明嘉判10年6月定讞 Rti 中央廣播電臺",
+      "sources": [
+        {
+          "name": "Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14ZFNuUUxUZVZwZWZqVlUxZzJ1YmdCMHloajkxMEd2MGxTOWxzcjlzREZScTdJNDl2MElySnNuVFI0SklVeXExdDhhWHcxTHlta3NrYms1S0Q",
+          "published_at": "2026-12-24T08:25:25Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T13:04:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_87dd214b85f5deed",
+      "case_id": null,
+      "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T07:23:00Z",
+      "summary": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 中央社 CNA",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54c0NOZFpmUUdtcGtIekJFZnpQeFNNS0NxeXpQd1Etc2NCeEVCZ1ZTOXlYeG1XWDVPelhjNjNhRVNCeUpXREhVRDVKUTRLd0I5TGxNNFMzV1ljeGRHZTEw",
+          "published_at": "2026-12-24T07:23:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-25T17:27:36Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_0edb26a7cdfda19c",
+      "case_id": null,
+      "title": "海基會大阪辦經貿論壇串聯全球台商與台日學者探討地緣政治風險- 兩岸 - 工商時報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T05:22:00Z",
+      "summary": "海基會大阪辦經貿論壇串聯全球台商與台日學者探討地緣政治風險- 兩岸 工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sVFVIT255TGtNR0lPek5rS2Nid3VodThoVmFyZ0dhX3hJdDl6a2tSQkY0TUdaWTQ4RHp4QjhvMlBPTDZqNkZZeEluQ3duLWMtdjlXME5tZHZRZUZvZGNV",
+          "published_at": "2026-12-24T05:22:00Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-26T15:16:14Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_7d9b793d5e1845b6",
+      "case_id": null,
+      "title": "海基會董事長蘇嘉全、秘書長羅文嘉赴日 與台日學者、台商交流",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-24T04:56:09Z",
+      "summary": "（中央社記者呂佳蓉台北24日電）海基會董事長蘇嘉全、秘書長羅文嘉21日在日本大阪與台日專家學者、大陸台商，以及亞洲與全球各地的台商代表交流，探討地緣政治變化對兩岸經貿、全球供應鏈…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612240115.aspx",
+          "published_at": "2026-12-24T04:56:09Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-24T05:55:24Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_51944b2a120d8359",
+      "case_id": null,
+      "title": "中國放寬平潭免稅範圍 陸委會示警：誘吸台商資金人才 - 自由時報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-23T12:05:12Z",
+      "summary": "中國放寬平潭免稅範圍 陸委會示警：誘吸台商資金人才 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTeHFZVEdQN2ZsRUE0YXNUOV9YT3EwbXZHOWprWUJqM2FLdmRfVEdZR1NiTTZoTkVrQ040MUh1bm1Sa1RYQjk0Q2NqM19vRXVVWkpzZGNFM25Hd2VYeTJiSzk2b3VJSkx3UHfSAW9BVV95cUxQU3JENnlrWlUzM1JPZVZVMWtSTnIzOUkydmdoOTBadWRuR1lwQzNSSkw0NHprWjEzMEVDaTJUcVZlXzR4LUl2RkxQRXY1UHQ3dENOa3hzTmhaQnlKZHc3bjRsSUhuRkZXZFVCSTdDMmc",
+          "published_at": "2026-12-23T12:05:12Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-23T14:16:44Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
     },
     {
       "id": "evt_aab62b681a75d76b",
@@ -734,7 +843,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -760,7 +869,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -786,7 +895,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -812,7 +921,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -838,7 +947,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-28T11:59:20Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -864,7 +973,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -890,7 +999,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -916,7 +1025,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -942,7 +1051,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -968,7 +1077,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -994,7 +1103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -1025,7 +1134,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -1051,7 +1160,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-30T01:26:59Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
       "corrections": []
     },
     {
@@ -5475,108 +5584,6 @@
       "last_updated_at": "2026-12-07T00:42:15Z",
       "corrections": [],
       "judicial_history": []
-    },
-    {
-      "id": "evt_462e604c2a87e55b",
-      "title": "7艘共艦6架次共機擾台 國軍嚴密監控",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T01:32:26Z",
-      "summary": "（中央社記者游凱翔台北3日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及6架次共機越中線侵擾北部、中部及西南空域，國軍運用任務機艦…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612030035.aspx",
-          "published_at": "2026-12-03T01:32:26Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-06T02:02:33Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_db18c79b3139da0b",
-      "title": "涉收賄、赴中旅遊護航違建北市建管處前工程員聲押禁見- 股市爆料同學會 - CMoney",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T00:24:26Z",
-      "summary": "涉收賄、赴中旅遊護航違建北市建管處前工程員聲押禁見- 股市爆料同學會 CMoney",
-      "sources": [
-        {
-          "name": "CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04dTAyUU13d2hwdm1KdzY0ZUUxbHJCbWtISEs2UGhlZFhWSDE2SnNzUUNOam11aUNqck5mT2dubzlwcnhpSjRmVnBTUHp5dlhfSnQ3WGZka1o",
-          "published_at": "2026-12-03T00:24:26Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_69026cf275cd2417",
-      "title": "涉收賄、赴中旅遊護航違建 北市建管處前工程員聲押禁見 - 自由時報",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T00:17:00Z",
-      "summary": "涉收賄、赴中旅遊護航違建 北市建管處前工程員聲押禁見 自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qblRBVUJjaXhaQWxDWmpnajNNcUdETkNSd2xxY3pORUg2aGN3M0JhNmZyTFFKTjlBQmkzazk1ekJ1QjhpaUdVa3U0ZHVMekUzaWEzaXpFSGtuTGd0Zk94OWlTYVE1OXla0gFuQVVfeXFMUDVOaWZMclZHNzU4R0NydnVYazh2VkFwNDBGTWp2aEtDUTRFbEtrTkY1RDhrN0lnMXl5dUprcEdELVBUMDNVTGxwX2JtQmNGWFkteU5yaXVEZFJBRFBEN0FGX0M4WDRKOGZXbnhtUWc",
-          "published_at": "2026-12-03T00:17:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_28c1f924913d3e75",
-      "title": "陳玉珍急什麼？剛選上金門縣長就衝中國 學者揭背後算計：獲國台辦認可 - 三立新聞",
-      "category": "兩岸交流",
-      "subcategory": "#官方會見",
-      "event_date": null,
-      "published_at": "2026-12-03T00:05:00Z",
-      "summary": "陳玉珍急什麼？剛選上金門縣長就衝中國 學者揭背後算計：獲國台辦認可 三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WWJnUUpUemlGbFhLTlhzYmVQWlBERFl2eGpuXzRDQzVZQkY0OGpfMENDVDZhNEZ0azVpVkJxSldjRUNvNjVndtIBTEFVX3lxTE82QnRBYVU0R3h4VlZPYXBEZnhBbWpUZlY5WGRST1FFenFPQXhHOUVFZHVHczBuMXhTcnVOTEhmY2RMXzBfQ0I1bENOYm4",
-          "published_at": "2026-12-03T00:05:00Z"
-        },
-        {
-          "name": "三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WWJnUUpUemlGbFhLTlhzYmVQWlBERFl2eGpuXzRDQzVZQkY0OGpfMENDVDZhNEZ0azVpVkJxSldjRUNvNjVndg",
-          "published_at": "2026-12-03T00:05:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
     }
   ]
 }

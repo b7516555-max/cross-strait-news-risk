@@ -1,7 +1,133 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T01:25:42Z",
+  "updated_at": "2026-12-30T08:13:20Z",
   "data": [
+    {
+      "title": "台灣漁船失火 國台辦指陸漁船救助6名船員安全脫困",
+      "url": "https://www.cna.com.tw/news/acn/202612300116.aspx",
+      "published_at": "2026-12-30T05:35:33Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者張淑伶北京30日電）海巡署勤指中心24日通報，台灣漁船「金協益168」24日凌晨在台灣東北方海面失火。中國大陸國台辦發言人朱鳳蓮今天說，經陸籍漁船「閩獅漁07096」…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/400/20261230/1164x900_wmky_0_C20261230000077.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
+      "title": "想想論壇觀測中國經濟 延遲危機卻喪失自我修復力",
+      "url": "https://www.cna.com.tw/news/aipl/202612300111.aspx",
+      "published_at": "2026-12-30T05:14:20Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者葉素萍、溫貴香台北30日電）前總統蔡英文創辦的想想論壇今天發布「2026中國觀測報告」指出，中國透過不斷將資源集中化、國有化與指令化，延遲金融危機發生並壓抑社會不滿的…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/400/20261230/1164x900_wmky_0_C20261230000077.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
+      "title": "統促黨辦統戰活動 民進黨團：警政、檢調應加強掃蕩",
+      "url": "https://www.cna.com.tw/news/aipl/202612300089.aspx",
+      "published_at": "2026-12-30T04:13:32Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者林敬殷台北30日電）遭內政部向憲法法庭聲請解散的統促黨，近日舉辦統戰活動，引發爭議。民進黨立法院黨團幹事長莊瑞雄今天表示，這種政黨假借宗教名義，涉嫌受到境外勢力指揮…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261230/1200x853_wmky_607445398234_202612090052000000.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
+      "title": "武漢飛台南復航 國台辦仍避談兩岸觀光「小兩會」協商",
+      "url": "https://www.cna.com.tw/news/acn/202612300081.aspx",
+      "published_at": "2026-12-30T03:56:15Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者張淑伶北京30日電）中國大陸國台辦發言人朱鳳蓮今天說，中國東方航空今天起恢復飛行武漢─台南航線，鄭州─高雄航線也可能於2027年春節前後恢復。但對於陸委會希望兩岸觀光…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261230/1350x900_wmky_0_C20261230000053.jpg",
+      "media_type": "news",
+      "source_id": "cna-mainland-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
+      "title": "賴總統：中國侵擾 民主友邦強化第一島鏈集體嚇阻",
+      "url": "https://www.cna.com.tw/news/aipl/202612300056.aspx",
+      "published_at": "2026-12-30T02:54:21Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者葉素萍台北30日電）總統賴清德今天表示，中國不斷透過軍演及公務船巡航等灰色地帶侵擾，企圖片面改變台海與區域現狀，理念相近的民主友邦正透過更緊密的安全合作及實際行動，共…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261230/1286x900_wmky_0_C20261230000029.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
+      "title": "美國防部「中國軍力報告」：中國未改變可能對台動武方針",
+      "url": "https://www.cna.com.tw/news/aipl/202612300039.aspx",
+      "published_at": "2026-12-30T01:48:44Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者侯姿瑩華盛頓29日專電）美國國防部今天發布2026年「中國軍力報告」指出，中國沒有任何跡象顯示有意大幅改變對台可能動武的方針；北京推動軍事現代化，目標在2027年建立…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261230/1999x1049_124864543854.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wQWF3S1VZcXllUGZXOENQTk1scnA5a0dfQTMwRXJrcGJJSGJEWElwbUpEaEduMnU5QUw0amU0MENTWUdhSmpERVFPUnlZNU5iRkE",
+      "published_at": "2026-12-30T01:31:47Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151230_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_283304.jpg",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
     {
       "title": "我駐美2架F-16相撞起火！國防部證實 2飛官平安",
       "url": "https://news.ltn.com.tw/news/def/breakingnews/5687448",
@@ -39,13 +165,31 @@
       "last_enriched_at": "2026-12-30T01:25:43Z"
     },
     {
+      "title": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQSVZnTkFOTnZkdElaR0lzTVJhVWN1Vi1TRG1ZSDNJVlgwZDZveDF4V3JrVElULTktYmtyUjZVeGlTQjRSSWxteWJkNk1hQTdKWmQ2eDNyWWRtM20tTjhwWThPNHBkNGdkZEpWeEp1d2Z1TDlmaDhkN0tlWkQ3cHpKcnlqTWhPWkxXRHNGOGh4Vk1KS2czbTZJeUZZU2VVNVVGRzY4NjJrQnktbEJteGwweENSM0tNWnkwNjNsd0xnSXpVT0Q1bzBNRmstNjBhMEVISDgzTHdiT3k0WTdISHNzczZEOWlnUGRCY2ZMMmxXcG5WV05FeThOeUdTY0hKWENmR3hUbFlmb0hqOFI0Z29kTmFvdFB1TkNwSVJrWncwYURDcml3OVByOFk4WFhiSHZEbnVRcjlXcV9iWjVkb1ZjWTBaUDEzUkVCbmpsdEZWNFBuRXNENU50X2ZhdWJiOC16OVZzd1hwaWhweVAwNW5mX0NlSHpxc1BqQzlUOGpjUWFlVGNYb1BvaGk0RWNOM1NncDMzVVpidGtHNEZmeTVPNkNvYlNqU2lzZ2J5aGZsb01jVzFNYXBpVkZFYktqRVk",
+      "published_at": "2026-12-29T22:28:58Z",
+      "source": "Yahoo新聞",
+      "source_url": "https://tw.news.yahoo.com",
+      "summary": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 Yahoo新聞",
+      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/8051bbf015adb830ca60c2f10afaad6f62eb89aebedce351a4827350b7a98279/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fmirrormedia.mg%2F7d1b32cc3ce32a88be873f76cc7b2126.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
       "title": "美中戰台商突圍2／歐美客戶撂話不撤就不下單 中國台商曝非撤不可2大理由 - 鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOXlKTHE4WmNSY2MwV0JYYmc1UHlzUUFKV0t4d1NmUUNXTW9hUWNxdkJPaHdaRXdWNWlXb1UyYnpod0xsN1dmYmY3TmhGeGJOWkJlcXRiMkhjU1U",
       "published_at": "2026-12-29T22:28:57Z",
       "source": "鏡週刊Mirror Media",
       "source_url": "https://www.mirrormedia.mg",
       "summary": "美中戰台商突圍2／歐美客戶撂話不撤就不下單 中國台商曝非撤不可2大理由 鏡週刊Mirror Media",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://v3-statics.mirrormedia.mg/images/304c92ee-b302-4e07-b767-4be6d2bac6ac-w1600.jpg",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -54,7 +198,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-30T01:25:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:43Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 - Yahoo新聞",
@@ -75,6 +219,24 @@
       "last_enriched_at": "2026-12-30T01:25:43Z"
     },
     {
+      "title": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxWTVjam5ISUJuQkpDbXU2Y1BWSXRNZW5DaG1mbVRLVVF4WEFlZzR2V0JSTGxPbU1zbWNmMUZHZTNuQVhhNHZDeExuMk9FbEIzRHF3SWMtXy1oTVU",
+      "published_at": "2026-12-29T22:28:56Z",
+      "source": "鏡週刊Mirror Media",
+      "source_url": "https://www.mirrormedia.mg",
+      "summary": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 鏡週刊Mirror Media",
+      "thumbnail_url": "https://v3-statics.mirrormedia.mg/images/820a6ee0-8e63-4d07-96d6-90df4c3610fb-w1600.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
+    },
+    {
       "title": "美中戰台商突圍4／美中角力重塑全球供應鏈 台日專家點出「中國加一」布局關鍵 - 鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ0hMTG1uUDB5RmIwTk5wbmF4OHptcEdVMWdRd0k4cUpPNmV4ektNaDNrUXRJdE1VRURvTWFWWlhiUlJKYnpDTjRUMHRNMFRScmxhMjJkMEdma2c",
       "published_at": "2026-12-29T22:28:55Z",
@@ -89,8 +251,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-30T01:25:42Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國安危機？ 澎湖驚現疑中國製水下潛航器中共宗教統戰升級？ 25大宮廟成新據點國安局將調查｜全球聊天室｜#鏡新聞 - Yahoo新聞",
@@ -141,8 +302,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2026-12-30T01:25:42Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:44Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美軍攻擊古巴 外交部發布紅色旅遊警示籲避免前往",
@@ -784,7 +944,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:44Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
@@ -820,7 +980,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:51Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -856,6 +1016,24 @@
       "fetched_at": "2026-12-29T04:13:01Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-30T01:25:51Z"
+    },
+    {
+      "title": "宮廟統戰2／一人身兼2廟幹事、涉案幹部當志工 揭統促黨經營宮廟人事網鎮 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mRTJTTU9Sd1VkSzJ2WEFvdzRtemRGb1BiU01pY1lZN2thWG43WW1LSGdQMFdQa1ZwRWV4SVAyRmNBbnQ1WFVUTEVRUzh4REktWmgtdVhiblZKUTg",
+      "published_at": "2026-12-27T22:29:58Z",
+      "source": "鏡週刊Mirror Media",
+      "source_url": "https://www.mirrormedia.mg",
+      "summary": "宮廟統戰2／一人身兼2廟幹事、涉案幹部當志工 揭統促黨經營宮廟人事網鎮 鏡週刊Mirror Media",
+      "thumbnail_url": "https://v3-statics.mirrormedia.mg/images/e5dadf34-6529-4ea2-829d-cad375008169-w1600.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T08:13:20Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "宮廟統戰3／揭北京宗教統戰在地化 國安防宮廟成戰時策應據點 - Yahoo新聞",
@@ -1028,7 +1206,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-27T02:11:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-29T20:24:36Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
@@ -1459,7 +1637,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:51Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -1614,7 +1792,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:51Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -1911,7 +2089,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-29T04:13:03Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -1929,7 +2107,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-29T04:13:03Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2172,7 +2350,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:51Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -2190,7 +2368,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:51Z"
+      "last_enriched_at": "2026-12-30T08:13:23Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3295,177 +3473,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-20T16:04:13Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群3年前就被中國列入統戰目標名單 沈伯洋曾示警「有用的笨蛋」 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6UjVUOXhzS1FObnFsS0tubGNUNXI5MU9lZ19ZN0Etb3VyTFdTRTVkUzBxY3ZuWXZXWDFKTV9MZ3NSSU1FSWk4Mk91cw",
-      "published_at": "2026-12-20T08:00:00Z",
-      "source": "FTNN 新聞網",
-      "source_url": "https://www.ftnn.com.tw",
-      "summary": "吳克群3年前就被中國列入統戰目標名單 沈伯洋曾示警「有用的笨蛋」 FTNN 新聞網",
-      "thumbnail_url": "https://i01.ftnn.com.tw/a/26/353/263531450359164578a81f.png",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-24T05:55:24Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群3年前就被中國列入統戰目標名單 沈伯洋曾示警「有用的笨蛋」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNS0psN0pIYlUzNGFLMnI0eWtvdzJFN2xfLVNjRG9tbWJSX1JfeThJYzNET2plQ3ZqbXhvaU9qUkpNeXplSUY2TDNuMFJOWWVGZkpRM0pLcjEzT2Q5Q1JoZlZNQm1rU2J4TU1xR0I1aDQzREZ1aDczc2I4Z25Xc0NaR3BweTVkZVRHXzlfZnBRQ3VIU1huNGkwMkVBdEhDbHVTdUFoSFI2SUFfR3ktSEZhVmFSaEppOEhYdmkxcUVVTV9uVEo5TjhnT2pXazJoaUNxSER3SWdVX0pmT3ZMUjV1X0NsVElqUm9NcDhwazA2a19GM1F3YmhXUVFvRUd1cWkzZDFJd1YtMVZPbm12aVc2SXlPaURsbEVrUG5ZNmpMQnk3NjVEanNKd3kxTzhHamRCVHkxeXBKNmR6UUlFZXc1b1EzVGY0akFsbVlFTW5ENjRqQ3k3ZHRpcFlEcmdfSjBCRDRZRlhhN2dKZ1R3WDhUaXdKT09XNFBVSTByN2VyUU1XV1ZydEFUQWx2MGlzWXp4cmFVWDNBNE5tZjVTTEVXYmFPdDlET1k",
-      "published_at": "2026-12-20T07:19:00Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "吳克群3年前就被中國列入統戰目標名單 沈伯洋曾示警「有用的笨蛋」 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/2ab9b3894b3cd2f79b8e15695e1ec2c3c7d4c4a1d6cc63aadc3f15397ff478bf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fftnn_com_tw_939%2F5ed33a08ec03055a51ab651fd2e2652b.jpg_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-20T16:04:13Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "沈伯洋3年前已透露！ 吳克群是中國統戰目標名單 - ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hWk4wMlZiVkcyRjhFVGpqLURKQ18zMGkwbXA5N1F5WU1nbmxlOU9uR2ZRcEIwSktlTzh0Q2I1bXZqZmFxMlJXLXBhYnVWeld6c052YlB0R3J3b3NWUlHSAUtBVV95cUxNSVJOaUJ6TzFiSUY0T3JncFdHTFdNc2ZleXVXZ2FsUG9ZQUNMZFdPeUdHWU12YkxLM2dKMlROdlhvdTk2UXR6bXRScTg",
-      "published_at": "2026-12-20T06:32:00Z",
-      "source": "ETtoday新聞雲",
-      "source_url": "https://www.ettoday.net",
-      "summary": "沈伯洋3年前已透露！ 吳克群是中國統戰目標名單 ETtoday新聞雲",
-      "thumbnail_url": "https://cdn2.ettoday.net/images/9056/e9056648.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-20T16:04:13Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNaFlGU292ZkI0WjU1YlBPVmZqSjJJNHR3YmUwNU9uWDFtWFBnVGVTOUxPWE9tSk5XaFNhRHNOWVlYenhXdGNvTnVJS3pFaEFlbHVCZlBRdUFwSmlIY2p3dEt1cjU0Q1B1MjcwSUo3c21lUXg4dV9Benp6dHY1MmltVlBNNFFWT2ZRN3FZY2NweGMyeTA0b1ZEWVBzS3JIdEtqVzg0RTY2NTZJYms0YURhQldWMS1XLVM0WFRDVHBkR3RnZG5SeHQzMDloVjZ0NmJNYW5vRjh3eGRDY0F1MlQ3MDdsOHZYd2lOeThvYXhwbjZKZE4xdFp4cUh0UF9Id2pyUjZKR2FkUml3ZEM0aHdHeXN2SlNDS21mckFPVjdnUXR0RFBUcWtSTGc0ZVdtNlhvVGgyVjhIWU5zTTNaZS00MjVBWVZ2akhwZU04Y1NzVVRNWmtpbnZlNl9qeHF1VTVOYUNycTdLTXRoaDNkM2hrT0hNQUh6M1FYVEg0MGUyMmNpNkNRMjZVcnhJMng2MWozSWpzaTNnSFlGaE5rVVY0ZTA4VFBQdw",
-      "published_at": "2026-12-20T05:42:04Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/cc69d84765d1a95104f2caeb515d9dc3f83a2dc1354e774d19868ac74eaf92ff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fmnews_tw_258%2F85d7644252bfd7303d6987e5f958d6a0.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxPMHdoQmRMU0pLcFBhSzVXc0NOUURid1JSbW9zZWFSU21zMWtfTnQtSTNzOTV1eldWbEdwS1NEYXozSW80LTh0eDJxTEE3MERfMDBkU1p5NGJtdTJrY25DazdXc1l2YmlVN2dldkc5aXVyM29OdFc3d3Fkb0NCWklFV3k2ZDE3bkpqZ3lCRG5DUlhvZ0hGNnlrSVZENmFCRUtlY05FT25CeG5zTzViZDZ3Z3BDTEJ4VEJJY2NYekMtZDBaZ1BrU3RCbHQ4T2xDSjJVVFdnS1BwQ1RCZ21NM1VieGx5M2kxTUNEZ180alJuMmphQWtvYkE2ektnUkdzaDA3Z09EZDNVWWhRdmRTVUt2WFgxeTc3STQtVnBTRkhoN0txQWwyX05uUXR4ZXQwN3Jhb3RHdHg3WFVjbDFxTHpfYndkZ3ZRT2Z1UEx2blRZallSUm1wNHpRa3k4aHJ2TmZKTm1TR1NXREZlSExKM0xtTnZENWdZdF9JcjZTc2hOczFULVlhYnpsUjNnRjJ2ejctak83OE1WVmp1VDRzTklzNG1uS2Q3YjZEWU9UYXY2VngwaW96UzZfc3ZaOU1nSEljNU9Teml3cGw0cFp3MG0zeURpZjNFcklfRXJoRVp1VW96d2FKaW55X2hjTUJCSEdPZ05MOWVpc2xfNVZHMXd5ckZvckpteWlGcy1VR0FTOTNkc05wRnc",
-      "published_at": "2026-12-20T05:27:49Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/b2b3e49bf49f64f72d3760bcdee57b3d52c987d5062a24ddf70bede0653d4074/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fca%2Fnewtalk.tw%2F2cc9a0cdb889e73f991c117d591f3489.png",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-20T05:32:29Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SjhlV1NuTFRKZEhxMXVxU0gtakJpcmdRUkpFbGhLQllDNTVDUF9fTWM5Smk4VzIyRU9YNEJKZnB5VWY3RkN1cVdBY0ljMDNSWEZPdjh4UTdtLUU",
-      "published_at": "2026-12-20T05:16:11Z",
-      "source": "Newtalk新聞",
-      "source_url": "https://newtalk.tw",
-      "summary": "神預言成真？吳克群赴中任文聯代表喊「罰再多都願意」 沈伯洋3年前早點名：他已在統戰名單 Newtalk新聞",
-      "thumbnail_url": "https://s.newtalk.tw/album/news/1078/6b20db758ae05.PNG",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-21T08:34:52Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lVGRONWRtWmhldVVpWDBacXhHR041NUJQT3F0alBNRC1LbV9UOUlYaU8taHpmM2VlaUZvZXVXZjlaODJJZVl6YTF3R1BPRzhDVEE",
-      "published_at": "2026-12-20T05:14:00Z",
-      "source": "鏡新聞",
-      "source_url": "https://www.mnews.tw",
-      "summary": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 鏡新聞",
-      "thumbnail_url": "https://statics.mnews.tw/images/cdbd8984-5df0-408b-8757-47a52c1905f2-w1600.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-20T05:32:29Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZG5jNURnbTZTU2xSby1GZDQwNy00UkxsNnl4bkpmSWxxVFpUdGJyWVAxSkRpTmRmc1FabndGSE85QUs2NnJzaFYwRjJWYW5iMDd2TF9FeEQySXNDbzkwQmx3YWhfdw",
-      "published_at": "2026-12-20T05:14:00Z",
-      "source": "鏡週刊Mirror Media",
-      "source_url": "https://www.mirrormedia.mg",
-      "summary": "早曝吳克群列名中國統戰名單 沈伯洋3年前神解中共鎖定對象特徵 鏡週刊Mirror Media",
-      "thumbnail_url": "https://statics.mnews.tw/images/cdbd8984-5df0-408b-8757-47a52c1905f2.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-21T08:34:52Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "沈伯洋早知道！3年前談「吳克群在統戰名單」 驚曝個性、接觸群眾全都寫 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNT1dBeDZnVE1Ld0lLdldQal9DXzBZclYxMlpwUlZ4Yjh2VGhHYnlOeEQwZHpWVEswd0FweUtlWThhaWM4UWdWbEVXeWlid3NPRWZobmdxdlZRdW9OSEVJSWJManFyYVRTQkROdi1tbFdiM0Q4Y3I5aU4xeWVudVY3T1VBY0VmMWEyMVVnaUtUZ2RiY2ZHb0thYVAtR1ZXaFRRUVJnbVBNY0tpSUZRMUM4cXZvcWZUU2Q1a2lGSlBrN1Q2MDBiOVFYLUh3OFNrZXUtam4tOXAyRlJ5MGdZOG1ld3kxMFRBOGpoVUx3dmNfOHBHRmQ1M2owTXJOUVk3RTJCYUlHN01wWjZLanBtemlmZzdreWx6NUFUY2x2WUtiMFlZLXJqcGNnLWdrc25KQTgxQ3ZiV1IxTk1INXhVR3hkZG9jNHVFc0FKY3c2ZmhfYml0aEhnbnlBOHl4eWdUcFFNWWRrRmVoVHVpTzVqVkd3VnBXczY3dnpURGJTYnE3MTc4OEY3dXFqZlB3SFhmbTBFVXhRM3J6WHg2c3AxUW56b0RtWDdrNHRMaEE",
-      "published_at": "2026-12-20T05:04:11Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "沈伯洋早知道！3年前談「吳克群在統戰名單」 驚曝個性、接觸群眾全都寫 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/1f39610de60ccd68d7396dac3f308dc8e828d3e0260712ac2fb30e3f1f79211d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftvn.com.tw%2F8a84a7b6a925a6ee5de5f9687fd59c5a.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-20T05:32:29Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "美黑名單增10家台廠 產業人士：加嚴赴中管制有利於企業保護技術",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5678425",
-      "published_at": "2026-12-20T04:48:51Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "美國商務部工業與安全局（BIS）美東時間12月18日公布新一波貿易黑名單，被列入實體清單的47家企業或個人禁止採購輝達高階AI晶片等管制品項，其中包括我國10家企業及2名...…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/20/5678425_1.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-20T05:32:29Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-20T05:32:30Z"
     }
   ]
 }

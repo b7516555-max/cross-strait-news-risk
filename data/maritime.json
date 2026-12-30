@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T01:25:42Z",
+  "updated_at": "2026-12-30T08:13:20Z",
   "data": [
+    {
+      "id": "evt_80a3574c2c176547",
+      "case_id": null,
+      "title": "台灣漁船失火 國台辦指陸漁船救助6名船員安全脫困",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-30T05:35:33Z",
+      "summary": "（中央社記者張淑伶北京30日電）海巡署勤指中心24日通報，台灣漁船「金協益168」24日凌晨在台灣東北方海面失火。中國大陸國台辦發言人朱鳳蓮今天說，經陸籍漁船「閩獅漁07096」…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612300116.aspx",
+          "published_at": "2026-12-30T05:35:33Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T08:13:20Z",
+      "last_updated_at": "2026-12-30T08:14:01Z",
+      "corrections": []
+    },
     {
       "id": "evt_7048ff936c1c3f00",
       "case_id": null,
