@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T08:13:20Z",
+  "updated_at": "2026-12-30T16:07:19Z",
   "data": [
     {
       "title": "AI假總統、無人機警報、新聞馬拉松 直擊空襲下的烏克蘭韌性",
@@ -354,16 +354,6 @@
       "fetched_at": "2026-12-02T02:21:33Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kZ2k4ZVZLWkNqQW94RE5YX1Z0Uk51d2hMb3NZZm9LZUNFNk9VbHZBbFJSVklsOWg4bTZ4TDQxX1JuQ1hWeEtzc0s3dFBPTTYxSWc",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "「蔣萬安得0票」 實為投開票所選務人員抄錄報表時誤植，北市選委會已通知中選會修正票數",
-      "verdict": "錯誤",
-      "claim": "訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票",
-      "explanation": "2026年地方選舉落幕。網路流傳訊息指出，中選會網站顯示台北市中山區第929投票所「蔣萬安0票」，質疑中選會作票。經查，投開票所選務人員填寫「投開票報表」時誤植票數，台北市選委會已經通知中選會更正票數",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-11-30T16:00:00Z",
-      "url": "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4425-1.jpg"
     }
   ]
 }

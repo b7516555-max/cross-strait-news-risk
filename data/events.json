@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T08:13:20Z",
+  "updated_at": "2026-12-30T16:07:19Z",
   "data": [
+    {
+      "id": "evt_cacb945b4400b1cd",
+      "case_id": null,
+      "title": "第20屆台商論壇淮安舉行大陸將破除台企參與國內大循環卡點堵點- 神州 - 香港文匯報",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-30T12:10:02Z",
+      "summary": "第20屆台商論壇淮安舉行大陸將破除台企參與國內大循環卡點堵點- 神州 香港文匯報",
+      "sources": [
+        {
+          "name": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tYndVLWt0TlRrd1hvazRpelNQUmw5MDJhY2t5aGlZRzZCcmQwTUhaU1pnR1BISmpLdjhhOXlUT2k3bmhOZjkyTFVyVGpfV3FYX3A3Nks1aURRajFfSi1fZFl0THFqSERxNDZTX293R2tqOGRueDhz",
+          "published_at": "2026-12-30T12:10:02Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T16:07:19Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
+      "corrections": []
+    },
     {
       "id": "evt_80a3574c2c176547",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -155,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -181,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -207,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -233,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -259,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-29T12:34:12Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -285,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -311,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -337,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -363,7 +389,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -389,7 +415,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -608,7 +634,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -635,7 +661,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -661,7 +687,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -687,7 +713,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -713,7 +739,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -739,7 +765,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -765,7 +791,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -791,7 +817,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -817,7 +843,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -843,7 +869,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -869,7 +895,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -895,7 +921,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -921,7 +947,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -947,7 +973,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-28T11:59:20Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -973,7 +999,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -999,7 +1025,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -1025,7 +1051,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -1051,7 +1077,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -1077,7 +1103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -1103,7 +1129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -1134,7 +1160,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-30T08:14:01Z",
+      "last_updated_at": "2026-12-30T16:07:59Z",
       "corrections": []
     },
     {
@@ -5548,31 +5574,6 @@
           "name": "LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOaER1N1BkRlBwa3JBVmhBUmdSeV9nRFlJOTdBalZ3SzNTSVJFUTBsdEo2SEROQTFNMGw4RHRBOGR6WmxNSWRxYzhJOUdkMWhBam5YZ2xB",
           "published_at": "2026-12-03T02:56:44Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-07T00:42:15Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_c530171d0e3d7011",
-      "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
-      "category": "兩岸交流",
-      "subcategory": "#論壇交流",
-      "event_date": null,
-      "published_at": "2026-12-03T02:20:54Z",
-      "summary": "（中央社記者葉素萍台北3日電）民進黨中國部今天說，九合一選舉落幕，金門縣長當選人陳玉珍赴北京會見中國國台辦主任宋濤，台北市長蔣萬安也向陸委會送件申辦雙城論壇，國民黨選後爭先恐後向…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx",
-          "published_at": "2026-12-03T02:20:54Z"
         }
       ],
       "evidence_level": "C",
