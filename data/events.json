@@ -1,7 +1,137 @@
 {
   "status": "success",
-  "updated_at": "2026-12-29T20:24:34Z",
+  "updated_at": "2026-12-30T01:25:42Z",
   "data": [
+    {
+      "id": "evt_9f1f3f17aaf6936f",
+      "case_id": null,
+      "title": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 - 鏡週刊Mirror Media",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T22:28:58Z",
+      "summary": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JclBTZkU0Y1ZjZllxNVJHcmhtdHV0eFpESm1oVHRibnVJY3M3Y090Si1LUnVzeVp3cnYtNGRjUzFlRDl4ZG5EVmlMUzd5QVkxM3g4VmxqRGpTaUE",
+          "published_at": "2026-12-29T22:28:58Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T01:25:42Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_1f0030921b7dbade",
+      "case_id": null,
+      "title": "美中戰台商突圍2／歐美客戶撂話不撤就不下單 中國台商曝非撤不可2大理由 - 鏡週刊Mirror Media",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T22:28:57Z",
+      "summary": "美中戰台商突圍2／歐美客戶撂話不撤就不下單 中國台商曝非撤不可2大理由 鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOXlKTHE4WmNSY2MwV0JYYmc1UHlzUUFKV0t4d1NmUUNXTW9hUWNxdkJPaHdaRXdWNWlXb1UyYnpod0xsN1dmYmY3TmhGeGJOWkJlcXRiMkhjU1U",
+          "published_at": "2026-12-29T22:28:57Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T01:25:42Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_fa4d3cfba1e0bca6",
+      "case_id": null,
+      "title": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 - Yahoo新聞",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T22:28:56Z",
+      "summary": "美中戰台商突圍3／「是分散策略而不是離開」 台商從一顆螺絲揭續留中國現實 Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNVmk3VUwxenA0MHFuZGczTkVqLWNSc2NIaWpzcm1IeG5oUnV0UjJQOGdiY3hCYWRyZTRITW5WZFVGcm5wZFNkSGlMUEZUTHFncmVhTW5QTEtvWEZxenJ5Y3lLSmxLd2dEQ3NkWUp1S2VrbkxiRTBsT2ItblI0WUJycWx4NHJYSmo2d25ONzd6ZnN2OWZyWWdCejEwVkV2NXZnM1M5VVNuekRIM0drMnNqajVBc1YzdzhyXzNoZDlQZmh5SkM5WDFFdFVucDBNamNWZmhUNjVuSnhxUjdlU3RScFJFUGxZOHpiZnBvZG9BcmswMi1jMlNKZ3ltWUhnelNEUGYtR1RoTFIxc2JBdjhiWnk5VG1vWWtBdkdEdEJKdEl5bUtWU0U1cFB5cm9WS0l0akNLcTl5dWFzYk0tZ0pTOVdpTkpjYXF4Q1J4MDNBLU05ZkVHQnhoODJPUEtKVnhpQnlSSmxnd1VSZkZPcG5WeURIUkhJM1BrUk9Xb2ZvcEw1TGVfcDlfUGlhRlRnNFlXX3RFUEI3eGRkVUN2Y1FTQkFkaHQybHAwczI0alRwczBXamRVZEl2YUxqNHhsUXpm",
+          "published_at": "2026-12-29T22:28:56Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T01:25:42Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_4a7e02ea5fbf4f40",
+      "case_id": null,
+      "title": "美中戰台商突圍4／美中角力重塑全球供應鏈 台日專家點出「中國加一」布局關鍵 - 鏡週刊Mirror Media",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T22:28:55Z",
+      "summary": "美中戰台商突圍4／美中角力重塑全球供應鏈 台日專家點出「中國加一」布局關鍵 鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ0hMTG1uUDB5RmIwTk5wbmF4OHptcEdVMWdRd0k4cUpPNmV4ektNaDNrUXRJdE1VRURvTWFWWlhiUlJKYnpDTjRUMHRNMFRScmxhMjJkMEdma2c",
+          "published_at": "2026-12-29T22:28:55Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T01:25:42Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_973622aa32739344",
+      "case_id": null,
+      "title": "網傳「2027年最新稅務審查通告」為電腦病毒，恐竊取LINE憑證、冒用身分散播惡意程式 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-29T09:19:26Z",
+      "summary": "網傳「2027年最新稅務審查通告」為電腦病毒，恐竊取LINE憑證、冒用身分散播惡意程式 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTViMFM3RGNfQWZzVmZMZUV4Zm5FM1B2NVRpRG5tbV9JbzhIOFRRWmxPUjEtc1RWRllaV0MyWmR1ZVdLZjNlbmtsUTBralk2Qi1KN0F2REh5eEk5VHJJcElVOHI0cFdoeUU2cEZqMUdlSVdVUGEzY0NxNGtuZl9aWnc2Qkt1anRVakNhT2NXY3Q4YlRB",
+          "published_at": "2026-12-29T09:19:26Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-30T01:25:42Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
+      "corrections": []
+    },
     {
       "id": "evt_e9e20b703b4ec21c",
       "case_id": null,
@@ -25,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-29T12:34:12Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -51,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -77,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -103,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -129,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -155,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -181,7 +311,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -207,7 +337,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -233,7 +363,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -259,7 +389,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -285,7 +415,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -311,7 +441,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -337,7 +467,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -363,7 +493,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -577,7 +707,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -604,7 +734,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -630,7 +760,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -656,7 +786,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -682,7 +812,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -708,7 +838,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-28T11:59:20Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -734,7 +864,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -760,7 +890,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T18:10:23Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -786,7 +916,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -812,7 +942,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -838,7 +968,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-21T08:34:52Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -864,7 +994,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T06:58:09Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -895,7 +1025,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T16:04:13Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -921,7 +1051,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T11:05:30Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -952,7 +1082,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-29T20:25:18Z",
+      "last_updated_at": "2026-12-30T01:26:59Z",
       "corrections": []
     },
     {
@@ -5437,136 +5567,6 @@
           "name": "三立新聞",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WWJnUUpUemlGbFhLTlhzYmVQWlBERFl2eGpuXzRDQzVZQkY0OGpfMENDVDZhNEZ0azVpVkJxSldjRUNvNjVndg",
           "published_at": "2026-12-03T00:05:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c9630f80fd893a5a",
-      "title": "陳玉珍剛當選縣長就赴中 他揭國民黨動機 - 鏡週刊Mirror Media",
-      "category": "兩岸交流",
-      "subcategory": "#交流行程",
-      "event_date": null,
-      "published_at": "2026-12-03T00:05:00Z",
-      "summary": "陳玉珍剛當選縣長就赴中 他揭國民黨動機 鏡週刊Mirror Media",
-      "sources": [
-        {
-          "name": "鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yTmF4eUdON2V4ZzFOOHBQNkJqVGM0djYxd18zZ1FJWXpvOXY5YVd0SzdTYUJRSWNjQzZCYmstdHZiNmN6REJyZ0xGYjZvWldVeG5vR3A1dVN1WjU4",
-          "published_at": "2026-12-03T00:05:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_bea1fac6acf3b338",
-      "case_id": null,
-      "title": "謠言終結站》大法官謝銘洋擔任中國政協委員？ MyGoPen：影片不實 混淆同名台商 | 自由電子報 - LINE TODAY",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T21:35:40Z",
-      "summary": "謠言終結站》大法官謝銘洋擔任中國政協委員？ MyGoPen：影片不實 混淆同名台商 | 自由電子報 LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjQXZHSGpqb3kxN3F5dF9oMEZ0YmJiYWhZYU9hTWpRSUtzUEIybEthVmVFVHZ6MEtHQ0V1XzlNLU5qdlFrMWZZUFJQdmR6TEV3a291Uzdn",
-          "published_at": "2026-12-02T21:35:40Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:59:11Z",
-      "last_updated_at": "2026-12-05T12:43:01Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_17a6533851140ae7",
-      "title": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟- 股市爆料同學會 - CMoney",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T21:25:25Z",
-      "summary": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟- 股市爆料同學會 CMoney",
-      "sources": [
-        {
-          "name": "CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iLWRXUG16WnMwM2N5QXc2MUZscGJwSnVBaktFYUZKZmdOMHYtUEZqR2FGVU5tUHYyeHUxZExWV09XX3lhUjFoLUQtdlBFQ3RxaVZvMFJwZk4",
-          "published_at": "2026-12-02T21:25:25Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_044a86f96b850679",
-      "case_id": null,
-      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "事實查核／資訊查證",
-      "event_date": null,
-      "published_at": "2026-12-02T14:06:27Z",
-      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVg2UUx6UXRRbmJ6LXFnN05XRHN3eFV4Sy1Ua2tUQkdrTHJvRHNjbUJoRmFaRHJaelVtUU5HbENmaXdSemRXQ2g2VnRvNVFMM1d5UEJ6MGxZZWduN0ZUMzYwejkyeHFmQ1BiS21QanBZTXMyc2FPNlh3NU5ocG5WbnZOZ1FHYXZOTU1qbXBNX0stb0FicVZOU25FTFUwVjF1Y0FV",
-          "published_at": "2026-12-02T14:06:27Z"
-        },
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlRBQUdBSE9laE4ySDlLSFF6aWFFWkV2WVBCc012Q1VmRG1ROFpXam1nbENjRDduaHB0SHZFaG1FN2h6UkhJYXpaYUplUVdCVFZ2VlF5NVRMV0FUZmdQRTFSWTZXOUJrYTJFSkd5OEY3VTRwYXZIa0IyRWFzSGFBcHRNbzVVQUxZ",
-          "published_at": "2026-12-02T09:38:02Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T15:02:38Z",
-      "last_updated_at": "2026-12-04T15:39:55Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_c49f45ad3153e1fa",
-      "title": "台當局長期污名化統戰 國台辦：統戰本質是大團結 - www.hkcna.hk",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-02T12:46:00Z",
-      "summary": "台當局長期污名化統戰 國台辦：統戰本質是大團結 www.hkcna.hk",
-      "sources": [
-        {
-          "name": "www.hkcna.hk",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZmlfMkdfUl93aG52RjdPVXV1UUNNNFlPdEZidGVLdFJJalhiSWZWeG1leG1CaGFHbnJpU2F3a2syZWZvWi02RU5rMW00QkxjOEcwSG42Y2dvSzVzaVZ5UVdXVjV4U1F6aGwyb3Nibw",
-          "published_at": "2026-12-02T12:46:00Z"
         }
       ],
       "evidence_level": "C",

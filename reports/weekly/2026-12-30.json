@@ -1,0 +1,32 @@
+{
+  "period": {
+    "start": "2026-12-24",
+    "end": "2026-12-30"
+  },
+  "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
+  "event_count": 18,
+  "category_counts": {
+    "經濟措施": 14,
+    "事實查核": 4
+  },
+  "event_ids": [
+    "evt_9f1f3f17aaf6936f",
+    "evt_1f0030921b7dbade",
+    "evt_fa4d3cfba1e0bca6",
+    "evt_4a7e02ea5fbf4f40",
+    "evt_973622aa32739344",
+    "evt_e9e20b703b4ec21c",
+    "evt_df5774310bcb09ac",
+    "evt_486a2622627b10fb",
+    "evt_296ffeae570ffca8",
+    "evt_e7e5594b078b7176",
+    "evt_64e80575d85a392e",
+    "evt_2803e2c537f9f024",
+    "evt_b1a8f63928a92793",
+    "evt_98d674e83cc137ae",
+    "evt_11e480410f58f103",
+    "evt_87dd214b85f5deed",
+    "evt_0edb26a7cdfda19c",
+    "evt_7d9b793d5e1845b6"
+  ]
+}
