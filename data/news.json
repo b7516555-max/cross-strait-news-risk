@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T16:07:19Z",
+  "updated_at": "2026-12-30T22:00:15Z",
   "data": [
+    {
+      "title": "美國防部：解放軍續推武統戰力 肯定台灣增國防支出 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JZTdvdl9FSGZ0RzZKamVoNTM1UWsyU3BQT2M4Vk51U0gtWHBGdjVDcExVd0NXUzZGUjlTY05jNnVROXlhVlo4b1pSenVIZmR1RmZySFhTdnl5d0FDcm5heE9R0gFnQVVfeXFMTUFYSVlpUWQwSHY3Q3hyYzhtd0k0d1NMSUdOQ21yejA5R292ZldVLXp4bGZLaXZGS3VLWTNzWFI4bGlrYWxXRXV0WmlRdVdVbEtTUHBRdGp4MS1VdVFnWkEyRUthTHBRYw",
+      "published_at": "2026-12-30T16:32:17Z",
+      "source": "世界新聞網",
+      "source_url": "https://www.worldjournal.com",
+      "summary": "美國防部：解放軍續推武統戰力 肯定台灣增國防支出 世界新聞網",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T22:00:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T22:00:16Z"
+    },
+    {
+      "title": "新台派上線-統戰”統”到家門口 1230 - 美洲台灣日報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95VUhXOTRxVkN6VVNiM0I4eW5IX3F1dzRYRW9WR1FfLWgtLU1SRW9WYjllQmNham5FaUJfVlpSQmlJUW1abmhETHp6T28xTlJ2TlhVckQ3MERnMl84UmFtSFhESkZoekxma1duNTJKVHExd051eFVV",
+      "published_at": "2026-12-30T16:22:44Z",
+      "source": "美洲台灣日報",
+      "source_url": "https://taiwandaily.net",
+      "summary": "新台派上線-統戰”統”到家門口 1230 美洲台灣日報",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T22:00:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T22:00:16Z"
+    },
     {
       "title": "中國將推行反間諜實施條例 納入利用AI無人機危害國安行為",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5688467",
@@ -35,8 +71,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T16:07:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:21Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美斡旋俄烏最大規模換俘 莫斯科宣布再各交換350人",
@@ -71,8 +106,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T16:07:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:21Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "第20屆台商論壇淮安舉行大陸將破除台企參與國內大循環卡點堵點- 神州 - 香港文匯報",
@@ -89,8 +123,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-30T16:07:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "統促黨高調辦統戰活動！出現32名幫派人士 陸委會：凸顯幫派化運作問題 - Yahoo新聞",
@@ -107,8 +140,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T16:07:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "台灣漁船失火 國台辦指陸漁船救助6名船員安全脫困",
@@ -250,6 +282,24 @@
       "fetched_at": "2026-12-30T01:25:42Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-30T01:25:43Z"
+    },
+    {
+      "title": "美中戰台商突圍／爆中國台商赴日交流！遭施壓內幕機票訂好卻臨時喊卡| 政治 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oOTkyeF9pLWlDTWFRR1E3OER2U0lFbFIwNFQtbF9GcnZ4LThCRWU1cE9kcmFHMmdCeHZYRjFZWFdYdjlKNDlsQg",
+      "published_at": "2026-12-29T23:53:00Z",
+      "source": "三立新聞",
+      "source_url": "https://www.setn.com",
+      "summary": "美中戰台商突圍／爆中國台商赴日交流！遭施壓內幕機票訂好卻臨時喊卡| 政治 三立新聞",
+      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/30/5842786-PH.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-30T22:00:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T22:00:16Z"
     },
     {
       "title": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 - 鏡週刊Mirror Media",
@@ -860,12 +910,12 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
-      "title": "台商經貿考察交流團走進江西參訪交流 了解贛台經貿合作發展 - PChome Online 新聞",
+      "title": "台商經貿考察交流團走進江西參訪交流了解贛台經貿合作發展- 生活新聞 - PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWMwTzhNckJBejZOeEIxRC16VEdic1ZQNHVWVEFMM3d6bXFub1daTzhNbW42WXBxUzk2LXVoeGtibGdJZlplcDFDdTUwcExlS1owdmRWa1pIeVBrbURUMk1XOW5pZEZKZU9vLUdINmQ1QnYzeUJQWlZvSnhSOWFCeFJHQ2ZzdklIYklTUFVhQVFCMGc",
       "published_at": "2026-12-28T10:01:35Z",
       "source": "PChome Online 新聞",
       "source_url": "https://news.pchome.com.tw",
-      "summary": "台商經貿考察交流團走進江西參訪交流 了解贛台經貿合作發展 PChome Online 新聞",
+      "summary": "台商經貿考察交流團走進江西參訪交流了解贛台經貿合作發展- 生活新聞 PChome Online 新聞",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
@@ -875,7 +925,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T01:25:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T01:25:44Z"
+      "last_enriched_at": "2026-12-30T22:00:16Z"
     },
     {
       "title": "中共統戰伸進台灣宮廟！國安單位掌握統促黨成員遍及9縣市25處宗教據點，北港朝天宮、新港奉天宮都在列 - Yahoo新聞",
@@ -961,6 +1011,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T11:59:20Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "中共統戰滲透地方信仰「朝天宮、奉天宮也受害」？統促黨布局9縣市 25處宮廟據點曝光 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5bnZvMVd5U0hVN1F1UTYzZFdBWlBJVkJ4ME0td2dZTm96Q05wRzJqRmxXX2N4WDIwdlE5bUFzZVFDcHNiZWl4OXhoc04tTUZvQVdabzhmSHZuRk93ekJpeVZOQnM",
+      "published_at": "2026-12-28T03:56:00Z",
+      "source": "鏡週刊Mirror Media",
+      "source_url": "https://www.mirrormedia.mg",
+      "summary": "中共統戰滲透地方信仰「朝天宮、奉天宮也受害」？統促黨布局9縣市 25處宮廟據點曝光 鏡週刊Mirror Media",
+      "thumbnail_url": "https://statics-prod.mirrordaily.news/images/e0e36015-8eec-4f15-a77d-938adb629c74-w1600.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-30T22:00:15Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "中共統戰觸角伸入台灣宮廟 綠委這麼說 - 鏡週刊Mirror Media",
@@ -1064,7 +1132,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
@@ -1100,7 +1168,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -1325,7 +1393,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-27T02:11:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
@@ -1756,7 +1824,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -1911,7 +1979,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -2469,7 +2537,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -2487,7 +2555,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "last_enriched_at": "2026-12-30T22:00:17Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3396,74 +3464,6 @@
       "source_url": "https://www.mirrordaily.news",
       "summary": "沈伯洋3年前就示警！吳克群被中國列入「統戰名單」...網友驚呆 鏡報",
       "thumbnail_url": "https://statics-prod.mirrordaily.news/images/861c9147-a087-476a-88a2-dd237ffa5244.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-20T16:04:13Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "2027年中國經濟成長 中國社科院副院長估4.5％至4.6％",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5678767",
-      "published_at": "2026-12-20T15:31:09Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "中國社會科學院副院長李雪松今天在中國經濟年會上表示，預估2027年中國經濟成長率（GDP成長率）4.5%至4.6%，新動能貢獻率超過40%，人工智慧（AI）產業發展方向將向應用端…",
-      "thumbnail_url": "https://ec.ltn.com.tw/assets/images/1200_ec.png",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-20T16:04:13Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "2027年中國經濟成長 中國社科院副院長估4.5%至4.6%",
-      "url": "https://www.cna.com.tw/news/acn/202612200151.aspx",
-      "published_at": "2026-12-20T13:19:17Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社台北20日電）中國社會科學院副院長李雪松今天在中國經濟年會上表示，預估2027年中國經濟成長率（GDP成長率）4.5%至4.6%，新動能貢獻率超過40%，人工智慧（AI）…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/400/20261220/1024x683_wmkn_912054914928_0.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-20T16:04:13Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群3年前早在統戰名單！沈伯洋曝「中共目標」鎖定：有用的笨蛋 - 娛樂星聞",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KUGxpRVU2U0ZhZE8ycERSakRuVFAwM19RdkpwRTNlbE9PdmZ2SGpweUU0WGNDT3VEeDlwNXk3MFRJMFlNcW5vMXN30gFfQVVfeXFMTy1GN3laNGM1aVQySk9mMl9mY3IxdEl6Ml8wTGV3X3ozVkQxSW5OY2NZNlRhNXV3V1Q4Z0N5NTEyWklNdTJWd2k5SE5wbUNDTjNETHF3bUpSajhwTE84MTg",
-      "published_at": "2026-12-20T12:43:51Z",
-      "source": "娛樂星聞",
-      "source_url": "https://star.setn.com",
-      "summary": "吳克群3年前早在統戰名單！沈伯洋曝「中共目標」鎖定：有用的笨蛋 娛樂星聞",
-      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/20/5832874-PH.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "吳克群武漢雙膝下跪迎老兵骨灰 學者批：甘當統戰樣板別怪被酸「政治跪舔」 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByWVZOS1FTLV9pTWtjLVRIOENDaWhlcll1NlExb1JnR29hZTdQLUZyNHQ4QW1lczlmOXR6Ml9qajlwYlR2TXJLSV8zbzV1bHdLNjliektjdE5pY2M",
-      "published_at": "2026-12-20T12:43:42Z",
-      "source": "Newtalk新聞",
-      "source_url": "https://newtalk.tw",
-      "summary": "吳克群武漢雙膝下跪迎老兵骨灰 學者批：甘當統戰樣板別怪被酸「政治跪舔」 Newtalk新聞",
-      "thumbnail_url": "https://s.newtalk.tw/album/news/1078/6b27ccc926ae9.jpg",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
