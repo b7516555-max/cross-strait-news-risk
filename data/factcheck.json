@@ -1,7 +1,17 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T02:23:49Z",
+  "updated_at": "2026-12-31T09:39:14Z",
   "data": [
+    {
+      "title": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰",
+      "verdict": "正確",
+      "claim": "觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰 回頭看今年選舉期間熱傳的傳言與議題，除了市政話題（例如砍樹、營養午餐、兒虐等），絕大多數圍繞著台灣社會既有爭議，包括移工福利、水庫光電與選務——只是今年搭上了AI技術、短影音和T…",
+      "explanation": "回頭看今年選舉期間熱傳的傳言與議題，除了市政話題（例如砍樹、營養午餐、兒虐等），絕大多數圍繞著台灣社會既有爭議，包括移工福利、水庫光電與選務——只是今年搭上了AI技術、短影音和Threads，讓舊爭議在地方選舉中又被放大，形式也與過往略有不同",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-31T07:18:25Z",
+      "url": "https://tfc-taiwan.org.tw/2026-election-rumors-migrant-workers-solar-power-ai-deepfakes-fraud/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/158265-1.jpg"
+    },
     {
       "title": "【年度回顧】關鍵的時刻 我們都在！2026年查核全紀錄",
       "verdict": "錯誤",

@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T02:23:49Z",
+  "updated_at": "2026-12-31T09:39:14Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 33,
+      "count": 25,
       "events": [
         {
           "date": "2026-12-09T04:50:44Z",
@@ -67,7 +67,7 @@
     },
     {
       "party": "民主進步黨",
-      "count": 6,
+      "count": 5,
       "events": [
         {
           "date": "2026-12-10T11:55:33Z",

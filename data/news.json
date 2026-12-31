@@ -1,7 +1,61 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T02:23:49Z",
+  "updated_at": "2026-12-31T09:39:14Z",
   "data": [
+    {
+      "title": "國防部：兩蔣安葬依國葬法辦理 將配合內政部研議",
+      "url": "https://www.cna.com.tw/news/aipl/202612310223.aspx",
+      "published_at": "2026-12-31T09:06:28Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北31日電）有民眾提案終止兩蔣遺體無限期暫厝狀態，並與家屬協商火化安葬方案，附議人數已達標。國防部今天指出，兩蔣安葬事宜依國葬法辦理，將配合主責機關內政部研議。",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/400/20261231/2000x1333_wmky_14224730761233_202612310049000000.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-31T09:39:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-31T09:39:15Z"
+    },
+    {
+      "title": "黑鷹失事將屆滿7年 顧立雄緬懷沈一鳴等殉職將士",
+      "url": "https://www.cna.com.tw/news/aipl/202612310117.aspx",
+      "published_at": "2026-12-31T04:45:38Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者游凱翔台北31日電）機號933的UH-60M黑鷹直升機於109年1月2日失事，造成時任參謀總長沈一鳴上將等8人殉職，事發即將滿7年。國防部今天表示，部長顧立雄上午率國…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261231/1350x900_wmkn_0_C20261231000030.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-31T09:39:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-31T09:39:15Z"
+    },
+    {
+      "title": "【全民國防】識破中共法理統戰 捍衛國家主權 - 青年日報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43ZU1XNWtTeXg4SmJmcURkemxvdmlKbkVuVnpXWUpFakNSOV9iMzFWU2xqV0Vyd2txeFk5Um9ETUQzTWZpOGFHWlJ4MDJOY25BV1lzYXNJcHRyWXY1elJpcm05aHhMQzVGdE4zbG13",
+      "published_at": "2026-12-31T03:06:51Z",
+      "source": "青年日報",
+      "source_url": "https://www.ydn.com.tw",
+      "summary": "【全民國防】識破中共法理統戰 捍衛國家主權 青年日報",
+      "thumbnail_url": "https://www.ydn.com.tw/tw/images/ydn_share.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2026-12-31T09:39:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-31T09:39:16Z"
+    },
     {
       "title": "公民提案「兩蔣遺體火化及安葬」連署達標 內政部：須與國防部共同會商",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688654",
@@ -35,8 +89,7 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-31T02:23:49Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:51Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "統促黨辦「一國兩制」論壇 學者籲政府揭露統戰角色 - 自由時報",
@@ -53,8 +106,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-31T02:23:49Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:53Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美國防部：解放軍續推武統戰力 肯定台灣增國防支出 - 世界新聞網",
@@ -71,8 +123,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T22:00:15Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:53Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "新台派上線-統戰”統”到家門口 1230 - 美洲台灣日報",
@@ -90,7 +141,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T22:00:15Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:53Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "中國將推行反間諜實施條例 納入利用AI無人機危害國安行為",
@@ -338,6 +389,24 @@
       "last_enriched_at": "2026-12-30T01:25:43Z"
     },
     {
+      "title": "美中戰台商突圍／歐美客戶撂話不撤就不下單 中國台商曝非撤不可2原因 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KWE4xRzlYMGlyOG9NUlpqZ2dVTTJ3SEF1UUdfYUJhQ1luTXk3dGgtWF8tb0stLWNIbjgxMkVnY2lXTElGbS1qMA",
+      "published_at": "2026-12-29T23:56:00Z",
+      "source": "三立新聞",
+      "source_url": "https://www.setn.com",
+      "summary": "美中戰台商突圍／歐美客戶撂話不撤就不下單 中國台商曝非撤不可2原因 三立新聞",
+      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/30/5842789-PH.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "經商與就業實況",
+      "fetched_at": "2026-12-31T09:39:14Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2026-12-31T09:39:16Z"
+    },
+    {
       "title": "美中戰台商突圍／爆中國台商赴日交流！遭施壓內幕機票訂好卻臨時喊卡| 政治 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oOTkyeF9pLWlDTWFRR1E3OER2U0lFbFIwNFQtbF9GcnZ4LThCRWU1cE9kcmFHMmdCeHZYRjFZWFdYdjlKNDlsQg",
       "published_at": "2026-12-29T23:53:00Z",
@@ -352,8 +421,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-30T22:00:15Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T22:00:16Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美中戰台商突圍1／爆中國台商赴日交流遭施壓內幕 機票訂好卻臨時喊卡 - 鏡週刊Mirror Media",
@@ -839,8 +907,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T16:07:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T16:07:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "國軍高階將領履新 顧立雄勉訓練是部隊核心任務",
@@ -978,7 +1045,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-30T01:25:42Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:53Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "中共統戰伸進台灣宮廟！國安單位掌握統促黨成員遍及9縣市25處宗教據點，北港朝天宮、新港奉天宮都在列 - Yahoo新聞",
@@ -1184,7 +1251,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:53Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
@@ -1220,7 +1287,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:58Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -1445,7 +1512,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-27T02:11:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:58Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
@@ -1876,7 +1943,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:58Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -2031,7 +2098,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:58Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -2328,7 +2395,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T08:13:23Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -2346,7 +2413,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-30T08:13:23Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2589,7 +2656,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:58Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -2607,7 +2674,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T02:23:58Z"
+      "last_enriched_at": "2026-12-31T09:39:16Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3404,75 +3471,6 @@
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-24T05:55:28Z"
-    },
-    {
-      "title": "吳克群中國下跪惹爭議！神秘里長背景曝光 影帝張震也遭捲入統戰陰謀 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FNGg0bzB0QzRZZ0pmdWpBcl95Z0xocGF1OVY4YlZSTHJja290YmVoRnNnQW9tSTE4RnUtdnlPZm4zcXQ4SnVQaNIBTEFVX3lxTE9BRk0tSjNhVkJxa1dxa0QzQVZUV054V1c4RlJzWTBlb3p0d2dZbGlPRUtvYnZ5a2p1YTl4SVg0QUduWWVMVWN1WS1wdUg",
-      "published_at": "2026-12-21T04:21:00Z",
-      "source": "三立新聞",
-      "source_url": "https://www.setn.com",
-      "summary": "吳克群中國下跪惹爭議！神秘里長背景曝光 影帝張震也遭捲入統戰陰謀 三立新聞",
-      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/21/5833347-PH.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-25T10:54:21Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-25T10:54:22Z"
-    },
-    {
-      "title": "中國AI業獲利上半年飆漲下半年暴跌 德媒：官方投資不縮水",
-      "url": "https://www.cna.com.tw/news/acn/202612210074.aspx",
-      "published_at": "2026-12-21T04:05:46Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社台北21日電）德國之聲中文網報導，儘管房地產市場低迷和消費疲軟拖累中國經濟，布局中國人工智慧（AI）的投資者今年初享有一波極為強勁的漲勢。但到下半年，中國AI企業與美國同…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261221/800x600_815963418813.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-21T08:34:52Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "中國商務部：2027年促消費 加速培育銀髮經濟、旅遊等產業",
-      "url": "https://www.cna.com.tw/news/acn/202612210061.aspx",
-      "published_at": "2026-12-21T03:18:18Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社台北21日電）中共中央經濟工作會議日前確立明年中國經濟重點工作為「擴大內需」等，中國商務部昨天在黨組擴大會議中宣示，明年要推動消費「擴容提質」，優化「消費品以舊換新」政策…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261221/800x600_815963418813.jpg",
-      "media_type": "news",
-      "source_id": "cna-mainland-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-21T08:34:52Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZFlzUzRIQnVpZHR5TmlKWW45QTIzVUcyb1o4Q3Q1WU5LWUMyNlQzWUxGUzdvelF1bGdBUkV5eDhKa04zSUNxcVJCc0JHWDZ3T3g1ZEduUGQ",
-      "published_at": "2026-12-21T01:21:00Z",
-      "source": "鏡新聞",
-      "source_url": "https://www.mnews.tw",
-      "summary": "先知？吳克群赴中跪地 沈伯洋3年前揭統戰名單就有他 鏡新聞",
-      "thumbnail_url": "https://statics.mnews.tw/images/5191c90f-8c47-4f8b-bc39-1d45463a34c3-w1600.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "兩岸公開交流",
-      "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
