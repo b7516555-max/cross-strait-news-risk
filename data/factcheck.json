@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T09:39:14Z",
+  "updated_at": "2026-12-31T17:30:13Z",
   "data": [
     {
       "title": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰",
@@ -352,27 +352,6 @@
       "published_at": "2026-12-02T04:08:52Z",
       "fetched_at": "2026-12-03T06:38:33Z",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpR2U2RGF1WmpZTE5FMEZiT2xTbEJCYnRBTzAtOC1SM25aNlM2ZFFCRGNkR0hvSkRUVlVCYmc2dWdvd0lnMEZjT011Rm1oQ0k2M3BncDZHbmpRNUcwRjJMNzB0b3lIOEI0VnfSAW9BVV95cUxOTWxSeE9VeVA4THB0S1BpMjFjYzlfR25RMUp5MWloTURrZWdlX1dSamlQV2paNk5JMkFobnhqdTBHZTdCMUtRb25PMDdleXVRMUJocHR6TjBuOWdQcUVOSDVkQjJVTXByX1hubzI0Q1k",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "網傳「多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數",
-      "verdict": "部分錯誤",
-      "claim": "多給蔣萬安2票」影片是選務人員劃記有誤，已當場修正票數 網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段",
-      "explanation": "網路流傳台北第1744投票所影片，記票員將沈伯洋得票劃記成蔣萬安票數，部分民眾批評為作票、骯髒手段。經過查證，當時確實記票有誤，但已當場修正並順利完成開票",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-12-01T16:00:00Z",
-      "url": "https://tfc-taiwan.org.tw/fact-check-reports/chiang-wan-an-two-extra-votes-counting-marking-error-corrected/",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/4428-5.jpg"
-    },
-    {
-      "title": "吳思瑤列中國介選數據 卓榮泰：假訊息處理機制不放掉 - 蕃新聞",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "蕃新聞",
-      "published_at": "2026-12-01T14:21:13Z",
-      "fetched_at": "2026-12-02T02:21:33Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kZ2k4ZVZLWkNqQW94RE5YX1Z0Uk51d2hMb3NZZm9LZUNFNk9VbHZBbFJSVklsOWg4bTZ4TDQxX1JuQ1hWeEtzc0s3dFBPTTYxSWc",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
     }
   ]

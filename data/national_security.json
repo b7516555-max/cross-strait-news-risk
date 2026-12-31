@@ -1,7 +1,59 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T09:39:14Z",
+  "updated_at": "2026-12-31T17:30:13Z",
   "data": [
+    {
+      "id": "evt_fd7669c31023fe41",
+      "case_id": null,
+      "title": "中國新版反間諜法上路 梁文傑「3重點」示警：國人赴中恐被調查 - 自由時報",
+      "category": "國安案件",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-31T10:43:03Z",
+      "summary": "中國新版反間諜法上路 梁文傑「3重點」示警：國人赴中恐被調查 自由時報",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NMFBLdVc3MzFnTGJLb05zYk9uR3h3cmpxZ3VqWHFPUVh5U2FSSHFYZkI3SGR0OFZITzVhVW5qNHdreXNRVmNtc19DUEFvanVRcTJ4ODNNSEMxOGQzekRSTUhBdHFKbC02TlHSAW9BVV95cUxPOVFFVGJYbHhYMl91Z3VDQWRQN3FlSXBQRG1qc0ZOaDhMZlZPV2pwVDNLMDJreTI2Rl9zMXZIaURCcDQzSnk4X3U1OTBmTUpLVGlGU1JPOVNVenZveEFKTy00Z2ktbllrYjY3TS0yMHM",
+          "published_at": "2026-12-31T10:43:03Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-31T17:30:13Z",
+      "last_updated_at": "2026-12-31T17:30:57Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_9fb8940bec681aa0",
+      "case_id": null,
+      "title": "中國將推行反間諜實施條例 陸委會提醒赴陸風險",
+      "category": "國安案件",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-31T09:58:38Z",
+      "summary": "（中央社記者呂佳蓉台北31日電）中國「反間諜法實施條例」將於明年2月1日起施行。陸委會發言人梁文傑今天說，未來如果國人前往中國大陸從事商務調查、學術研究、民間交流等活動，即使蒐集…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612310256.aspx",
+          "published_at": "2026-12-31T09:58:38Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-31T17:30:13Z",
+      "last_updated_at": "2026-12-31T17:30:57Z",
+      "corrections": []
+    },
     {
       "id": "evt_1dcbe8b571ffd3d6",
       "case_id": null,
