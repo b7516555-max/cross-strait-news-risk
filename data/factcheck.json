@@ -1,7 +1,17 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T22:00:15Z",
+  "updated_at": "2026-12-31T02:23:49Z",
   "data": [
+    {
+      "title": "【年度回顧】關鍵的時刻 我們都在！2026年查核全紀錄",
+      "verdict": "錯誤",
+      "claim": "劇本、解析造謠… 回顧2026年，查核中心編務團隊總共產出510篇查核報吿、近80篇的解釋性報導及每週謠言觀測",
+      "explanation": "回顧2026年，查核中心編務團隊總共產出510篇查核報吿、近80篇的解釋性報導及每週謠言觀測。九合一大選是2026年的重頭戲，我們建置選舉資訊專區，整合各式選舉謠言劇本、解析造謠手法，並提供選務正知識，防禦破壞民主的假訊息",
+      "source": "台灣事實查核中心",
+      "published_at": "2026-12-30T23:00:40Z",
+      "url": "https://tfc-taiwan.org.tw/2026-fact-checking-year-in-review/",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/158161_1.jpg"
+    },
     {
       "title": "AI假總統、無人機警報、新聞馬拉松 直擊空襲下的烏克蘭韌性",
       "verdict": "",
