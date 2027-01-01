@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "updated_at": "2027-01-01T03:19:19Z",
+  "updated_at": "2027-01-01T11:27:39Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 15,
+      "count": 13,
       "events": [
         {
           "date": "2026-12-09T04:50:44Z",
@@ -67,7 +67,7 @@
     },
     {
       "party": "民主進步黨",
-      "count": 4,
+      "count": 3,
       "events": [
         {
           "date": "2026-12-10T11:55:33Z",
@@ -102,42 +102,16 @@
           ],
           "source": "中央社",
           "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx"
-        },
-        {
-          "date": "2026-12-02T05:14:38Z",
-          "title": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 - Yahoo新聞",
-          "summary": "是否歡迎民進黨新當選縣市長赴中交流？ 國台辦給「兩個」前提 Yahoo新聞",
-          "itinerary_tag": "#官方會見",
-          "contact_types": [
-            "一般公開交流",
-            "涉及公開確認統戰職能組織"
-          ],
-          "source": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNUnE5TG1Rb2tSZjlrSHhadjhXdlUxWmxwYXgyaGxkTVVtYXo4SGRBeXZoOXNoTWk5VC1GQW5zX1FSMnFvQjgyNlFYS2pHRGo1ay1ZdF9fTWUyS1ZOajlteGVIUUVpaDVDa3BGdkRxNm8xSHZOTDRrSHQxYUhUNzVaakY4N3R3MUtsZnFTUUFuaXhRM21yamw1VW01cDFaM2JNRzhZNnpYVmpyNXdEcVFQQWdFLUt3bnItSEc1TE9nS3FzX2Eyc1NHLVBDVWgtcHZ5ZUdzMXJCd0N1SDVLNFZzRkp5c1B3dlpNRXlXZXpKOW1hS2FYek1pOFRnUVBmZ2tYeWpCRFJENHVranZKRzh5YklsZno1S1BVTjFjSVMzdjdkYnU3WEFON3VVdEhlNlN0Sk5qZ3pFdmJQOURfbXpscHN1TEVzSWFfMGxNa1ZyRXhMTk9oYVJGSDFOM1BYdkVCRDhweWVBMkNfVVBWRHdCZ1lJYnZpSXhmMkVCU2o4YUZPMm8"
-        }
-      ]
-    },
-    {
-      "party": "無黨籍／地方團體／未能判定",
-      "count": 1,
-      "events": [
-        {
-          "date": "2026-12-02T05:36:24Z",
-          "title": "涉收中共資助選里長招攬選民赴陸招待 台灣人民共產黨主席三次更裁遭羈押 - Yahoo新聞",
-          "summary": "涉收中共資助選里長招攬選民赴陸招待 台灣人民共產黨主席三次更裁遭羈押 Yahoo新聞",
-          "itinerary_tag": "#交流行程",
-          "contact_types": [
-            "一般公開交流",
-            "政治性交流",
-            "涉及司法程序；不代表有罪"
-          ],
-          "source": "Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOd0lHc29oZVBMZVFfcS0yeEdaUFRlT09qdm5sRDZBNVZLUXlhTFloRGQwa0hjOEt1bHRFYUpNZkpMT1daYVA3UGU2dGE0WHJxR09CU0VUaFQxanplYW9HeloxX01Jb1FieTFqWWZNaGN2SHZ3T1J6RXZsWlVocTV5czkydVg0ZlNrS09ZUFBDRnNiZFlyZVhSVFdiQ1k2OE1KUGFsVVFiNExsbEVNazZ1ZzAtc000WTc3SGs3ZEVWS1ZyQzBEUG5kX19vOGdLQktkdm85UjJDTkJkV0pWN3dEcEpiazVpeXhHeFpZc19ma3B4ZlpDbkNucFlZY0UwM01TZDJLUjBiRTcyUTY3WWNWWTE2ZTM0ajJJRVlDVS1rX0t6VnhOamQxYjQtb0k5WkFOeUNpejF2dk9TUW51V1NMc3V1VHBTQUh2czl6TjlyM0N4TnRfcDFZR25kazJEbkZkM1BkLUp4OG4zanhkd0xlQV9XU0RuUF9INVNlYmFOMnhEY3lwcXFlRXFIX0wyOTdpM2V0Z0hFejd5c3JZMzVQZjdTZXNKZ0lfSlFaOGdNUTNGUmtkN2l1aURxY1NuNU0xcGVVdmdQVkxETHo2LVNSUkhUVDRvU3FkMDNvNksyUGg"
         }
       ]
     },
     {
       "party": "台灣民眾黨",
+      "count": 0,
+      "events": []
+    },
+    {
+      "party": "無黨籍／地方團體／未能判定",
       "count": 0,
       "events": []
     }

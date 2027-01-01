@@ -1,7 +1,61 @@
 {
   "status": "success",
-  "updated_at": "2027-01-01T03:19:19Z",
+  "updated_at": "2027-01-01T11:27:39Z",
   "data": [
+    {
+      "title": "自由開講》強化後備戰力、兼顧召員權益 教召改制為何重要？",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5682847",
+      "published_at": "2027-01-01T11:00:00Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "國防部宣布自2027年起調整教育召集，採固定編組、連續4年受訓，每年1次、每次14天，引發訓練、生活及選員爭議。部分中共媒體援引這些批評，進一步連結至要求我國改變兩岸政治路線。教…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/talk/page/800S/2026/12/24/phpuLyNkr.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-01T11:27:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T11:27:39Z"
+    },
+    {
+      "title": "不愛去中國了？越南赴中旅遊要道客流量雪崩9成 背後原因很現實 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tbl9iY0VfYmdPdWpVMVJ4b1JhTXhTUmVLeGktaGxyZzJ5M2tSUDJfM2FyTlJRM1dncGtWYlVrQ0NmaFJMU18tMVltR0JoNVVmM0pIaXhKMnNUY3BBVXJr0gFkQVVfeXFMTzNWS0c5SnlZNXh2b1NYam11enNra0N0RXhoZzZicGdjMHBkSEl3RnRWSXFvZTFoN0ZkdFRGOGtkNmliMlZTN2Y4TVJxb3JDU09UM1cwQ0x6UFJ3eUVOa1BUcTlGdw",
+      "published_at": "2027-01-01T09:21:11Z",
+      "source": "自由財經",
+      "source_url": "https://ec.ltn.com.tw",
+      "summary": "不愛去中國了？越南赴中旅遊要道客流量雪崩9成 背後原因很現實 自由財經",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2027/01/01/phpi1TxF3.jpg",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2027-01-01T11:27:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T11:27:40Z"
+    },
+    {
+      "title": "【蔡威快評】川普「晶片統戰」 台灣該怎麼辦？ - 獨家報導",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTnJtbWVwQm1pU2J4c1YwSy1QX1hZTnE1QnJhTzNGbG52aTNaMFBPQ1l6a1dHQWVWMDFkRDFRcFhHRVdKVXpmbXJjOGVZZVF3MlNCcFhjY2JPTUFxTUIyckxFQVBKcVBTNmdxRERianhYVHpVY3djakFacFdCU0pWMmh6Z1Z4dmhtd2MxdFJoVnpDamZVdFRIdmhTaVBKd3F6TTROdHVPaENhMENXQ0x2OFZRdkkyb2NsZ1NSanVVV2Q5QktiUEtxeEZfWGc4RlRfUjJrMnVfODBnMXd1YW00MDZOMnM4NG1DSjNCQ1E5bjJxYmxlNEc1R0lfR1BwQkdsR2VvZWFhVExsLXNlOE4xRlIxR1J6UzBtdnRLOVBYQjJfcFUzVVNac01DTFNEZC1nN292YVdwUmdXQmYwSWZFZ1JOQm1ZLWZybGphLXBpVWhMQQ",
+      "published_at": "2027-01-01T04:47:10Z",
+      "source": "獨家報導",
+      "source_url": "https://www.scooptw.com",
+      "summary": "【蔡威快評】川普「晶片統戰」 台灣該怎麼辦？ 獨家報導",
+      "thumbnail_url": "https://www.penghunews.com/wp-content/uploads/2027/01/e1d9ea0f-e90b-4897-994b-b5e818cda4af.png",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-01T11:27:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T11:27:40Z"
+    },
     {
       "title": "菲國防長也在看！台灣英語節目談飛彈採購 單集觀看破187萬",
       "url": "https://ent.ltn.com.tw/news/breakingnews/5689641",
@@ -53,8 +107,7 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2027-01-01T03:19:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:21Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "囤積、誤導、搶註全都重罰！2027 中國新商標法元旦生效，台商如何靠「週報監測＋數位證據鏈」保命？ - 北美智權",
@@ -71,8 +124,7 @@
       "source_category": "news",
       "category": "經商與就業實況",
       "fetched_at": "2026-12-31T22:48:10Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "習近平：預計中國2026年經濟成長約4.6%",
@@ -260,7 +312,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-31T17:30:13Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:40Z"
     },
     {
       "title": "中國反間諜新規擴大國安管控 陸委會示警赴中風險 - Yahoo新聞",
@@ -362,8 +414,7 @@
       "source_category": "factcheck",
       "category": "網路資安與事實查核",
       "fetched_at": "2027-01-01T03:19:19Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "黑鷹失事將屆滿7年 顧立雄緬懷沈一鳴等殉職將士",
@@ -1630,7 +1681,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -1855,7 +1906,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-27T02:11:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
@@ -2286,7 +2337,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -2441,7 +2492,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -2738,7 +2789,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T09:39:16Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -2756,7 +2807,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T09:39:16Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -2999,7 +3050,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -3017,7 +3068,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3138,6 +3189,24 @@
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-23T14:16:45Z"
+    },
+    {
+      "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已9人遭中共留置盤查| 兩岸要聞| 兩岸 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05aDZfeGhBY2I2Qm1hZlBBODdSVURnbGR0NFBpRGd1QjJHeVpDMmYtWFRBWG1rRDRLcTRKdkpiTnZsQUNtVFRUNGotZVNRaU02",
+      "published_at": "2026-12-23T08:00:00Z",
+      "source": "UDN",
+      "source_url": "https://udn.com",
+      "summary": "持退伍軍人證赴陸旅遊可享優待？陸委會：已9人遭中共留置盤查| 兩岸要聞| 兩岸 UDN",
+      "thumbnail_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35640054.jpg&M=1&s=Y&x=0&y=41&sw=1280&sh=853&exp=3600",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2027-01-01T11:27:39Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T11:27:41Z"
     },
     {
       "title": "共軍灰色襲擾頻繁 宜蘭南方澳漁港首見M60A3戰車進駐碼頭",
@@ -3401,74 +3470,6 @@
       "fetched_at": "2026-12-22T14:49:52Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-22T14:49:55Z"
-    },
-    {
-      "title": "台灣科技業赴陸設廠與「商務灰色地帶」：技術竊取如何重塑司法與合規？往來關係是否傷害台灣形象？ - 台灣新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzYndUbTFIdThZa1IzWTNnRVBFLTZTeXdIQ0FiU3NPX1VtUWxJTEk0SHFERFY0RlhjRERsRmpDTHFNcWZjOGFN",
-      "published_at": "2026-12-22T08:05:14Z",
-      "source": "台灣新聞雲",
-      "source_url": "https://886.news",
-      "summary": "台灣科技業赴陸設廠與「商務灰色地帶」：技術竊取如何重塑司法與合規？往來關係是否傷害台灣形象？ 台灣新聞雲",
-      "thumbnail_url": "https://i0.wp.com/886.news/wp-content/uploads/2026/12/image-141.png",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "移工政策傳言動態 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN3lFY2pSZlZmYzk2ZTNkVnVGYi1lSFEtOWNwSlJlaFFGR3NBQ0tRYmtLRFplNUEwMG93NHlqbDZ4OFVTanlabFc3Z3dtb0VyWTFONngwN1VuYUI4UHg0YVJPaw",
-      "published_at": "2026-12-22T08:00:00Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "移工政策傳言動態 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/157640_2.png",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-20T05:32:29Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "中國喊話打造金廈「同城生活圈」！陳培瑜：金門不是統戰試驗場 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPRzlESV9idDNRSS1HLWswc0hXSHV0T2xkQXlyYTRBMlNZUEMtWVBpblF5TG9FMlNJNGl0Y1FLbEUteXluSV84Y3JIN2cySlpuMm45ZXRJUi1EYjI4Z2tiMlZxR1NJREktMndvQllxbXZrLU5iX0VUbHRpOGp0UHdrZ1Z4dzA2TVJmeUF5NWxJNmlmcTBEM1BONWN5Uk5FeDlQVDVRUG9RTkdoSEpmSHcxbDRJdElndzdnS24yWC1vMUs0RjJUNDIyYTFHQ0E3YktpQVctVXZWMUxzTFV2RU9pWG1wR0d2bTZJV0pJTkpyaU0xXzBXSTBscVlFUnhfUnpxdkpJUDRMeVhNeTNNZm53Tk53QVRKTVVDNzkwdXZYbnU3OTZNMFFfLXFDZWRJUUZsUzhYYWM1WEhGQVRVNDFWazM4QmVZdlFSUHVaQWhNVmN2TC1qTXhwZE1XVi1jZ1pxaXF1M2UzZVlGcGdhV0NvZmxlUE0yd0dQcG91Ny1LOXV0bW8",
-      "published_at": "2026-12-22T05:24:23Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "中國喊話打造金廈「同城生活圈」！陳培瑜：金門不是統戰試驗場 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/8369836aa21e07623b11d059212ac6aebd0249fab08edcd429d302232a0cf9e1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fno%2Fftnn_com_tw_939%2Fec7ce9decd18992856a5aee72350a6ad.jpg_up.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "跟廈門共用機場？綠委：金門需要的是發展，不是中國統戰布局 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOUUExYTlVdzlKZ1FrQnF2WjBUY3lVdm1Cdnl5VXlnZVIwMjFfYmpYZ1hUYWh5MmxxLW9lTTJwTVB5TkdUaTVYYmowV21ZWkZqSkdrSV9BWjZBaU9HRzB1RnltWXFZU21sYmJ1N0FBTXdtVzNTNzNhWnlNQm94alVOZEF6azNGclNRTE41U2s2VGNPbjNCd0wtRFowaTEwYzhDcnhjaEJFWHkyVU1Fay1GX19CWjBVOGpMY3dqLXZMN2xMbnFqREJKSVNGUWpZd3p5YlN5YmtndWpYcW5Ua2huNGM0bEs0MUg4T0h2V2Myam9zN0NFbEVsYzBQcm50VmxWUDRoRVhxU0VTZTJqV3VxNEhRWVM0NGdrQ2lqVGpJWHByR1o0NzVIcmtkS0Y4bV9aejgyZXR3SmN2MVRMMjlCMTU3cEJrdlYzZUYwLXB3ZVJ5MXhsZWdIanVRcUJHdE9rN2lQaHl6dk84WjJQX1RGQ0ZaTGRhdlRwcm4xMC1ZRElrNUk",
-      "published_at": "2026-12-22T03:12:48Z",
-      "source": "Yahoo新聞",
-      "source_url": "https://tw.news.yahoo.com",
-      "summary": "跟廈門共用機場？綠委：金門需要的是發展，不是中國統戰布局 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/2ca94aeba12864b7841e1825551ff5e925cd4e98ea958f26d0545efbc5d4aabb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fsetn.com.tw%2F0aae38b4a8380ff24421b21df3d55301.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
