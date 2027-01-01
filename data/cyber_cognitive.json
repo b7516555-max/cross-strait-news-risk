@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-01T11:27:39Z",
+  "updated_at": "2027-01-01T18:59:06Z",
   "data": [
     {
       "title": "偽造美國學歷 醫師國考證書遭撤銷",
@@ -783,96 +783,6 @@
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "美國千萬補助流向台灣 涉及認知作戰介選 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVkx0aHhoZWV1ZjFKZ2dIN0JtUXhIOUtiRUQ4YzFJYXpFaHgwTG5xdXkyXy1FeTM2cDdmaERkVWxTMjNFTW5KNGRUTW12MHQ3NFh0Z0dJVzMtMG9vaEpaaHF6bE1PZXZHMUNmdG4xRnNmMFBRSll1b1p4dE52bElUc1FrVExEZHRkcWZXNUVVYmhJZkpVT2luY0FRNktFUFBXcXFQdktDNVdiWllVT0hoakNJWnRMR1UzRUQ5QnM0WEhHZU5TZVhpd2N4X2JIUUF3UnNqRWlibHMwMzlTbzFBN24yakRIWHRpYllKY1AtcXM4RUJmLWlHY05iQUZPQXJ3eWd0ZXhiWkxxelBKX240LWpSS2xtZFV6WWlkdXpUams2aHNfVTFYUHZ6Q2k",
-      "published_at": "2026-12-02T18:53:45Z",
-      "source": "Yahoo新聞",
-      "summary": "美國千萬補助流向台灣 涉及認知作戰介選 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/91704462599da59e1bfb8c2689969e7fb83eb36ff830baec2b7eef328cf66c09/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fidn.com.tw%2F23effbcbde7bfcd4f544a3626b751187.jpg_up.jpg",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 - 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVg2UUx6UXRRbmJ6LXFnN05XRHN3eFV4Sy1Ua2tUQkdrTHJvRHNjbUJoRmFaRHJaelVtUU5HbENmaXdSemRXQ2g2VnRvNVFMM1d5UEJ6MGxZZWduN0ZUMzYwejkyeHFmQ1BiS21QanBZTXMyc2FPNlh3NU5ocG5WbnZOZ1FHYXZOTU1qbXBNX0stb0FicVZOU25FTFUwVjF1Y0FV",
-      "published_at": "2026-12-02T14:06:27Z",
-      "source": "台灣事實查核中心",
-      "source_url": "https://tfc-taiwan.org.tw",
-      "summary": "「整票」爭議背後：選務違規不等於作票，現場實務困境待解｜2026 選舉工具箱 台灣事實查核中心",
-      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/157158-9.jpg",
-      "media_type": "news",
-      "source_id": "google-news-tfc",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "factcheck",
-      "category": "網路資安與事實查核",
-      "fetched_at": "2026-12-03T15:02:38Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "risk_type": "事實查核／資訊查證"
-    },
-    {
-      "title": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQlJXbm15VnVXNFpPNW9TaVpYTWRLeG1lS29BTG9xMGQxNVQ0SUNXVjkxdERFX3k4SnhoYjI1M3N1aGM2bXl6ZXRiU255RFk",
-      "published_at": "2026-12-02T14:05:04Z",
-      "source": "鉅亨網",
-      "summary": "Binance：已從BitGo收到資金，開始追回駭客攻擊中被凍結資產 鉅亨網",
-      "thumbnail_url": "https://news.cnyes.com/assets/images/og-image.png",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQdlZyVFBxVVYtWDBGUnh2dm9OV0FyN1FsY2NPaUVwdmozRWNoNjZSTjNqM083bFVFSm81NlZxNTUyN1otRm52LURhZDRNNVo4X2trRmFCSDZ5RW5rYmtBeG1ESnpxMTROSlpzcXUwZkE5bnFaYWVBWm13TldSUGNXeU1ra3diNnJFaVVVWFptUzc5aGdISXpLd1NlaERGTEZGMWlWd25ObVppTWpsMzVad2hsTVpuN3drRmZ1WEx1bzRXMnN5dG9lWnU1WElweGdjbHRTZlNuOVVEeldac0JwNkdnVEVYaFJjQldRcjdmV2lHV0hDRm1UREhzQjEtcEx6b1pYM0VvaWlGY05wNEpXbzBpMHE1QjN4TTRnNE9XaHJJT0k1TXFwWjRCNlBhMmxsNkdMN3lQRHZmcHE2VENMS3FpZ3kwNW9Mbk9uaG1yUzZvWU84Ylk0UzR5V2JKM3BiNGZ4VU9jZUpQZ3BpUWpCU1JMdXY5U3BSSjdtd3VlcGYteWxnWkwyZU5NREJrNF9qd0R5S0FFN0k4dWpPc0hWajBzZw",
-      "published_at": "2026-12-02T13:43:41Z",
-      "source": "Yahoo新聞",
-      "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標 Yahoo新聞",
-      "thumbnail_url": "https://s.yimg.com/lo/mysterio/api/914eaead6ed0f96d1357d86fd8bda7d3639037997ee39834bad15fe05780fc53/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fstormmediagroup.com%2Fbd13492aaa19204a3fb5ae31f40b7535_up.jpg",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iRTZzNU9LOFg2YUhYUDVuR3I4UFZ2UFJCSklFNzNwUV83STdpQzVxVWkzZ0VhN1lNXy10WUk5TGszZ05qMWRKUTFEYVltWl9XNWI2MkRBZjE0TkZySzRRSVpIbnZCcXpmZEHSAW9BVV95cUxNVHVlQnBoN2hlNlFDRThFQXlGUG1JSWRUUlZtVl85UzBRZkhHc0podjBkV1p0NUQ0MVFwZXZoY0syeGJ3U2x2aWpudEsxd25UMXJsWFlnZ2NKNUhHTUVOa1hzLWxBV1hDY1Q4WF84aUk",
-      "published_at": "2026-12-02T13:15:04Z",
-      "source": "自由時報",
-      "summary": "國民黨丟新竹縣！楊文科嘆不會輔選 鍾東錦：網軍側翼是台灣麻煩 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpwgyaeL.jpg",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "認知作戰與錯假訊息"
-    },
-    {
-      "title": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 - 東森新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlNWtod3Q5YzV4dlFHU2YwM2JlWFc4OTQwMURvVXVuWXBEQ3lSUUFIUDk1bGtkSUhLMnQ1T2RNSG95cVFLTDZYVGY1Ujg4TWFpeEJDZTN5WQ",
-      "published_at": "2026-12-02T13:05:00Z",
-      "source": "東森新聞",
-      "summary": "鴻海遭駭客攻擊！竊資料開4.9億勒索 公司重訊回應了 東森新聞",
-      "thumbnail_url": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/02/1796244992_50774.jpg",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標| 魏鑫陽 | 財經 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zOUs4T0N4a1FoMDZXM1JBd25ocFotNkRHSk1RcndhR3htQmxEU2NIV2ZmSVNNaWVnRkYzRFNrNEdFUVlCSVo5V2p6LUJzUQ",
-      "published_at": "2026-12-02T11:43:00Z",
-      "source": "風傳媒",
-      "summary": "2026 TAS高峰會台北今登場！TeamT5揭AI加速網路攻擊，抽獎活動頁也成駭客目標| 魏鑫陽 | 財經 風傳媒",
-      "thumbnail_url": "https://images.storm.mg/cloud/c6be266afc4233db1e807d0cbe54872c721e8068.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265864%2FmklYEPEa7GNhCQP2J19bV972AUf5SB3LLyI3UeLT.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T08:52:39Z",
       "risk_type": "網路資安攻擊"
     }
   ]
