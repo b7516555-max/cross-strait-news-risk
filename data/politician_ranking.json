@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T22:48:10Z",
+  "updated_at": "2027-01-01T03:19:19Z",
   "data": [
     {
       "name": "陳玉珍",
       "party": "中國國民黨",
       "photo_url": "",
-      "contact_count": 16,
+      "contact_count": 15,
       "recent_contacts": [
         {
           "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
@@ -33,7 +33,7 @@
       "risk_index": 100,
       "risk_level": "高",
       "index_basis": [
-        "接觸次數：16 則 × 10 分（上限 50，得 50 分）",
+        "接觸次數：15 則 × 10 分（上限 50，得 50 分）",
         "國台辦／官方層級會見：是，+20 分",
         "具公職或政黨高層身分：是，+30 分"
       ],

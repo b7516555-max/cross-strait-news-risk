@@ -1,7 +1,61 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T22:48:10Z",
+  "updated_at": "2027-01-01T03:19:19Z",
   "data": [
+    {
+      "title": "菲國防長也在看！台灣英語節目談飛彈採購 單集觀看破187萬",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5689641",
+      "published_at": "2027-01-01T02:57:52Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "菲律賓國防部長鐵歐多洛（Gilberto Teodoro）近日向媒體透露，自己常收看TaiwanPlus英語時事訪談節目《Taiwan Talks》，形容「節目資訊量豐富，且對.…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2027/01/01/5689641_3.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-01T03:19:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T03:19:20Z"
+    },
+    {
+      "title": "烏克蘭全年接回3681戰俘 俄軍推進幾近停滯雙方遠程互轟",
+      "url": "https://news.ltn.com.tw/news/def/breakingnews/5689648",
+      "published_at": "2027-01-01T02:57:22Z",
+      "source": "自由時報",
+      "source_url": "",
+      "summary": "俄烏戰爭打到現在已經邁入第5個年頭，戰場上的砲火雖然還沒完全停歇，但在人道換俘上卻有了開戰以來最大的好消息。根據烏克蘭國防部在2026年12月31日公布的統計，光是202...…",
+      "thumbnail_url": "https://img.ltn.com.tw/Upload/def/page/800/2027/01/01/phpInpved.jpg",
+      "media_type": "news",
+      "source_id": "ltn-all-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-01T03:19:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T03:19:21Z"
+    },
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aMWlaNFEwZGZSX3dyaTNIaTN5SW92OU1EaWRfZU5RRThxaDZ1ZmdDdktNMzJpSTFxZV95bFBPLVVGcUFyZkZNcDRkRDQzbnRWbXc",
+      "published_at": "2027-01-01T01:13:55Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202701/1160101_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_095038.jpg",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-01T03:19:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T03:19:21Z"
+    },
     {
       "title": "囤積、誤導、搶註全都重罰！2027 中國新商標法元旦生效，台商如何靠「週報監測＋數位證據鏈」保命？ - 北美智權",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DSy1tejBndDkxV0dudW5kdG14b0l3cjUzUFlNS0xINjB3YW01QjNBTW1FaWRQZTAxaFExOFRaZl9OWjFZZnU4Xw",
@@ -9,7 +63,7 @@
       "source": "北美智權",
       "source_url": "https://naipnews.naipo.com",
       "summary": "囤積、誤導、搶註全都重罰！2027 中國新商標法元旦生效，台商如何靠「週報監測＋數位證據鏈」保命？ 北美智權",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "thumbnail_url": "https://naipnews.naipo.com/wp-content/uploads/2026/12/CN_TM.jpg",
       "media_type": "news",
       "source_id": "google-news-cross-strait",
       "source_type": "news_search",
@@ -18,7 +72,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-31T22:48:10Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:10Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "習近平：預計中國2026年經濟成長約4.6%",
@@ -188,8 +242,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-31T17:30:13Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:10Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "中國反間諜新規擴大國安管控 陸委會示警赴中風險 - Rti 中央廣播電臺",
@@ -207,7 +260,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-31T17:30:13Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:10Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "中國反間諜新規擴大國安管控 陸委會示警赴中風險 - Yahoo新聞",
@@ -293,6 +346,24 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-31T09:39:14Z",
       "classification_status": "依事件與公開來源規則分類"
+    },
+    {
+      "title": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰 - 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQV94elRZZHBjVXNTYkN0cVFPem5hX0FFcnBQa2ZnME1qNkQtenRvbzlzUy1wek9HbXE1elJMbnBrZGthTFk1VW5EcGpEXzFTNV95Q1FuSU45bGFEZUJYblV5NHhNR191OWV6S3FnZElqMlhxdmJINThQb2VEY1pmQ1lqcGJMN0FYYkpjaExrQWI5OXpXaXF4WEZB",
+      "published_at": "2026-12-31T07:18:25Z",
+      "source": "台灣事實查核中心",
+      "source_url": "https://tfc-taiwan.org.tw",
+      "summary": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰 台灣事實查核中心",
+      "thumbnail_url": "https://tfc-taiwan.org.tw/wp-content/uploads/2026/12/158265-1.jpg",
+      "media_type": "news",
+      "source_id": "google-news-misinformation",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "factcheck",
+      "category": "網路資安與事實查核",
+      "fetched_at": "2027-01-01T03:19:19Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "黑鷹失事將屆滿7年 顧立雄緬懷沈一鳴等殉職將士",
@@ -1523,7 +1594,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T09:39:16Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
@@ -1559,7 +1630,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:11Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -1784,7 +1855,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-27T02:11:21Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:11Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "在野黨初審凍73億 8億刪減案待協商》國軍無人機預算被卡 綠委：中共最開心",
@@ -2215,7 +2286,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:11Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "未准上海台辦正副主任參加雙城論壇 邱垂正：降低統戰色彩 | 中央廣播電臺 - LINE TODAY",
@@ -2370,7 +2441,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:11Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -2928,7 +2999,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:11Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
@@ -2946,7 +3017,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-31T22:48:11Z"
+      "last_enriched_at": "2027-01-01T03:19:22Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3397,75 +3468,6 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "跟廈門共用機場？綠委：金門需要的是發展，不是中國統戰布局 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlZExabG5VcWZKdFpiazVCM0lhaHZlMXlLWk9fZjh5RGJMaTI1NmR6bElPRUJwUlBWQkVhazVuT3hwc2tBVUlvU9IBTEFVX3lxTFBXQlh0dVk2ZlR1NHVYUEpxWDMwLVp2S2tiQW91UWdmNUVyd0VuTjQ1czFjRWVoRGhwODR0SUg1WVRkWUNidEFQTy1idVk",
-      "published_at": "2026-12-22T03:00:00Z",
-      "source": "三立新聞",
-      "source_url": "https://www.setn.com",
-      "summary": "跟廈門共用機場？綠委：金門需要的是發展，不是中國統戰布局 三立新聞",
-      "thumbnail_url": "https://attach.setn.com/newsimages/2026/12/15/5827392-PH.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "國防部：中共凌晨發射運載火箭 經台灣防空識別區",
-      "url": "https://www.cna.com.tw/news/aipl/202612220037.aspx",
-      "published_at": "2026-12-22T02:30:58Z",
-      "source": "中央社",
-      "source_url": "",
-      "summary": "（中央社記者吳書緯台北22日電）國防部表示，中共今天凌晨2時37分在甘肅酒泉衛星發射中心，執行運載火箭搭載衛星發射任務，火箭飛行路徑經台灣防空識別區西南部，朝西太平洋方向，高度位…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/400/20261222/1350x900_wmky_0_C20261222000075.jpg",
-      "media_type": "news",
-      "source_id": "cna-politics-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T06:58:10Z"
-    },
-    {
-      "title": "中國預留金門專用航廈、跨海通道！ 陳培瑜示警背後統戰布局 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96NXFzMDhGSjliQ05mem05c3hrdWF1LXNTU1ZkMzQzbm9pYnhvemk5SlltNHhBTkdtM3VHSVVTeHBBU1ZUOVdIcVd0cThvYjRseG5kejdFSGF4T1hzaEM3TXBYNF9iZmhsaUHSAW9BVV95cUxQd2x5MjBxNWhqakZydlFJUkVBV09jM3R2cFVTR0VqU0tJaVprdEJmcGo2c2J2ZExjT01xaFpreEtnLTdmRzcxcjVRbDVqTTBqUS1fSXU0NXo1MkNsVjRGQm5KY2xfVjRfM05ZVS1Ob2s",
-      "published_at": "2026-12-22T02:27:59Z",
-      "source": "自由時報",
-      "source_url": "https://news.ltn.com.tw",
-      "summary": "中國預留金門專用航廈、跨海通道！ 陳培瑜示警背後統戰布局 自由時報",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/news/600/2026/12/22/phpfpHXOY.jpg",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T06:58:09Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoUC1tYXNFRjNtQktpWFh2VXUwYjZfdS1obFFDYkVJWUltWVlhX2pLMVkwaHZsM2FTbGlWdXBqeXBBN0RnUno4OVlQcks3dnA2cXc",
-      "published_at": "2026-12-22T01:13:01Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "source_url": "https://www.mnd.gov.tw",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151222_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_085523.jpg",
-      "media_type": "news",
-      "source_id": "google-news-defense",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "military",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-22T06:58:09Z",
       "classification_status": "依事件與公開來源規則分類"
     }
   ]

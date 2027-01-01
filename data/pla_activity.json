@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T22:48:10Z",
+  "updated_at": "2027-01-01T03:19:19Z",
   "data": [
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -826,46 +826,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-04T22:44:08Z",
       "classification_status": "依事件與公開來源規則分類",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字"
-    },
-    {
-      "title": "中共解放軍臺海周邊海、空域動態（115年12月2日） - 空軍",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FU2ZTU0FvM2tyWTRkU1UyTVR3bkw3U1FOVGNtbUs3SzgtZHNfRTZrUEl6X0JlWnU1dGRNSjdPcjJXLXFIYl9USVA2LWtDV0dIcTlMQnRwQW81QXpqYjJzWmNXTUtKSFlidzhXaHFWUDM2QQ",
-      "published_at": "2026-12-02T02:46:23Z",
-      "source": "空軍",
-      "summary": "中共解放軍臺海周邊海、空域動態（115年12月2日） 空軍",
-      "thumbnail_url": "https://air.mnd.gov.tw/TW/Images/Layout/QRcode.jpg",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CaFJJcU55WVhvU0g2TjByNnpaREdoY3lLNHRyUzJ6NGd3U0JWX19pcnJfcjdDZk5LbnB1Q3dzN3lCVjB4V1gtTWx2LUJJaGxqOWc",
-      "published_at": "2026-12-02T01:12:25Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151202_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_095521.jpg",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-02T02:16:37Z",
       "indicators": {
         "aircraft": null,
         "median_line_or_adiz": null,

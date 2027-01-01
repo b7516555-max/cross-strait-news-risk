@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T22:48:10Z",
+  "updated_at": "2027-01-01T03:19:19Z",
   "data": [
     {
       "id": "evt_a151f2911be24f10",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T22:48:10Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -51,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -77,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -103,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -129,7 +129,33 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_2507816ef827a461",
+      "case_id": null,
+      "title": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-31T07:18:25Z",
+      "summary": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQV94elRZZHBjVXNTYkN0cVFPem5hX0FFcnBQa2ZnME1qNkQtenRvbzlzUy1wek9HbXE1elJMbnBrZGthTFk1VW5EcGpEXzFTNV95Q1FuSU45bGFEZUJYblV5NHhNR191OWV6S3FnZElqMlhxdmJINThQb2VEY1pmQ1lqcGJMN0FYYkpjaExrQWI5OXpXaXF4WEZB",
+          "published_at": "2026-12-31T07:18:25Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2027-01-01T03:19:19Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -155,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T16:07:19Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -181,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -207,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -233,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T09:39:14Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -264,7 +290,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -290,7 +316,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -316,7 +342,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -342,7 +368,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -368,7 +394,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -394,7 +420,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -420,7 +446,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -446,68 +472,16 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-29T12:34:12Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
-      "id": "evt_df5774310bcb09ac",
-      "case_id": null,
-      "title": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 - 放言Fount Media",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-26T13:36:23Z",
-      "summary": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 放言Fount Media",
-      "sources": [
-        {
-          "name": "放言Fount Media",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Z2h0cnZ1VlZnN05qN200TzJ4UksxMG9kTGZoTDcwZ1U5cFh0NXZOQ1FVaG9vcUNmaUJYa04ydnJvOS1XdkRqNGxYY3dqYUdnSUE",
-          "published_at": "2026-12-26T13:36:23Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_486a2622627b10fb",
-      "case_id": null,
-      "title": "中國經濟體感溫差大 學者：關鍵在民眾收入就業",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-26T03:46:21Z",
-      "summary": "（中央社記者李雅雯上海26日電）中國出口成績強勁、內需市場表現疲弱，民眾對於經濟大環境體感溫差大，消費意願偏低。學者認為，關鍵在於民眾對於收入、就業的穩定預期才是提振消費的基礎條…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612260040.aspx",
-          "published_at": "2026-12-26T03:46:21Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_f8db68bd7c970b72",
+      "id": "evt_75723f8c9c33c222",
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "category": "軍事動態",
       "subcategory": "",
       "event_date": null,
-      "published_at": "2026-12-26T01:22:17Z",
+      "published_at": "2026-12-27T01:04:43Z",
       "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
       "sources": [
         {
@@ -714,6 +688,11 @@
           "name": "中華民國國防部- 全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sVnlxNk1uSUF5R3pHZVdnZXExNHZzeTMzQWZNVGI0MUEwZGhweGdwRUZ5UjZZeEdoRWtFNGZWaU40T1E2V25iVFZuM25tWXExckE",
           "published_at": "2026-12-31T01:43:45Z"
+        },
+        {
+          "name": "中華民國國防部- 全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aMWlaNFEwZGZSX3dyaTNIaTN5SW92OU1EaWRfZU5RRThxaDZ1ZmdDdktNMzJpSTFxZV95bFBPLVVGcUFyZkZNcDRkRDQzbnRWbXc",
+          "published_at": "2027-01-01T01:13:55Z"
         }
       ],
       "evidence_level": "C",
@@ -722,9 +701,61 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": [],
       "judicial_history": []
+    },
+    {
+      "id": "evt_df5774310bcb09ac",
+      "case_id": null,
+      "title": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 - 放言Fount Media",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-26T13:36:23Z",
+      "summary": "為中共在台發展組織、吸收政院前官員滲透政軍！台商鄭明嘉判刑10年6月定讞，退休科長胡鵬年判5年 放言Fount Media",
+      "sources": [
+        {
+          "name": "放言Fount Media",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Z2h0cnZ1VlZnN05qN200TzJ4UksxMG9kTGZoTDcwZ1U5cFh0NXZOQ1FVaG9vcUNmaUJYa04ydnJvOS1XdkRqNGxYY3dqYUdnSUE",
+          "published_at": "2026-12-26T13:36:23Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-26T15:16:14Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_486a2622627b10fb",
+      "case_id": null,
+      "title": "中國經濟體感溫差大 學者：關鍵在民眾收入就業",
+      "category": "經濟措施",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-26T03:46:21Z",
+      "summary": "（中央社記者李雅雯上海26日電）中國出口成績強勁、內需市場表現疲弱，民眾對於經濟大環境體感溫差大，消費意願偏低。學者認為，關鍵在於民眾對於收入、就業的穩定預期才是提振消費的基礎條…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612260040.aspx",
+          "published_at": "2026-12-26T03:46:21Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-26T08:40:09Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
+      "corrections": []
     },
     {
       "id": "evt_296ffeae570ffca8",
@@ -749,7 +780,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -775,7 +806,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -801,7 +832,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -827,7 +858,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -853,7 +884,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -879,7 +910,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -905,7 +936,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -931,7 +962,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -957,7 +988,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -983,7 +1014,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -1009,7 +1040,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -1035,7 +1066,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-22T14:49:52Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -1061,7 +1092,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-20T05:32:29Z",
-      "last_updated_at": "2026-12-31T22:48:45Z",
+      "last_updated_at": "2027-01-01T03:19:57Z",
       "corrections": []
     },
     {
@@ -5557,30 +5588,6 @@
           "name": "新唐人亞太電視台",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ueVhrOF9mTDNXWEZ4blVSTXZVME5uU3M1bnh0NlFaQnVQVWNhcm53eUd5Ujd5RlNyZEx3MDZZaDVieTUtNVFlX2t4WXVYSTJ3RHhFV1VFWkVkWVBuaTNkQUU4UC0",
           "published_at": "2026-12-03T05:02:45Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T06:38:33Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_46f7423b3e98660b",
-      "title": "國台辦批沈伯洋是外部勢力棋子 梁文傑：典型說法勿隨中共起舞",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T05:28:00Z",
-      "summary": "（中央社記者廖文綺台北3日電）中國大陸國台辦指民進黨立委沈伯洋是「外部勢力安插在台灣的棋子」，陸委會副主委兼發言人梁文傑今天表示，這是典型的中共及威權國家說法，攻擊索羅斯基金會的…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612030133.aspx",
-          "published_at": "2026-12-03T05:28:00Z"
         }
       ],
       "evidence_level": "C",
