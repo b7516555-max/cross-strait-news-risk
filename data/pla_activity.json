@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T00:30:01Z",
+  "updated_at": "2027-01-02T06:57:46Z",
   "data": [
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -786,55 +786,6 @@
       ],
       "response_summary": "原始報導未提供明確應處文字",
       "last_enriched_at": "2026-12-04T15:39:38Z"
-    },
-    {
-      "title": "7艘共艦6架次共機擾台 國軍嚴密監控",
-      "url": "https://www.cna.com.tw/news/aipl/202612030035.aspx",
-      "published_at": "2026-12-03T01:32:26Z",
-      "source": "中央社",
-      "summary": "（中央社記者游凱翔台北3日電）國防部發布共機艦動態，統計自昨天上午6時起至今天上午6時止，偵獲7艘共艦、1艘公務船，以及6架次共機越中線侵擾北部、中部及西南空域，國軍運用任務機艦…",
-      "thumbnail_url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/420/20261217/1280x959_990521559466.jpg",
-      "media_type": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "共機",
-        "共艦",
-        "西南空域"
-      ],
-      "response_summary": "任務機",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKcWx4Y3VqYmdHNVdFM0MybzQ3ck1PSk9QdFRzUHBEd2g3Mng0QjRFZkVWTmFVSFg4UXNFaTNtU0ZYSkc2RFNJNWNnMWVqc0JWUEE",
-      "published_at": "2026-12-03T01:24:46Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "source_url": "https://www.mnd.gov.tw",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151203_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_191357.jpg",
-      "media_type": "news",
-      "source_id": "google-news-defense",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "military",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-04T22:44:08Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "indicators": {
-        "aircraft": null,
-        "median_line_or_adiz": null,
-        "ships": null
-      },
-      "activity_areas": [
-        "臺海周邊"
-      ],
-      "response_summary": "原始報導未提供明確應處文字"
     }
   ]
 }

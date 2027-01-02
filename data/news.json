@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T00:30:01Z",
+  "updated_at": "2027-01-02T06:57:46Z",
   "data": [
+    {
+      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KRDBmU0lqZjRtTE9Ocnd5RmFfTVZ3dGI2QVgwTEFrSnBpTkJfcmltZWJpTjhMQjN4ejJPRE82amIyNFg4OVV2NTF3SVIyUnE4OFE",
+      "published_at": "2027-01-02T02:31:27Z",
+      "source": "中華民國國防部- 全球資訊網",
+      "source_url": "https://www.mnd.gov.tw",
+      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
+      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202701/1160102_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96_591995.jpg",
+      "media_type": "news",
+      "source_id": "google-news-defense",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "military",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-02T06:57:46Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-02T06:57:47Z"
+    },
     {
       "title": "藝人出席中國文聯塑造「示範效果」 | 中共 | 統戰 | 明道 - 台灣大紀元",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRF94N2JXYWtGU250cEZXeEtUbDVlcFlFOUdvZzVtRDdfd0NuWGYzZ21mZi1PaUhwck1pYzVlalJlbXBSM2NkWVB1bW5ienA5QmJGaVJpYkFZSHZmcjhJcF9EQ3hrNnllU2pkSkFiU2NiT1dDT3cwV3MyMGZZSmVOWEpKTkQxTm9JN0gzcl9rUUxXUzJReTU2UUZCY1BLcklpUUJRcW5EeXBfcTV6YTdlcFVtZXEwbFdTclRPajdQVnc3Qmg2QkFBbmJTYzU2SFllRkNsWFF1aks3c0NZUkhubmVXOHJMOFkySlhPN3kxYmx2R2Fhc3NVOEhFMzI2QQ",
@@ -17,8 +35,7 @@
       "source_category": "news",
       "category": "統戰與政策動態",
       "fetched_at": "2027-01-02T00:30:01Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:02Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "顧立雄致祭宜陽艦殉職士官長張倍宙 關懷慰問家屬",
@@ -362,7 +379,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-31T17:30:13Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:02Z"
+      "last_enriched_at": "2027-01-02T06:57:47Z"
     },
     {
       "title": "中國反間諜新規擴大國安管控 陸委會示警赴中風險 - Yahoo新聞",
@@ -1178,6 +1195,24 @@
       "classification_status": "依事件與公開來源規則分類"
     },
     {
+      "title": "古巴列紅色旅遊警示，台灣人怎麼離境？航班查詢、改票退費與急難電話 - maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KYW9UZDZCeTdQaDQwV0Q3NGZiX3RzY19LXzhnYUpoYk05a3p2bDU5d2wzblMtcVdVRHFzeGNtTXEzamdVenFwbFBJQk9Gc3NSS3dOdFVpZWVib3BTZi1ieC04REpqZGF5MTdYTGtpbzJMTnc",
+      "published_at": "2026-12-29T02:44:15Z",
+      "source": "maygoddejia.com.tw",
+      "source_url": "https://maygoddejia.com.tw",
+      "summary": "古巴列紅色旅遊警示，台灣人怎麼離境？航班查詢、改票退費與急難電話 maygoddejia.com.tw",
+      "thumbnail_url": "https://maygoddejia.com.tw/wp-content/uploads/2026/12/mjd-cuba-red-travel-alert-flights-refunds-60929fac-featured-1b01ca0034faaff6.webp",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2027-01-02T06:57:46Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-02T06:57:48Z"
+    },
+    {
       "title": "美國空襲哈瓦那警告勿報復 古巴駁斥和談宣布與美斷交",
       "url": "https://news.pts.org.tw/article/842076",
       "published_at": "2026-12-29T02:11:31Z",
@@ -1713,7 +1748,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T03:19:22Z"
+      "last_enriched_at": "2027-01-02T06:57:48Z"
     },
     {
       "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
@@ -1749,7 +1784,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:03Z"
+      "last_enriched_at": "2027-01-02T06:57:48Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -2542,7 +2577,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:10Z"
+      "last_enriched_at": "2027-01-02T06:57:48Z"
     },
     {
       "title": "跨海為張凌赫慶生涉統戰？梁文傑：粉絲經濟的一環 - Rti 中央廣播電臺",
@@ -2560,7 +2595,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:10Z"
+      "last_enriched_at": "2027-01-02T06:57:48Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -3118,25 +3153,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:10Z"
-    },
-    {
-      "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xWHpzZXh0QXdRZnFweDhVelVqRGNRYXhFZWNTN0c4dVRxSW0zWk01NWJLaU1wQVhoRjkzdHFxOXpfNU40YXNRaTcwRmVPYkVqcW9jSU5rdFM",
-      "published_at": "2026-12-23T11:44:42Z",
-      "source": "Rti 中央廣播電臺",
-      "source_url": "https://www.rti.org.tw",
-      "summary": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 Rti 中央廣播電臺",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "旅遊與出差風險",
-      "fetched_at": "2026-12-25T03:23:33Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T00:30:10Z"
+      "last_enriched_at": "2027-01-02T06:57:48Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3257,6 +3274,24 @@
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-23T14:16:45Z"
+    },
+    {
+      "title": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xWHpzZXh0QXdRZnFweDhVelVqRGNRYXhFZWNTN0c4dVRxSW0zWk01NWJLaU1wQVhoRjkzdHFxOXpfNU40YXNRaTcwRmVPYkVqcW9jSU5rdFM",
+      "published_at": "2026-12-23T08:00:00Z",
+      "source": "Rti 中央廣播電臺",
+      "source_url": "https://www.rti.org.tw",
+      "summary": "北京擴大平潭免稅政策 陸委會：台商赴陸需警惕投資風險 Rti 中央廣播電臺",
+      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "旅遊與出差風險",
+      "fetched_at": "2026-12-25T03:23:33Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-02T06:57:48Z"
     },
     {
       "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已9人遭中共留置盤查| 兩岸要聞| 兩岸 - UDN",
@@ -3430,42 +3465,6 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-23T06:35:26Z",
       "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "義大利駁斥援烏12架颱風戰機 軍援、民生資源拉鋸",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5681013",
-      "published_at": "2026-12-23T00:36:03Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "針對彭博（Bloomberg）報導，義大利將提供烏克蘭12架颱風戰機，義大利國防部22日傍晚嚴詞否認，並強調機密文件受到保護國家安全的特定法條約束，任何揭露機密資訊的行為都可能導…",
-      "thumbnail_url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-23T00:44:13Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-23T00:44:13Z"
-    },
-    {
-      "title": "中國公債殖利率探底！市場憂陷入長期通縮 重演日本失落30年",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5680870",
-      "published_at": "2026-12-22T13:57:16Z",
-      "source": "自由時報",
-      "source_url": "",
-      "summary": "《CNBC》報導，中國公債殖利率持續下跌，給這個世界第二大經濟體發出了一個不祥的信號，外界擔憂中國經濟可能重演日本1990年代的長期通縮。 中國10年期公債殖利率已跌...…",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/22/5680870_1.jpg",
-      "media_type": "news",
-      "source_id": "ltn-all-rss",
-      "source_type": "rss",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "經商與就業實況",
-      "fetched_at": "2026-12-22T14:49:52Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2026-12-22T14:49:52Z"
     }
   ]
 }

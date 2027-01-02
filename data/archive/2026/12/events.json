@@ -1,0 +1,110 @@
+{
+  "status": "success",
+  "month": "2026/12",
+  "data": [
+    {
+      "id": "evt_94a66b97145178b7",
+      "case_id": null,
+      "title": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 - 台灣事實查核中心",
+      "category": "事實查核",
+      "subcategory": "事實查核／資訊查證",
+      "event_date": null,
+      "published_at": "2026-12-03T06:57:51Z",
+      "summary": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 台灣事實查核中心",
+      "sources": [
+        {
+          "name": "台灣事實查核中心",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVVLVWdVU0g3YU1HU0dDb0hmTlN2NWl4akpuQXIyQW1lRXlfU2diZ3VRdHR0Xzh5T0tVSDZRenhZYVFuMDF5TFA1Tl91NEtHRml3TGlWellwYk5rMFdQQUpGODVZaWNDck9GZlBMU202RE5VajZUWE96SV9vS0FmakU3TXV2MnBDSjc5ZDBCQVZwQlFUQUFaUFI5a2pKaTEx",
+          "published_at": "2026-12-03T06:57:51Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T15:02:38Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_5c7b6e0ff7b8bf57",
+      "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
+      "category": "兩岸交流",
+      "subcategory": "#官方會見",
+      "event_date": null,
+      "published_at": "2026-12-03T06:18:19Z",
+      "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800",
+          "published_at": "2026-12-03T06:18:19Z"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFlSOHZvNEN5THlENlpuMVdya0l2SG5BVEYtWl9XUTRQUG9OYmJ4TmtoaVgyQzRrUExpXzRaUEV1VHJ0cFJVYzRlUHRkRzFlNDF2QkdYRUVIdlQzZEdUbWJtTHpWTUhiSHfSAW9BVV95cUxQb1BJRE91clo1MnhZQ2liVU9TQTdJVnBJeDVIcnY0clZjck1ocjZQRGtYU0xqQ2Y2Tko0ck5TYlVhdXVad2liM0FFTVAzRExXZHZPaVVBUGhucjFyWFJGbGFCV1FtVEIzOXFqVVkzU1U",
+          "published_at": "2026-12-03T06:18:19Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T06:38:33Z",
+      "last_updated_at": "2026-12-07T22:36:15Z",
+      "corrections": [],
+      "judicial_history": []
+    },
+    {
+      "id": "evt_84cb0feb8bd46ba5",
+      "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
+      "category": "兩岸交流",
+      "subcategory": "#論壇交流",
+      "event_date": null,
+      "published_at": "2026-12-03T06:05:13Z",
+      "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784",
+          "published_at": "2026-12-03T06:05:13Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T06:38:33Z",
+      "last_updated_at": "2026-12-03T14:10:49Z",
+      "corrections": []
+    },
+    {
+      "id": "evt_ef2a59f89cd37ec8",
+      "title": "黃仁勳赴中帶私人手機！法務長不知中共國安部 - 新唐人亞太電視台",
+      "category": "兩岸交流",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2026-12-03T05:56:21Z",
+      "summary": "黃仁勳赴中帶私人手機！法務長不知中共國安部 新唐人亞太電視台",
+      "sources": [
+        {
+          "name": "新唐人亞太電視台",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ueVhrOF9mTDNXWEZ4blVSTXZVME5uU3M1bnh0NlFaQnVQVWNhcm53eUd5Ujd5RlNyZEx3MDZZaDVieTUtNVFlX2t4WXVYSTJ3RHhFV1VFWkVkWVBuaTNkQUU4UC0",
+          "published_at": "2026-12-03T05:02:45Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "related_event_ids": [],
+      "first_seen_at": "2026-12-03T06:38:33Z",
+      "last_updated_at": "2026-12-03T14:10:49Z",
+      "corrections": []
+    }
+  ]
+}

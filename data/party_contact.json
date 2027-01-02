@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T00:30:01Z",
+  "updated_at": "2027-01-02T06:57:46Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 11,
+      "count": 4,
       "events": [
         {
           "date": "2026-12-09T04:50:44Z",
@@ -50,24 +50,12 @@
           ],
           "source": "中國評論新聞",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk"
-        },
-        {
-          "date": "2026-12-03T06:18:19Z",
-          "title": "陳玉珍選後赴北京見國台辦 梁文傑：看到報導滿驚訝！",
-          "summary": "準金門縣長陳玉珍當選後，隨即到北京會見中國國台辦主任宋濤，與中共談及金廈小三通、金門農產品銷中等議題。陸委會發言人梁文傑今天表示，陳玉珍現在是立委身分，她剛選上縣長還沒就任，不.…",
-          "itinerary_tag": "#官方會見",
-          "contact_types": [
-            "一般公開交流",
-            "涉及公開確認統戰職能組織"
-          ],
-          "source": "自由時報",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
         }
       ]
     },
     {
       "party": "民主進步黨",
-      "count": 3,
+      "count": 1,
       "events": [
         {
           "date": "2026-12-10T11:55:33Z",
@@ -79,29 +67,6 @@
           ],
           "source": "CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WV9tZzQ5c1ppQ3RNYVM3c0haTHJULV93VWN4cUFnVnVVSE5fRS1abW5xVzllMnY0ejl2T2xZb2Yxbm9IdjczWGlXLUlEQktUOTREREZOQmQ"
-        },
-        {
-          "date": "2026-12-03T06:05:13Z",
-          "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
-          "summary": "台北市長蔣萬安連任後，1日拜會中華民國中央軍事院校校友總會，強調一定會堅定捍衛中華民國、反對台獨。民進黨籍台北市議員何孟樺今（3）日分析，蔣反台獨不是為2028，而是為了雙城論.…",
-          "itinerary_tag": "#論壇交流",
-          "contact_types": [
-            "一般公開交流"
-          ],
-          "source": "自由時報",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784"
-        },
-        {
-          "date": "2026-12-03T02:20:54Z",
-          "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
-          "summary": "（中央社記者葉素萍台北3日電）民進黨中國部今天說，九合一選舉落幕，金門縣長當選人陳玉珍赴北京會見中國國台辦主任宋濤，台北市長蔣萬安也向陸委會送件申辦雙城論壇，國民黨選後爭先恐後向…",
-          "itinerary_tag": "#論壇交流",
-          "contact_types": [
-            "一般公開交流",
-            "涉及公開確認統戰職能組織"
-          ],
-          "source": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx"
         }
       ]
     },

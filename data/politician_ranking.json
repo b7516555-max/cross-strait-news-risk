@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T00:30:01Z",
+  "updated_at": "2027-01-02T06:57:46Z",
   "data": [
     {
       "name": "陳玉珍",
       "party": "中國國民黨",
       "photo_url": "",
-      "contact_count": 11,
+      "contact_count": 5,
       "recent_contacts": [
         {
           "title": "朱鳳蓮批「跨國鎮壓」是謬論：陳玉珍赴陸交流光明正大 - 中時新聞網",
@@ -33,41 +33,11 @@
       "risk_index": 100,
       "risk_level": "高",
       "index_basis": [
-        "接觸次數：11 則 × 10 分（上限 50，得 50 分）",
+        "接觸次數：5 則 × 10 分（上限 50，得 50 分）",
         "國台辦／官方層級會見：是，+20 分",
         "具公職或政黨高層身分：是，+30 分"
       ],
       "rank": 1
-    },
-    {
-      "name": "蔣萬安",
-      "party": "中國國民黨",
-      "photo_url": "",
-      "contact_count": 2,
-      "recent_contacts": [
-        {
-          "title": "蔣萬安選後重提反台獨 何孟樺：為雙城論壇向中國「表忠」",
-          "date": "2026-12-03T06:05:13Z",
-          "itinerary_tag": "#論壇交流",
-          "source": "自由時報",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661784"
-        },
-        {
-          "title": "民進黨批藍營選後急向北京示好 籲勿忽視國安",
-          "date": "2026-12-03T02:20:54Z",
-          "itinerary_tag": "#論壇交流",
-          "source": "中央社",
-          "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx"
-        }
-      ],
-      "risk_index": 70,
-      "risk_level": "高",
-      "index_basis": [
-        "接觸次數：2 則 × 10 分（上限 50，得 20 分）",
-        "國台辦／官方層級會見：是，+20 分",
-        "具公職或政黨高層身分：是，+30 分"
-      ],
-      "rank": 2
     },
     {
       "name": "賴清德",
@@ -90,30 +60,7 @@
         "國台辦／官方層級會見：否，+0 分",
         "具公職或政黨高層身分：是，+30 分"
       ],
-      "rank": 3
-    },
-    {
-      "name": "鄭麗文",
-      "party": "中國國民黨",
-      "photo_url": "",
-      "contact_count": 1,
-      "recent_contacts": [
-        {
-          "title": "趙少康喊鄭麗文檢討路線！周軒揭陳玉珍選後赴中：國民黨已積重難返 | 自由電子報 - LINE TODAY",
-          "date": "2026-12-03T02:56:44Z",
-          "itinerary_tag": "#交流行程",
-          "source": "LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOaER1N1BkRlBwa3JBVmhBUmdSeV9nRFlJOTdBalZ3SzNTSVJFUTBsdEo2SEROQTFNMGw4RHRBOGR6WmxNSWRxYzhJOUdkMWhBam5YZ2xB"
-        }
-      ],
-      "risk_index": 40,
-      "risk_level": "中",
-      "index_basis": [
-        "接觸次數：1 則 × 10 分（上限 50，得 10 分）",
-        "國台辦／官方層級會見：否，+0 分",
-        "具公職或政黨高層身分：是，+30 分"
-      ],
-      "rank": 4
+      "rank": 2
     }
   ]
 }

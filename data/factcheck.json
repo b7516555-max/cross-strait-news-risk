@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T00:30:01Z",
+  "updated_at": "2027-01-02T06:57:46Z",
   "data": [
     {
       "title": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰",
@@ -221,50 +221,6 @@
       "published_at": "2026-12-03T08:21:00Z",
       "fetched_at": "2026-12-03T08:34:14Z",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSi1SM25wTjZBLVVJZlUzNEpPaWJ4VXlwQUVXZXo2YzNvWTRadkQ1aWZVMENPMDMxZk5SRnlNZnlsbVFEaGdnR2xzSThJRkp3ckFHU2F2NnQ2WTRG",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "網傳「唱票沈伯洋、記票蔣萬安」影片為選務瑕疵，已當場修正票數 - 台灣事實查核中心",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-12-03T06:57:51Z",
-      "fetched_at": "2026-12-03T15:02:38Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVVLVWdVU0g3YU1HU0dDb0hmTlN2NWl4akpuQXIyQW1lRXlfU2diZ3VRdHR0Xzh5T0tVSDZRenhZYVFuMDF5TFA1Tl91NEtHRml3TGlWellwYk5rMFdQQUpGODVZaWNDck9GZlBMU202RE5VajZUWE96SV9vS0FmakU3TXV2MnBDSjc5ZDBCQVZwQlFUQUFaUFI5a2pKaTEx",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "張嘉郡脆火爆嗆網軍 狂吸79萬瀏覽...再闢謠代操真相 - 東森新聞",
-      "verdict": "事實釐清",
-      "claim": "",
-      "explanation": "",
-      "source": "東森新聞",
-      "published_at": "2026-12-03T06:37:00Z",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCWF9NOWVJM2ZDNWl6Y3JKWVZTSS00T3lKbWNhaFNpcXhmQUt6ZTBzTUlDNnNMMXVxdlJHZ3laRXhkRkxhV2FYMFBVSkRuSUVKWjRtUElDQQ",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "AI深偽詐騙升級 資安機構示警政府與金融系統面臨威脅 - Yahoo股市",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-03T06:33:19Z",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPQXc5YW5VaFYxeVhKXzVtQkx3UmtkSVhubUx1V2lPRGViMHE1cC1nRnVmY3hXMFprVldkOE9NNnBTNi1FSjlKZzlnYUEyR0xSZ0NNcTVxU0JGRzU0c0xoaUUxR1FFd3A1S0k2cEtaM05GN3JiaURZQVR6aFkwMm1WdmFMekhvSlE0OGRERzVTUkNYbGM3d1hWTDEzWGFaZF9xYWJMYlVucFdrbHV2TkI5WmVyYjBySmgxbVFOUkdZVTYtNmJST0NnMUd0cHBta1JQXzJMbFYwZEh2TzU0aE56WFIzZnlKMTRkdGJTTy1SVGtzbnRVTm1ncFVOMmJvT3Jvc0t5NzZzaTI5a3FhT043blB2aERlcno1cHNGVDRrM3k0aHI3QnZfNEo1MjNKclhIT2F3b3BfdFlGNC1sRkJ5Nlc4d19HX242ekJ6UFkwSEptby1qeGVfXzdEUDcwN0xaWkFnT3I2LUVYNDJuSTBaaDREaw",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "何欣純政見為「普發現金」，至於金額多少，她選前選後受訪均稱會視市府財政狀況而定｜2026 選舉工具箱 - 台灣事實查核中心",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "台灣事實查核中心",
-      "published_at": "2026-12-03T04:57:56Z",
-      "fetched_at": "2026-12-03T14:59:11Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERDa0xPdGtxM0JnMjAyRVJBU1ZGaDRkZVJUQ0hVdlFWOVJaZUc1a0staFVnQjhMTDVEbnNqQllNeks4eVBYamhnOFZNdjNKRlBhLWlLSWVEQy1uY3VxbnptN3pfS3IwM1V5VDE5cXE1SXVydEtuajNxSnZLellrV1NaeDNEQXdSNzdLb1J0SnYwLVU",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
     }
   ]
