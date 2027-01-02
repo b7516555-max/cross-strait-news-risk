@@ -4,7 +4,11 @@
     "end": "2027-01-02"
   },
   "data_basis": "實際收錄事件；依事件日期優先，無事件日期才以發布日期列入。未收錄不代表沒有事件。",
-  "event_count": 0,
-  "category_counts": {},
-  "event_ids": []
+  "event_count": 1,
+  "category_counts": {
+    "海域安全": 1
+  },
+  "event_ids": [
+    "evt_8f5d02b2f77ca470"
+  ]
 }

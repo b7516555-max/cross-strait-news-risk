@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T06:57:46Z",
+  "updated_at": "2027-01-02T14:16:27Z",
   "data": [
+    {
+      "id": "evt_8f5d02b2f77ca470",
+      "case_id": null,
+      "title": "副總統盼台日建立海事情資分享管道 維持區域穩定",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2027-01-02T08:23:29Z",
+      "summary": "（中央社記者吳書緯台北2日電）副總統蕭美琴今天表示，台灣與日本都面臨海上灰色地帶持續升高風險，台日雙方也應要有可即時分享海事情資的管道，以避免誤判並維持區域穩定；海底電纜安全不只…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701020126.aspx",
+          "published_at": "2027-01-02T08:23:29Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2027-01-02T14:16:27Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
+      "corrections": []
+    },
     {
       "id": "evt_a151f2911be24f10",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T22:48:10Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -51,7 +77,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -77,7 +103,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -103,7 +129,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -129,7 +155,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T17:30:13Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -155,7 +181,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2027-01-01T03:19:19Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -181,7 +207,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T16:07:19Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -207,7 +233,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -233,7 +259,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -259,7 +285,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-31T09:39:14Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -290,7 +316,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -316,7 +342,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -342,7 +368,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -368,7 +394,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -394,7 +420,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -420,7 +446,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -446,7 +472,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T01:25:42Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -472,7 +498,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-29T12:34:12Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -706,7 +732,7 @@
       "judicial_status": "未提供",
       "related_event_ids": [],
       "first_seen_at": "2026-12-02T02:16:37Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": [],
       "judicial_history": []
     },
@@ -733,7 +759,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -759,7 +785,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T08:40:09Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -785,7 +811,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -811,7 +837,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -837,7 +863,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T10:54:21Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -863,7 +889,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -889,7 +915,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -915,7 +941,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -941,7 +967,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T13:04:59Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -967,7 +993,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-25T17:27:36Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -993,7 +1019,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-26T15:16:14Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -1019,7 +1045,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-24T05:55:24Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -1045,7 +1071,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-23T14:16:44Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {
@@ -5163,342 +5189,6 @@
       "first_seen_at": "2026-12-04T06:11:43Z",
       "last_updated_at": "2026-12-09T04:22:51Z",
       "corrections": []
-    },
-    {
-      "id": "evt_7c2f8310d4f06ffe",
-      "title": "以「時機尚不成熟」為由 金管會赴中金檢再落空 - Rti 中央廣播電臺",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T13:52:39Z",
-      "summary": "以「時機尚不成熟」為由 金管會赴中金檢再落空 Rti 中央廣播電臺",
-      "sources": [
-        {
-          "name": "Rti 中央廣播電臺",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vQ3RWSUdwRXh1MncyYWJ4Zk5USmZmS3piOUIycERMSlBkZlo4SzA4ZHNUcHpsZlQ3NUpJcUVBM3RGY1VJVGRCckllZU1yeWZxWUQxcXBOQVY",
-          "published_at": "2026-12-03T13:52:39Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_fa1b2efa8a7c2091",
-      "title": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟| 金融要聞| 產經 - udn",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T13:15:26Z",
-      "summary": "金管會赴陸金檢再碰壁！連七年未成行陸方指時機尚未成熟| 金融要聞| 產經 udn",
-      "sources": [
-        {
-          "name": "udn",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pZGZXejM5ZFM4YS1nd2cyVndveVIxY2dIQ3BqSWNxZUFsVjA5UVB6R1BCeGRSWlhfUHMxU2d6aS1fVXVCb3VDQmowWHBHQjI2VWtDMzRMR2VqcDBYLV9hVGRfZjFDc09SR055dm14V1NaUHFVamFOTnRkb0M",
-          "published_at": "2026-12-03T13:15:26Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_33fe157ccbd6beaf",
-      "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
-      "category": "兩岸交流",
-      "subcategory": "#官方會見",
-      "event_date": null,
-      "published_at": "2026-12-03T12:59:26Z",
-      "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
-      "sources": [
-        {
-          "name": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838526",
-          "published_at": "2026-12-03T12:59:26Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-09T04:22:51Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_cdfa1ecdce2ea31e",
-      "title": "國民黨劍指潛艦國造、無人機預算 林楚茵：中共最開心",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T12:38:14Z",
-      "summary": "針對明年度國防部預算，立法院國防外交委員會已於昨日、今日兩天初審完畢。民進黨立委林楚茵批評，國民黨立委針對無人載具預算，買多嫌多，買少又嫌少；潛艦國造，從原型艦到後續艦還都要刪.…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662328",
-          "published_at": "2026-12-03T12:38:14Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-09T04:22:51Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_b418a52bf3422fd1",
-      "title": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 - Newtalk新聞",
-      "category": "兩岸交流",
-      "subcategory": "#交流行程",
-      "event_date": null,
-      "published_at": "2026-12-03T10:15:17Z",
-      "summary": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 Newtalk新聞",
-      "sources": [
-        {
-          "name": "Newtalk新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NmJFbmtscXpDbVFRYTFKQWNVY0dGT2E5cGh0NDBMN2ZhMnYzd0hkdXQtenBHOVU5b2thelNZdE5xOFBHYWVNQmVmQjVQanltRV9vWGJUcklDdlE",
-          "published_at": "2026-12-03T10:15:17Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T14:03:08Z",
-      "last_updated_at": "2026-12-09T04:22:51Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_addad2fdfe8044b5",
-      "case_id": null,
-      "title": "網傳「第276號投開票所沈伯洋少100票」，實為記票紙頁碼認知落差 - 台灣事實查核中心",
-      "category": "事實查核",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T10:04:15Z",
-      "summary": "網傳「第276號投開票所沈伯洋少100票」，實為記票紙頁碼認知落差 台灣事實查核中心",
-      "sources": [
-        {
-          "name": "台灣事實查核中心",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3NQUUt1RUFLajY0MC1lUVZpMnB3Z2JkbzNCU2JoeDRDS2hEOXN2eGNxRzE2dFBSZEduTDNBSENqMzFFc0xCS1R1Y3JUbVBzTU1MQnZlUEhZMGZEckxCVWZIcWJsYnFrWjdSRmt1Y19qS3VDUkQ3TG1EX3BoaVFwb0hYRzVmai1BNGE0RHVKQ2tqTUN5TXpRbDJMVjlJZw",
-          "published_at": "2026-12-03T10:04:15Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-04T02:56:47Z",
-      "last_updated_at": "2026-12-09T04:22:51Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_24532519797546d8",
-      "case_id": null,
-      "title": "中國官媒才控BBC抹黑！假環衛工擺拍跳舞 真環衛工遭欠薪20個月",
-      "category": "經濟措施",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T08:38:33Z",
-      "summary": "中國廣東深圳11月舉辦亞太經合組織（APEC）領袖峰會期間，英國廣播公司（BBC）報導揭露深圳科技繁榮背後的基層生活與失業困境，隨即遭官媒《環球時報》指控抹黑並要求道歉。網紅「李…",
-      "sources": [
-        {
-          "name": "自由時報",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5661920",
-          "published_at": "2026-12-03T08:38:33Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "judicial_history": [],
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-08T19:49:58Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_1760ee71011702bc",
-      "title": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 - DIGITIMES",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T08:27:00Z",
-      "summary": "NVIDIA法務長與黃仁勳赴中設備使用有別 國安防線遭質疑 DIGITIMES",
-      "sources": [
-        {
-          "name": "DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGl2UW1BTE1iS3BNMkg5RW9iSVpnWnZPWGw3Q0Vvbi1tM0ZfTklIQy1fQnQ1aDI2ZkdtRXIxQWp0U0RRUUlCT2N2TWpLWURsZ2NGSXY2VndrUEYybVBHenN1dTQ2S0k5TDdtbWJYenoyMWpmaDdVaW5lZWNVWXpzbXNSRmlQZF9GT1FubXB4MjBKYTZQNmZzdDhKZWxfaXl0YnJn",
-          "published_at": "2026-12-03T08:27:00Z"
-        },
-        {
-          "name": "DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjdsOTd5Sk9oZFh0bFVZR3RCNmRXQUlwYkJOT2JEdTlUT2VIYUVNV2xpcUdJbXBFZ1paamI3aTQ0MTgxQmoxcHlUeGNaTm9GSzBNYjBCZHdmVjNHLWRKTWJKaTRSTzhKZEJrLWk2VmdsOGpOMTM3aWdHUW1OSXVlM050ZG16MjVkQXdfYzFLaG52RzVOYXFEbA",
-          "published_at": "2026-12-03T08:27:00Z"
-        },
-        {
-          "name": "DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT1VScU45YkNiUVJOSUdmWW5qb1NQUlBWXzczMldvVDMxT3NOR2FMYkRIa0RxNmFlOGNZeHE0OV8wc296b29vcWdFa1JKNkNxbkE1dVl1UkFRdGtVNUZxVWphSE5oYkUtSFBz",
-          "published_at": "2026-12-03T08:27:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:42:55Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_866798ae3f5391c8",
-      "title": "小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T08:12:32Z",
-      "summary": "（中央社記者廖文綺台北3日電）今年「小三通」客運量突破200萬人次創新高，陸委會副主委兼發言人梁文傑今天表示，推估其中85%都是透過小三通中轉至中國旅遊，只有15%是金馬當地居民…",
-      "sources": [
-        {
-          "name": "中央社",
-          "url": "https://www.cna.com.tw/news/acn/202612030202.aspx",
-          "published_at": "2026-12-03T08:12:32Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_f881994c05c8b48b",
-      "title": "小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意| 兩岸 - 中央社 CNA",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T08:12:00Z",
-      "summary": "小三通客運量創高 梁文傑：中轉赴陸旅遊占85%偏離設計原意| 兩岸 中央社 CNA",
-      "sources": [
-        {
-          "name": "中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IZk5IdlVPNUpyVjFpc0FyZWx2ay1jcXhBZlgzbHVqenpsVnl6OXdsVS1zLW1GbnZWcFdhcGxTYTNqWlcyeF91enRmcHk3czBvV0NZSWRkOG50ZFo4ZVE",
-          "published_at": "2026-12-03T08:12:00Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_afc3e3b521b4abfe",
-      "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
-      "category": "兩岸交流",
-      "subcategory": "#交流行程",
-      "event_date": null,
-      "published_at": "2026-12-03T07:19:35Z",
-      "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
-      "sources": [
-        {
-          "name": "中國評論新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk",
-          "published_at": "2026-12-03T07:19:35Z"
-        },
-        {
-          "name": "中國評論新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NV3c0dGRweC1pclh1UzNHdjlrS1l4cjlXYW91bkFqNWFOT09JMGRpS3BGajdwbUNRb0NRN0pwdHlwNXhOSmdTbjZwZ1pxVUF0d1JhamdsTWo3U0hRODVLSll1aHNLTDA",
-          "published_at": "2026-12-03T07:15:33Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-08T07:52:27Z",
-      "corrections": [],
-      "judicial_history": []
-    },
-    {
-      "id": "evt_565ac0042a190246",
-      "title": "東京車站命案掀抗議 日議員率眾赴中使館 - 力報",
-      "category": "兩岸交流",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T07:07:39Z",
-      "summary": "東京車站命案掀抗議 日議員率眾赴中使館 力報",
-      "sources": [
-        {
-          "name": "力報",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PT3ZndnliX1lfMER5SnVvYUhwOXVSdFhHSDhDWjUwT1VRMUJ4WjJQWFZBMzFmN3Uyemc4WkdBRE1mNHctc1o3VU41T2dIMFdzUm93",
-          "published_at": "2026-12-03T07:07:39Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-03T14:10:49Z",
-      "corrections": []
-    },
-    {
-      "id": "evt_4c0438210f175bcc",
-      "title": "阿帕契模擬器預算超支挪用 顧立雄認行政疏失、未違預算法",
-      "category": "軍事動態",
-      "subcategory": "",
-      "event_date": null,
-      "published_at": "2026-12-03T07:00:40Z",
-      "summary": "立法院外交及國防委員會上午繼續審查116年國防總預算，今（3）日聚焦空軍預算，對於我方向美採購4架MQ-9B無人機，空軍表示，已接收2架次，進度超前；至於國民黨立委馬文君批評陸軍…",
-      "sources": [
-        {
-          "name": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838431",
-          "published_at": "2026-12-03T07:00:40Z"
-        }
-      ],
-      "evidence_level": "C",
-      "verification_status": "單一公開來源，待交叉查證",
-      "attribution_status": "未確認",
-      "judicial_status": "未提供",
-      "related_event_ids": [],
-      "first_seen_at": "2026-12-03T08:34:14Z",
-      "last_updated_at": "2026-12-07T22:36:15Z",
-      "corrections": [],
-      "judicial_history": []
     }
   ]
 }

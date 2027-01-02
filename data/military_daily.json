@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T06:57:46Z",
+  "updated_at": "2027-01-02T14:16:27Z",
   "data": [
     {
       "id": "mil_202701012200",
@@ -18,7 +18,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:57:56Z",
+      "updated_at": "2027-01-02T14:16:39Z",
       "field_sources": {
         "ships": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59515",
@@ -43,7 +43,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:57:58Z",
+      "updated_at": "2027-01-02T14:16:41Z",
       "field_sources": {
         "ships": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59513",
@@ -70,7 +70,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:57:59Z",
+      "updated_at": "2027-01-02T14:16:42Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59511",
@@ -107,7 +107,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:01Z",
+      "updated_at": "2027-01-02T14:16:43Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59503",
@@ -150,7 +150,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:03Z",
+      "updated_at": "2027-01-02T14:16:45Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59499",
@@ -183,7 +183,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:04Z",
+      "updated_at": "2027-01-02T14:16:46Z",
       "field_sources": {
         "ships": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59497",
@@ -208,7 +208,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:06Z",
+      "updated_at": "2027-01-02T14:16:48Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59495",
@@ -245,7 +245,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:07Z",
+      "updated_at": "2027-01-02T14:16:49Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59493",
@@ -281,7 +281,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:09Z",
+      "updated_at": "2027-01-02T14:16:51Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59491",
@@ -324,7 +324,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:11Z",
+      "updated_at": "2027-01-02T14:16:52Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59489",
@@ -367,7 +367,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:13Z",
+      "updated_at": "2027-01-02T14:16:54Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59487",
@@ -403,7 +403,7 @@
       "source_type": "official",
       "verification_status": "官方原始公告",
       "published_at": null,
-      "updated_at": "2027-01-02T06:58:15Z",
+      "updated_at": "2027-01-02T14:16:55Z",
       "field_sources": {
         "aircraft": {
           "source_url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59485",

@@ -1,7 +1,33 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T06:57:46Z",
+  "updated_at": "2027-01-02T14:16:27Z",
   "data": [
+    {
+      "id": "evt_8f5d02b2f77ca470",
+      "case_id": null,
+      "title": "副總統盼台日建立海事情資分享管道 維持區域穩定",
+      "category": "海域安全",
+      "subcategory": "",
+      "event_date": null,
+      "published_at": "2027-01-02T08:23:29Z",
+      "summary": "（中央社記者吳書緯台北2日電）副總統蕭美琴今天表示，台灣與日本都面臨海上灰色地帶持續升高風險，台日雙方也應要有可即時分享海事情資的管道，以避免誤判並維持區域穩定；海底電纜安全不只…",
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701020126.aspx",
+          "published_at": "2027-01-02T08:23:29Z"
+        }
+      ],
+      "evidence_level": "C",
+      "verification_status": "單一公開來源，待交叉查證",
+      "attribution_status": "未確認",
+      "judicial_status": "未提供",
+      "judicial_history": [],
+      "related_event_ids": [],
+      "first_seen_at": "2027-01-02T14:16:27Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
+      "corrections": []
+    },
     {
       "id": "evt_80a3574c2c176547",
       "case_id": null,
@@ -25,7 +51,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2027-01-02T06:58:31Z",
+      "last_updated_at": "2027-01-02T14:17:09Z",
       "corrections": []
     },
     {

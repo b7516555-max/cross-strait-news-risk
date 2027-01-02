@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T06:57:46Z",
+  "updated_at": "2027-01-02T14:16:27Z",
   "data": [
     {
       "party": "中國國民黨",
-      "count": 4,
+      "count": 1,
       "events": [
         {
           "date": "2026-12-09T04:50:44Z",
@@ -16,40 +16,6 @@
           ],
           "source": "中時新聞網",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RXzlLMl81VFdsSlhhZm41cVJJVXMzWWlqblVPcG5fSXBIWFY4NFBMem1NdU84dUo5SzZKbk1LdTNTakNpZ2xiUWtMeFFKb0xMT3lnajZiYmpMWndfSXBKSG9DWlVSOUVrZkc1dkhR"
-        },
-        {
-          "date": "2026-12-03T12:59:26Z",
-          "title": "陳玉珍選後赴北京會宋濤 陸委會：盼交流兼顧國家利益",
-          "summary": "選後兩岸交流持續引發關注，國民黨金門縣長勝選人陳玉珍，在選後2天前往北京與中國國台辦主任宋濤會面。陸委會副主委梁文傑今（3）日表示，期盼陳玉珍中方交流時，能維持兼顧金門與中華民國…",
-          "itinerary_tag": "#官方會見",
-          "contact_types": [
-            "一般公開交流",
-            "涉及公開確認統戰職能組織"
-          ],
-          "source": "公視新聞網",
-          "url": "https://news.pts.org.tw/article/838526"
-        },
-        {
-          "date": "2026-12-03T10:15:17Z",
-          "title": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 - Newtalk新聞",
-          "summary": "(影)轟陳玉珍剛當選就急赴中國「面聖」陳培瑜提三大質疑要求向人民清楚交代| 政治 Newtalk新聞",
-          "itinerary_tag": "#交流行程",
-          "contact_types": [
-            "一般公開交流"
-          ],
-          "source": "Newtalk新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NmJFbmtscXpDbVFRYTFKQWNVY0dGT2E5cGh0NDBMN2ZhMnYzd0hkdXQtenBHOVU5b2thelNZdE5xOFBHYWVNQmVmQjVQanltRV9vWGJUcklDdlE"
-        },
-        {
-          "date": "2026-12-03T07:19:35Z",
-          "title": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 - 中國評論新聞",
-          "summary": "陳玉珍赴陸見宋濤 陸委會：勿逾越權限 中國評論新聞",
-          "itinerary_tag": "#交流行程",
-          "contact_types": [
-            "一般公開交流"
-          ],
-          "source": "中國評論新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbDJtSjRnSEhmNV9LTHdSTWNVeXByVXdIWnhiQ3hPOGZHLXhyOUd5aTFncy0xc3ViVWthVkJWd0VFRUFJeU9CRWtuQ3IwV0xQZk9qdTBXXzlFWkhZTldRVENrVUNPbEk"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T06:57:46Z",
+  "updated_at": "2027-01-02T14:16:27Z",
   "data": [
     {
       "title": "2026選舉謠言觀察：移工、光電爭議延燒，AI深偽與作票傳言再度攪動選戰",
@@ -144,83 +144,6 @@
       "published_at": "2026-12-04T07:44:08Z",
       "fetched_at": "2026-12-04T15:39:36Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdy1mT2dsRU9rNHpkNUFoSGFuOFJvVWdranJhd0hDb2RqMEU4MVQ3UHh5UWxsaFBMR1JrSFJUUVV0RTdlU1U0Mm5vVjhWbGd5ZlgwU3ZBTEhZVDFsbGVoekhrTVdWd0I4LWI3WnRUSnd4TkZkWHY4RHV4bkI3cHBGQW5ON2NQbTRJVk1DQg",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "蘿莉塔談沈伯洋惹議 吳欣岱揭「認知作戰」進入日常生活",
-      "verdict": "",
-      "claim": "〔娛樂頻道／綜合報導〕匿名帳號「藍色天空1010」近日引發社群熱議，41歲女星蘿莉塔也因談及沈伯洋的私人生活遭炎上，事後發文解釋失言始末。醫師吳欣岱今（3）日有感發文，指出當未經…",
-      "explanation": "〔娛樂頻道／綜合報導〕匿名帳號「藍色天空1010」近日引發社群熱議，41歲女星蘿莉塔也因談及沈伯洋的私人生活遭炎上，事後發文解釋失言始末。醫師吳欣岱今（3）日有感發文，指出當未經…",
-      "source": "自由時報",
-      "published_at": "2026-12-03T13:08:01Z",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5662351",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/03/phpzZIqq8.jpg"
-    },
-    {
-      "title": "選舉期間警受理假訊息316案 移送188件、多集中FB與Threads",
-      "verdict": "",
-      "claim": "九合一選舉期間，社群平台出現深偽影音、網路假訊息狀況，內政部今（3）日公布，警方受理選舉假訊息316案，移送188件、249人，多數集中在臉書跟Threads；另外，警方也查出2…",
-      "explanation": "九合一選舉期間，社群平台出現深偽影音、網路假訊息狀況，內政部今（3）日公布，警方受理選舉假訊息316案，移送188件、249人，多數集中在臉書跟Threads；另外，警方也查出2…",
-      "source": "公視新聞網",
-      "published_at": "2026-12-03T12:45:44Z",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "url": "https://news.pts.org.tw/article/838527",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "內政部公布選舉查察成果 強化深偽影音及假訊息防制 - 內政部警政署警察廣播電臺",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "內政部警政署警察廣播電臺",
-      "published_at": "2026-12-03T12:00:36Z",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHMyMkZDTkhzV24tZF9GU0JPd1QtTG1MZEM2aTM1amNrLXJVYWFkMWw3Q3VfVWhFMVh5NTN0NTR3NkR0WjNkb2xoSDluUU11NExnZGNXS0NwTGFXMkhia084eGtwdmpDc2ZZOThtbWlHbkwzTEwyaWRsbjdEbVlJa0ZYN0ZVdFN4NnhPWGNHd3FpUXVLSGJCRlc5TF9iWGxUVVN0QmUzNHdkZVl5",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "賄選移送312件、假訊息通報188件 內政部：選舉法制不能停在舊時代 - 新華報導",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "新華報導",
-      "published_at": "2026-12-03T10:51:00Z",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NOWp0T21uNlVLVks1WmJqeW9QaDVEdE5BVjA2TWpGVV9wV1lnUEhoWkhkdEdtU3ZnVmJTQlZteHBrb2tTcHhiTTRpblF5NDBzTS1rZGRYVC1yd0FIc1E",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "九合一選戰假訊息及深偽影音頻傳 內政部：將研議強制下架機制 - Yahoo新聞",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "Yahoo新聞",
-      "published_at": "2026-12-03T08:26:00Z",
-      "fetched_at": "2026-12-03T08:52:39Z",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPeGtvcTJ1S2VmdVA1R2ppNmVLX250d19KemtNejRNTFRibFFtWkJZZ19OcGlKZGkzcXpoVl84bmp0SzE0ZHJicGZSd2FxWE9Ra2xkM0RVcHBmT1FCUFdKdzd6aFhWb3d4VHhVSXNGV2N6emU0RDMweXozQ0laYUw5dE9XOUs1MWt5eUZCUjBUSDM0bEF0TXhGX3I2Vy1mdFZoUm8ySzJUOE1MdEMzS3JBY1Vjc3lXNGw0NWt4S2FrY2RCZUs1RFRJdmdGRUxDQzNGUlVETVpKOUpkTl9HdGl1Z05OUlp0OEpzQmkzZzFaTDlpV2pwblh6YTlCaUFPV2pieUM2Tmo4eFFWcDFyUGRXUlFZRkt4cDlPc085cHB6aF85ZXd5QVVRbG5BRmtuOWswN1lKZS1XaFBKMGg4VHRzUjBUSi1Pbk5FTjR4cmNqSFVHeXpFM1dVdHhvc1Y3d0pRdXo3eDI4UV9MY0NrVTNlQ05NbVAzekpiZ2I0ZFQ5aGxMSk5WNXdOc25Pb3RxZnM",
-      "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
-    },
-    {
-      "title": "可疑廣告是誰買的？Google官方教6招防詐 政治廣告專區也能查",
-      "verdict": "",
-      "claim": "詐騙手法日新月異，Google公布6項防詐技巧，提醒民眾在年末購物旺季，特別留意AI深偽冒充、假冒網路商店及不實促銷等陷阱。根據Google全球內部資料，2025年在Ge...…",
-      "explanation": "詐騙手法日新月異，Google公布6項防詐技巧，提醒民眾在年末購物旺季，特別留意AI深偽冒充、假冒網路商店及不實促銷等陷阱。根據Google全球內部資料，2025年在Ge...…",
-      "source": "自由時報",
-      "published_at": "2026-12-03T08:25:23Z",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5662018",
-      "thumbnail_url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/03/5662018_1.jpg"
-    },
-    {
-      "title": "防堵深偽影音與假訊息介選 內政部出手了 - 鏡週刊Mirror Media",
-      "verdict": "",
-      "claim": "",
-      "explanation": "",
-      "source": "鏡週刊Mirror Media",
-      "published_at": "2026-12-03T08:21:00Z",
-      "fetched_at": "2026-12-03T08:34:14Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSi1SM25wTjZBLVVJZlUzNEpPaWJ4VXlwQUVXZXo2YzNvWTRadkQ1aWZVMENPMDMxZk5SRnlNZnlsbVFEaGdnR2xzSThJRkp3ckFHU2F2NnQ2WTRG",
       "thumbnail_url": "assets/news-placeholder.svg?v=20261202-2"
     }
   ]

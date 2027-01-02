@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T06:57:46Z",
+  "updated_at": "2027-01-02T14:16:27Z",
   "data": [
+    {
+      "title": "惡意挑釁！中共網軍到國軍X粉專發統戰片《回家》 與台和平訴求唱反調 | 太報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUzhEWUZYdzNrRTBfZ0FGZVRmazNqMFp4TWNhQXVlaEs5RkI2aDNUdndBZ0lJU2swckJvbnJWSnYtUFJ0bWZFX01mSUlvSmxLYXQzd0RB",
+      "published_at": "2027-01-02T10:16:07Z",
+      "source": "LINE TODAY",
+      "source_url": "https://today.line.me",
+      "summary": "惡意挑釁！中共網軍到國軍X粉專發統戰片《回家》 與台和平訴求唱反調 | 太報 LINE TODAY",
+      "thumbnail_url": "https://today-obs.line-scdn.net/0hGERcJKrvGGpvGgU1tzRnPVdMFBtcfAJjTXxTCEodRVhANgg0UnhLCUgbEkZLIww7TywHWUkcRV9KIg8_AA/w1200",
+      "media_type": "news",
+      "source_id": "google-news-cross-strait",
+      "source_type": "news_search",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-02T14:16:27Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-02T14:16:28Z"
+    },
+    {
+      "title": "副總統盼台日建立海事情資分享管道 維持區域穩定",
+      "url": "https://www.cna.com.tw/news/aipl/202701020126.aspx",
+      "published_at": "2027-01-02T08:23:29Z",
+      "source": "中央社",
+      "source_url": "",
+      "summary": "（中央社記者吳書緯台北2日電）副總統蕭美琴今天表示，台灣與日本都面臨海上灰色地帶持續升高風險，台日雙方也應要有可即時分享海事情資的管道，以避免誤判並維持區域穩定；海底電纜安全不只…",
+      "thumbnail_url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270102/1181x900_wmky_0_C20270102000064.jpg",
+      "media_type": "news",
+      "source_id": "cna-politics-rss",
+      "source_type": "rss",
+      "is_primary_source": false,
+      "source_category": "news",
+      "category": "統戰與政策動態",
+      "fetched_at": "2027-01-02T14:16:27Z",
+      "classification_status": "依事件與公開來源規則分類",
+      "last_enriched_at": "2027-01-02T14:16:28Z"
+    },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KRDBmU0lqZjRtTE9Ocnd5RmFfTVZ3dGI2QVgwTEFrSnBpTkJfcmltZWJpTjhMQjN4ejJPRE82amIyNFg4OVV2NTF3SVIyUnE4OFE",
@@ -17,8 +53,7 @@
       "source_category": "military",
       "category": "統戰與政策動態",
       "fetched_at": "2027-01-02T06:57:46Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:47Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "藝人出席中國文聯塑造「示範效果」 | 中共 | 統戰 | 明道 - 台灣大紀元",
@@ -379,7 +414,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-31T17:30:13Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:47Z"
+      "last_enriched_at": "2027-01-02T14:16:28Z"
     },
     {
       "title": "中國反間諜新規擴大國安管控 陸委會示警赴中風險 - Yahoo新聞",
@@ -1209,8 +1244,7 @@
       "source_category": "news",
       "category": "旅遊與出差風險",
       "fetched_at": "2027-01-02T06:57:46Z",
-      "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:48Z"
+      "classification_status": "依事件與公開來源規則分類"
     },
     {
       "title": "美國空襲哈瓦那警告勿報復 古巴駁斥和談宣布與美斷交",
@@ -1784,7 +1818,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-28T03:23:16Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:48Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "宮廟統戰1／統促黨宮廟布局遍及9縣市 25個宗教據點名單曝光、北港朝天宮也入列 - 鏡週刊Mirror Media",
@@ -2577,7 +2611,7 @@
       "category": "經商與就業實況",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:48Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "跨海為張凌赫慶生涉統戰？梁文傑：粉絲經濟的一環 - Rti 中央廣播電臺",
@@ -2595,7 +2629,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T13:04:59Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:48Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "為中國發展組織台商鄭明嘉判10年6月定讞| 社會 - 中央社 CNA",
@@ -2892,7 +2926,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-24T05:55:24Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T11:27:41Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "統戰紀錄片「臥底」驚傳送急診救治！八炯公開現場畫面：付出遠超想像的代價 - 民視新聞網",
@@ -2910,7 +2944,7 @@
       "category": "統戰與政策動態",
       "fetched_at": "2026-12-24T19:29:07Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-01T11:27:41Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
@@ -3153,7 +3187,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-23T14:16:44Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:48Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險 - 自由時報",
@@ -3291,7 +3325,7 @@
       "category": "旅遊與出差風險",
       "fetched_at": "2026-12-25T03:23:33Z",
       "classification_status": "依事件與公開來源規則分類",
-      "last_enriched_at": "2027-01-02T06:57:48Z"
+      "last_enriched_at": "2027-01-02T14:16:29Z"
     },
     {
       "title": "持退伍軍人證赴陸旅遊可享優待？陸委會：已9人遭中共留置盤查| 兩岸要聞| 兩岸 - UDN",
@@ -3431,40 +3465,6 @@
       "fetched_at": "2026-12-23T06:35:26Z",
       "classification_status": "依事件與公開來源規則分類",
       "last_enriched_at": "2026-12-23T06:35:27Z"
-    },
-    {
-      "title": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 - 中華民國國防部- 全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDV2s1X2diVERBREQtbTcyTEpINmNCSFl2VzNPek5odDFKNWZhaWFSM2FEalc0cnZ2NzVwb1Nrck56N3VUOGZQUlZOc3ozN2EyS1E",
-      "published_at": "2026-12-23T01:33:42Z",
-      "source": "中華民國國防部- 全球資訊網",
-      "source_url": "https://www.mnd.gov.tw",
-      "summary": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態 中華民國國防部- 全球資訊網",
-      "thumbnail_url": "https://www.mnd.gov.tw/NewUpload/202612/1151223_%E8%87%BA%E6%B5%B7%E5%91%A8%E9%82%8A%E6%B5%B7%E3%80%81%E7%A9%BA%E5%9F%9F%E6%B4%BB%E5%8B%95%E7%A4%BA%E6%84%8F%E5%9C%96__272946.jpg",
-      "media_type": "news",
-      "source_id": "google-news-defense",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "military",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-23T06:35:26Z",
-      "classification_status": "依事件與公開來源規則分類"
-    },
-    {
-      "title": "獨家/八炯中國統戰臥底紀錄片下集今上架 《鏡週刊》揭內容獨家搶先報 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FblhlQ0FKeEI1UkQ0QjdRbFI4MXJ0Vlg4R3dOdS1VeU1XczZzSDl4cnptVDNuY0xKdEdNSUJGazlqUmdrS2FycjVha0plTGZyZXZFQjFFV2tJMnVrN1ZkME1zdFVPdw",
-      "published_at": "2026-12-23T01:11:00Z",
-      "source": "鏡週刊Mirror Media",
-      "source_url": "https://www.mirrormedia.mg",
-      "summary": "獨家/八炯中國統戰臥底紀錄片下集今上架 《鏡週刊》揭內容獨家搶先報 鏡週刊Mirror Media",
-      "thumbnail_url": "https://v3-statics.mirrormedia.mg/images/a6841761-7e6f-4437-8bc3-c8ceba0861a8-w1600.webp",
-      "media_type": "news",
-      "source_id": "google-news-cross-strait",
-      "source_type": "news_search",
-      "is_primary_source": false,
-      "source_category": "news",
-      "category": "統戰與政策動態",
-      "fetched_at": "2026-12-23T06:35:26Z",
-      "classification_status": "依事件與公開來源規則分類"
     }
   ]
 }
