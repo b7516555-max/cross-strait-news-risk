@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-01T18:59:06Z",
+  "updated_at": "2027-01-02T00:30:01Z",
   "data": [
     {
       "title": "偽造美國學歷 醫師國考證書遭撤銷",
@@ -756,30 +756,6 @@
       "source": "iThome",
       "summary": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 iThome",
       "thumbnail_url": "https://www.ithome.com.tw/sites/default/files/field/image/qia_ba_si_ji_2027nian_aizi_an_qu_shi_960_jpg_1.jpg",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T06:38:33Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 - 網路資訊雜誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORERjZWYxVmdUeHE5akxjR0g2aTdjVlIydHNUdFF5S3hHTzVIdHBVOGdGSmwtblktYkxvUUtrZUVpNGpNTHQ3QzFzVUE2ZGVkMVJRZURCYm5BTHBRWjhGblNjaWc3cmxJNUZVOVhmQk5fNHdJcXYwM2VObDIxZlJvTDhNcw",
-      "published_at": "2026-12-02T22:17:03Z",
-      "source": "網路資訊雜誌",
-      "summary": "台灣資安威脅影響排名升至全球第四 微軟從清冊管起 AI 代理 網路資訊雜誌",
-      "thumbnail_url": "https://netmag.tw/wp-content/uploads/2026/12/261130_ms_p2.webp",
-      "media_type": "news",
-      "category": "台灣政黨與紅色滲透",
-      "fetched_at": "2026-12-03T14:03:08Z",
-      "risk_type": "網路資安攻擊"
-    },
-    {
-      "title": "Perplexity 擋下為期兩週的自主 AI 駭客攻擊行動 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NTC1xWFVIUU0wU1JoaDJaMXpuSUhmSHNtektyamtzSEJqYVNZVnpKVGFHandONXZPODQ5ZzRCNGxLMlM5b28tbS1udlNsaWN2QVNpZDh2N09hbk01aWlUN2p5R3gxb25KUWlUdExVaTRReUFkQ0Y5LXFn",
-      "published_at": "2026-12-02T20:55:00Z",
-      "source": "BigGo 財經",
-      "summary": "Perplexity 擋下為期兩週的自主 AI 駭客攻擊行動 BigGo 財經",
-      "thumbnail_url": "https://img.biggo.com/1cWFnxc0s6ooqys6er5muSgycZ6We4mkPp0NE-SgxZI/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzIzMGViODg0LWY3YWMtNGU2My05ZjVlLWEyNDlkODdhYjBkMV8xNzk2MjQ1MTE3X2RlZmF1bHQuanBn.jpg",
       "media_type": "news",
       "category": "台灣政黨與紅色滲透",
       "fetched_at": "2026-12-03T06:38:33Z",

@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "updated_at": "2027-01-01T18:59:06Z",
+  "updated_at": "2027-01-02T00:30:01Z",
   "data": [
     {
       "id": "evt_80a3574c2c176547",
@@ -25,7 +25,7 @@
       "judicial_history": [],
       "related_event_ids": [],
       "first_seen_at": "2026-12-30T08:13:20Z",
-      "last_updated_at": "2027-01-01T18:59:52Z",
+      "last_updated_at": "2027-01-02T00:30:59Z",
       "corrections": []
     },
     {
